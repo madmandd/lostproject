@@ -1,46 +1,65 @@
 ---
-title: "Lốp mòn đến mức nào thì nên thay?"
+title: "Lốp mòn, lão hóa hay hư hỏng: khi nào phải thay?"
 slug: "lop-mon-khi-nao-nen-thay"
-description: "Nhận biết gai lốp mòn, vạch chỉ thị, nứt hông, phồng và những dấu hiệu cho thấy lốp cần được kiểm tra hoặc thay mới."
+description: "Không chỉ nhìn phần gai. Hãy đo độ sâu, đọc vạch TWI, kiểm tra hông, mã ngày sản xuất và phân biệt vết thủng có thể sửa với hư hỏng phải loại bỏ."
 category: tires
 status: published
 pubDate: 2026-12-23
+updatedAt: 2026-12-23
 coverImage: "assets/images/tires/worn-tire.webp"
-coverAlt: "Bề mặt gai lốp ô tô và các rãnh thoát nước"
+coverAlt: "Bề mặt gai lốp đã qua sử dụng với các rãnh gai"
 author: "LostProject Editorial"
-readingTime: "3–4 phút đọc"
-tags: ["độ mòn lốp", "an toàn", "kiểm tra lốp"]
+readingTime: "7 phút đọc"
+tags: ["độ mòn lốp", "DOT", "sửa lốp", "an toàn"]
+featured: true
 facebookCopy: |
-  Lốp mòn đến mức nào thì nên thay?
+  Lốp còn gai chưa chắc đã còn an toàn.
 
-  Đừng chỉ nhìn xem gai còn sâu hay không. Hãy kiểm tra vạch chỉ thị TWI, độ mòn lệch ở hai vai, vết nứt và tình trạng phồng hông.
+  Hãy kiểm tra cả độ sâu gai, vạch TWI, nứt/phồng hông, mòn lệch và tuổi lốp. Nếu cán đinh, đừng chỉ nhìn từ bên ngoài để quyết định vá: lốp cần được tháo khỏi mâm và kiểm tra bên trong.
 
-  Nếu lốp có dấu hiệu phồng, lộ bố hoặc hư hỏng nghiêm trọng, đừng tiếp tục chạy để “dùng thêm một thời gian”. Hãy nhờ kỹ thuật viên kiểm tra.
+  Một vết phồng hoặc hư hỏng hông không thể được kết luận an toàn chỉ bằng mắt thường.
 
-  #LostProject #BaoDuongXe #AnToanLaiXe
+  #LostProject #KiemTraLop #AnToanOTo
 sources:
-  - title: "NHTSA – Tire safety"
+  - title: "NHTSA – Tire Safety"
     url: "https://www.nhtsa.gov/vehicle-safety/tires"
-    supports: "Kiến thức cơ bản về kiểm tra lốp, độ mòn và an toàn."
-  - title: "Michelin – When do I need new tires?"
-    url: "https://www.michelinman.com/auto/auto-tips-and-advice/tire-buying-guide/when-do-i-need-new-tires"
-    supports: "Các dấu hiệu cần xem xét khi quyết định thay lốp."
+    supports: "Vạch chỉ thị độ mòn, mốc 2/32 inch trong hướng dẫn Hoa Kỳ, kiểm tra áp suất và lưu ý lốp lão hóa."
+  - title: "NHTSA – Tire service life and manufacture date (manufacturer bulletin)"
+    url: "https://static.nhtsa.gov/odi/tsbs/2022/MC-10226804-0001.pdf"
+    supports: "Cách đọc bốn chữ số cuối của mã DOT/TIN để xác định tuần và năm sản xuất; tuổi thọ thay thế cần theo khuyến nghị của hãng xe/lốp."
+  - title: "USTMA – Tire Repair Basics"
+    url: "https://www.ustires.org/tire-care-safety/tire-repair-basics"
+    supports: "Giới hạn sửa chữa lỗ thủng ở vùng gai, đường kính tối đa theo hướng dẫn ngành Hoa Kỳ, yêu cầu tháo lốp và kiểm tra bên trong, không vá kiểu cắm từ ngoài."
 ---
 
-## Nhìn vạch chỉ thị độ mòn
+## Đừng quyết định chỉ bằng mắt
 
-Các rãnh gai thường có gờ chỉ thị độ mòn (TWI). Khi mặt gai mòn gần bằng gờ này, cần kiểm tra và lên kế hoạch thay lốp theo khuyến nghị của nhà sản xuất và quy định áp dụng tại nơi xe lưu hành.
+Một lốp có thể chưa mòn hết gai nhưng đã có vấn đề ở hông, cấu trúc hoặc tuổi vật liệu. Ngược lại, một vết bẩn hoặc vết xước nông không tự động có nghĩa phải thay. Cần phân loại đúng dấu hiệu.
 
-## Đừng chỉ nhìn phần giữa mặt gai
+## Bốn bước kiểm tra tại chỗ
 
-Hãy quan sát cả vai lốp và hai mép. Mòn lệch có thể liên quan đến áp suất, góc đặt bánh xe, hệ thống treo hoặc thói quen vận hành.
+**1. Đo độ sâu gai ở nhiều vị trí.** Dùng thước đo gai, đo tại nhiều rãnh và trên các vùng khác nhau của mặt lốp. Đo cả phần trong, giữa và ngoài nếu có thể tiếp cận an toàn. Một điểm đo duy nhất không cho thấy toàn bộ tình trạng.
 
-## Hư hỏng hông lốp cần chú ý
+**2. Quan sát vạch TWI.** TWI là gờ chỉ thị độ mòn được đúc trong rãnh gai. Khi mặt gai mòn ngang với gờ này, lốp đã đến ngưỡng thay theo chỉ thị của nhà sản xuất lốp. Đừng lấy mốc pháp lý của một quốc gia áp dụng cho quốc gia khác; cần tuân thủ quy định nơi xe đăng ký/lưu hành và hướng dẫn của nhà sản xuất.
 
-Phồng, nứt sâu, lộ bố hoặc biến dạng là dấu hiệu cần ngừng sử dụng và nhờ kỹ thuật viên kiểm tra. Không nên tự kết luận lốp còn an toàn chỉ vì gai vẫn sâu.
+**3. Kiểm tra hông và vai lốp.** Tìm vết phồng, nứt sâu, cắt, lộ sợi bố, biến dạng hoặc dấu hiệu lốp từng chạy non hơi. Phồng hông có thể liên quan đến hư hỏng cấu trúc sau va đập; không tiếp tục sử dụng chỉ vì phần gai còn sâu.
 
-## Kiểm tra đồng đều cả bộ
+**4. Đọc tuổi lốp.** Bốn chữ số cuối của mã DOT/TIN trên lốp sản xuất từ năm 2000 thường biểu thị tuần và năm sản xuất: ví dụ 2424 là tuần thứ 24 năm 2024. Mã đầy đủ có thể chỉ hiện ở một bên hông. Tuổi lốp không phải tiêu chí độc lập để kết luận còn an toàn hay phải thay vào một ngày cố định; NHTSA lưu ý nhà sản xuất xe và lốp có thể đưa ra khuyến nghị khác nhau, có hãng khuyến nghị thay trong khoảng 6–10 năm tùy sản phẩm/ứng dụng. Hãy kiểm tra đúng tài liệu của lốp và xe.
 
-Đo gai ở nhiều vị trí, kiểm tra áp suất khi lốp nguội và quan sát cả bốn bánh. Nếu xe rung hoặc có tiếng bất thường, cần kiểm tra thêm bánh xe và hệ thống treo.
+## Mòn lệch nói lên điều gì?
 
-**Ghi chú biên tập:** Bài viết không thay thế việc kiểm tra trực tiếp. Khi phát hiện phồng hông, lộ bố, nứt sâu hoặc biến dạng, cần ưu tiên đánh giá an toàn trước khi tiếp tục vận hành.
+- **Mòn hai vai:** có thể liên quan đến thiếu áp suất, quá tải hoặc điều kiện vận hành; cần đo áp suất nguội và kiểm tra nguyên nhân.
+- **Mòn giữa:** có thể liên quan đến áp suất quá cao so với mức xe yêu cầu, nhưng không kết luận khi chưa đo.
+- **Mòn một bên hoặc thành vệt răng cưa:** có thể liên quan đến góc đặt bánh xe, hệ thống treo, giảm chấn hoặc tình trạng lốp; cần kiểm tra hình học và các chi tiết liên quan.
+
+Đây là dấu hiệu định hướng chẩn đoán, không phải phép kết luận một nguyên nhân duy nhất.
+
+## Cán đinh có phải thay lốp?
+
+Không phải mọi vết thủng đều buộc phải thay, nhưng cũng không phải vết nào cắm miếng vá từ bên ngoài là an toàn.
+
+Theo hướng dẫn USTMA, chỉ xem xét sửa khi tổn thương nằm trong vùng gai và đáp ứng giới hạn kích thước/hình học của quy trình; lốp phải được tháo khỏi mâm để kiểm tra lớp lót trong và hư hỏng bên trong. Hướng dẫn của USTMA tại Hoa Kỳ nêu đường kính tổn thương tối đa 1/4 inch (6 mm), không sửa vùng vai/hông, và cần bịt thân lỗ kết hợp vá kín lớp lót. Giới hạn cuối cùng phải theo chính sách sửa chữa của nhà sản xuất lốp và quy định địa phương.
+
+**Kết luận:** Kiểm tra gai, hông, tuổi và lịch sử va đập. Nếu có phồng, lộ bố, biến dạng, nứt sâu hoặc mất áp suất bất thường, cần ngừng sử dụng và nhờ kỹ thuật viên đánh giá trước khi chạy tiếp.
+
+*Giới hạn: ngưỡng pháp lý về độ sâu gai, tuổi thay thế và khả năng sửa có thể khác giữa quốc gia và nhà sản xuất. Bài viết không thay thế kiểm tra trực tiếp.*
