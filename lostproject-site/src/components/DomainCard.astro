@@ -1,0 +1,12 @@
+---
+interface Props { number:string; title:string; english:string; description:string; image:string; alt:string; href:string; }
+const { number, title, english, description, image, alt, href } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<a class="domain-card" href={`${base}${href.replace(/^\//, '')}`} data-reveal>
+  <img src={image} alt={alt} loading="lazy" />
+  <span class="domain-scrim"></span>
+  <span class="domain-meta"><span>{number}</span><span>EXPLORE ↗</span></span>
+  <span class="domain-content"><span class="domain-kicker">{english}</span><strong>{title}</strong><span class="domain-description">{description}</span></span>
+  <span class="domain-arrow" aria-hidden="true">↗</span>
+</a>
