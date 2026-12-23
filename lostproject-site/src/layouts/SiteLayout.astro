@@ -195,6 +195,7 @@ const resolvedImage = image ?? defaultImage;
         }));
         topicButtons.forEach((button) => button.addEventListener('click', () => {
           activeTopic = button.getAttribute('data-topic-filter') || 'all';
+          if (categoryButtons.length) activeCategory = 'all';
           activeTag = ''; apply();
         }));
         tagButtons.forEach((button) => button.addEventListener('click', () => {
@@ -205,7 +206,8 @@ const resolvedImage = image ?? defaultImage;
         root.addEventListener('click', (event) => {
           const chip = event.target.closest('[data-article-tag]');
           if (!chip || !root.contains(chip)) return;
-          activeTag = chip.getAttribute('data-article-tag') || '';
+          const value = chip.getAttribute('data-article-tag') || '';
+          activeTag = normalizeSearchText(activeTag) === normalizeSearchText(value) ? '' : value;
           apply();
         });
         clear?.addEventListener('click', () => {
