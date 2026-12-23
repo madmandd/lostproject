@@ -3,6 +3,7 @@ title: "DOT 3, DOT 4, DOT 5 và DOT 5.1: khác nhau ở đâu?"
 slug: "dau-phanh-hut-am-va-thoi-diem-thay"
 description: "Điểm sôi không phải yếu tố duy nhất. Phân biệt DOT 5 silicone với DOT 5.1 non-silicone, hiểu DOT 4 LV và cách chọn đúng dầu cho ABS/ESC."
 category: maintenance
+topicGroup: brake-fluid
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
@@ -10,7 +11,7 @@ coverImage: "assets/images/maintenance/maintenance-workshop.webp"
 coverAlt: "Khu vực kỹ thuật trong xưởng bảo dưỡng ô tô"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
-tags: ["dầu phanh", "DOT 3", "DOT 4", "DOT 5.1", "ABS", "ESC"]
+tags: ["dầu phanh", "DOT", "ABS", "ESC", "hệ thống phanh"]
 featured: false
 facebookCopy: |
   DOT 5 và DOT 5.1 không phải cùng một loại dầu.
