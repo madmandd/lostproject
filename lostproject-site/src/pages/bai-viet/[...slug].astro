@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { articleCategoryLabels } from '../../data/site';
+import { getTopicGroupLabel } from '../../data/knowledge-taxonomy';
 
 export async function getStaticPaths() {
   const posts = await getCollection('articles', ({ data }) => data.status === 'published');
@@ -12,6 +13,7 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const article = post.data;
+const topicGroupLabel = getTopicGroupLabel(article.category, article.topicGroup);
 const base = import.meta.env.BASE_URL;
 const canonical = new URL(`${base}bai-viet/${article.slug}/`, Astro.site ?? 'https://madmandd.github.io').toString();
 const imageUrl = new URL(`${base}${article.coverImage}`, Astro.site ?? 'https://madmandd.github.io').toString();
@@ -43,6 +45,11 @@ const schema = {
       <h1>{article.title}</h1>
       <p class="article-deck">{article.description}</p>
       <div class="article-meta"><span>{article.author}</span><span>{article.pubDate.toLocaleDateString('vi-VN')}</span><span>{article.readingTime}</span></div>
+      <div class="article-taxonomy">
+        <a class="article-taxonomy-category" href={`${base}knowledge/${article.category}/`}>{articleCategoryLabels[article.category]}</a>
+        <span class="article-taxonomy-topic">{topicGroupLabel}</span>
+        {article.tags.map((tag) => <a class="article-taxonomy-tag" href={`${base}search/?tag=${encodeURIComponent(tag)}`}>{tag}</a>)}
+      </div>
     </header>
     <img class="article-cover" src={imageUrl} alt={article.coverAlt} width="1600" height="900" fetchpriority="high" />
     <div class="article-body"><Content /></div>
