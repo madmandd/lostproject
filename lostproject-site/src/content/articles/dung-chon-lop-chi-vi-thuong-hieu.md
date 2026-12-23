@@ -3,6 +3,7 @@ title: "Chọn lốp theo thương hiệu hay theo đúng mã sản phẩm?"
 slug: "dung-chon-lop-chi-vi-thuong-hieu"
 description: "Một hãng có nhiều dòng và nhiều cấu hình. Cách đọc đúng tên mẫu, kích thước, tải trọng, tốc độ và dấu hiệu homologation trước khi đặt mua."
 category: tires
+topicGroup: buying
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
@@ -10,7 +11,7 @@ coverImage: "assets/images/tires/tires-tread.webp"
 coverAlt: "Cận cảnh hoa lốp và các rãnh gai"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
-tags: ["thương hiệu lốp", "mã sản phẩm", "thông số lốp", "homologation"]
+tags: ["chọn lốp", "mã sản phẩm", "thông số lốp", "homologation"]
 featured: true
 facebookCopy: |
   Chọn Michelin, Bridgestone hay Continental chưa phải là bước cuối.
