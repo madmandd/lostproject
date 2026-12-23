@@ -100,3 +100,10 @@
   .knowledge-search-row .filter-reset,.search-filter-row .filter-reset{align-self:flex-start;min-height:42px}
   .knowledge-total{align-self:flex-start}
 }
+
+.article-taxonomy{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-top:15px}
+.article-taxonomy-category,.article-taxonomy-topic,.article-taxonomy-tag{padding:5px 8px;border:1px solid var(--line);border-radius:3px;color:#dce1e6;font-size:8px;font-weight:700;letter-spacing:.3px}
+.article-taxonomy-category{border-color:#7e2831;background:#e1263518;color:#ffb1b8}
+.article-taxonomy-topic{color:#d4dae1}
+.article-taxonomy-tag{color:#aeb8c3;font-weight:600}
+.article-taxonomy-tag:hover{border-color:var(--red);color:white}
