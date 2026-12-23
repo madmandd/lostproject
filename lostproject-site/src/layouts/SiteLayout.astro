@@ -139,8 +139,8 @@ const resolvedImage = image ?? defaultImage;
           });
         });
       };
-            const normalizeSearchText = (value) => String(value ?? '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().trim();
-      const searchTokens = (value) => normalizeSearchText(value).split(/\\s+/).filter(Boolean);
+            const normalizeSearchText = (value) => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+      const searchTokens = (value) => normalizeSearchText(value).split(/\s+/).filter(Boolean);
 
       const initKnowledgeBrowser = () => {
         const root = document.querySelector('[data-knowledge-browser]');
