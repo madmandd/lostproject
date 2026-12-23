@@ -89,6 +89,32 @@ for (const item of searchIndex) {
   const target = localPathFor(destination.pathname);
   if (!target || !fs.existsSync(target)) linkErrors.push(`search-index.json: result target missing: ${item.url}`);
 }
+const taxonomySource = fs.readFileSync(path.resolve('src/data/knowledge-taxonomy.ts'), 'utf8');
+const validTopicGroups = new Set([...taxonomySource.matchAll(/id:\\s*'([^']+)'/g)].map((match) => match[1]));
+const publishedArticles = sourceArticleFiles.map((file) => {
+  const raw = fs.readFileSync(path.resolve('src/content/articles', file.name), 'utf8');
+  if (!/^status: *published *$/m.test(raw)) return null;
+  const category = raw.match(/^category: *([a-z]+) *$/m)?.[1] ?? '';
+  const topicGroup = raw.match(/^topicGroup: *([a-z0-9-]+) *$/m)?.[1] ?? '';
+  const slug = raw.match(/^slug: *"([^"]+)" *$/m)?.[1] ?? '';
+  const tagLine = raw.match(/^tags: *\\[([^\\]]*)\\] *$/m)?.[1] ?? '';
+  const tags = [...tagLine.matchAll(/"([^"]+)"/g)].map((match) => match[1]);
+  return { file: file.name, category, topicGroup, slug, tags };
+}).filter(Boolean);
+const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
+const taxonomyErrors = [];
+for (const article of publishedArticles) {
+  if (!['tires', 'maintenance', 'autocare', 'projects'].includes(article.category)) taxonomyErrors.push(`${article.file}: invalid category ${article.category}`);
+  if (!validTopicGroups.has(article.topicGroup)) taxonomyErrors.push(`${article.file}: unknown topicGroup ${article.topicGroup}`);
+  if (!article.slug || !article.tags.length) taxonomyErrors.push(`${article.file}: missing slug or tags`);
+  const indexed = articleSearchDocs.find((item) => new URL(item.url).pathname.endsWith(`/bai-viet/${article.slug}/`));
+  if (!indexed || indexed.category !== article.category || indexed.topicGroup !== article.topicGroup) taxonomyErrors.push(`${article.file}: category/topic metadata missing from search index`);
+  if (indexed && article.tags.some((tag) => !(indexed.tags || []).includes(tag))) taxonomyErrors.push(`${article.file}: one or more tags missing from search index`);
+}
+if (taxonomyErrors.length) {
+  console.error('Knowledge taxonomy/search checks failed:', taxonomyErrors);
+  process.exit(1);
+}
 if (linkErrors.length) {
   console.error('Internal link checks failed:', linkErrors);
   process.exit(1);
@@ -111,6 +137,8 @@ const checks=[
  ['reduced motion support',/prefers-reduced-motion/.test(css)],
  ['four main domains',/TIRES[\s\S]*AUTOCARE[\s\S]*MAINTENANCE[\s\S]*PROJECTS/i.test(home)],
  ['published articles match generated routes',articleDirs===publishedSourceCount],
+ ['search index contains metadata for every published article',articleSearchDocs.length===publishedSourceCount],
+ ['every published article has valid category, topic group and tags',taxonomyErrors.length===0],
  ['robots points to sitemap',robots.includes('/lostproject/sitemap.xml')],
  ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
