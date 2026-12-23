@@ -4,8 +4,9 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 import SectionIntro from '../components/SectionIntro.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
-import { brands, services, brand, articleCategoryLabels } from '../data/site';
+import { brand, articleCategoryLabels } from '../data/site';
 import brandData from '../data/brands.json';
+import serviceData from '../data/services.json';
 
 export function getStaticPaths() {
   return ['tires','autocare','maintenance','projects','knowledge','about','contact','privacy','terms'].map((section) => ({ params: { section } }));
@@ -69,7 +70,7 @@ const heroBySection = {
   },
 };
 const page = heroBySection[section];
-const selectedServices = section === 'autocare' ? services.filter((item) => item.category === 'AUTOCARE') : section === 'maintenance' ? services.filter((item) => item.category === 'MAINTENANCE') : [];
+const selectedServices = serviceData.filter((item) => item.group === section).map((item) => ({ category: item.category, title: item.name, description: item.summary, image: item.coverImage, alt: item.coverAlt, href: `/${item.group}/services/${item.slug}/` }));
 const publishedArticles = await getCollection('articles', ({ data }) => data.status === 'published');
 const latestArticles = publishedArticles.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()).slice(0, 6);
 ---
