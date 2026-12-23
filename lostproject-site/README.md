@@ -39,6 +39,20 @@ Keep the `base` value aligned with the deployed subdirectory. Change it only whe
 - The GitHub Pages workflow builds LOSTPROJECT at the artifact root and stages the legacy static TIRE HUB site under `tire-hub/`.
 - Keep both the Astro `base` setting and the SEO generator's `basePath` set to `/lostproject`.
 
+## Knowledge taxonomy and search
+
+Knowledge uses four primary categories: `tires`, `maintenance`, `autocare`, and `projects`. Each published article has one `topicGroup` within its primary category and a controlled set of reader-facing `tags`.
+
+- Taxonomy and topic-group labels: `src/data/knowledge-taxonomy.ts`
+- Article schema: `src/content.config.ts`
+- Article metadata: `category`, `topicGroup`, `tags`
+- Knowledge landing page: category counts, keyword search, topic filters and tag filters.
+- Category pages: filters scoped to that category.
+- Global search: query, category and tag filters, accent-insensitive multi-word matching and weighted title/tag relevance.
+- Article detail: visible category, topic group and clickable tags that open filtered search results.
+
+Use existing tag spellings where possible. Do not create near-duplicate labels such as `DOT5.1`, `DOT 5.1` and `DOT5-1` for the same concept. Add or rename a topic group centrally in `knowledge-taxonomy.ts`, then use its stable id in article frontmatter. The search index is generated from built article metadata; no backend or tracking service is required.
+
 ## SEO output
 - Build script creates canonical URLs for all indexable pages.
 - `dist/sitemap.xml` is generated automatically; 404 is excluded.
