@@ -35,7 +35,63 @@ for(const file of htmlFiles){
     }
   }
 }
+
 if(imageErrors.length){console.error('Image checks failed:',imageErrors);process.exit(1);}
+
+const baseOrigin = 'https://madmandd.github.io';
+const basePath = '/tire-hub/lostproject';
+const linkErrors = [];
+const localPathFor = (pathname) => {
+  if (!pathname.startsWith(basePath + '/')) return null;
+  const relative = decodeURIComponent(pathname.slice(basePath.length + 1));
+  let target = path.join(root, relative);
+  if (!relative || pathname.endsWith('/')) target = path.join(target, 'index.html');
+  return target;
+};
+for (const file of htmlFiles) {
+  const relativeFile = path.relative(root, file).split(path.sep).join('/');
+  let route = relativeFile === 'index.html'
+    ? '/'
+    : relativeFile.endsWith('/index.html')
+      ? '/' + relativeFile.slice(0, -'index.html'.length)
+      : '/' + relativeFile;
+  const pageUrl = new URL(basePath + (route === '/' ? '/' : route), baseOrigin);
+  const html = fs.readFileSync(file, 'utf8');
+  const anchorTags = [...html.matchAll(/<a\\b[^>]*>/gi)].map((match) => match[0]);
+  for (const tag of anchorTags) {
+    const href = tag.match(/\\bhref="([^"]*)"/i)?.[1];
+    if (!href || /^(#|mailto:|tel:|javascript:|data:)/i.test(href)) continue;
+    let destination;
+    try { destination = new URL(href.replace(/&amp;/g, '&'), pageUrl); }
+    catch { linkErrors.push(`${relativeFile}: invalid href ${href}`); continue; }
+    if (destination.origin !== baseOrigin) continue;
+    if (destination.pathname.startsWith('/tire-hub/') && !destination.pathname.startsWith(basePath + '/')) {
+      linkErrors.push(`${relativeFile}: link escapes LOSTPROJECT base path: ${href}`);
+      continue;
+    }
+    if (!destination.pathname.startsWith(basePath + '/')) continue;
+    const target = localPathFor(destination.pathname);
+    if (target && !fs.existsSync(target)) {
+      linkErrors.push(`${relativeFile}: linked page missing: ${href}`);
+    }
+  }
+  const searchIndexUrl = html.match(/data-search-index="([^"]+)"/)?.[1];
+  if (searchIndexUrl) {
+    const destination = new URL(searchIndexUrl, pageUrl);
+    const target = localPathFor(destination.pathname);
+    if (!target || !fs.existsSync(target)) linkErrors.push(`${relativeFile}: search index path invalid: ${searchIndexUrl}`);
+  }
+}
+const searchIndex = JSON.parse(fs.readFileSync(path.join(root, 'search-index.json'), 'utf8'));
+for (const item of searchIndex) {
+  const destination = new URL(item.url);
+  const target = localPathFor(destination.pathname);
+  if (!target || !fs.existsSync(target)) linkErrors.push(`search-index.json: result target missing: ${item.url}`);
+}
+if (linkErrors.length) {
+  console.error('Internal link checks failed:', linkErrors);
+  process.exit(1);
+}
 
 const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const cssDir=path.join(root,'_astro');
@@ -56,7 +112,8 @@ const checks=[
  ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
+ ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
 const failed=checks.filter(([,passed])=>!passed);
 if(failed.length){console.error('Build checks failed:',failed.map(([name])=>name));if(canonicalMissing.length)console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));console.error('Sitemap URLs:',sitemapCount);process.exit(1);}
-console.log(`Build verification passed: ${required.length} required files, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs and ${checks.length} checks.`);
+console.log(`Build verification passed: ${required.length} required files, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs and ${checks.length} checks and zero broken internal links.`);
