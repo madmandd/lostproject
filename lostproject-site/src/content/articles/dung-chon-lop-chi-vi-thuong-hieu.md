@@ -3,7 +3,7 @@ title: "Chọn lốp theo thương hiệu hay theo đúng mã sản phẩm?"
 slug: "dung-chon-lop-chi-vi-thuong-hieu"
 description: "Một hãng có nhiều dòng và nhiều cấu hình. Cách đọc đúng tên mẫu, kích thước, tải trọng, tốc độ và dấu hiệu homologation trước khi đặt mua."
 category: tires
-topicGroup: buying
+topicGroup: selection
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
