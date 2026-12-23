@@ -5,7 +5,7 @@ description: "Áp suất khuyến nghị thường nằm trên tem thông số x
 category: tires
 status: published
 pubDate: 2026-12-23
-coverImage: "assets/images/tires/tires-tread.webp"
+coverImage: "assets/images/tires/tire-pressure-monitoring.webp"
 coverAlt: "Cận cảnh lốp ô tô và các rãnh gai"
 author: "LostProject Editorial"
 readingTime: "3–4 phút đọc"

@@ -75,6 +75,42 @@
       "source": "https://images.unsplash.com/photo-1595078736016-4ffa31e8b20d",
       "description": "Night road light trails in Ho Chi Minh City",
       "width": 1400
+    },
+    {
+      "file": "tires-stack.webp",
+      "path": "tires/tires-stack.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI",
+      "source": "https://images.unsplash.com/photo-1760836395767-d469a16b7f21",
+      "description": "Stack of car tires with detailed tread",
+      "width": 1200
+    },
+    {
+      "file": "tread-depth-gauge.webp",
+      "path": "tires/tread-depth-gauge.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk",
+      "source": "https://images.unsplash.com/photo-1760836395760-cd81defecf27",
+      "description": "Hand measuring tire tread depth with a gauge",
+      "width": 1200
+    },
+    {
+      "file": "worn-tire.webp",
+      "path": "tires/worn-tire.webp",
+      "photographer": "Da-shika",
+      "page": "https://unsplash.com/photos/close-up-of-a-worn-car-tire-and-rim-f8ewEmPh60Y",
+      "source": "https://images.unsplash.com/photo-1761659111095-a11e1d2ba294",
+      "description": "Close-up of a worn car tire and rim",
+      "width": 1200
+    },
+    {
+      "file": "tire-pressure-monitoring.webp",
+      "path": "tires/tire-pressure-monitoring.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/smartphone-displaying-car-tire-pressure-monitoring-system-DPNfzltNOeQ",
+      "source": "https://images.unsplash.com/photo-1758411898158-213a318e2442",
+      "description": "Smartphone displaying a car tire pressure monitoring system",
+      "width": 1200
     }
   ]
 }

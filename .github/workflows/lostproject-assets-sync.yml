@@ -51,6 +51,10 @@ jobs:
           download_image "https://images.unsplash.com/photo-1771340742493-52fbd5476ccb" "lostproject-site/public/assets/images/maintenance/maintenance-oil-change.webp" 1200
           download_image "https://images.unsplash.com/photo-1792793178803-455e5a544867" "lostproject-site/public/assets/images/maintenance/maintenance-workshop.webp" 1200
           download_image "https://images.unsplash.com/photo-1595078736016-4ffa31e8b20d" "lostproject-site/public/assets/images/projects/projects-night-drive.webp" 1400
+          download_image "https://images.unsplash.com/photo-1760836395767-d469a16b7f21" "lostproject-site/public/assets/images/tires/tires-stack.webp" 1200
+          download_image "https://images.unsplash.com/photo-1760836395760-cd81defecf27" "lostproject-site/public/assets/images/tires/tread-depth-gauge.webp" 1200
+          download_image "https://images.unsplash.com/photo-1761659111095-a11e1d2ba294" "lostproject-site/public/assets/images/tires/worn-tire.webp" 1200
+          download_image "https://images.unsplash.com/photo-1758411898158-213a318e2442" "lostproject-site/public/assets/images/tires/tire-pressure-monitoring.webp" 1200
 
       - name: Commit local optimized images
         shell: bash

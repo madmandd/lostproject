@@ -5,7 +5,7 @@ description: "Giá cao không tự động đồng nghĩa phù hợp hơn. Cách
 category: tires
 status: published
 pubDate: 2026-12-23
-coverImage: "assets/images/tires/tires-tread.webp"
+coverImage: "assets/images/tires/tires-stack.webp"
 coverAlt: "Cận cảnh hoa lốp và bề mặt gai lốp ô tô"
 author: "LostProject Editorial"
 readingTime: "3–4 phút đọc"

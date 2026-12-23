@@ -5,7 +5,7 @@ description: "Nhận biết gai lốp mòn, vạch chỉ thị, nứt hông, ph�
 category: tires
 status: published
 pubDate: 2026-12-23
-coverImage: "assets/images/tires/tires-tread.webp"
+coverImage: "assets/images/tires/worn-tire.webp"
 coverAlt: "Bề mặt gai lốp ô tô và các rãnh thoát nước"
 author: "LostProject Editorial"
 readingTime: "3–4 phút đọc"
