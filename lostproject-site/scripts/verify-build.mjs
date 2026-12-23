@@ -57,9 +57,9 @@ for (const file of htmlFiles) {
       : '/' + relativeFile;
   const pageUrl = new URL(basePath + (route === '/' ? '/' : route), baseOrigin);
   const html = fs.readFileSync(file, 'utf8');
-  const anchorTags = [...html.matchAll(/<a\\b[^>]*>/gi)].map((match) => match[0]);
+  const anchorTags = [...html.matchAll(/<a\b[^>]*>/gi)].map((match) => match[0]);
   for (const tag of anchorTags) {
-    const href = tag.match(/\\bhref="([^"]*)"/i)?.[1];
+    const href = tag.match(/\bhref="([^"]*)"/i)?.[1];
     if (!href || /^(#|mailto:|tel:|javascript:|data:)/i.test(href)) continue;
     let destination;
     try { destination = new URL(href.replace(/&amp;/g, '&'), pageUrl); }
