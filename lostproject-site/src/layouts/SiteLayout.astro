@@ -129,7 +129,36 @@ const resolvedImage = image ?? defaultImage;
           });
         });
       };
-      const boot = () => { initMotion(); initMenu(); initCopy(); };
+            const initSearch = () => {
+        const page = document.querySelector('[data-search-page]');
+        const input = document.querySelector('[data-search-input]');
+        const results = document.querySelector('[data-search-results]');
+        const status = document.querySelector('[data-search-status]');
+        if (!page || !input || !results || page.dataset.searchReady) return;
+        page.dataset.searchReady = 'true';
+        const searchUrl = page.getAttribute('data-search-index');
+        const normalize = (value) => value.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+        let documents = [];
+        const showResults = (query) => {
+          results.replaceChildren();
+          if (!query.trim()) { status.textContent = 'Nhập từ khóa để tìm bài viết, thương hiệu hoặc dịch vụ.'; return; }
+          const term = normalize(query.trim());
+          const matches = documents.filter((item) => normalize(item.title + ' ' + item.description + ' ' + item.text).includes(term)).slice(0, 12);
+          status.textContent = matches.length ? (matches.length + ' kết quả phù hợp.') : 'Không tìm thấy nội dung phù hợp.';
+          matches.forEach((item) => {
+            const card = document.createElement('article'); card.className = 'search-result';
+            const heading = document.createElement('h2');
+            const link = document.createElement('a'); link.href = item.url; link.textContent = item.title; heading.append(link);
+            const summary = document.createElement('p'); summary.textContent = item.description || item.text.slice(0, 180);
+            card.append(heading, summary); results.append(card);
+          });
+        };
+        input.addEventListener('input', () => showResults(input.value));
+        fetch(searchUrl).then((response) => { if (!response.ok) throw new Error('Search index unavailable'); return response.json(); })
+          .then((data) => { documents = Array.isArray(data) ? data : []; if (input.value) showResults(input.value); })
+          .catch(() => { status.textContent = 'Không tải được dữ liệu tìm kiếm. Hãy thử tải lại trang.'; });
+      };
+const boot = () => { initMotion(); initMenu(); initCopy(); initSearch(); };
       document.addEventListener('astro:page-load', boot);
       boot();
     </script>
