@@ -44,7 +44,20 @@ for (const filePath of htmlFiles) {
   if (!['/privacy/', '/terms/', '/search/'].includes(route)) {
     const title = ((html.match(/<title[^>]*>(.*?)<\/title>/i) || [])[1] || 'LostProject').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').trim();
     const description = ((html.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || '').replace(/&amp;/g, '&').trim();
-    const visibleText = html.replace(/<script[^>]*>.*?<\/script>/gi, ' ').replace(/<style[^>]*>.*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim().slice(0, 3000);
+    const bodyHtml = (html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i) || [])[1] || html;
+    const visibleText = bodyHtml
+      .replace(/<script\b[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style\b[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<noscript\b[\s\S]*?<\/noscript>/gi, ' ')
+      .replace(/<!--[\s\S]*?-->/g, ' ')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/&nbsp;/g, ' ')
+      .replace(/&amp;/g, '&')
+      .replace(/&#39;/g, "'")
+      .replace(/&quot;/g, '"')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 6000);
     const category = (html.match(/<meta name="lp-category" content="([^"]*)"/i) || [])[1] || '';
     const topicGroup = (html.match(/<meta name="lp-topic-group" content="([^"]*)"/i) || [])[1] || '';
     const tagsRaw = (html.match(/<meta name="lp-tags" content="([^"]*)"/i) || [])[1] || '';
