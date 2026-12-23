@@ -91,7 +91,7 @@ for (const item of searchIndex) {
 }
 const taxonomySource = fs.readFileSync(path.resolve('src/data/knowledge-taxonomy.ts'), 'utf8');
 const validTopicGroups = new Set([...taxonomySource.matchAll(/id:\s*'([^']+)'/g)].map((match) => match[1]));
-const publishedArticles = sourceArticleFiles.map((file) => {
+const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), { withFileTypes: true }).filter((file) => file.isFile() && file.name.endsWith('.md')).map((file) => {
   const raw = fs.readFileSync(path.resolve('src/content/articles', file.name), 'utf8');
   if (!/^status: *published *$/m.test(raw)) return null;
   const category = raw.match(/^category: *([a-z]+) *$/m)?.[1] ?? '';
