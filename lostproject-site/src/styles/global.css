@@ -46,3 +46,57 @@
 .search-result h2{margin:0 0 5px;font:800 22px/1.15 "Barlow Condensed",sans-serif;text-transform:uppercase}
 .search-result h2 a:hover{color:#f08a94}
 .search-result p{margin:0;color:var(--muted);font-size:10px;line-height:1.6}
+
+
+/* Knowledge taxonomy, tag chips and client-side discovery */
+.knowledge-library{max-width:var(--max);margin:0 auto;padding:4px 30px 90px}
+.knowledge-intro-row{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin:12px 0 24px}
+.knowledge-intro-row h2{margin:0;font:900 clamp(42px,5vw,66px)/.98 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase}
+.knowledge-intro-row h2 em{color:var(--red);font-style:normal}
+.knowledge-intro-row>div>p:last-child{max-width:630px;color:var(--muted);font-size:12px}
+.knowledge-categories a>div{display:flex;flex-direction:column;gap:4px}
+.knowledge-categories small{color:var(--muted);font-size:9px}
+.knowledge-browser{margin:28px 0 0;padding:28px}
+.knowledge-browser-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:22px}
+.knowledge-browser-head h2{margin:0 0 8px;font:800 34px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.knowledge-browser-head p:not(.eyebrow){max-width:650px;margin:0;color:var(--muted);font-size:11px}
+.knowledge-total{padding:7px 10px;border:1px solid var(--line);color:#dbe0e5;font:700 9px "Barlow Condensed",sans-serif;letter-spacing:1.2px;white-space:nowrap}
+.knowledge-search-row{display:flex;align-items:flex-end;gap:12px;margin:18px 0 24px}
+.knowledge-search-field{display:flex;flex:1;flex-direction:column;gap:8px;color:#dce1e6;font-size:10px;font-weight:800;letter-spacing:.6px}
+.knowledge-search-field input{width:100%;min-height:50px;padding:0 15px;border:1px solid var(--line);border-radius:4px;background:#080b10;color:var(--text);font:500 13px "Be Vietnam Pro",sans-serif;outline:none}
+.knowledge-search-field input:focus,.search-panel input:focus,.search-filter-row select:focus{border-color:var(--red);box-shadow:0 0 0 3px #e1263520}
+.filter-reset{min-height:50px;padding:0 15px;border:1px solid var(--line);border-radius:4px;background:transparent;color:#e4e8ec;font:700 10px "Be Vietnam Pro",sans-serif;cursor:pointer;transition:border-color .2s,background .2s}
+.filter-reset:hover{border-color:var(--red);background:#e1263514}
+.knowledge-filter-group{margin:18px 0 0}
+.knowledge-filter-group>p{margin:0 0 9px;color:var(--subtle);font-size:8px;font-weight:800;letter-spacing:1.5px}
+.knowledge-filter-chips{display:flex;flex-wrap:wrap;gap:7px}
+.filter-chip{min-height:31px;padding:6px 10px;border:1px solid var(--line);border-radius:3px;background:#ffffff05;color:#dce1e6;font:600 9px "Be Vietnam Pro",sans-serif;cursor:pointer;transition:border-color .18s,background .18s,color .18s}
+.filter-chip span{margin-left:5px;color:var(--red);font-size:8px}
+.filter-chip:hover,.filter-chip.is-active,.filter-chip[aria-pressed="true"]{border-color:var(--red);background:#e1263518;color:#fff}
+.knowledge-results-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 14px;padding-top:16px;border-top:1px solid var(--line)}
+.knowledge-results-head p{margin:0;color:#d9dee4;font-size:10px;font-weight:700}
+.knowledge-results-head a{color:#f08a94;font-size:9px;font-weight:700}
+.knowledge-results-grid{margin-top:0}
+.article-card[hidden]{display:none!important}
+.article-tags{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 11px}
+.article-tags button,.article-tags span{padding:4px 7px;border:1px solid #3b424d;border-radius:3px;background:#ffffff05;color:#bfc7d0;font:600 8px "Be Vietnam Pro",sans-serif}
+.article-tags button{cursor:pointer}
+.article-tags button:hover{border-color:var(--red);color:white}
+.knowledge-no-results{display:flex;flex-direction:column;gap:5px;align-items:center;padding:35px 15px;border:1px dashed var(--line);color:#e2e6ea;text-align:center}
+.knowledge-no-results span{color:var(--muted);font-size:10px}
+.knowledge-no-results[hidden]{display:none}
+.search-filter-row{display:flex;align-items:flex-end;gap:12px;margin:18px 0 10px}
+.search-filter-row label{display:flex;flex:1;flex-direction:column;gap:8px;color:#dce1e6;font-size:10px;font-weight:800}
+.search-filter-row select{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:4px;background:#080b10;color:var(--text);font:500 11px "Be Vietnam Pro",sans-serif;outline:none}
+.search-tags-group{padding:15px 0 0;border-top:1px solid var(--line)}
+.search-result-meta{margin:0 0 6px;color:var(--red);font-size:8px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+.search-result .article-tags{margin:12px 0 0}
+@media(max-width:780px){
+  .knowledge-library{padding:0 17px 60px}
+  .knowledge-intro-row,.knowledge-browser-head{align-items:flex-start;flex-direction:column}
+  .knowledge-intro-row .button{align-self:flex-start}
+  .knowledge-browser{padding:22px 17px}
+  .knowledge-search-row,.search-filter-row{align-items:stretch;flex-direction:column}
+  .knowledge-search-row .filter-reset,.search-filter-row .filter-reset{align-self:flex-start;min-height:42px}
+  .knowledge-total{align-self:flex-start}
+}
