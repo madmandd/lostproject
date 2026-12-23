@@ -90,14 +90,14 @@ for (const item of searchIndex) {
   if (!target || !fs.existsSync(target)) linkErrors.push(`search-index.json: result target missing: ${item.url}`);
 }
 const taxonomySource = fs.readFileSync(path.resolve('src/data/knowledge-taxonomy.ts'), 'utf8');
-const validTopicGroups = new Set([...taxonomySource.matchAll(/id:\\s*'([^']+)'/g)].map((match) => match[1]));
+const validTopicGroups = new Set([...taxonomySource.matchAll(/id:\s*'([^']+)'/g)].map((match) => match[1]));
 const publishedArticles = sourceArticleFiles.map((file) => {
   const raw = fs.readFileSync(path.resolve('src/content/articles', file.name), 'utf8');
   if (!/^status: *published *$/m.test(raw)) return null;
   const category = raw.match(/^category: *([a-z]+) *$/m)?.[1] ?? '';
   const topicGroup = raw.match(/^topicGroup: *([a-z0-9-]+) *$/m)?.[1] ?? '';
   const slug = raw.match(/^slug: *"([^"]+)" *$/m)?.[1] ?? '';
-  const tagLine = raw.match(/^tags: *\\[([^\\]]*)\\] *$/m)?.[1] ?? '';
+  const tagLine = raw.match(/^tags: *\[([^\]]*)\] *$/m)?.[1] ?? '';
   const tags = [...tagLine.matchAll(/"([^"]+)"/g)].map((match) => match[1]);
   return { file: file.name, category, topicGroup, slug, tags };
 }).filter(Boolean);
