@@ -44,7 +44,7 @@ jobs:
           mkdir -p _site/tire-hub
           cp index.html articles.html 404.html robots.txt sitemap.xml _site/tire-hub/
           cp -R assets bai-viet _site/tire-hub/
-          find _site/tire-hub -type f \\( -name '*.html' -o -name '*.xml' \\) -print0 | xargs -0 sed -i 's#https://madmandd.github.io/tire-hub/#https://madmandd.github.io/lostproject/tire-hub/#g'
+          find _site/tire-hub -type f \( -name '*.html' -o -name '*.xml' \) -print0 | xargs -0 sed -i 's#https://madmandd.github.io/tire-hub/#https://madmandd.github.io/lostproject/tire-hub/#g'
           sed -i 's#https://madmandd.github.io/tire-hub/sitemap.xml#https://madmandd.github.io/lostproject/tire-hub/sitemap.xml#' _site/tire-hub/robots.txt
 
       - name: Publish both sitemap locations
