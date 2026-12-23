@@ -1,11 +1,16 @@
 ---
+import { getCollection } from 'astro:content';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import DomainCard from '../components/DomainCard.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
-import { brand, domains, brands, services, articles } from '../data/site';
+import { brand, domains, brands, services, articleCategoryLabels } from '../data/site';
+
 const base = import.meta.env.BASE_URL;
-const heroImage = 'https://images.unsplash.com/photo-1792792732161-dd85fbb5fd4e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200';
+const publishedArticles = await getCollection('articles', ({ data }) => data.status === 'published');
+const latestArticles = publishedArticles.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()).slice(0, 3);
+const heroImage = `${base}assets/images/hero/hero-workshop.webp`;
+const projectImage = `${base}assets/images/projects/projects-night-drive.webp`;
 ---
 <SiteLayout title="LostProject — Những điều chưa từng làm, làm tới nơi tới chốn." description={brand.description}>
   <section class="home-hero">
@@ -52,11 +57,21 @@ const heroImage = 'https://images.unsplash.com/photo-1792792732161-dd85fbb5fd4e?
       <div><p class="eyebrow">03 / KNOWLEDGE</p><h2>Hiểu trước khi chọn.<br /><em>Biết trước khi làm.</em></h2></div>
       <a class="text-arrow" href={`${base}knowledge/`}>TẤT CẢ KIẾN THỨC <b>↗</b></a>
     </div>
-    <div class="article-grid">{articles.map((article) => <ArticleCard {...article} />)}</div>
+    <div class="article-grid">
+      {latestArticles.map((post) => <ArticleCard
+        category={articleCategoryLabels[post.data.category]}
+        title={post.data.title}
+        summary={post.data.description}
+        date={post.data.pubDate.toLocaleDateString('vi-VN')}
+        image={post.data.coverImage}
+        alt={post.data.coverAlt}
+        href={`/bai-viet/${post.data.slug}/`}
+      />)}
+    </div>
   </section>
 
   <section class="project-feature" data-reveal>
-    <div class="project-image"><img src="https://images.unsplash.com/photo-1792793176006-a7b35e29c7e1?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600" alt="Không gian xưởng và xe đang được chăm sóc" loading="lazy" /></div>
+    <div class="project-image"><img src={projectImage} alt="Vệt sáng xe trên cung đường đô thị ban đêm" loading="lazy" /></div>
     <div class="project-copy">
       <p class="eyebrow">04 / PROJECT JOURNAL</p>
       <h2>Mỗi chiếc xe<br /><em>một câu chuyện.</em></h2>

@@ -4,9 +4,23 @@ import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/global.css';
 
-interface Props { title?: string; description?: string; }
-const { title = 'LostProject — Automotive Culture & Projects', description = 'Lốp xe, chăm sóc xe, bảo dưỡng nhanh và những dự án thực tế xoay quanh đam mê ô tô.' } = Astro.props;
+interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  image?: string;
+  type?: 'website' | 'article';
+}
+const {
+  title = 'LostProject — Automotive Culture & Projects',
+  description = 'Lốp xe, chăm sóc xe, bảo dưỡng nhanh và những dự án thực tế xoay quanh đam mê ô tô.',
+  canonical,
+  image,
+  type = 'website',
+} = Astro.props;
 const base = import.meta.env.BASE_URL;
+const defaultImage = `${base}assets/brand/lostproject-wordmark.svg`;
+const resolvedImage = image ?? defaultImage;
 ---
 <!doctype html>
 <html lang="vi">
@@ -15,10 +29,14 @@ const base = import.meta.env.BASE_URL;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#080b10" />
     <meta name="description" content={description} />
-    <meta property="og:type" content="website" />
+    {canonical && <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content={type} />
     <meta property="og:site_name" content="LostProject" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={resolvedImage.startsWith('http') ? resolvedImage : new URL(resolvedImage, Astro.site ?? 'https://madmandd.github.io').toString()} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href={`${base}assets/brand/lostproject-favicon.svg`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -87,7 +105,31 @@ const base = import.meta.env.BASE_URL;
         nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', close));
         document.addEventListener('keydown', (event) => { if (event.key === 'Escape') close(); });
       };
-      const boot = () => { initMotion(); initMenu(); };
+      const initCopy = () => {
+        document.querySelectorAll('[data-copy-target]:not([data-copy-ready])').forEach((button) => {
+          button.dataset.copyReady = 'true';
+          button.addEventListener('click', async () => {
+            const targetId = button.getAttribute('data-copy-target');
+            const target = targetId ? document.getElementById(targetId) : null;
+            if (!target) return;
+            const text = target.innerText;
+            const original = button.textContent;
+            try {
+              await navigator.clipboard.writeText(text);
+              button.textContent = 'Đã sao chép';
+            } catch {
+              const range = document.createRange();
+              range.selectNodeContents(target);
+              const selection = window.getSelection();
+              selection?.removeAllRanges();
+              selection?.addRange(range);
+              button.textContent = 'Đã chọn — nhấn Ctrl/Cmd+C';
+            }
+            window.setTimeout(() => { button.textContent = original; }, 2400);
+          });
+        });
+      };
+      const boot = () => { initMotion(); initMenu(); initCopy(); };
       document.addEventListener('astro:page-load', boot);
       boot();
     </script>

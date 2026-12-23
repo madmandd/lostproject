@@ -1,9 +1,10 @@
 ---
+import { getCollection } from 'astro:content';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import SectionIntro from '../components/SectionIntro.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
-import { articles, brands, services, brand } from '../data/site';
+import { brands, services, brand, articleCategoryLabels } from '../data/site';
 
 export function getStaticPaths() {
   return ['tires','autocare','maintenance','projects','knowledge','about','contact'].map((section) => ({ params: { section } }));
@@ -16,29 +17,29 @@ const heroBySection = {
     title: 'Chọn đúng lốp.<br/><em>Hiểu rõ chiếc xe.</em>',
     eyebrow: '01 / TIRES',
     description: 'Tìm hiểu thương hiệu, cấu trúc, thông số và đặc tính sản phẩm để lựa chọn phù hợp với chiếc xe và cách sử dụng.',
-    image: 'https://images.unsplash.com/photo-1763584357116-31a7d0bf389d?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600',
+    image: 'assets/images/tires/tires-tread.webp',
     alt: 'Cận cảnh gai lốp ô tô',
   },
   autocare: {
     title: 'Chăm sóc xe.<br/><em>Không làm qua loa.</em>',
     eyebrow: '02 / AUTOCARE',
     description: 'Từ rửa xe chi tiết đến chăm sóc nội thất và hiệu chỉnh bề mặt sơn. Mỗi hạng mục cần có quy trình, phạm vi và giới hạn rõ ràng.',
-    image: 'https://images.unsplash.com/photo-1769641156620-48f014424c4f?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600',
+    image: 'assets/images/autocare/autocare-exterior-wash.webp',
     alt: 'Quy trình chăm sóc bề mặt xe',
   },
   maintenance: {
     title: 'Bảo dưỡng đúng.<br/><em>Yên tâm trên đường.</em>',
     eyebrow: '03 / MAINTENANCE',
     description: 'Những hạng mục bảo dưỡng cơ bản cần được thực hiện theo khuyến nghị của nhà sản xuất, đúng vật tư và ghi nhận rõ ràng.',
-    image: 'https://images.unsplash.com/photo-1771340742493-52fbd5476ccb?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600',
+    image: 'assets/images/maintenance/maintenance-oil-change.webp',
     alt: 'Thao tác thay dầu động cơ',
   },
   projects: {
     title: 'Không chỉ ngắm xe.<br/><em>Hãy hiểu chiếc xe.</em>',
     eyebrow: '04 / PROJECTS',
     description: 'Projects là nơi ghi lại các quá trình, thử nghiệm, chăm sóc và nâng cấp xe. Chỉ những dự án có hình ảnh và thông tin thực tế mới được xuất bản.',
-    image: 'https://images.unsplash.com/photo-1792793178803-455e5a544867?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600',
-    alt: 'Xe trong xưởng ô tô',
+    image: 'assets/images/projects/projects-night-drive.webp',
+    alt: 'Vệt sáng xe trên đường đô thị về đêm',
   },
   knowledge: {
     title: 'Biết trước khi làm.<br/><em>Hiểu trước khi chọn.</em>',
@@ -58,6 +59,8 @@ const heroBySection = {
 };
 const page = heroBySection[section];
 const selectedServices = section === 'autocare' ? services.filter((item) => item.category === 'AUTOCARE') : section === 'maintenance' ? services.filter((item) => item.category === 'MAINTENANCE') : [];
+const publishedArticles = await getCollection('articles', ({ data }) => data.status === 'published');
+const latestArticles = publishedArticles.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()).slice(0, 6);
 ---
 <SiteLayout title={`${page.eyebrow.split('/').pop()?.trim() || 'LostProject'} | LostProject`} description={page.description}>
   <div class="page-wrap">
@@ -75,12 +78,22 @@ const selectedServices = section === 'autocare' ? services.filter((item) => item
     {section === 'knowledge' && <section class="content-panel" data-reveal>
       <p class="eyebrow">KNOWLEDGE CATEGORIES</p><h2>Chủ đề kiến thức</h2>
       <div class="knowledge-categories">
-        <a href={`${base}tires/`}><span>01</span><strong>Lốp xe</strong><b>↗</b></a>
-        <a href={`${base}autocare/`}><span>02</span><strong>Chăm sóc xe</strong><b>↗</b></a>
-        <a href={`${base}maintenance/`}><span>03</span><strong>Bảo dưỡng</strong><b>↗</b></a>
-        <a href={`${base}projects/`}><span>04</span><strong>Dự án & trải nghiệm</strong><b>↗</b></a>
+        <a href={`${base}knowledge/tires/`}><span>01</span><strong>Lốp xe</strong><b>↗</b></a>
+        <a href={`${base}knowledge/autocare/`}><span>02</span><strong>Chăm sóc xe</strong><b>↗</b></a>
+        <a href={`${base}knowledge/maintenance/`}><span>03</span><strong>Bảo dưỡng</strong><b>↗</b></a>
+        <a href={`${base}knowledge/projects/`}><span>04</span><strong>Dự án & trải nghiệm</strong><b>↗</b></a>
       </div>
-      <div class="article-grid">{articles.map((article) => <ArticleCard {...article} />)}</div>
+      <div class="article-grid">
+        {latestArticles.map((post) => <ArticleCard
+          category={articleCategoryLabels[post.data.category]}
+          title={post.data.title}
+          summary={post.data.description}
+          date={post.data.pubDate.toLocaleDateString('vi-VN')}
+          image={post.data.coverImage}
+          alt={post.data.coverAlt}
+          href={`/bai-viet/${post.data.slug}/`}
+        />)}
+      </div>
     </section>}
     {section === 'projects' && <section class="project-empty content-panel" data-reveal>
       <span class="empty-index">FIELD NOTES / 001</span>
