@@ -2,6 +2,8 @@
 
 This is the operating procedure for adding and updating site content through ChatGPT and GitHub.
 
+Before drafting, apply `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`. Its evidence, relevance and safety rules are publication requirements, not optional style advice.
+
 ## 1. Article publishing workflow
 
 1. Write one Markdown file under `lostproject-site/src/content/articles/`.
@@ -10,7 +12,7 @@ This is the operating procedure for adding and updating site content through Cha
 4. Set `status: draft` while editing; set `status: published` only after source and content checks.
 5. Choose exactly one category: `tires`, `autocare`, `maintenance`, or `projects`.
 6. Use an image stored under `lostproject-site/public/assets/images/`; do not use runtime Unsplash URLs.
-7. Add source URLs and explain which claim each source supports.
+7. Add at least two credible source URLs where available, and explain exactly which claim each source supports. For vehicle-specific requirements, include the vehicle maker's own documentation.
 8. Create a short-lived content branch from `main` (for example, `content/{slug}`).
 9. Commit the Markdown file to that branch and open a Pull Request targeting `main`.
 10. GitHub Actions builds and validates the site; merge only after the checks pass.
