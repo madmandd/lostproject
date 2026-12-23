@@ -44,9 +44,14 @@ Keep the `base` value aligned with the deployed subdirectory. Change it only whe
 - `dist/sitemap.xml` is generated automatically; 404 is excluded.
 - `dist/robots.txt` points crawlers to the project-site sitemap.
 
-## Editorial quality
+## Editorial quality and knowledge roadmap
 
-Read `../architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md` before researching or publishing technical knowledge. Publish only content that supports a real decision with verifiable evidence; do not write for volume or keyword coverage.
+Before researching or publishing technical knowledge, read:
+- `../architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md` — evidence hierarchy, fact-checking and safety rules.
+- `../architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md` — audit record for the currently published Knowledge articles.
+- `../architecture/LOSTPROJECT-100-TOPIC-ROADMAP-v1.md` — the prioritised 100-topic knowledge and marketing roadmap. This is a backlog, not an instruction to publish every topic automatically.
+
+Publish only content that supports a real decision with verifiable evidence; do not write for volume or keyword coverage.
 
 ## Content operations
 - Articles: `src/content/articles/*.md`
