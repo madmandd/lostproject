@@ -29,6 +29,11 @@ Configured Astro base: `/tire-hub`
 
 Keep this base until the repository name or custom domain changes deliberately.
 
+## SEO output
+- Build script creates canonical URLs for all indexable pages.
+- `dist/sitemap.xml` is generated automatically; 404 is excluded.
+- `dist/robots.txt` points crawlers to the project-site sitemap.
+
 ## Content operations
 - Articles: `src/content/articles/*.md`
 - Collection schema: `src/content.config.ts`
