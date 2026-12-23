@@ -7,6 +7,7 @@ export async function getStaticPaths() {
   return serviceData.filter((service) => service.group === 'maintenance').map((service) => ({ params: { slug: service.slug }, props: { service } }));
 }
 const { service } = Astro.props;
+const base = import.meta.env.BASE_URL;
 ---
 <SiteLayout title={`${service.name} | Maintenance | LostProject`} description={service.summary}>
   <div class="page-wrap">
@@ -23,7 +24,7 @@ const { service } = Astro.props;
       <span class="status-marker">INFORMATION ONLY</span>
       <h2>Trang thông tin dịch vụ</h2>
       <p>Trang này mô tả kiến thức và phạm vi tham khảo. Chưa xác nhận lịch tiếp nhận, giá, thời gian thực hiện hoặc khả năng đặt lịch trực tuyến.</p>
-      <a class="text-arrow" href="../../../contact/">Thông tin liên hệ <b>↗</b></a>
+      <a class="text-arrow" href={base + "contact/"}>Thông tin liên hệ <b>↗</b></a>
     </section>
   </div>
 </SiteLayout>

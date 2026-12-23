@@ -30,7 +30,7 @@ for(const file of htmlFiles){
     if(/images\.unsplash\.com/i.test(src))imageErrors.push(`${path.relative(root,file)}: remote Unsplash hotlink remains`);
     if(src&&!/^(https?:|data:|\/\/)/i.test(src)){
       const pathname=new URL(src,'https://local.invalid').pathname;
-      const relative=pathname.replace(/^\/tire-hub\//,'').replace(/^\//,'');
+      const relative=pathname.replace(/^\/tire-hub\/lostproject\//,'').replace(/^\//,'');
       if(!fs.existsSync(path.join(root,relative)))imageErrors.push(`${path.relative(root,file)}: local image missing ${src}`);
     }
   }
@@ -52,7 +52,7 @@ const checks=[
  ['reduced motion support',/prefers-reduced-motion/.test(css)],
  ['four main domains',/TIRES[\s\S]*AUTOCARE[\s\S]*MAINTENANCE[\s\S]*PROJECTS/i.test(home)],
  ['four generated articles',articleDirs===4],
- ['robots points to sitemap',robots.includes('/tire-hub/sitemap.xml')],
+ ['robots points to sitemap',robots.includes('/tire-hub/lostproject/sitemap.xml')],
  ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],

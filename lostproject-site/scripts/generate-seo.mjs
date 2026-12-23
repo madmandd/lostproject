@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const dist = path.resolve('dist');
 const siteOrigin = 'https://madmandd.github.io';
-const basePath = '/tire-hub';
+const basePath = '/tire-hub/lostproject';
 
 if (!fs.existsSync(dist)) throw new Error('Build directory not found. Run astro build first.');
 

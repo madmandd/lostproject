@@ -24,7 +24,7 @@ npm run preview
 ```
 
 ## GitHub Pages base path
-Current build target: https://madmandd.github.io/tire-hub/  
+Current build target: https://madmandd.github.io/tire-hub/lostproject/  
 Configured Astro base: `/tire-hub`
 
 Keep this base until the repository name or custom domain changes deliberately.
