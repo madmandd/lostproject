@@ -32,6 +32,13 @@ The matching Astro configuration is:
 
 Keep the `base` value aligned with the deployed subdirectory. Change it only when the repository path or custom domain changes deliberately, and then update the SEO generator and build verifier to match.
 
+## Publishing layout
+
+- Primary LOSTPROJECT website: `https://madmandd.github.io/lostproject/`
+- Retained TIRE HUB archive: `https://madmandd.github.io/lostproject/tire-hub/`
+- The GitHub Pages workflow builds LOSTPROJECT at the artifact root and stages the legacy static TIRE HUB site under `tire-hub/`.
+- Keep both the Astro `base` setting and the SEO generator's `basePath` set to `/lostproject`.
+
 ## SEO output
 - Build script creates canonical URLs for all indexable pages.
 - `dist/sitemap.xml` is generated automatically; 404 is excluded.
