@@ -1,8 +1,9 @@
 ---
 interface Props { eyebrow:string; title:string; description:string; image?:string; imageAlt?:string; }
 const { eyebrow, title, description, image, imageAlt = '' } = Astro.props;
+const base = import.meta.env.BASE_URL;
 ---
 <section class="section-intro" data-reveal>
   <div class="section-intro-copy"><p class="eyebrow">{eyebrow}</p><h1 set:html={title}></h1><p class="section-intro-text">{description}</p></div>
-  {image && <div class="section-intro-image"><img src={image} alt={imageAlt} /></div>}
+  {image && <div class="section-intro-image"><img src={image.startsWith('http') ? image : `${base}${image}`} alt={imageAlt} loading="eager" /></div>}
 </section>
