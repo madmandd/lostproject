@@ -27,6 +27,7 @@ const toRoute = (filePath) => {
 };
 
 const urls = [];
+const searchDocuments = [];
 for (const filePath of htmlFiles) {
   const route = toRoute(filePath);
   if (!route) continue;
@@ -40,6 +41,12 @@ for (const filePath of htmlFiles) {
   }
   fs.writeFileSync(filePath, html, 'utf8');
   urls.push(publicUrl);
+  if (!['/privacy/', '/terms/', '/search/'].includes(route)) {
+    const title = ((html.match(/<title[^>]*>([\\s\\S]*?)<\\/title>/i) || [])[1] || 'LostProject').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').trim();
+    const description = ((html.match(/<meta\\s+name=[\"']description[\"']\\s+content=[\"']([^\"']*)[\"']/i) || [])[1] || '').replace(/&amp;/g, '&').trim();
+    const visibleText = html.replace(/<script[\\s\\S]*?<\\/script>/gi, ' ').replace(/<style[\\s\\S]*?<\\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, \"'\").replace(/&quot;/g, '\"').replace(/\\s+/g, ' ').trim().slice(0, 3000);
+    searchDocuments.push({ title, description, url: publicUrl, text: visibleText });
+  }
 }
 urls.sort();
 
@@ -53,4 +60,5 @@ const xml = [
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), xml, 'utf8');
 fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${siteOrigin}${basePath}/sitemap.xml\n`, 'utf8');
 
-console.log(`SEO files generated: ${urls.length} canonical URLs in sitemap.xml and robots.txt.`);
+fs.writeFileSync(path.join(dist, 'search-index.json'), JSON.stringify(searchDocuments, null, 2), 'utf8');
+console.log(`SEO files generated: ${urls.length} canonical URLs and ${searchDocuments.length} search documents.`);
