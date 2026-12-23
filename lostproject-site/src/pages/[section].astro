@@ -1,0 +1,101 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SectionIntro from '../components/SectionIntro.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { articles, brands, services, brand } from '../data/site';
+
+export function getStaticPaths() {
+  return ['tires','autocare','maintenance','projects','knowledge','about','contact'].map((section) => ({ params: { section } }));
+}
+
+const base = import.meta.env.BASE_URL;
+const { section } = Astro.params;
+const heroBySection = {
+  tires: {
+    title: 'Chọn đúng lốp.<br/><em>Hiểu rõ chiếc xe.</em>',
+    eyebrow: '01 / TIRES',
+    description: 'Tìm hiểu thương hiệu, cấu trúc, thông số và đặc tính sản phẩm để lựa chọn phù hợp với chiếc xe và cách sử dụng.',
+    image: 'https://images.unsplash.com/photo-1763584357116-31a7d0bf389d?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600',
+    alt: 'Cận cảnh gai lốp ô tô',
+  },
+  autocare: {
+    title: 'Chăm sóc xe.<br/><em>Không làm qua loa.</em>',
+    eyebrow: '02 / AUTOCARE',
+    description: 'Từ rửa xe chi tiết đến chăm sóc nội thất và hiệu chỉnh bề mặt sơn. Mỗi hạng mục cần có quy trình, phạm vi và giới hạn rõ ràng.',
+    image: 'https://images.unsplash.com/photo-1769641156620-48f014424c4f?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600',
+    alt: 'Quy trình chăm sóc bề mặt xe',
+  },
+  maintenance: {
+    title: 'Bảo dưỡng đúng.<br/><em>Yên tâm trên đường.</em>',
+    eyebrow: '03 / MAINTENANCE',
+    description: 'Những hạng mục bảo dưỡng cơ bản cần được thực hiện theo khuyến nghị của nhà sản xuất, đúng vật tư và ghi nhận rõ ràng.',
+    image: 'https://images.unsplash.com/photo-1771340742493-52fbd5476ccb?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600',
+    alt: 'Thao tác thay dầu động cơ',
+  },
+  projects: {
+    title: 'Không chỉ ngắm xe.<br/><em>Hãy hiểu chiếc xe.</em>',
+    eyebrow: '04 / PROJECTS',
+    description: 'Projects là nơi ghi lại các quá trình, thử nghiệm, chăm sóc và nâng cấp xe. Chỉ những dự án có hình ảnh và thông tin thực tế mới được xuất bản.',
+    image: 'https://images.unsplash.com/photo-1792793178803-455e5a544867?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600',
+    alt: 'Xe trong xưởng ô tô',
+  },
+  knowledge: {
+    title: 'Biết trước khi làm.<br/><em>Hiểu trước khi chọn.</em>',
+    eyebrow: '05 / KNOWLEDGE',
+    description: 'Thư viện kiến thức thực tế về sản phẩm, quy trình, bảo dưỡng và trải nghiệm sử dụng xe. Thông tin cần có nguồn, bối cảnh và giới hạn.',
+  },
+  about: {
+    title: 'Một dự án bắt đầu<br/><em>từ sự tò mò.</em>',
+    eyebrow: 'ABOUT LOSTPROJECT',
+    description: brand.description,
+  },
+  contact: {
+    title: 'Trao đổi rõ ràng.<br/><em>Đi đúng nhu cầu.</em>',
+    eyebrow: 'CONTACT / ENQUIRY',
+    description: 'Khu vực liên hệ sẽ cung cấp kênh tư vấn chính thức cho lốp xe, chăm sóc xe và bảo dưỡng. Tài khoản và lịch tiếp nhận sẽ được công bố sau khi xác nhận.',
+  },
+};
+const page = heroBySection[section];
+const selectedServices = section === 'autocare' ? services.filter((item) => item.category === 'AUTOCARE') : section === 'maintenance' ? services.filter((item) => item.category === 'MAINTENANCE') : [];
+---
+<SiteLayout title={`${page.eyebrow.split('/').pop()?.trim() || 'LostProject'} | LostProject`} description={page.description}>
+  <div class="page-wrap">
+    <SectionIntro {...page} />
+    {section === 'tires' && <section class="content-panel" data-reveal>
+      <p class="eyebrow">BRAND DIRECTORY</p><h2>Thương hiệu lốp</h2>
+      <div class="brand-directory">{brands.map((name, index) => <a href={`${base}tires/brands/`}><span>0{index + 1}</span><strong>{name}</strong><b>↗</b></a>)}</div>
+      <p class="service-disclaimer">Mỗi hồ sơ thương hiệu cần được kiểm chứng bằng thông tin nhà sản xuất và dữ liệu đúng dòng sản phẩm.</p>
+    </section>}
+    {['autocare','maintenance'].includes(section) && <section class="content-panel">
+      <div class="section-heading"><div><p class="eyebrow">SERVICE AREAS</p><h2>{section === 'autocare' ? 'Các nhóm chăm sóc' : 'Hạng mục cơ bản'}</h2></div></div>
+      <div class="service-grid">{selectedServices.map((service) => <ServiceCard {...service} />)}</div>
+      <p class="service-disclaimer">Các thẻ hiện mô tả nhóm dịch vụ. Quy trình chi tiết, bảng giá, thời gian và khả năng nhận xe sẽ được cập nhật sau khi chốt điều kiện vận hành.</p>
+    </section>}
+    {section === 'knowledge' && <section class="content-panel" data-reveal>
+      <p class="eyebrow">KNOWLEDGE CATEGORIES</p><h2>Chủ đề kiến thức</h2>
+      <div class="knowledge-categories">
+        <a href={`${base}tires/`}><span>01</span><strong>Lốp xe</strong><b>↗</b></a>
+        <a href={`${base}autocare/`}><span>02</span><strong>Chăm sóc xe</strong><b>↗</b></a>
+        <a href={`${base}maintenance/`}><span>03</span><strong>Bảo dưỡng</strong><b>↗</b></a>
+        <a href={`${base}projects/`}><span>04</span><strong>Dự án & trải nghiệm</strong><b>↗</b></a>
+      </div>
+      <div class="article-grid">{articles.map((article) => <ArticleCard {...article} />)}</div>
+    </section>}
+    {section === 'projects' && <section class="project-empty content-panel" data-reveal>
+      <span class="empty-index">FIELD NOTES / 001</span>
+      <h2>Những dự án đầu tiên<br/><em>đang được chuẩn bị.</em></h2>
+      <p>Không tạo case study giả để lấp đầy giao diện. Khi có dự án thực tế, mỗi trang sẽ lưu lại tình trạng ban đầu, công việc đã thực hiện, hình ảnh và kết quả quan sát.</p>
+      <a class="button button-ghost" href={`${base}knowledge/`}>Khám phá kiến thức <span>↗</span></a>
+    </section>}
+    {section === 'about' && <section class="manifesto-panel content-panel" data-reveal>
+      <p class="eyebrow">OUR APPROACH</p><h2>{brand.slogan}</h2>
+      <p>Chúng tôi tin rằng một chiếc xe không chỉ là phương tiện. Nó là tập hợp của kỹ thuật, trải nghiệm, lựa chọn và sự chăm chút. LOSTPROJECT được xây dựng để ghi lại hành trình tìm hiểu và làm những điều đó một cách có trách nhiệm.</p>
+      <div class="manifesto-points"><span>01 / Tìm hiểu trước</span><span>02 / Làm đúng phạm vi</span><span>03 / Ghi lại trải nghiệm</span></div>
+    </section>}
+    {section === 'contact' && <section class="contact-note content-panel" data-reveal>
+      <span class="eyebrow">CONTACT CHANNELS</span><h2>Kênh liên hệ chính thức<br/><em>đang được hoàn thiện.</em></h2>
+      <p>Chúng tôi chưa gắn số điện thoại, tài khoản mạng xã hội hay biểu mẫu giả. Khi thông tin chính thức được xác nhận, các kênh sẽ xuất hiện tại đây và trong phần chân trang.</p>
+    </section>}
+  </div>
+</SiteLayout>

@@ -1,0 +1,13 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import SectionIntro from '../../../components/SectionIntro.astro';
+import { brands } from '../../../data/site';
+---
+<SiteLayout title="Thương hiệu lốp | LostProject" description="Danh mục thương hiệu lốp xe ô tô.">
+  <div class="page-wrap">
+    <SectionIntro eyebrow="TIRES / BRAND DIRECTORY" title="Những thương hiệu<br/><em>được tìm hiểu.</em>" description="Hồ sơ thương hiệu được xây dựng dựa trên danh mục chính thức, công nghệ được công bố và thông tin có thể kiểm chứng." />
+    <section class="content-panel" data-reveal>
+      <div class="brand-directory">{brands.map((name,index) => <a href="../"><span>0{index+1}</span><strong>{name}</strong><b>↗</b></a>)}</div>
+    </section>
+  </div>
+</SiteLayout>

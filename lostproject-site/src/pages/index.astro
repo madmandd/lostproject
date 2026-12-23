@@ -1,0 +1,68 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import DomainCard from '../components/DomainCard.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { brand, domains, brands, services, articles } from '../data/site';
+const base = import.meta.env.BASE_URL;
+const heroImage = 'https://images.unsplash.com/photo-1792792732161-dd85fbb5fd4e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200';
+---
+<SiteLayout title="LostProject — Những điều chưa từng làm, làm tới nơi tới chốn." description={brand.description}>
+  <section class="home-hero">
+    <img class="hero-photo" src={heroImage} alt="Một chiếc xe trong không gian xưởng sửa chữa ô tô" fetchpriority="high" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow hero-eyebrow"><span></span> AUTOMOTIVE CULTURE & PROJECTS</p>
+      <h1>Những điều chưa từng làm.<br /><em>Làm tới nơi tới chốn.</em></h1>
+      <p class="hero-lead">{brand.description}</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href={`${base}autocare/`}>Khám phá dịch vụ <span>↗</span></a>
+        <a class="button button-ghost" href={`${base}knowledge/`}>Đọc kiến thức <span>↗</span></a>
+      </div>
+    </div>
+    <div class="hero-index"><span>LP / 001</span><span>BUILT AROUND CARS</span></div>
+    <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+  </section>
+
+  <section class="section-block domain-section">
+    <div class="section-heading" data-reveal>
+      <div><p class="eyebrow">01 / THE PROJECT</p><h2>Bốn hướng đi.<br /><em>Một niềm đam mê.</em></h2></div>
+      <p>LOSTPROJECT kết nối sản phẩm, chăm sóc, bảo dưỡng và những câu chuyện thực tế quanh thế giới ô tô.</p>
+    </div>
+    <div class="domain-grid">{domains.map((domain) => <DomainCard {...domain} />)}</div>
+  </section>
+
+  <section class="brand-band" data-reveal>
+    <div class="brand-band-title"><span class="red-slash"></span><span>THƯƠNG HIỆU LỐP</span><small>SELECTED BRANDS</small></div>
+    <div class="brand-list">{brands.map((brandName) => <span>{brandName}</span>)}</div>
+    <a href={`${base}tires/brands/`} class="brand-band-link">Xem danh mục ↗</a>
+  </section>
+
+  <section class="section-block service-section">
+    <div class="section-heading" data-reveal>
+      <div><p class="eyebrow">02 / AUTOCARE & MAINTENANCE</p><h2>Chăm chiếc xe.<br /><em>Đúng cách.</em></h2></div>
+      <a class="text-arrow" href={`${base}autocare/`}>XEM CÁC NHÓM DỊCH VỤ <b>↗</b></a>
+    </div>
+    <div class="service-grid">{services.map((service) => <ServiceCard {...service} />)}</div>
+    <p class="service-disclaimer">Thông tin dịch vụ đang được hoàn thiện. Hạng mục, phạm vi tiếp nhận và giá chỉ được công bố sau khi xác nhận vận hành thực tế.</p>
+  </section>
+
+  <section class="editorial-section">
+    <div class="editorial-top section-heading" data-reveal>
+      <div><p class="eyebrow">03 / KNOWLEDGE</p><h2>Hiểu trước khi chọn.<br /><em>Biết trước khi làm.</em></h2></div>
+      <a class="text-arrow" href={`${base}knowledge/`}>TẤT CẢ KIẾN THỨC <b>↗</b></a>
+    </div>
+    <div class="article-grid">{articles.map((article) => <ArticleCard {...article} />)}</div>
+  </section>
+
+  <section class="project-feature" data-reveal>
+    <div class="project-image"><img src="https://images.unsplash.com/photo-1792793176006-a7b35e29c7e1?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=1600" alt="Không gian xưởng và xe đang được chăm sóc" loading="lazy" /></div>
+    <div class="project-copy">
+      <p class="eyebrow">04 / PROJECT JOURNAL</p>
+      <h2>Mỗi chiếc xe<br /><em>một câu chuyện.</em></h2>
+      <p>Ghi lại quá trình tìm hiểu, chăm sóc và những dự án thực tế. Không dựng thành tích, không kể thay trải nghiệm chưa có.</p>
+      <a class="button button-ghost" href={`${base}projects/`}>Khám phá Projects <span>↗</span></a>
+    </div>
+    <span class="project-stamp">LOSTPROJECT / FIELD NOTES</span>
+  </section>
+</SiteLayout>

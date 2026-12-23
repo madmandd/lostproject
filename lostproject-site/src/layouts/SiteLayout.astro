@@ -1,0 +1,95 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/global.css';
+
+interface Props { title?: string; description?: string; }
+const { title = 'LostProject — Automotive Culture & Projects', description = 'Lốp xe, chăm sóc xe, bảo dưỡng nhanh và những dự án thực tế xoay quanh đam mê ô tô.' } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080b10" />
+    <meta name="description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LostProject" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={`${base}assets/brand/lostproject-favicon.svg`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>{title}</title>
+    <ClientRouter fallback="swap" />
+  </head>
+  <body>
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <SiteHeader />
+    <main id="main-content" transition:animate="fade"><slot /></main>
+    <SiteFooter />
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <script>
+      const initMotion = () => {
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const pending = document.querySelectorAll('[data-reveal]:not([data-reveal-ready])');
+        if (reduce) {
+          pending.forEach((item) => item.classList.add('is-visible'));
+        } else if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+          pending.forEach((item, index) => {
+            item.dataset.revealReady = 'true';
+            item.style.setProperty('--reveal-delay', `${Math.min(index % 5, 4) * 70}ms`);
+            observer.observe(item);
+          });
+        } else {
+          pending.forEach((item) => item.classList.add('is-visible'));
+        }
+        const progress = document.querySelector('.scroll-progress span');
+        if (progress && !progress.dataset.bound) {
+          progress.dataset.bound = 'true';
+          const updateProgress = () => {
+            const max = document.documentElement.scrollHeight - window.innerHeight;
+            progress.style.width = `${max > 0 ? (window.scrollY / max) * 100 : 0}%`;
+          };
+          window.addEventListener('scroll', updateProgress, { passive: true });
+          updateProgress();
+        }
+      };
+      const initMenu = () => {
+        const toggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('.primary-nav');
+        if (!toggle || !nav || toggle.dataset.bound) return;
+        toggle.dataset.bound = 'true';
+        const close = () => {
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', 'Mở menu');
+          nav.classList.remove('is-open');
+          document.body.classList.remove('menu-open');
+        };
+        toggle.addEventListener('click', () => {
+          const open = toggle.getAttribute('aria-expanded') !== 'true';
+          toggle.setAttribute('aria-expanded', String(open));
+          toggle.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+          nav.classList.toggle('is-open', open);
+          document.body.classList.toggle('menu-open', open);
+        });
+        nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', close));
+        document.addEventListener('keydown', (event) => { if (event.key === 'Escape') close(); });
+      };
+      const boot = () => { initMotion(); initMenu(); };
+      document.addEventListener('astro:page-load', boot);
+      boot();
+    </script>
+  </body>
+</html>
