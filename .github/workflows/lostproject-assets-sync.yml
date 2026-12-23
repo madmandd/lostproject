@@ -1,0 +1,85 @@
+name: Download and commit LostProject image assets
+
+on:
+  push:
+    branches: [lostproject-rebuild]
+    paths:
+      - 'architecture/LOSTPROJECT-IMAGE-SOURCES.json'
+      - '.github/workflows/lostproject-assets-sync.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lostproject-image-assets
+  cancel-in-progress: false
+
+jobs:
+  download-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout rebuild branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Download optimized Unsplash assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p lostproject-site/public/assets/images/{hero,tires,autocare,maintenance,projects}
+          download_image() {
+            local source="$1"
+            local destination="$2"
+            local width="$3"
+            curl --fail --location --silent --show-error --retry 3 --retry-delay 2 "${source}?auto=format&fit=crop&fm=webp&q=78&w=${width}" -o "$destination"
+            local mime
+            mime="$(file --brief --mime-type "$destination")"
+            if [ "$mime" != "image/webp" ]; then echo "Unexpected image format: $destination ($mime)"; exit 1; fi
+            local size
+            size="$(stat -c%s "$destination")"
+            if [ "$size" -lt 5000 ] || [ "$size" -gt 1800000 ]; then echo "Unexpected file size: $destination ($size bytes)"; exit 1; fi
+            echo "Verified $destination ($mime, $size bytes)"
+          }
+          download_image "https://images.unsplash.com/photo-1792792732161-dd85fbb5fd4e" "lostproject-site/public/assets/images/hero/hero-workshop.webp" 1800
+          download_image "https://images.unsplash.com/photo-1763584357116-31a7d0bf389d" "lostproject-site/public/assets/images/tires/tires-tread.webp" 1200
+          download_image "https://images.unsplash.com/photo-1769641156620-48f014424c4f" "lostproject-site/public/assets/images/autocare/autocare-exterior-wash.webp" 1200
+          download_image "https://images.unsplash.com/photo-1746079074522-2b14240d932c" "lostproject-site/public/assets/images/autocare/autocare-interior-seat.webp" 1200
+          download_image "https://images.unsplash.com/photo-1795165315793-854d5acb90c7" "lostproject-site/public/assets/images/autocare/autocare-paint-correction.webp" 1200
+          download_image "https://images.unsplash.com/photo-1771340742493-52fbd5476ccb" "lostproject-site/public/assets/images/maintenance/maintenance-oil-change.webp" 1200
+          download_image "https://images.unsplash.com/photo-1792793178803-455e5a544867" "lostproject-site/public/assets/images/maintenance/maintenance-workshop.webp" 1200
+          download_image "https://images.unsplash.com/photo-1595078736016-4ffa31e8b20d" "lostproject-site/public/assets/images/projects/projects-night-drive.webp" 1400
+
+      - name: Commit local optimized images
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lostproject-site/public/assets/images
+          if git diff --cached --quiet; then
+            echo "No image changes to commit."
+          else
+            git commit -m "Add optimized local LostProject image library"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Install site dependencies
+        working-directory: lostproject-site
+        run: npm install --no-audit --no-fund
+
+      - name: Build and verify site
+        working-directory: lostproject-site
+        run: |
+          npm run build
+          npm run verify
+
+      - name: Upload image-backed preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: lostproject-image-backed-preview
+          path: lostproject-site/dist
+          if-no-files-found: error
+          retention-days: 7
