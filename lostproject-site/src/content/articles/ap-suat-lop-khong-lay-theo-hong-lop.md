@@ -28,8 +28,8 @@ sources:
     url: "https://www.ustires.org/tire-care-safety/tire-care-essentials"
     supports: "Nguyên tắc kiểm tra áp suất, bảo dưỡng và an toàn lốp theo hướng dẫn ngành."
   - title: "Toyota – Owner's Manual, Tire pressure"
-    url: "https://www.toyota.com/owners/resources/warranty-owners-manuals"
-    supports: "Ví dụ về cách nhà sản xuất xe công bố áp suất theo đúng model/phiên bản; cần chọn đúng tài liệu xe thay vì dùng con số chung."
+    url: "https://techinfo.toyota.com/t3Portal/document/om-s/OM04041U/pdf/OM04041U.pdf"
+    supports: "Ví dụ từ sổ tay Toyota: đo khi lốp nguội, dùng đồng hồ, áp suất tăng sau khi chạy là bình thường và không xả hơi nóng xuống mức nguội."
 ---
 
 ## Tìm đúng con số trước khi cầm vòi bơm
