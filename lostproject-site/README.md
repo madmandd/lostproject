@@ -1,6 +1,6 @@
 # LOSTPROJECT — website
 
-This folder contains the Astro implementation for LOSTPROJECT. The site is published from `main` at `https://madmandd.github.io/tire-hub/lostproject/`. The root-level TIRE HUB website remains at `https://madmandd.github.io/tire-hub/`; the Pages workflow stages both sites into separate paths.
+This folder contains the Astro implementation for LOSTPROJECT. After the repository is renamed to `lostproject`, this site is published from `main` at `https://madmandd.github.io/lostproject/`. The former TIRE HUB site is retained as a secondary section at `https://madmandd.github.io/lostproject/tire-hub/`.
 
 ## Stack
 - Astro 7.5.3
@@ -24,11 +24,11 @@ npm run preview
 ```
 
 ## GitHub Pages base path
-Current public URL: `https://madmandd.github.io/tire-hub/lostproject/`
+Current target URL after repository rename: `https://madmandd.github.io/lostproject/`
 
 The matching Astro configuration is:
 - `site: 'https://madmandd.github.io'`
-- `base: '/tire-hub/lostproject'`
+- `base: '/lostproject'`
 
 Keep the `base` value aligned with the deployed subdirectory. Change it only when the repository path or custom domain changes deliberately, and then update the SEO generator and build verifier to match.
 

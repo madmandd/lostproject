@@ -11,9 +11,10 @@ This is the operating procedure for adding and updating site content through Cha
 5. Choose exactly one category: `tires`, `autocare`, `maintenance`, or `projects`.
 6. Use an image stored under `lostproject-site/public/assets/images/`; do not use runtime Unsplash URLs.
 7. Add source URLs and explain which claim each source supports.
-8. Commit the Markdown file to `lostproject-rebuild`.
-9. GitHub Actions builds and validates the site.
-10. A successful build generates the article page and updates the relevant Knowledge archive and latest-article modules automatically.
+8. Create a short-lived content branch from `main` (for example, `content/{slug}`).
+9. Commit the Markdown file to that branch and open a Pull Request targeting `main`.
+10. GitHub Actions builds and validates the site; merge only after the checks pass.
+11. A successful deployment generates the article page and updates the relevant Knowledge archive and latest-article modules automatically.
 
 Routine article publishing must not require editing `index.astro`, `[section].astro`, category archive templates or the article detail template.
 
