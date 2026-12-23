@@ -3,7 +3,7 @@ title: "Lốp đắt tiền có đáng tiền? Cách so sánh trước khi mua"
 slug: "lop-dat-tien-co-phai-luon-tot-hon"
 description: "Đừng lấy giá hoặc logo làm kết luận. So sánh đúng cỡ lốp, phanh ướt, khả năng chống trượt nước, độ bền và chi phí sử dụng."
 category: tires
-topicGroup: buying
+topicGroup: selection
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
