@@ -18,7 +18,7 @@ export const navigation = [
 export const articleCategoryLabels = {
   tires: 'LỐP XE',
   autocare: 'CHĂM SÓC XE',
-  maintenance: 'BẢO DƯỠNG',
+  maintenance: 'BẢO DƯỠNG & KỸ THUẬT',
   projects: 'DỰ ÁN',
 };
 
