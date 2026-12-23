@@ -10,6 +10,9 @@ interface Props {
   canonical?: string;
   image?: string;
   type?: 'website' | 'article';
+  knowledgeCategory?: string;
+  knowledgeTopicGroup?: string;
+  knowledgeTags?: string[];
 }
 const {
   title = 'LostProject — Automotive Culture & Projects',
@@ -17,6 +20,9 @@ const {
   canonical,
   image,
   type = 'website',
+  knowledgeCategory,
+  knowledgeTopicGroup,
+  knowledgeTags = [],
 } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const defaultImage = `${base}assets/brand/lostproject-wordmark.svg`;
@@ -30,6 +36,10 @@ const resolvedImage = image ?? defaultImage;
     <meta name="theme-color" content="#080b10" />
     <meta name="description" content={description} />
     {canonical && <link rel="canonical" href={canonical} />}
+    {knowledgeCategory && <meta name="lp-category" content={knowledgeCategory} />}
+    {knowledgeTopicGroup && <meta name="lp-topic-group" content={knowledgeTopicGroup} />}
+    {knowledgeTags.length > 0 && <meta name="lp-tags" content={knowledgeTags.join('|')} />}
+    {knowledgeTags.length > 0 && <meta name="keywords" content={knowledgeTags.join(', ')} />}
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content="LostProject" />
     <meta property="og:title" content={title} />
@@ -129,7 +139,84 @@ const resolvedImage = image ?? defaultImage;
           });
         });
       };
-            const initSearch = () => {
+            const normalizeSearchText = (value) => String(value ?? '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().trim();
+      const searchTokens = (value) => normalizeSearchText(value).split(/\\s+/).filter(Boolean);
+
+      const initKnowledgeBrowser = () => {
+        const root = document.querySelector('[data-knowledge-browser]');
+        if (!root || root.dataset.knowledgeReady) return;
+        root.dataset.knowledgeReady = 'true';
+        const input = root.querySelector('[data-knowledge-query]');
+        const cards = [...root.querySelectorAll('[data-knowledge-card]')];
+        const status = root.querySelector('[data-knowledge-status]');
+        const empty = root.querySelector('[data-knowledge-empty]');
+        const categoryButtons = [...root.querySelectorAll('[data-category-filter]')];
+        const topicButtons = [...root.querySelectorAll('[data-topic-filter]')];
+        const tagButtons = [...root.querySelectorAll('[data-tag-filter]')];
+        const clear = root.querySelector('[data-knowledge-clear]');
+        let activeCategory = root.dataset.defaultCategory || 'all';
+        let activeTopic = 'all';
+        let activeTag = '';
+        const setPressed = (buttons, attribute, current) => buttons.forEach((button) => {
+          const active = button.getAttribute(attribute) === current;
+          button.setAttribute('aria-pressed', String(active));
+          button.classList.toggle('is-active', active);
+        });
+        const apply = () => {
+          const tokens = searchTokens(input?.value ?? '');
+          let visible = 0;
+          cards.forEach((card) => {
+            const category = card.dataset.knowledgeCategory || '';
+            const topic = card.dataset.knowledgeTopic || '';
+            const tags = (card.dataset.knowledgeTags || '').split('|').filter(Boolean);
+            const haystack = normalizeSearchText(card.dataset.knowledgeSearch || card.textContent || '');
+            const matchesQuery = tokens.every((token) => haystack.includes(token));
+            const matchesCategory = activeCategory === 'all' || category === activeCategory;
+            const matchesTopic = activeTopic === 'all' || topic === activeTopic;
+            const matchesTag = !activeTag || tags.some((tag) => normalizeSearchText(tag) === normalizeSearchText(activeTag));
+            const show = matchesQuery && matchesCategory && matchesTopic && matchesTag;
+            card.hidden = !show;
+            if (show) visible += 1;
+          });
+          if (status) status.textContent = visible ? `Hiển thị ${visible}/${cards.length} bài viết phù hợp.` : 'Không có bài phù hợp. Hãy thử từ khóa hoặc bộ lọc khác.';
+          if (empty) empty.hidden = visible !== 0;
+          setPressed(categoryButtons, 'data-category-filter', activeCategory);
+          setPressed(topicButtons, 'data-topic-filter', activeTopic);
+          tagButtons.forEach((button) => {
+            const active = normalizeSearchText(button.getAttribute('data-tag-filter')) === normalizeSearchText(activeTag);
+            button.setAttribute('aria-pressed', String(active));
+            button.classList.toggle('is-active', active);
+          });
+        };
+        input?.addEventListener('input', apply);
+        categoryButtons.forEach((button) => button.addEventListener('click', () => {
+          activeCategory = button.getAttribute('data-category-filter') || 'all';
+          activeTopic = 'all'; activeTag = ''; apply();
+        }));
+        topicButtons.forEach((button) => button.addEventListener('click', () => {
+          activeTopic = button.getAttribute('data-topic-filter') || 'all';
+          activeTag = ''; apply();
+        }));
+        tagButtons.forEach((button) => button.addEventListener('click', () => {
+          const value = button.getAttribute('data-tag-filter') || '';
+          activeTag = normalizeSearchText(activeTag) === normalizeSearchText(value) ? '' : value;
+          apply();
+        }));
+        root.addEventListener('click', (event) => {
+          const chip = event.target.closest('[data-article-tag]');
+          if (!chip || !root.contains(chip)) return;
+          activeTag = chip.getAttribute('data-article-tag') || '';
+          apply();
+        });
+        clear?.addEventListener('click', () => {
+          if (input) input.value = '';
+          activeCategory = root.dataset.defaultCategory || 'all';
+          activeTopic = 'all'; activeTag = ''; apply();
+        });
+        apply();
+      };
+
+      const initSearch = () => {
         const page = document.querySelector('[data-search-page]');
         const input = document.querySelector('[data-search-input]');
         const results = document.querySelector('[data-search-results]');
@@ -137,28 +224,102 @@ const resolvedImage = image ?? defaultImage;
         if (!page || !input || !results || page.dataset.searchReady) return;
         page.dataset.searchReady = 'true';
         const searchUrl = page.getAttribute('data-search-index');
-        const normalize = (value) => value.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+        const categorySelect = page.querySelector('[data-search-category]');
+        const tagFilters = page.querySelector('[data-search-tags]');
+        const clearButton = page.querySelector('[data-search-clear]');
+        const categoryLabels = { tires: 'Lốp xe', maintenance: 'Bảo dưỡng', autocare: 'Chăm sóc xe', projects: 'Dự án' };
         let documents = [];
-        const showResults = (query) => {
+        let activeTag = '';
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('q')) input.value = params.get('q');
+        if (params.get('category') && categorySelect) categorySelect.value = params.get('category');
+        const renderTagFilters = () => {
+          if (!tagFilters) return;
+          const counts = new Map();
+          documents.forEach((item) => (item.tags || []).forEach((tag) => counts.set(tag, (counts.get(tag) || 0) + 1)));
+          tagFilters.replaceChildren();
+          [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], 'vi')).slice(0, 24).forEach(([tag, count]) => {
+            const button = document.createElement('button');
+            button.type = 'button'; button.className = 'filter-chip';
+            button.dataset.searchTag = tag; button.setAttribute('aria-pressed', 'false');
+            button.textContent = `${tag} · ${count}`;
+            tagFilters.append(button);
+          });
+        };
+        const showResults = () => {
           results.replaceChildren();
-          if (!query.trim()) { status.textContent = 'Nhập từ khóa để tìm bài viết, thương hiệu hoặc dịch vụ.'; return; }
-          const term = normalize(query.trim());
-          const matches = documents.filter((item) => normalize(item.title + ' ' + item.description + ' ' + item.text).includes(term)).slice(0, 12);
-          status.textContent = matches.length ? (matches.length + ' kết quả phù hợp.') : 'Không tìm thấy nội dung phù hợp.';
+          const query = input.value.trim();
+          const tokens = searchTokens(query);
+          const selectedCategory = categorySelect?.value || 'all';
+          const hasFilter = selectedCategory !== 'all' || Boolean(activeTag);
+          if (!tokens.length && !hasFilter) {
+            status.textContent = 'Nhập từ khóa hoặc chọn danh mục/nhãn để tra cứu thư viện.';
+            return;
+          }
+          const matches = documents.map((item) => {
+            const title = normalizeSearchText(item.title);
+            const description = normalizeSearchText(item.description);
+            const body = normalizeSearchText(item.text);
+            const tags = (item.tags || []).map(normalizeSearchText);
+            const haystack = `${title} ${description} ${body} ${tags.join(' ')}`;
+            if (!tokens.every((token) => haystack.includes(token))) return null;
+            if (selectedCategory !== 'all' && item.category !== selectedCategory) return null;
+            if (activeTag && !tags.includes(normalizeSearchText(activeTag))) return null;
+            let score = 0;
+            if (tokens.length && title.includes(tokens.join(' '))) score += 12;
+            tokens.forEach((token) => {
+              if (title.includes(token)) score += 5;
+              if (tags.some((tag) => tag.includes(token))) score += 4;
+              if (description.includes(token)) score += 2;
+            });
+            return { ...item, score };
+          }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 30);
+          status.textContent = matches.length ? `Tìm thấy ${matches.length} kết quả phù hợp.` : 'Không tìm thấy nội dung phù hợp. Hãy thử từ khóa hoặc nhãn khác.';
           matches.forEach((item) => {
             const card = document.createElement('article'); card.className = 'search-result';
+            const meta = document.createElement('p'); meta.className = 'search-result-meta';
+            meta.textContent = [categoryLabels[item.category] || item.category || 'Nội dung', item.topicGroup || ''].filter(Boolean).join(' / ');
             const heading = document.createElement('h2');
             const link = document.createElement('a'); link.href = item.url; link.textContent = item.title; heading.append(link);
             const summary = document.createElement('p'); summary.textContent = item.description || item.text.slice(0, 180);
-            card.append(heading, summary); results.append(card);
+            card.append(meta, heading, summary);
+            if (item.tags?.length) {
+              const chips = document.createElement('div'); chips.className = 'article-tags';
+              item.tags.slice(0, 5).forEach((tag) => { const chip = document.createElement('span'); chip.textContent = tag; chips.append(chip); });
+              card.append(chips);
+            }
+            results.append(card);
+          });
+          tagFilters?.querySelectorAll('[data-search-tag]').forEach((button) => {
+            const active = normalizeSearchText(button.dataset.searchTag) === normalizeSearchText(activeTag);
+            button.setAttribute('aria-pressed', String(active));
+            button.classList.toggle('is-active', active);
           });
         };
-        input.addEventListener('input', () => showResults(input.value));
+        input.addEventListener('input', showResults);
+        categorySelect?.addEventListener('change', showResults);
+        tagFilters?.addEventListener('click', (event) => {
+          const button = event.target.closest('[data-search-tag]');
+          if (!button) return;
+          const value = button.dataset.searchTag || '';
+          activeTag = normalizeSearchText(activeTag) === normalizeSearchText(value) ? '' : value;
+          showResults();
+        });
+        clearButton?.addEventListener('click', () => {
+          input.value = ''; activeTag = '';
+          if (categorySelect) categorySelect.value = 'all';
+          showResults();
+        });
         fetch(searchUrl).then((response) => { if (!response.ok) throw new Error('Search index unavailable'); return response.json(); })
-          .then((data) => { documents = Array.isArray(data) ? data : []; if (input.value) showResults(input.value); })
+          .then((data) => {
+            documents = Array.isArray(data) ? data : [];
+            renderTagFilters();
+            if (params.get('tag')) activeTag = params.get('tag');
+            showResults();
+          })
           .catch(() => { status.textContent = 'Không tải được dữ liệu tìm kiếm. Hãy thử tải lại trang.'; });
       };
-const boot = () => { initMotion(); initMenu(); initCopy(); initSearch(); };
+      const boot = () => { initMotion(); initMenu(); initCopy(); initKnowledgeBrowser(); initSearch(); };
       document.addEventListener('astro:page-load', boot);
       boot();
     </script>
