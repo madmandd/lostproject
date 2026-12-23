@@ -22,8 +22,8 @@ facebookCopy: |
   #LostProject #Coolant #BaoDuongOTo
 sources:
   - title: "BASF – Good Quality Coolant"
-    url: "https://www.basf.com/eastafrica/en/products/campaign/coolant"
-    supports: "Màu nước làm mát không xác định tính chất hóa học/kỹ thuật; cần chọn theo tiêu chuẩn phê duyệt và khuyến nghị nhà sản xuất xe."
+    url: "https://www.glysantin.com/global/en/faq/usage-maintenance"
+    supports: "Màu dung dịch không xác định tính chất hóa học/kỹ thuật; nhà sản xuất coolant giải thích các vật liệu và yêu cầu hiệu năng riêng của từng hãng xe."
   - title: "Toyota Owner's Manual – Engine compartment / Coolant"
     url: "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch07se030404.html"
     supports: "Ví dụ hướng dẫn xe cụ thể về loại và tỷ lệ dung dịch, kiểm tra mức, nguyên nhân cần kiểm tra khi mức giảm nhanh và cảnh báo không mở nắp khi hệ thống nóng."
