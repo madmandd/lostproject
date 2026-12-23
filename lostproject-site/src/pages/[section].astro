@@ -5,6 +5,7 @@ import SectionIntro from '../components/SectionIntro.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { brands, services, brand, articleCategoryLabels } from '../data/site';
+import brandData from '../data/brands.json';
 
 export function getStaticPaths() {
   return ['tires','autocare','maintenance','projects','knowledge','about','contact'].map((section) => ({ params: { section } }));
