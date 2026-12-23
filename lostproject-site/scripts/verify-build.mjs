@@ -53,7 +53,7 @@ const checks=[
  ['four main domains',/TIRES[\s\S]*AUTOCARE[\s\S]*MAINTENANCE[\s\S]*PROJECTS/i.test(home)],
  ['four generated articles',articleDirs===4],
  ['robots points to sitemap',robots.includes('/tire-hub/sitemap.xml')],
- ['sitemap generated routes',sitemapCount>=50],
+ ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
 ];
