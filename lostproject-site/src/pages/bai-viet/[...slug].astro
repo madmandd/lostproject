@@ -33,7 +33,7 @@ const schema = {
   image: imageUrl,
 };
 ---
-<SiteLayout title={`${article.title} | LostProject`} description={article.description} canonical={canonical} image={imageUrl} type="article">
+<SiteLayout title={`${article.title} | LostProject`} description={article.description} canonical={canonical} image={imageUrl} type="article" knowledgeCategory={article.category} knowledgeTopicGroup={article.topicGroup} knowledgeTags={article.tags}>
   <article class="article-detail page-wrap">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href={base}>Trang chủ</a><span>/</span><a href={`${base}knowledge/`}>Kiến thức</a><span>/</span><span>{articleCategoryLabels[article.category]}</span>
