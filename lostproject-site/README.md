@@ -44,6 +44,10 @@ Keep the `base` value aligned with the deployed subdirectory. Change it only whe
 - `dist/sitemap.xml` is generated automatically; 404 is excluded.
 - `dist/robots.txt` points crawlers to the project-site sitemap.
 
+## Editorial quality
+
+Read `../architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md` before researching or publishing technical knowledge. Publish only content that supports a real decision with verifiable evidence; do not write for volume or keyword coverage.
+
 ## Content operations
 - Articles: `src/content/articles/*.md`
 - Collection schema: `src/content.config.ts`
