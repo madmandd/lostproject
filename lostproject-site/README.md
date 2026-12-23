@@ -1,6 +1,6 @@
-# LOSTPROJECT — website rebuild
+# LOSTPROJECT — website
 
-This folder contains the Astro implementation for the LOSTPROJECT website. The root-level TIRE HUB site on `main` remains the rollback baseline while this branch is developed.
+This folder contains the Astro implementation for LOSTPROJECT. The site is published from `main` at `https://madmandd.github.io/tire-hub/lostproject/`. The root-level TIRE HUB website remains at `https://madmandd.github.io/tire-hub/`; the Pages workflow stages both sites into separate paths.
 
 ## Stack
 - Astro 7.5.3
@@ -24,10 +24,13 @@ npm run preview
 ```
 
 ## GitHub Pages base path
-Current build target: https://madmandd.github.io/tire-hub/lostproject/  
-Configured Astro base: `/tire-hub`
+Current public URL: `https://madmandd.github.io/tire-hub/lostproject/`
 
-Keep this base until the repository name or custom domain changes deliberately.
+The matching Astro configuration is:
+- `site: 'https://madmandd.github.io'`
+- `base: '/tire-hub/lostproject'`
+
+Keep the `base` value aligned with the deployed subdirectory. Change it only when the repository path or custom domain changes deliberately, and then update the SEO generator and build verifier to match.
 
 ## SEO output
 - Build script creates canonical URLs for all indexable pages.
@@ -49,7 +52,7 @@ See `../architecture/LOSTPROJECT-CONTENT-UPDATE-PROTOCOL-v1.md` for the complete
 ## Local image library
 All production content images are stored under `public/assets/images/` as WebP. Source page, photographer, description and license information are recorded in `../architecture/LOSTPROJECT-IMAGE-SOURCES.json`.
 
-The workflow `.github/workflows/lostproject-assets-sync.yml` downloads the selected Unsplash photographs, verifies their image format and size, and commits them to the rebuild branch.
+The workflow `.github/workflows/lostproject-assets-sync.yml` downloads the selected Unsplash photographs, verifies their image format and size, and commits them to the branch selected for the workflow run. Production updates should be made from `main`.
 
 ## Motion system
 - Hero: restrained entrance and slow image drift.

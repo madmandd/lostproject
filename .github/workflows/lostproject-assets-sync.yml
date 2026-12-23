@@ -1,8 +1,8 @@
-name: Download and commit LostProject image assets
+name: Download and commit LOSTPROJECT image assets
 
 on:
   push:
-    branches: [lostproject-rebuild]
+    branches: [main]
     paths:
       - 'architecture/LOSTPROJECT-IMAGE-SOURCES.json'
       - '.github/workflows/lostproject-assets-sync.yml'
@@ -19,7 +19,7 @@ jobs:
   download-assets:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout rebuild branch
+      - name: Checkout selected branch
         uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
@@ -66,7 +66,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No image changes to commit."
           else
-            git commit -m "Add optimized local LostProject image library"
+            git commit -m "Add optimized local LOSTPROJECT image library"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 

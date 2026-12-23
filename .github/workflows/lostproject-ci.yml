@@ -1,0 +1,47 @@
+name: LOSTPROJECT CI
+
+on:
+  pull_request:
+    paths:
+      - 'lostproject-site/**'
+      - '.github/workflows/lostproject-ci.yml'
+      - '.github/workflows/pages.yml'
+      - '.github/workflows/lostproject-assets-sync.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'lostproject-site/**'
+      - '.github/workflows/lostproject-ci.yml'
+      - '.github/workflows/pages.yml'
+      - '.github/workflows/lostproject-assets-sync.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lostproject-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        working-directory: lostproject-site
+        run: npm install --no-audit --no-fund
+
+      - name: Build static site
+        working-directory: lostproject-site
+        run: npm run build
+
+      - name: Verify generated site
+        working-directory: lostproject-site
+        run: npm run verify
