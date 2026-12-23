@@ -3,6 +3,7 @@ title: "Chọn nước làm mát: màu sắc không cho biết có tương thíc
 slug: "nuoc-lam-mat-khong-chon-theo-mau"
 description: "Đọc đúng tiêu chuẩn coolant của xe, phân biệt dung dịch pha sẵn và cô đặc, tránh trộn sai và nhận biết khi mức nước giảm cần chẩn đoán."
 category: maintenance
+topicGroup: coolant
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
@@ -10,7 +11,7 @@ coverImage: "assets/images/maintenance/maintenance-workshop.webp"
 coverAlt: "Khu vực kỹ thuật bảo dưỡng hệ thống làm mát ô tô"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["nước làm mát", "coolant", "bảo dưỡng", "quá nhiệt"]
+tags: ["nước làm mát", "coolant", "hệ thống làm mát", "quá nhiệt"]
 featured: false
 facebookCopy: |
   Nước làm mát màu xanh không có nghĩa chai màu xanh nào cũng phù hợp với xe của bạn.

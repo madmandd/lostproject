@@ -2,19 +2,35 @@
 import SiteLayout from '../../layouts/SiteLayout.astro';
 const base = import.meta.env.BASE_URL;
 ---
-<SiteLayout title="Tìm kiếm | LostProject" description="Tìm bài viết, thương hiệu lốp, dịch vụ chăm sóc và bảo dưỡng trong LOSTPROJECT.">
+<SiteLayout title="Tìm kiếm | LostProject" description="Tra cứu kiến thức, thương hiệu, dịch vụ và các bài viết kỹ thuật trên LOSTPROJECT.">
   <div class="page-wrap search-page" data-search-page data-search-index={base + 'search-index.json'}>
     <section class="section-intro search-intro">
       <div class="section-intro-copy">
-        <p class="eyebrow">SEARCH / LOSTPROJECT</p>
-        <h1>Tìm điều bạn<br/><em>đang cần hiểu.</em></h1>
-        <p class="section-intro-text">Tìm kiếm bài viết, thương hiệu, danh mục dịch vụ và kiến thức ô tô.</p>
+        <p class="eyebrow">SEARCH / KNOWLEDGE / LOSTPROJECT</p>
+        <h1>Tìm đúng thứ<br/><em>bạn đang cần.</em></h1>
+        <p class="section-intro-text">Tìm theo triệu chứng, mã phụ tùng, tiêu chuẩn, thương hiệu hoặc chủ đề. Hỗ trợ tiếng Việt có dấu và không dấu.</p>
       </div>
     </section>
     <section class="search-panel content-panel">
       <label for="site-search">Từ khóa tìm kiếm</label>
-      <input id="site-search" data-search-input type="search" placeholder="Ví dụ: áp suất lốp, Michelin, vệ sinh nội thất..." autocomplete="off" />
-      <p data-search-status class="search-status" aria-live="polite">Nhập từ khóa để tìm bài viết, thương hiệu hoặc dịch vụ.</p>
+      <input id="site-search" data-search-input type="search" placeholder="Ví dụ: DOT 5.1, áp suất lốp, 5W-30, TPMS..." autocomplete="off" />
+      <div class="search-filter-row">
+        <label>Danh mục
+          <select data-search-category>
+            <option value="all">Tất cả danh mục</option>
+            <option value="tires">Lốp xe</option>
+            <option value="maintenance">Bảo dưỡng & kỹ thuật</option>
+            <option value="autocare">Chăm sóc xe</option>
+            <option value="projects">Dự án & trải nghiệm</option>
+          </select>
+        </label>
+        <button type="button" class="filter-reset" data-search-clear>Xóa bộ lọc</button>
+      </div>
+      <div class="knowledge-filter-group search-tags-group">
+        <p>TAGS ĐƯỢC TÌM NHIỀU TRONG THƯ VIỆN</p>
+        <div class="knowledge-filter-chips" data-search-tags></div>
+      </div>
+      <p data-search-status class="search-status" aria-live="polite">Nhập từ khóa hoặc chọn danh mục/nhãn để tra cứu.</p>
       <div data-search-results class="search-results" aria-live="polite"></div>
     </section>
   </div>

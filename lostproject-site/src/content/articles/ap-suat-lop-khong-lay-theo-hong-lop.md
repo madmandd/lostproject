@@ -3,6 +3,7 @@ title: "Bơm lốp bao nhiêu PSI? Lấy đúng áp suất trên xe, không lấ
 slug: "ap-suat-lop-khong-lay-theo-hong-lop"
 description: "Cách tìm áp suất nguội theo tem xe, đo đúng thời điểm, xử lý khi lốp nóng và hiểu vì sao TPMS không thay thế việc kiểm tra định kỳ."
 category: tires
+topicGroup: pressure
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
@@ -10,7 +11,7 @@ coverImage: "assets/images/tires/tire-pressure-monitoring.webp"
 coverAlt: "Lốp ô tô và hệ thống giám sát áp suất lốp"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
-tags: ["áp suất lốp", "PSI", "TPMS", "bảo dưỡng"]
+tags: ["áp suất lốp", "PSI", "TPMS", "bảo dưỡng lốp"]
 featured: true
 facebookCopy: |
   Bơm lốp theo con số trên hông lốp là một nhầm lẫn phổ biến.

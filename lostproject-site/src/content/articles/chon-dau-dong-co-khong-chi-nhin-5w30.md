@@ -3,6 +3,7 @@ title: "Chọn dầu động cơ: 5W-30 chưa đủ để biết có đúng dầ
 slug: "chon-dau-dong-co-khong-chi-nhin-5w30"
 description: "Phân biệt độ nhớt SAE, cấp hiệu năng API/ACEA và phê duyệt của hãng xe. Cách chọn dầu đúng động cơ, không chạy theo số W hay thương hiệu."
 category: maintenance
+topicGroup: engine-oil
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
@@ -10,7 +11,7 @@ coverImage: "assets/images/maintenance/maintenance-oil-change.webp"
 coverAlt: "Kỹ thuật viên kiểm tra và thay dầu động cơ"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["dầu động cơ", "SAE", "API", "ACEA", "bảo dưỡng"]
+tags: ["dầu động cơ", "SAE", "API", "ACEA", "tiêu chuẩn OEM"]
 featured: false
 facebookCopy: |
   Hai chai dầu cùng ghi 5W-30 chưa chắc thay thế cho nhau được.

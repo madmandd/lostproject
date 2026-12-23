@@ -10,7 +10,7 @@ Before drafting, apply `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`. Its
 2. Use a stable lowercase ASCII slug separated by hyphens.
 3. Complete all required frontmatter fields.
 4. Set `status: draft` while editing; set `status: published` only after source and content checks.
-5. Choose exactly one category: `tires`, `autocare`, `maintenance`, or `projects`.
+5. Choose exactly one primary category: `tires`, `maintenance`, `autocare`, or `projects`. Choose exactly one valid `topicGroup` id from `lostproject-site/src/data/knowledge-taxonomy.ts` within that category.
 6. Use an image stored under `lostproject-site/public/assets/images/`; do not use runtime Unsplash URLs.
 7. Add at least two credible source URLs where available, and explain exactly which claim each source supports. For vehicle-specific requirements, include the vehicle maker's own documentation.
 8. Create a short-lived content branch from `main` (for example, `content/{slug}`).

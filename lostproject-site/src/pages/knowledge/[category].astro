@@ -4,33 +4,66 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import SectionIntro from '../../components/SectionIntro.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { articleCategoryLabels } from '../../data/site';
+import { knowledgeCategories, knowledgeCategoryKeys } from '../../data/knowledge-taxonomy';
 
-const categoryInfo = {
-  tires: { title: 'Lốp xe', description: 'Thông số, lựa chọn, thương hiệu, bảo dưỡng và an toàn lốp ô tô.', eyebrow: 'KNOWLEDGE / TIRES' },
-  autocare: { title: 'Chăm sóc xe', description: 'Quy trình chăm sóc ngoại thất, nội thất và bề mặt sơn.', eyebrow: 'KNOWLEDGE / AUTOCARE' },
-  maintenance: { title: 'Bảo dưỡng', description: 'Dầu nhớt, bộ lọc, kiểm tra định kỳ và kiến thức kỹ thuật cơ bản.', eyebrow: 'KNOWLEDGE / MAINTENANCE' },
-  projects: { title: 'Dự án & trải nghiệm', description: 'Nhật ký xe, dự án thực tế và những ghi nhận từ quá trình làm việc.', eyebrow: 'KNOWLEDGE / PROJECTS' },
-};
 export async function getStaticPaths() {
-  return ['tires', 'autocare', 'maintenance', 'projects'].map((category) => ({ params: { category } }));
+  return knowledgeCategoryKeys.map((category) => ({ params: { category } }));
 }
 const { category } = Astro.params;
-const info = categoryInfo[category];
+const info = knowledgeCategories[category];
 const posts = (await getCollection('articles', ({ data }) => data.status === 'published' && data.category === category))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const activeGroups = info.groups.map((group) => ({
+  ...group,
+  count: posts.filter((post) => post.data.topicGroup === group.id).length,
+})).filter((group) => group.count > 0);
+const tags = [...new Set(posts.flatMap((post) => post.data.tags))].sort((a, b) => a.localeCompare(b, 'vi'));
+const categoryCounts = knowledgeCategoryKeys.map((key) => ({
+  key,
+  label: knowledgeCategories[key].label,
+  count: key === category ? posts.length : 0,
+}));
 const base = import.meta.env.BASE_URL;
 ---
 <SiteLayout title={`${info.title} | Knowledge | LostProject`} description={info.description}>
   <div class="page-wrap">
-    <SectionIntro eyebrow={info.eyebrow} title={`${info.title}<br/><em>Kiến thức thực tế.</em>`} description={info.description} />
+    <SectionIntro eyebrow={`KNOWLEDGE / ${category.toUpperCase()}`} title={`${info.title}<br/><em>Kiến thức thực tế.</em>`} description={info.description} />
     <div class="knowledge-category-nav" data-reveal>
-      {Object.entries(categoryInfo).map(([key, value]) => <a class:list={{ active: key === category }} href={`${base}knowledge/${key}/`}>{value.title}</a>)}
+      {knowledgeCategoryKeys.map((key) => <a class:list={{ active: key === category }} href={`${base}knowledge/${key}/`}>{knowledgeCategories[key].label}</a>)}
     </div>
-    {posts.length > 0 ? <section class="content-panel">
-      <div class="section-heading"><div><p class="eyebrow">{articleCategoryLabels[category]}</p><h2>{posts.length} bài viết</h2></div></div>
-      <div class="article-grid">
+    <section class="knowledge-browser content-panel" data-knowledge-browser data-default-category={category}>
+      <div class="knowledge-browser-head">
+        <div><p class="eyebrow">KNOWLEDGE LIBRARY / FILTERS</p><h2>Tra cứu theo nhu cầu</h2><p>Gõ từ khóa, chọn nhóm nội dung hoặc nhãn cụ thể. Có thể kết hợp nhiều điều kiện.</p></div>
+        <a class="text-arrow" href={`${base}search/?category=${category}`}>TÌM TOÀN BỘ WEBSITE <b>↗</b></a>
+      </div>
+      <div class="knowledge-search-row">
+        <label class="knowledge-search-field">
+          <span>Tìm trong danh mục {info.label}</span>
+          <input type="search" data-knowledge-query placeholder="Ví dụ: DOT 4, áp suất, phồng hông, 5W-30..." autocomplete="off" />
+        </label>
+        <button type="button" class="filter-reset" data-knowledge-clear>Đặt lại bộ lọc</button>
+      </div>
+      <div class="knowledge-filter-group">
+        <p>NHÓM CHỦ ĐỀ</p>
+        <div class="knowledge-filter-chips">
+          <button type="button" class="filter-chip" data-topic-filter="all" aria-pressed="true">Tất cả chủ đề</button>
+          {activeGroups.map((group) => <button type="button" class="filter-chip" data-topic-filter={group.id} aria-pressed="false">{group.label} <span>{group.count}</span></button>)}
+        </div>
+      </div>
+      <div class="knowledge-filter-group">
+        <p>TAGS / NHÃN NỘI DUNG</p>
+        <div class="knowledge-filter-chips">
+          {tags.map((tag) => <button type="button" class="filter-chip" data-tag-filter={tag} aria-pressed="false">{tag}</button>)}
+        </div>
+      </div>
+      <div class="knowledge-results-head"><p data-knowledge-status aria-live="polite">{posts.length} bài trong danh mục.</p></div>
+      {posts.length > 0 ? <div class="article-grid knowledge-results-grid">
         {posts.map((post) => <ArticleCard
           category={articleCategoryLabels[post.data.category]}
+          categoryKey={post.data.category}
+          topicGroup={post.data.topicGroup}
+          tags={post.data.tags}
+          showTags
           title={post.data.title}
           summary={post.data.description}
           date={post.data.pubDate.toLocaleDateString('vi-VN')}
@@ -38,7 +71,8 @@ const base = import.meta.env.BASE_URL;
           alt={post.data.coverAlt}
           href={`/bai-viet/${post.data.slug}/`}
         />)}
-      </div>
-    </section> : <section class="content-panel empty-content"><p class="eyebrow">NO PUBLISHED ARTICLES</p><h2>Nội dung đang được biên tập.</h2><p>Danh mục này sẽ tự hiển thị khi có bài viết được đánh dấu published.</p><a class="text-arrow" href={`${base}knowledge/`}>Về Knowledge <b>↗</b></a></section>}
+      </div> : <section class="empty-content"><p class="eyebrow">NO PUBLISHED ARTICLES</p><h2>Nội dung đang được biên tập.</h2><p>Danh mục này sẽ tự hiển thị khi có bài viết được đánh dấu published.</p></section>}
+      <div class="knowledge-no-results" data-knowledge-empty hidden><strong>Không tìm thấy bài phù hợp.</strong><span>Thử bỏ một bộ lọc hoặc dùng từ khóa khác.</span></div>
+    </section>
   </div>
 </SiteLayout>

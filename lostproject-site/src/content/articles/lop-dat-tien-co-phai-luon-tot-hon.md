@@ -3,6 +3,7 @@ title: "Lốp đắt tiền có đáng tiền? Cách so sánh trước khi mua"
 slug: "lop-dat-tien-co-phai-luon-tot-hon"
 description: "Đừng lấy giá hoặc logo làm kết luận. So sánh đúng cỡ lốp, phanh ướt, khả năng chống trượt nước, độ bền và chi phí sử dụng."
 category: tires
+topicGroup: selection
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
@@ -10,7 +11,7 @@ coverImage: "assets/images/tires/tires-stack.webp"
 coverAlt: "Các lốp ô tô xếp cạnh nhau trong khu vực dịch vụ"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
-tags: ["chọn lốp", "so sánh lốp", "chi phí sử dụng", "phanh ướt"]
+tags: ["chọn lốp", "so sánh lốp", "giá trị sử dụng", "phanh ướt"]
 featured: true
 facebookCopy: |
   Lốp đắt hơn có đáng tiền hơn không?

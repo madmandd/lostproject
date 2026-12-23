@@ -3,6 +3,7 @@ title: "Lốp mòn, lão hóa hay hư hỏng: khi nào phải thay?"
 slug: "lop-mon-khi-nao-nen-thay"
 description: "Không chỉ nhìn phần gai. Hãy đo độ sâu, đọc vạch TWI, kiểm tra hông, mã ngày sản xuất và phân biệt vết thủng có thể sửa với hư hỏng phải loại bỏ."
 category: tires
+topicGroup: condition
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
@@ -10,7 +11,7 @@ coverImage: "assets/images/tires/worn-tire.webp"
 coverAlt: "Bề mặt gai lốp đã qua sử dụng với các rãnh gai"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["độ mòn lốp", "DOT", "sửa lốp", "an toàn"]
+tags: ["độ mòn lốp", "mã DOT", "sửa lốp", "an toàn lốp"]
 featured: true
 facebookCopy: |
   Lốp còn gai chưa chắc đã còn an toàn.

@@ -12,6 +12,7 @@ const articles = defineCollection({
     slug: z.string(),
     description: z.string(),
     category: z.enum(['tires', 'autocare', 'maintenance', 'projects']),
+    topicGroup: z.string().default('general'),
     status: z.enum(['draft', 'published']).default('draft'),
     pubDate: z.coerce.date(),
     updatedAt: z.coerce.date().optional(),

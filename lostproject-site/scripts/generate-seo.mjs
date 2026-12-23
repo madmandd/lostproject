@@ -45,7 +45,11 @@ for (const filePath of htmlFiles) {
     const title = ((html.match(/<title[^>]*>(.*?)<\/title>/i) || [])[1] || 'LostProject').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').trim();
     const description = ((html.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || '').replace(/&amp;/g, '&').trim();
     const visibleText = html.replace(/<script[^>]*>.*?<\/script>/gi, ' ').replace(/<style[^>]*>.*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim().slice(0, 3000);
-    searchDocuments.push({ title, description, url: publicUrl, text: visibleText });
+    const category = (html.match(/<meta name="lp-category" content="([^"]*)"/i) || [])[1] || '';
+    const topicGroup = (html.match(/<meta name="lp-topic-group" content="([^"]*)"/i) || [])[1] || '';
+    const tagsRaw = (html.match(/<meta name="lp-tags" content="([^"]*)"/i) || [])[1] || '';
+    const tags = tagsRaw.split('|').map((tag) => tag.trim()).filter(Boolean);
+    searchDocuments.push({ title, description, url: publicUrl, category, topicGroup, tags, text: visibleText });
   }
 }
 urls.sort();
