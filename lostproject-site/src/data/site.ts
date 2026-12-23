@@ -32,7 +32,7 @@ export const services = [
 ];
 
 export const articles = [
-  { category:'LỐP XE', title:'Đừng chọn lốp chỉ vì thương hiệu', summary:'Một thương hiệu có nhiều dòng lốp với mục tiêu khác nhau. Cấu hình mới là điều cần kiểm tra.', date:'Kiến thức nền tảng', image:'https://images.unsplash.com/photo-1763584357116-31a7d0bf389d?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=900', alt:'Cấu trúc gai lốp xe ô tô', href:'/bai-viet/dung-chon-lop-chi-vi-thuong-hieu/' },
+  { category:'LỐP XE', title:'Đừng chọn lốp chỉ vì thương hiệu', summary:'Một thương hiệu có nhiều dòng lốp với mục tiêu khác nhau. Cấu hình mới là điều cần kiểm tra.', date:'Kiến thức nền tảng', image:'https://images.unsplash.com/photo-1763584357116-31a7d0bf389d?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=900', alt:'Cấu trúc gai lốp xe ô tô', href:'/knowledge/' },
   { category:'CHĂM SÓC XE', title:'Đánh bóng sơn: hiểu đúng trước khi làm', summary:'Phân biệt làm sạch, che phủ và hiệu chỉnh khuyết điểm trên bề mặt sơn.', date:'Chuyên đề Autocare', image:'https://images.unsplash.com/photo-1795165315793-854d5acb90c7?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=900', alt:'Quy trình đánh bóng sơn xe', href:'/autocare/' },
   { category:'BẢO DƯỠNG', title:'Bảo dưỡng nhanh không có nghĩa là làm qua loa', summary:'Một lần kiểm tra tốt cần đúng hạng mục, đúng thông số và ghi nhận rõ ràng.', date:'Chuyên đề Maintenance', image:'https://images.unsplash.com/photo-1792793178803-455e5a544867?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=78&w=900', alt:'Kỹ thuật viên làm việc trong gara', href:'/maintenance/' },
 ];
