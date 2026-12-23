@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Michelin",
+    "slug": "michelin",
+    "country": "Pháp",
+    "officialWebsite": "https://www.michelin.vn/",
+    "summary": "Hồ sơ thương hiệu Michelin và đường dẫn tới nguồn thông tin chính thức về danh mục lốp.",
+    "editorialNote": "Đặc tính vận hành cần được đánh giá theo đúng dòng, kích thước và phiên bản lốp; không suy rộng kết quả của một sản phẩm cho toàn bộ thương hiệu."
+  },
+  {
+    "name": "Bridgestone",
+    "slug": "bridgestone",
+    "country": "Nhật Bản",
+    "officialWebsite": "https://www.bridgestone.com.vn/",
+    "summary": "Hồ sơ thương hiệu Bridgestone và nguồn tra cứu chính thức về sản phẩm lốp.",
+    "editorialNote": "Cần đối chiếu thông số, dòng sản phẩm và khuyến nghị từ nhà sản xuất xe trước khi lựa chọn."
+  },
+  {
+    "name": "Continental",
+    "slug": "continental",
+    "country": "Đức",
+    "officialWebsite": "https://www.continental-tires.com/",
+    "summary": "Hồ sơ thương hiệu Continental và nguồn tra cứu chính thức về các dòng lốp.",
+    "editorialNote": "Không lấy kết quả thử nghiệm của một kích thước hoặc một mẫu lốp để kết luận cho tất cả sản phẩm."
+  },
+  {
+    "name": "Goodyear",
+    "slug": "goodyear",
+    "country": "Hoa Kỳ",
+    "officialWebsite": "https://www.goodyear.com.vn/",
+    "summary": "Hồ sơ thương hiệu Goodyear và liên kết tới kênh thông tin chính thức.",
+    "editorialNote": "Cần kiểm tra cấu hình cụ thể theo kích thước, chỉ số tải trọng, tốc độ và thị trường phân phối."
+  },
+  {
+    "name": "Pirelli",
+    "slug": "pirelli",
+    "country": "Ý",
+    "officialWebsite": "https://www.pirelli.com/tyres/en-ww/car/home",
+    "summary": "Hồ sơ thương hiệu Pirelli và đường dẫn tới danh mục lốp xe du lịch chính thức.",
+    "editorialNote": "Định hướng sản phẩm cần được phân biệt theo từng dòng và cấu hình cụ thể."
+  },
+  {
+    "name": "Hankook",
+    "slug": "hankook",
+    "country": "Hàn Quốc",
+    "officialWebsite": "https://www.hankooktire.com/vn/vi/home.html",
+    "summary": "Hồ sơ thương hiệu Hankook và nguồn thông tin sản phẩm tại Việt Nam.",
+    "editorialNote": "Đặc tính của từng dòng sản phẩm cần được xác minh bằng thông số và tài liệu tương ứng."
+  },
+  {
+    "name": "Kumho",
+    "slug": "kumho",
+    "country": "Hàn Quốc",
+    "officialWebsite": "https://www.kumhotire.com/",
+    "summary": "Hồ sơ thương hiệu Kumho và liên kết tới website chính thức của nhà sản xuất.",
+    "editorialNote": "Khi đối chiếu sản phẩm, cần kiểm tra đúng kích thước, chỉ số và thị trường bán."
+  },
+  {
+    "name": "Yokohama",
+    "slug": "yokohama",
+    "country": "Nhật Bản",
+    "officialWebsite": "https://www.yokohama.com/",
+    "summary": "Hồ sơ thương hiệu Yokohama và nguồn tra cứu chính thức về lốp xe.",
+    "editorialNote": "Không nên suy luận đặc tính của một dòng thành đặc điểm chung cho toàn bộ thương hiệu."
+  }
+]

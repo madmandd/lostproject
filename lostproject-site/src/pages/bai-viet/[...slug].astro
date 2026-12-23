@@ -1,0 +1,78 @@
+---
+import { getCollection, render } from 'astro:content';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { articleCategoryLabels } from '../../data/site';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('articles', ({ data }) => data.status === 'published');
+  return posts.map((post) => ({ params: { slug: post.data.slug }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const article = post.data;
+const base = import.meta.env.BASE_URL;
+const canonical = new URL(`${base}bai-viet/${article.slug}/`, Astro.site ?? 'https://madmandd.github.io').toString();
+const imageUrl = new URL(`${base}${article.coverImage}`, Astro.site ?? 'https://madmandd.github.io').toString();
+const allPosts = await getCollection('articles', ({ data }) => data.status === 'published');
+const relatedPosts = allPosts
+  .filter((item) => item.data.slug !== article.slug && item.data.category === article.category)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 2);
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: article.title,
+  description: article.description,
+  datePublished: article.pubDate.toISOString(),
+  dateModified: (article.updatedAt ?? article.pubDate).toISOString(),
+  author: { '@type': 'Organization', name: article.author },
+  publisher: { '@type': 'Organization', name: 'LostProject' },
+  mainEntityOfPage: canonical,
+  image: imageUrl,
+};
+---
+<SiteLayout title={`${article.title} | LostProject`} description={article.description} canonical={canonical} image={imageUrl} type="article">
+  <article class="article-detail page-wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href={base}>Trang chủ</a><span>/</span><a href={`${base}knowledge/`}>Kiến thức</a><span>/</span><span>{articleCategoryLabels[article.category]}</span>
+    </nav>
+    <header class="article-header" data-reveal>
+      <p class="eyebrow">{articleCategoryLabels[article.category]} / FIELD NOTES</p>
+      <h1>{article.title}</h1>
+      <p class="article-deck">{article.description}</p>
+      <div class="article-meta"><span>{article.author}</span><span>{article.pubDate.toLocaleDateString('vi-VN')}</span><span>{article.readingTime}</span></div>
+    </header>
+    <img class="article-cover" src={imageUrl} alt={article.coverAlt} width="1600" height="900" fetchpriority="high" />
+    <div class="article-body"><Content /></div>
+    {article.sources.length > 0 && <section class="article-sources">
+      <p class="eyebrow">SOURCES / REFERENCES</p>
+      <h2>Nguồn tham khảo</h2>
+      <ul>
+        {article.sources.map((source) => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a><p>{source.supports}</p></li>)}
+      </ul>
+    </section>}
+    {article.facebookCopy && <section class="facebook-copy-panel" data-reveal>
+      <p class="eyebrow">SOCIAL / FACEBOOK</p>
+      <h2>Bản nội dung mạng xã hội</h2>
+      <p id="facebook-copy" class="facebook-copy-text">{article.facebookCopy}</p>
+      <button class="button button-primary" type="button" data-copy-target="facebook-copy">Sao chép nội dung</button>
+    </section>}
+    {relatedPosts.length > 0 && <section class="related-articles">
+      <div class="section-heading"><div><p class="eyebrow">KEEP EXPLORING</p><h2>Nội dung liên quan</h2></div></div>
+      <div class="article-grid">
+        {relatedPosts.map((post) => <ArticleCard
+          category={articleCategoryLabels[post.data.category]}
+          title={post.data.title}
+          summary={post.data.description}
+          date={post.data.pubDate.toLocaleDateString('vi-VN')}
+          image={post.data.coverImage}
+          alt={post.data.coverAlt}
+          href={`/bai-viet/${post.data.slug}/`}
+        />)}
+      </div>
+    </section>}
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  </article>
+</SiteLayout>

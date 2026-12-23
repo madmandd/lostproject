@@ -1,0 +1,151 @@
+---
+import { getCollection } from 'astro:content';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SectionIntro from '../components/SectionIntro.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { brand, articleCategoryLabels } from '../data/site';
+import brandData from '../data/brands.json';
+import serviceData from '../data/services.json';
+
+export function getStaticPaths() {
+  return ['tires','autocare','maintenance','projects','knowledge','about','contact','privacy','terms'].map((section) => ({ params: { section } }));
+}
+
+const base = import.meta.env.BASE_URL;
+const { section } = Astro.params;
+const heroBySection = {
+  tires: {
+    title: 'Chọn đúng lốp.<br/><em>Hiểu rõ chiếc xe.</em>',
+    eyebrow: '01 / TIRES',
+    description: 'Tìm hiểu thương hiệu, cấu trúc, thông số và đặc tính sản phẩm để lựa chọn phù hợp với chiếc xe và cách sử dụng.',
+    image: 'assets/images/tires/tires-tread.webp',
+    imageAlt: 'Cận cảnh gai lốp ô tô',
+  },
+  autocare: {
+    title: 'Chăm sóc xe.<br/><em>Không làm qua loa.</em>',
+    eyebrow: '02 / AUTOCARE',
+    description: 'Từ rửa xe chi tiết đến chăm sóc nội thất và hiệu chỉnh bề mặt sơn. Mỗi hạng mục cần có quy trình, phạm vi và giới hạn rõ ràng.',
+    image: 'assets/images/autocare/autocare-exterior-wash.webp',
+    imageAlt: 'Quy trình chăm sóc bề mặt xe',
+  },
+  maintenance: {
+    title: 'Bảo dưỡng đúng.<br/><em>Yên tâm trên đường.</em>',
+    eyebrow: '03 / MAINTENANCE',
+    description: 'Những hạng mục bảo dưỡng cơ bản cần được thực hiện theo khuyến nghị của nhà sản xuất, đúng vật tư và ghi nhận rõ ràng.',
+    image: 'assets/images/maintenance/maintenance-oil-change.webp',
+    imageAlt: 'Thao tác thay dầu động cơ',
+  },
+  projects: {
+    title: 'Không chỉ ngắm xe.<br/><em>Hãy hiểu chiếc xe.</em>',
+    eyebrow: '04 / PROJECTS',
+    description: 'Projects là nơi ghi lại các quá trình, thử nghiệm, chăm sóc và nâng cấp xe. Chỉ những dự án có hình ảnh và thông tin thực tế mới được xuất bản.',
+    image: 'assets/images/projects/projects-night-drive.webp',
+    imageAlt: 'Vệt sáng xe trên đường đô thị về đêm',
+  },
+  knowledge: {
+    title: 'Biết trước khi làm.<br/><em>Hiểu trước khi chọn.</em>',
+    eyebrow: '05 / KNOWLEDGE',
+    description: 'Thư viện kiến thức thực tế về sản phẩm, quy trình, bảo dưỡng và trải nghiệm sử dụng xe. Thông tin cần có nguồn, bối cảnh và giới hạn.',
+  },
+  about: {
+    title: 'Một dự án bắt đầu<br/><em>từ sự tò mò.</em>',
+    eyebrow: 'ABOUT LOSTPROJECT',
+    description: brand.description,
+  },
+  contact: {
+    title: 'Trao đổi rõ ràng.<br/><em>Đi đúng nhu cầu.</em>',
+    eyebrow: 'CONTACT / ENQUIRY',
+    description: 'Khu vực liên hệ sẽ cung cấp kênh tư vấn chính thức cho lốp xe, chăm sóc xe và bảo dưỡng. Tài khoản và lịch tiếp nhận sẽ được công bố sau khi xác nhận.',
+  },
+  privacy: {
+    title: 'Quyền riêng tư.<br/><em>Thông tin minh bạch.</em>',
+    eyebrow: 'POLICY / PRIVACY',
+    description: 'Thông tin về dữ liệu, cookie và cách LOSTPROJECT xử lý tương tác trên website.',
+  },
+  terms: {
+    title: 'Điều khoản.<br/><em>Phạm vi sử dụng.</em>',
+    eyebrow: 'POLICY / TERMS',
+    description: 'Quy định sử dụng nội dung và giới hạn của thông tin kỹ thuật được đăng trên LOSTPROJECT.',
+  },
+};
+const page = heroBySection[section];
+const selectedServices = serviceData.filter((item) => item.group === section).map((item) => ({ category: item.category, title: item.name, description: item.summary, image: item.coverImage, alt: item.coverAlt, href: `/${item.group}/services/${item.slug}/` }));
+const publishedArticles = await getCollection('articles', ({ data }) => data.status === 'published');
+const latestArticles = publishedArticles.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()).slice(0, 6);
+---
+<SiteLayout title={`${page.eyebrow.split('/').pop()?.trim() || 'LostProject'} | LostProject`} description={page.description}>
+  <div class="page-wrap">
+    <SectionIntro {...page} />
+    {section === 'tires' && <section class="content-panel" data-reveal>
+      <p class="eyebrow">BRAND DIRECTORY</p><h2>Thương hiệu lốp</h2>
+      <div class="brand-directory">{brandData.map((item, index) => <a href={`${base}tires/brands/${item.slug}/`}><span>0{index + 1}</span><strong>{item.name}</strong><b>↗</b></a>)}</div>
+      <p class="service-disclaimer">Mỗi hồ sơ thương hiệu cần được kiểm chứng bằng thông tin nhà sản xuất và dữ liệu đúng dòng sản phẩm.</p>
+    </section>}
+    {['autocare','maintenance'].includes(section) && <section class="content-panel">
+      <div class="section-heading"><div><p class="eyebrow">SERVICE AREAS</p><h2>{section === 'autocare' ? 'Các nhóm chăm sóc' : 'Hạng mục cơ bản'}</h2></div></div>
+      <div class="service-grid">{selectedServices.map((service) => <ServiceCard {...service} />)}</div>
+      <p class="service-disclaimer">Các thẻ hiện mô tả nhóm dịch vụ. Quy trình chi tiết, bảng giá, thời gian và khả năng nhận xe sẽ được cập nhật sau khi chốt điều kiện vận hành.</p>
+    </section>}
+    {section === 'knowledge' && <section class="content-panel" data-reveal>
+      <p class="eyebrow">KNOWLEDGE CATEGORIES</p><h2>Chủ đề kiến thức</h2>
+      <div class="knowledge-categories">
+        <a href={`${base}knowledge/tires/`}><span>01</span><strong>Lốp xe</strong><b>↗</b></a>
+        <a href={`${base}knowledge/autocare/`}><span>02</span><strong>Chăm sóc xe</strong><b>↗</b></a>
+        <a href={`${base}knowledge/maintenance/`}><span>03</span><strong>Bảo dưỡng</strong><b>↗</b></a>
+        <a href={`${base}knowledge/projects/`}><span>04</span><strong>Dự án & trải nghiệm</strong><b>↗</b></a>
+      </div>
+      <div class="article-grid">
+        {latestArticles.map((post) => <ArticleCard
+          category={articleCategoryLabels[post.data.category]}
+          title={post.data.title}
+          summary={post.data.description}
+          date={post.data.pubDate.toLocaleDateString('vi-VN')}
+          image={post.data.coverImage}
+          alt={post.data.coverAlt}
+          href={`/bai-viet/${post.data.slug}/`}
+        />)}
+      </div>
+    </section>}
+    {section === 'projects' && <section class="project-empty content-panel" data-reveal>
+      <span class="empty-index">FIELD NOTES / 001</span>
+      <h2>Những dự án đầu tiên<br/><em>đang được chuẩn bị.</em></h2>
+      <p>Không tạo case study giả để lấp đầy giao diện. Khi có dự án thực tế, mỗi trang sẽ lưu lại tình trạng ban đầu, công việc đã thực hiện, hình ảnh và kết quả quan sát.</p>
+      <a class="button button-ghost" href={`${base}knowledge/`}>Khám phá kiến thức <span>↗</span></a>
+    </section>}
+    {section === 'about' && <section class="manifesto-panel content-panel" data-reveal>
+      <p class="eyebrow">OUR APPROACH</p><h2>{brand.slogan}</h2>
+      <p>Chúng tôi tin rằng một chiếc xe không chỉ là phương tiện. Nó là tập hợp của kỹ thuật, trải nghiệm, lựa chọn và sự chăm chút. LOSTPROJECT được xây dựng để ghi lại hành trình tìm hiểu và làm những điều đó một cách có trách nhiệm.</p>
+      <div class="manifesto-points"><span>01 / Tìm hiểu trước</span><span>02 / Làm đúng phạm vi</span><span>03 / Ghi lại trải nghiệm</span></div>
+    </section>}
+    {section === 'contact' && <section class="contact-note content-panel" data-reveal>
+      <span class="eyebrow">CONTACT CHANNELS</span><h2>Kênh liên hệ chính thức<br/><em>đang được hoàn thiện.</em></h2>
+      <p>Chúng tôi chưa gắn số điện thoại, tài khoản mạng xã hội hay biểu mẫu giả. Khi thông tin chính thức được xác nhận, các kênh sẽ xuất hiện tại đây và trong phần chân trang.</p>
+    </section>}
+    {section === 'privacy' && <section class="policy-content content-panel" data-reveal>
+      <p class="eyebrow">PRIVACY NOTICE</p>
+      <h2>Quyền riêng tư và dữ liệu</h2>
+      <p>Phiên bản website hiện tại là website tĩnh. LOSTPROJECT chưa triển khai tài khoản thành viên, thanh toán, biểu mẫu đặt lịch hoặc cơ sở dữ liệu khách hàng trực tiếp trên website.</p>
+      <h3>Dữ liệu do website xử lý</h3>
+      <p>Máy chủ lưu trữ có thể ghi nhận dữ liệu kỹ thuật cơ bản trong log vận hành theo chính sách của nền tảng lưu trữ. Website hiện không tích hợp công cụ phân tích hành vi hoặc pixel quảng cáo.</p>
+      <h3>Dịch vụ và tài nguyên bên ngoài</h3>
+      <p>Website hiện tải phông chữ từ Google Fonts; trình duyệt của người truy cập sẽ kết nối tới máy chủ của nhà cung cấp này để lấy tài nguyên. Khi truy cập website của nhà sản xuất, mạng xã hội hoặc bên thứ ba, việc xử lý dữ liệu tuân theo chính sách riêng của đơn vị đó.</p>
+      <h3>Cập nhật</h3>
+      <p>Thông báo này sẽ được cập nhật khi LOSTPROJECT bổ sung biểu mẫu, công cụ thống kê, cookie không thiết yếu hoặc dịch vụ xử lý dữ liệu khác.</p>
+      <p class="service-disclaimer">Cập nhật: 23/12/2026. Đây là nội dung thông tin cho phiên bản hiện tại, không thay thế tư vấn pháp lý.</p>
+    </section>}
+    {section === 'terms' && <section class="policy-content content-panel" data-reveal>
+      <p class="eyebrow">TERMS / DISCLAIMER</p>
+      <h2>Điều khoản sử dụng</h2>
+      <h3>Mục đích thông tin</h3>
+      <p>Nội dung trên LOSTPROJECT nhằm cung cấp kiến thức tham khảo về lốp xe, chăm sóc xe, bảo dưỡng và trải nghiệm ô tô. Nội dung không thay thế tài liệu kỹ thuật của nhà sản xuất hoặc đánh giá trực tiếp từ kỹ thuật viên đủ năng lực.</p>
+      <h3>Thông số và sản phẩm</h3>
+      <p>Thông số lốp, dầu, phụ tùng và quy trình có thể khác theo phiên bản xe, động cơ, thị trường và điều kiện sử dụng. Người đọc cần đối chiếu tài liệu chính thức cho đúng chiếc xe.</p>
+      <h3>Dịch vụ</h3>
+      <p>Trang dịch vụ trong giai đoạn này là nội dung thông tin. Việc xuất hiện trên website không đồng nghĩa dịch vụ đang nhận khách, có sẵn lịch, giá hoặc tồn kho.</p>
+      <h3>Nhãn hiệu và nguồn bên ngoài</h3>
+      <p>Tên thương hiệu và đường dẫn nhà sản xuất được sử dụng để nhận diện và dẫn nguồn thông tin. LOSTPROJECT không tự nhận là đại diện hoặc đối tác nếu không có công bố chính thức.</p>
+      <p class="service-disclaimer">Cập nhật: 23/12/2026. LOSTPROJECT có thể điều chỉnh nội dung này khi tính năng website thay đổi.</p>
+    </section>}
+  </div>
+</SiteLayout>

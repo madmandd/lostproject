@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "license": "Unsplash License",
+  "licenseUrl": "https://unsplash.com/license",
+  "reviewedAt": "2026-12-23",
+  "assets": [
+    {
+      "file": "hero-workshop.webp",
+      "path": "hero/hero-workshop.webp",
+      "photographer": "Xalo Mustafa (Unsplash profile: Mustafa Sheikhmouss)",
+      "page": "https://unsplash.com/photos/car-with-open-hood-in-workshop-KZXWlMNuLXU",
+      "source": "https://images.unsplash.com/photo-1792792732161-dd85fbb5fd4e",
+      "description": "Dark car with open hood in an automotive workshop",
+      "width": 1800
+    },
+    {
+      "file": "tires-tread.webp",
+      "path": "tires/tires-tread.webp",
+      "photographer": "Marvin Sagisi",
+      "page": "https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs",
+      "source": "https://images.unsplash.com/photo-1763584357116-31a7d0bf389d",
+      "description": "Close-up of a car tire tread pattern",
+      "width": 1200
+    },
+    {
+      "file": "autocare-exterior-wash.webp",
+      "path": "autocare/autocare-exterior-wash.webp",
+      "photographer": "Avenir Visuals",
+      "page": "https://unsplash.com/photos/man-washing-a-car-covered-in-foam-8s9GAPUMimY",
+      "source": "https://images.unsplash.com/photo-1769641156620-48f014424c4f",
+      "description": "Car covered in foam during a wash",
+      "width": 1200
+    },
+    {
+      "file": "autocare-interior-seat.webp",
+      "path": "autocare/autocare-interior-seat.webp",
+      "photographer": "Fine Automotive Detailing",
+      "page": "https://unsplash.com/photos/a-man-cleans-a-car-seat-inside-the-vehicle-diTehTl5O-c",
+      "source": "https://images.unsplash.com/photo-1746079074522-2b14240d932c",
+      "description": "Person cleaning a car seat",
+      "width": 1200
+    },
+    {
+      "file": "autocare-paint-correction.webp",
+      "path": "autocare/autocare-paint-correction.webp",
+      "photographer": "RN Studiox Official",
+      "page": "https://unsplash.com/photos/person-polishing-black-car-paint-QBUZNh6KxUI",
+      "source": "https://images.unsplash.com/photo-1795165315793-854d5acb90c7",
+      "description": "Person polishing black car paint with a machine",
+      "width": 1200
+    },
+    {
+      "file": "maintenance-oil-change.webp",
+      "path": "maintenance/maintenance-oil-change.webp",
+      "photographer": "Dextar Studio",
+      "page": "https://unsplash.com/photos/mechanic-pouring-oil-into-car-engine-gW34cv-Ojjs",
+      "source": "https://images.unsplash.com/photo-1771340742493-52fbd5476ccb",
+      "description": "Engine oil being poured into a car engine",
+      "width": 1200
+    },
+    {
+      "file": "maintenance-workshop.webp",
+      "path": "maintenance/maintenance-workshop.webp",
+      "photographer": "Xalo Mustafa (Unsplash profile: Mustafa Sheikhmouss)",
+      "page": "https://unsplash.com/photos/mechanic-repairing-car-in-workshop-e-szzgHNNCs",
+      "source": "https://images.unsplash.com/photo-1792793178803-455e5a544867",
+      "description": "Mechanic working on a black car in a repair shop",
+      "width": 1200
+    },
+    {
+      "file": "projects-night-drive.webp",
+      "path": "projects/projects-night-drive.webp",
+      "photographer": "Linh Le",
+      "page": "https://unsplash.com/photos/time-lapse-photography-of-cars-on-road-during-night-time-xeIhQaQ_zyM",
+      "source": "https://images.unsplash.com/photo-1595078736016-4ffa31e8b20d",
+      "description": "Night road light trails in Ho Chi Minh City",
+      "width": 1400
+    },
+    {
+      "file": "tires-stack.webp",
+      "path": "tires/tires-stack.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI",
+      "source": "https://images.unsplash.com/photo-1760836395767-d469a16b7f21",
+      "description": "Stack of car tires with detailed tread",
+      "width": 1200
+    },
+    {
+      "file": "tread-depth-gauge.webp",
+      "path": "tires/tread-depth-gauge.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk",
+      "source": "https://images.unsplash.com/photo-1760836395760-cd81defecf27",
+      "description": "Hand measuring tire tread depth with a gauge",
+      "width": 1200
+    },
+    {
+      "file": "worn-tire.webp",
+      "path": "tires/worn-tire.webp",
+      "photographer": "Da-shika",
+      "page": "https://unsplash.com/photos/close-up-of-a-worn-car-tire-and-rim-f8ewEmPh60Y",
+      "source": "https://images.unsplash.com/photo-1761659111095-a11e1d2ba294",
+      "description": "Close-up of a worn car tire and rim",
+      "width": 1200
+    },
+    {
+      "file": "tire-pressure-monitoring.webp",
+      "path": "tires/tire-pressure-monitoring.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/smartphone-displaying-car-tire-pressure-monitoring-system-DPNfzltNOeQ",
+      "source": "https://images.unsplash.com/photo-1758411898158-213a318e2442",
+      "description": "Smartphone displaying a car tire pressure monitoring system",
+      "width": 1200
+    }
+  ]
+}

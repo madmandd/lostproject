@@ -1,0 +1,79 @@
+# LOSTPROJECT — Content update protocol v1.0
+
+This is the operating procedure for adding and updating site content through ChatGPT and GitHub.
+
+## 1. Article publishing workflow
+
+1. Write one Markdown file under `lostproject-site/src/content/articles/`.
+2. Use a stable lowercase ASCII slug separated by hyphens.
+3. Complete all required frontmatter fields.
+4. Set `status: draft` while editing; set `status: published` only after source and content checks.
+5. Choose exactly one category: `tires`, `autocare`, `maintenance`, or `projects`.
+6. Use an image stored under `lostproject-site/public/assets/images/`; do not use runtime Unsplash URLs.
+7. Add source URLs and explain which claim each source supports.
+8. Commit the Markdown file to `lostproject-rebuild`.
+9. GitHub Actions builds and validates the site.
+10. A successful build generates the article page and updates the relevant Knowledge archive and latest-article modules automatically.
+
+Routine article publishing must not require editing `index.astro`, `[section].astro`, category archive templates or the article detail template.
+
+## 2. Required article frontmatter
+
+```yaml
+---
+title: "A clear article title"
+slug: "stable-lowercase-slug"
+description: "A concise summary of the article."
+category: tires
+status: draft
+pubDate: 2026-12-23
+coverImage: "assets/images/tires/tires-tread.webp"
+coverAlt: "A concise description of the visible tire tread"
+author: "LostProject Editorial"
+readingTime: "4–5 phút đọc"
+tags: ["tag-one", "tag-two"]
+featured: false
+facebookCopy: |
+  A separate social copy draft.
+sources:
+  - title: "Source title"
+    url: "https://example.com/source"
+    supports: "What this source supports in the article."
+---
+```
+
+The example is a template only. Replace the sample URL with a real source; never publish invented references.
+
+## 3. Category behavior
+
+- The category set is intentionally controlled and finite.
+- A published article automatically appears in its category archive.
+- A published article may appear in the latest-article modules, sorted by publication date.
+- Draft articles are excluded from generated public routes and category listings.
+- An empty category archive shows an explicit empty state; it does not invent content.
+
+## 4. Legacy URL preservation
+
+Existing article slugs remain unchanged at:
+
+`/bai-viet/{slug}/`
+
+Do not rename a slug after publication without a deliberate redirect plan and sitemap review.
+
+## 5. Editorial rules
+
+- Separate manufacturer statements, independent testing and first-hand experience.
+- Technical claims require source URLs.
+- A test result applies only to the tire model, size, year, vehicle and conditions represented by the source.
+- Do not invent prices, stock, availability, warranties, customers, reviews or completed services.
+- Stock photography illustrates a subject; it is not evidence that LOSTPROJECT completed that work.
+- Publish images only after reviewing source license, photographer, trademarks and identifiable people.
+
+## 6. What ChatGPT should change
+
+For an ordinary article request, ChatGPT should normally:
+- Add or revise the Markdown article.
+- Add a local cover image if a new image is required and approved.
+- Update source / image registers as needed.
+- Avoid editing shared UI components unless the user requests a design change.
+- Check that the build succeeds and that the new route exists before reporting completion.

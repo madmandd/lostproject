@@ -1,0 +1,30 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import SectionIntro from '../../../components/SectionIntro.astro';
+import serviceData from '../../../data/services.json';
+
+export async function getStaticPaths() {
+  return serviceData.filter((service) => service.group === 'autocare').map((service) => ({ params: { slug: service.slug }, props: { service } }));
+}
+const { service } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<SiteLayout title={`${service.name} | Autocare | LostProject`} description={service.summary}>
+  <div class="page-wrap">
+    <SectionIntro eyebrow={`AUTOCARE / ${service.name.toUpperCase()}`} title={`${service.name}<br/><em>Hiểu đúng trước khi làm.</em>`} description={service.description} image={service.coverImage} imageAlt={service.coverAlt} />
+    <section class="content-panel" data-reveal>
+      <p class="eyebrow">SCOPE / WHAT TO CONSIDER</p><h2>Phạm vi tham khảo</h2>
+      <ul class="service-detail-list">{service.scope.map((item) => <li>{item}</li>)}</ul>
+    </section>
+    <section class="content-panel" data-reveal>
+      <p class="eyebrow">LIMITS / SAFETY</p><h2>Điều cần lưu ý</h2>
+      <ul class="service-detail-list">{service.limitations.map((item) => <li>{item}</li>)}</ul>
+    </section>
+    <section class="service-status-panel">
+      <span class="status-marker">INFORMATION ONLY</span>
+      <h2>Trang thông tin dịch vụ</h2>
+      <p>Trang này mô tả kiến thức và phạm vi tham khảo. Chưa xác nhận lịch tiếp nhận, giá, thời gian thực hiện hoặc khả năng đặt lịch trực tuyến.</p>
+      <a class="text-arrow" href={base + "contact/"}>Thông tin liên hệ <b>↗</b></a>
+    </section>
+  </div>
+</SiteLayout>

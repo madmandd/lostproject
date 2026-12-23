@@ -1,0 +1,12 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+const base = import.meta.env.BASE_URL;
+---
+<SiteLayout title="Không tìm thấy trang | LostProject" description="Trang này không tồn tại hoặc đã được chuyển.">
+  <section class="not-found">
+    <span class="eyebrow">404 / PAGE NOT FOUND</span>
+    <h1>Đường này<br/><em>chưa có trong bản đồ.</em></h1>
+    <p>Trang bạn tìm có thể đã được chuyển hoặc chưa được xuất bản.</p>
+    <a class="button button-primary" href={base}>Trở về trang chủ ↗</a>
+  </section>
+</SiteLayout>

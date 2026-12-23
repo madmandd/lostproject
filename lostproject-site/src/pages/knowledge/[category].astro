@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import SectionIntro from '../../components/SectionIntro.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { articleCategoryLabels } from '../../data/site';
+
+const categoryInfo = {
+  tires: { title: 'Lốp xe', description: 'Thông số, lựa chọn, thương hiệu, bảo dưỡng và an toàn lốp ô tô.', eyebrow: 'KNOWLEDGE / TIRES' },
+  autocare: { title: 'Chăm sóc xe', description: 'Quy trình chăm sóc ngoại thất, nội thất và bề mặt sơn.', eyebrow: 'KNOWLEDGE / AUTOCARE' },
+  maintenance: { title: 'Bảo dưỡng', description: 'Dầu nhớt, bộ lọc, kiểm tra định kỳ và kiến thức kỹ thuật cơ bản.', eyebrow: 'KNOWLEDGE / MAINTENANCE' },
+  projects: { title: 'Dự án & trải nghiệm', description: 'Nhật ký xe, dự án thực tế và những ghi nhận từ quá trình làm việc.', eyebrow: 'KNOWLEDGE / PROJECTS' },
+};
+export async function getStaticPaths() {
+  return ['tires', 'autocare', 'maintenance', 'projects'].map((category) => ({ params: { category } }));
+}
+const { category } = Astro.params;
+const info = categoryInfo[category];
+const posts = (await getCollection('articles', ({ data }) => data.status === 'published' && data.category === category))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const base = import.meta.env.BASE_URL;
+---
+<SiteLayout title={`${info.title} | Knowledge | LostProject`} description={info.description}>
+  <div class="page-wrap">
+    <SectionIntro eyebrow={info.eyebrow} title={`${info.title}<br/><em>Kiến thức thực tế.</em>`} description={info.description} />
+    <div class="knowledge-category-nav" data-reveal>
+      {Object.entries(categoryInfo).map(([key, value]) => <a class:list={{ active: key === category }} href={`${base}knowledge/${key}/`}>{value.title}</a>)}
+    </div>
+    {posts.length > 0 ? <section class="content-panel">
+      <div class="section-heading"><div><p class="eyebrow">{articleCategoryLabels[category]}</p><h2>{posts.length} bài viết</h2></div></div>
+      <div class="article-grid">
+        {posts.map((post) => <ArticleCard
+          category={articleCategoryLabels[post.data.category]}
+          title={post.data.title}
+          summary={post.data.description}
+          date={post.data.pubDate.toLocaleDateString('vi-VN')}
+          image={post.data.coverImage}
+          alt={post.data.coverAlt}
+          href={`/bai-viet/${post.data.slug}/`}
+        />)}
+      </div>
+    </section> : <section class="content-panel empty-content"><p class="eyebrow">NO PUBLISHED ARTICLES</p><h2>Nội dung đang được biên tập.</h2><p>Danh mục này sẽ tự hiển thị khi có bài viết được đánh dấu published.</p><a class="text-arrow" href={`${base}knowledge/`}>Về Knowledge <b>↗</b></a></section>}
+  </div>
+</SiteLayout>

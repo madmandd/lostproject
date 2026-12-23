@@ -1,4 +1,4 @@
-name: Deploy TIRE HUB to GitHub Pages
+name: Deploy TIRE HUB and LOSTPROJECT to GitHub Pages
 on:
   push:
     branches: [main]
@@ -19,18 +19,35 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Stage public website files
+
+      - name: Stage existing TIRE HUB website
         run: |
           mkdir -p _site
           cp index.html articles.html 404.html robots.txt sitemap.xml _site/
           cp -R assets bai-viet _site/
+
+      - name: Build LOSTPROJECT subsite
+        working-directory: lostproject-site
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+          npm run verify
+
+      - name: Stage LOSTPROJECT under its own path
+        run: |
+          mkdir -p _site/lostproject
+          cp -R lostproject-site/dist/. _site/lostproject/
+          printf '\nSitemap: https://madmandd.github.io/tire-hub/lostproject/sitemap.xml\n' >> _site/robots.txt
           touch _site/.nojekyll
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

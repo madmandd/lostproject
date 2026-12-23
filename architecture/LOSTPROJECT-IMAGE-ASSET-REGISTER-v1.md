@@ -1,0 +1,42 @@
+# LOSTPROJECT — Image Asset Register v1.1
+
+Status: license-reviewed sources; local image acquisition automated by GitHub Actions  
+Review date: 2026-12-23  
+License: [Unsplash License](https://unsplash.com/license)
+
+## Licensing and editorial rules
+
+Unsplash states that its images may be used for commercial and non-commercial purposes under its license without mandatory attribution. LOSTPROJECT retains author and source-page information as a credit and audit trail.
+
+The photo license does not grant rights to trademarks, recognizable people, artwork or other third-party elements visible in an image. Each crop must be checked before publication. Do not suggest that photographed people, cars or locations are affiliated with LOSTPROJECT, or that a stock photograph documents a real customer project.
+
+## Local asset mapping
+
+| Local asset | Purpose | Photographer |
+|---|---|---|
+| `hero/hero-workshop.webp` | Homepage hero | Xalo Mustafa |
+| `tires/tires-tread.webp` | Tires cards and guides | Marvin Sagisi |
+| `autocare/autocare-exterior-wash.webp` | Exterior wash | Avenir Visuals |
+| `autocare/autocare-interior-seat.webp` | Interior care | Fine Automotive Detailing |
+| `autocare/autocare-paint-correction.webp` | Paint correction | RN Studiox Official |
+| `maintenance/maintenance-oil-change.webp` | Oil service | Dextar Studio |
+| `maintenance/maintenance-workshop.webp` | Maintenance / inspection | Xalo Mustafa |
+| `projects/projects-night-drive.webp` | Projects / automotive culture | Linh Le |
+
+## Acquisition
+
+The GitHub Actions workflow `.github/workflows/lostproject-assets-sync.yml` downloads reviewed sources from Unsplash's image CDN, requests WebP format and responsive widths, verifies MIME type and file size, and commits the optimized assets into the rebuild branch.
+
+The image sync workflow is limited to changes in this manifest and its own workflow file so generated image commits do not recursively start another download.
+
+## Source records
+
+See `architecture/LOSTPROJECT-IMAGE-SOURCES.json` for exact source URLs, photographer names, source-page URLs, image descriptions and local paths.
+
+## Production checklist
+
+- [x] Verify the source pages, photographer credits and license notices.
+- [x] Avoid using the interior image featuring a recognizable vehicle marque.
+- [ ] Download all selected files and verify WebP MIME type.
+- [ ] Review actual local crops for trademarks and identifiable people.
+- [ ] Replace all runtime external image URLs with local assets.

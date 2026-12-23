@@ -1,0 +1,19 @@
+---
+import { brand, navigation } from '../data/site';
+const base = import.meta.env.BASE_URL;
+---
+<footer class="site-footer">
+  <div class="footer-main">
+    <a class="brand-lockup footer-brand" href={base}>
+      <span class="brand-mark">LP<span class="brand-slash"></span></span>
+      <span class="brand-type"><strong>LostProject<span class="brand-red">.</span></strong><small>{brand.descriptor}</small></span>
+    </a>
+    <p class="footer-manifesto">Đam mê không dừng ở việc sở hữu một chiếc xe.<br />Đó còn là hành trình hiểu, chăm sóc và khám phá nó.</p>
+    <div class="footer-links">
+      {navigation.slice(1, 6).map((item) => <a href={`${base}${item.href.replace(/^\//, '')}`}>{item.label}</a>)}
+      <a href={`${base}privacy/`}>Quyền riêng tư</a>
+      <a href={`${base}terms/`}>Điều khoản</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© {new Date().getFullYear()} LOSTPROJECT</span><span>TIRES / AUTOCARE / MAINTENANCE / PROJECTS</span><a href={`${base}about/`}>Về LostProject ↗</a></div>
+</footer>
