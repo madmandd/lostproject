@@ -8,7 +8,7 @@ import { brands, services, brand, articleCategoryLabels } from '../data/site';
 import brandData from '../data/brands.json';
 
 export function getStaticPaths() {
-  return ['tires','autocare','maintenance','projects','knowledge','about','contact'].map((section) => ({ params: { section } }));
+  return ['tires','autocare','maintenance','projects','knowledge','about','contact','privacy','terms'].map((section) => ({ params: { section } }));
 }
 
 const base = import.meta.env.BASE_URL;
@@ -56,6 +56,16 @@ const heroBySection = {
     title: 'Trao đổi rõ ràng.<br/><em>Đi đúng nhu cầu.</em>',
     eyebrow: 'CONTACT / ENQUIRY',
     description: 'Khu vực liên hệ sẽ cung cấp kênh tư vấn chính thức cho lốp xe, chăm sóc xe và bảo dưỡng. Tài khoản và lịch tiếp nhận sẽ được công bố sau khi xác nhận.',
+  },
+  privacy: {
+    title: 'Quyền riêng tư.<br/><em>Thông tin minh bạch.</em>',
+    eyebrow: 'POLICY / PRIVACY',
+    description: 'Thông tin về dữ liệu, cookie và cách LOSTPROJECT xử lý tương tác trên website.',
+  },
+  terms: {
+    title: 'Điều khoản.<br/><em>Phạm vi sử dụng.</em>',
+    eyebrow: 'POLICY / TERMS',
+    description: 'Quy định sử dụng nội dung và giới hạn của thông tin kỹ thuật được đăng trên LOSTPROJECT.',
   },
 };
 const page = heroBySection[section];
@@ -110,6 +120,31 @@ const latestArticles = publishedArticles.sort((a, b) => b.data.pubDate.valueOf()
     {section === 'contact' && <section class="contact-note content-panel" data-reveal>
       <span class="eyebrow">CONTACT CHANNELS</span><h2>Kênh liên hệ chính thức<br/><em>đang được hoàn thiện.</em></h2>
       <p>Chúng tôi chưa gắn số điện thoại, tài khoản mạng xã hội hay biểu mẫu giả. Khi thông tin chính thức được xác nhận, các kênh sẽ xuất hiện tại đây và trong phần chân trang.</p>
+    </section>}
+    {section === 'privacy' && <section class="policy-content content-panel" data-reveal>
+      <p class="eyebrow">PRIVACY NOTICE</p>
+      <h2>Quyền riêng tư và dữ liệu</h2>
+      <p>Phiên bản website hiện tại là website tĩnh. LOSTPROJECT chưa triển khai tài khoản thành viên, thanh toán, biểu mẫu đặt lịch hoặc cơ sở dữ liệu khách hàng trực tiếp trên website.</p>
+      <h3>Dữ liệu do website xử lý</h3>
+      <p>Máy chủ lưu trữ có thể ghi nhận dữ liệu kỹ thuật cơ bản trong log vận hành theo chính sách của nền tảng lưu trữ. Website hiện không tích hợp công cụ phân tích hành vi hoặc pixel quảng cáo.</p>
+      <h3>Liên kết bên ngoài</h3>
+      <p>Khi truy cập website của nhà sản xuất, mạng xã hội hoặc bên thứ ba, việc xử lý dữ liệu tuân theo chính sách riêng của đơn vị đó.</p>
+      <h3>Cập nhật</h3>
+      <p>Thông báo này sẽ được cập nhật khi LOSTPROJECT bổ sung biểu mẫu, công cụ thống kê, cookie không thiết yếu hoặc dịch vụ xử lý dữ liệu khác.</p>
+      <p class="service-disclaimer">Cập nhật: 23/12/2026. Đây là nội dung thông tin cho phiên bản hiện tại, không thay thế tư vấn pháp lý.</p>
+    </section>}
+    {section === 'terms' && <section class="policy-content content-panel" data-reveal>
+      <p class="eyebrow">TERMS / DISCLAIMER</p>
+      <h2>Điều khoản sử dụng</h2>
+      <h3>Mục đích thông tin</h3>
+      <p>Nội dung trên LOSTPROJECT nhằm cung cấp kiến thức tham khảo về lốp xe, chăm sóc xe, bảo dưỡng và trải nghiệm ô tô. Nội dung không thay thế tài liệu kỹ thuật của nhà sản xuất hoặc đánh giá trực tiếp từ kỹ thuật viên đủ năng lực.</p>
+      <h3>Thông số và sản phẩm</h3>
+      <p>Thông số lốp, dầu, phụ tùng và quy trình có thể khác theo phiên bản xe, động cơ, thị trường và điều kiện sử dụng. Người đọc cần đối chiếu tài liệu chính thức cho đúng chiếc xe.</p>
+      <h3>Dịch vụ</h3>
+      <p>Trang dịch vụ trong giai đoạn này là nội dung thông tin. Việc xuất hiện trên website không đồng nghĩa dịch vụ đang nhận khách, có sẵn lịch, giá hoặc tồn kho.</p>
+      <h3>Nhãn hiệu và nguồn bên ngoài</h3>
+      <p>Tên thương hiệu và đường dẫn nhà sản xuất được sử dụng để nhận diện và dẫn nguồn thông tin. LOSTPROJECT không tự nhận là đại diện hoặc đối tác nếu không có công bố chính thức.</p>
+      <p class="service-disclaimer">Cập nhật: 23/12/2026. LOSTPROJECT có thể điều chỉnh nội dung này khi tính năng website thay đổi.</p>
     </section>}
   </div>
 </SiteLayout>
