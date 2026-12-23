@@ -2,7 +2,7 @@
 
 This is the operating procedure for adding and updating site content through ChatGPT and GitHub.
 
-Before drafting, apply `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`. Its evidence, relevance and safety rules are publication requirements, not optional style advice.
+Before drafting, apply `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`. Its evidence, relevance and safety rules are publication requirements, not optional style advice. Use `architecture/LOSTPROJECT-100-TOPIC-ROADMAP-v1.md` to select a non-duplicate topic and `architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md` to understand the current article set. The roadmap is a backlog; do not create/publish articles in bulk without research.
 
 ## 1. Article publishing workflow
 
@@ -17,6 +17,7 @@ Before drafting, apply `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`. Its
 9. Commit the Markdown file to that branch and open a Pull Request targeting `main`.
 10. GitHub Actions builds and validates the site; merge only after the checks pass.
 11. A successful deployment generates the article page and updates the relevant Knowledge archive and latest-article modules automatically.
+12. Update the knowledge audit/roadmap only when the editorial state or topic priority changes; do not mark a topic complete until the page is published and verified.
 
 Routine article publishing must not require editing `index.astro`, `[section].astro`, category archive templates or the article detail template.
 
