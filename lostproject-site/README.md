@@ -1,12 +1,13 @@
 # LOSTPROJECT — website rebuild
-This folder contains the Astro implementation for the LOSTPROJECT website. The root-level TIRE HUB site remains the rollback baseline while this branch is developed.
+
+This folder contains the Astro implementation for the LOSTPROJECT website. The root-level TIRE HUB site on `main` remains the rollback baseline while this branch is developed.
 
 ## Stack
 - Astro 7.5.3
 - Static output for GitHub Pages
-- Data-driven reusable UI components
-- Native CSS animations and IntersectionObserver
-- Astro ClientRouter / View Transitions
+- Astro Content Collections for Markdown articles
+- Reusable components for navigation, cards and section layouts
+- Native CSS animation, IntersectionObserver and Astro View Transitions
 
 ## Local development
 ```sh
@@ -28,6 +29,23 @@ Configured Astro base: `/tire-hub`
 
 Keep this base until the repository name or custom domain changes deliberately.
 
+## Content operations
+- Articles: `src/content/articles/*.md`
+- Collection schema: `src/content.config.ts`
+- Article routes: `/bai-viet/{slug}/`
+- Knowledge category archives: `/knowledge/{category}/`
+- Allowed category values: `tires`, `autocare`, `maintenance`, `projects`
+- Only `status: published` entries appear on the public site.
+- New articles automatically appear in the relevant archive and latest-article modules.
+- Routine article publishing does not require editing page templates.
+
+See `../architecture/LOSTPROJECT-CONTENT-UPDATE-PROTOCOL-v1.md` for the complete publishing procedure.
+
+## Local image library
+All production content images are stored under `public/assets/images/` as WebP. Source page, photographer, description and license information are recorded in `../architecture/LOSTPROJECT-IMAGE-SOURCES.json`.
+
+The workflow `.github/workflows/lostproject-assets-sync.yml` downloads the selected Unsplash photographs, verifies their image format and size, and commits them to the rebuild branch.
+
 ## Motion system
 - Hero: restrained entrance and slow image drift.
 - Section content: IntersectionObserver reveal with small stagger.
@@ -36,8 +54,5 @@ Keep this base until the repository name or custom domain changes deliberately.
 - Page navigation: Astro View Transitions.
 - Reduced motion: animations disabled when the visitor requests reduced motion.
 
-## Image handling
-The current UI preview uses source image URLs recorded in the image register. Before production release, download approved photographs into local public assets, inspect trademarks and identifiable people, record source/license information, and replace all remote URLs with optimized local files.
-
 ## Scope notes
-This is a UI and layout foundation. It does not claim that booking, live inventory, payment, CRM, service availability or workshop operations are active.
+This is a design, content and static-site foundation. It does not claim that booking, live inventory, payment, CRM, service availability or workshop operations are active.
