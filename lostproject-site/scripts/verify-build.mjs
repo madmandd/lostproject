@@ -21,7 +21,7 @@ const required = [
   'autocare/services/wheel-and-tire-care/index.html',
   'maintenance/services/engine-oil/index.html',
   'maintenance/services/filters/index.html',
-  'maintenance/services/general-inspection/index.html',,
+  'maintenance/services/general-inspection/index.html',
   'autocare/index.html',
   'maintenance/index.html',
   'projects/index.html',
