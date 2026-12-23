@@ -1,66 +1,69 @@
 ---
-title: "Chọn dầu động cơ: đừng chỉ nhìn 5W-30 hay 0W-20"
+title: "Chọn dầu động cơ: 5W-30 chưa đủ để biết có đúng dầu"
 slug: "chon-dau-dong-co-khong-chi-nhin-5w30"
-description: "Độ nhớt SAE chỉ là một phần. Cách đối chiếu cấp hiệu năng API/ACEA và tiêu chuẩn phê duyệt của hãng xe để tránh chọn sai dầu."
+description: "Phân biệt độ nhớt SAE, cấp hiệu năng API/ACEA và phê duyệt của hãng xe. Cách chọn dầu đúng động cơ, không chạy theo số W hay thương hiệu."
 category: maintenance
 status: published
 pubDate: 2026-12-23
+updatedAt: 2026-12-23
 coverImage: "assets/images/maintenance/maintenance-oil-change.webp"
-coverAlt: "Kỹ thuật viên thực hiện công việc thay dầu động cơ trong khoang máy"
+coverAlt: "Kỹ thuật viên kiểm tra và thay dầu động cơ"
 author: "LostProject Editorial"
-readingTime: "5 phút đọc"
-tags: ["dầu động cơ", "bảo dưỡng", "API", "ACEA"]
+readingTime: "7 phút đọc"
+tags: ["dầu động cơ", "SAE", "API", "ACEA", "bảo dưỡng"]
 featured: false
 facebookCopy: |
-  Hai chai dầu cùng ghi 5W-30 chưa chắc dùng thay thế cho nhau được.
+  Hai chai dầu cùng ghi 5W-30 chưa chắc thay thế cho nhau được.
 
-  SAE cho biết cấp độ nhớt. Nhưng động cơ còn yêu cầu cấp hiệu năng và đôi khi là tiêu chuẩn phê duyệt riêng của nhà sản xuất xe.
+  SAE nói về cấp độ nhớt. API/ACEA mô tả yêu cầu hiệu năng. Một số động cơ còn yêu cầu mã phê duyệt riêng của nhà sản xuất.
 
-  Cách chọn an toàn: mở sổ tay xe, đối chiếu đủ độ nhớt và tiêu chuẩn được yêu cầu, rồi mới chọn thương hiệu hoặc giá.
+  Chọn đúng dầu theo sổ tay và mã động cơ trước, rồi mới so sánh thương hiệu hay giá bán.
 
   #LostProject #DauDongCo #BaoDuongOTo
 sources:
   - title: "API – Oil Categories"
     url: "https://www.api.org/products-and-services/engine-oil/eolcs-categories-and-classifications%20/oil-categories"
-    supports: "API yêu cầu chủ xe tham khảo sổ tay; các cấp API có phạm vi áp dụng và khả năng thay thế khác nhau, đặc biệt cần thận trọng với một số cấp dầu diesel."
-  - title: "API – Motor Oil Guide"
-    url: "https://www.api.org/products-and-services/engine-oil/documents/motor-oil-guide"
-    supports: "Ý nghĩa dấu chứng nhận/chất lượng API và hướng dẫn đọc thông tin trên bao bì dầu."
+    supports: "Chủ xe cần tham khảo sổ tay; các cấp API có phạm vi áp dụng và quy tắc thay thế khác nhau giữa động cơ xăng và diesel."
+  - title: "API – Engine Oil Licensing and Certification System"
+    url: "https://www.api.org/products-and-services/engine-oil"
+    supports: "Cách API cấp phép sử dụng dấu chất lượng, giám sát và kiểm tra dầu động cơ được chứng nhận."
   - title: "ACEA – Oil Sequences 2023, Light-duty engines"
     url: "https://www.acea.auto/publication/acea-oil-sequences-2023/"
-    supports: "Các chuỗi ACEA xác định yêu cầu hiệu năng tối thiểu cho dầu động cơ hạng nhẹ; không phải mọi loại dầu cùng độ nhớt đều cùng cấp hiệu năng."
+    supports: "Chuỗi ACEA cho động cơ hạng nhẹ và các yêu cầu hiệu năng theo nhóm ứng dụng."
 ---
 
-## Vì sao cùng 5W-30 vẫn có thể khác nhau?
+## 5W-30 chỉ nói một phần
 
-SAE 5W-30 là **cấp độ nhớt**, không phải toàn bộ tiêu chuẩn chất lượng của dầu. Hai sản phẩm cùng cấp nhớt có thể khác cấp hiệu năng, thành phần phụ gia và phạm vi động cơ được nhà sản xuất cho phép sử dụng.
+SAE 5W-30 là cấp độ nhớt theo phân loại SAE J300. Nó không tự cho biết dầu có đạt mọi yêu cầu bảo vệ, xử lý khí thải hoặc phê duyệt của một động cơ cụ thể hay không.
 
-API và ACEA là các hệ thống phân loại hiệu năng. Ngoài ra, một số động cơ yêu cầu dầu đáp ứng tiêu chuẩn riêng của hãng xe, thường được ghi dưới dạng mã phê duyệt trong tài liệu kỹ thuật hoặc sổ tay.
+Hai dầu cùng 5W-30 có thể khác cấp API, ACEA, thành phần phụ gia và phạm vi sử dụng. Vì vậy, không chọn dầu chỉ bằng cách nhìn số 0W-20, 5W-30 hay 5W-40.
 
-Vì vậy, thấy cùng chữ 5W-30 không đủ để kết luận hai chai dầu thay thế trực tiếp cho nhau.
+## Ba lớp thông tin phải đối chiếu
 
-## Thứ tự kiểm tra trước khi mua
+**1. Cấp nhớt SAE.** Đọc đúng cấp nhớt được cho phép trong sổ tay hoặc tài liệu kỹ thuật của đúng động cơ. Không tự chọn dầu đặc hơn chỉ vì khí hậu nóng, xe đã cũ hoặc nghe tiếng máy.
 
-1. **Đọc sổ tay đúng xe và đúng động cơ.** Ghi lại cấp nhớt SAE được cho phép và cấp hiệu năng API, ACEA hoặc tiêu chuẩn riêng của nhà sản xuất nếu có.
-2. **Đối chiếu đủ các yêu cầu trên nhãn sản phẩm.** Không chỉ nhìn con số 5W-30, 0W-20 hay 5W-40.
-3. **Phân biệt “đáp ứng” với “được phê duyệt”.** Nếu xe yêu cầu một mã phê duyệt cụ thể, hãy kiểm tra sản phẩm có đúng mã đó và xác minh thông tin từ hãng dầu hoặc danh sách của nhà sản xuất xe khi có.
-4. **Chốt đúng lượng dầu và bộ lọc.** Dung tích thay dầu có thể khác giữa thay thông thường và đại tu/khô hệ thống; lấy thông số của đúng động cơ, không ước lượng theo xe cùng dòng.
+**2. Cấp hiệu năng API/ACEA.** API phân loại dầu theo yêu cầu hiệu năng; ACEA có các chuỗi yêu cầu riêng cho động cơ hạng nhẹ. Không coi các nhóm ACEA A/B và C là có thể thay thế tùy ý. Những động cơ có bộ xử lý khí thải như DPF/GPF có thể yêu cầu nhóm dầu cụ thể.
 
-API lưu ý chủ xe nên xem sổ tay trước khi tra cứu cấp dầu. ACEA cũng công bố các chuỗi yêu cầu hiệu năng cho động cơ hạng nhẹ. Đây là hai lớp thông tin khác nhau, không nên thay thế tùy tiện.
+**3. Phê duyệt của nhà sản xuất xe (OEM approval).** Nhiều hãng xe yêu cầu một mã phê duyệt riêng. Nếu sổ tay yêu cầu đúng mã này, đừng chỉ dựa vào việc chai dầu ghi “recommended for” hoặc “suitable for”. Kiểm tra mã phê duyệt trong tài liệu kỹ thuật của dầu hoặc danh sách chính thức của nhà sản xuất.
 
-## Những cách chọn dễ sai
+## Cách đọc nhãn và tránh nhầm
 
-- Chọn dầu chỉ vì “xe Đức phải dùng 5W-30” hoặc “trời nóng nên dùng dầu đặc hơn”.
-- Chọn theo thương hiệu, giá hoặc lời quảng cáo mà không đối chiếu tiêu chuẩn.
-- Tự tăng độ nhớt để xử lý hao dầu, tiếng máy hoặc rò rỉ mà chưa xác định nguyên nhân.
-- Dùng một mốc kilomet chung cho mọi xe, mọi loại dầu và mọi điều kiện vận hành.
+- Tìm đủ cấp nhớt, API/ACEA và mã OEM mà xe yêu cầu.
+- Kiểm tra dầu có đúng loại nhiên liệu/động cơ và hệ thống xử lý khí thải không.
+- Đối chiếu dấu chứng nhận API với danh mục cấp phép của API khi sản phẩm công bố dấu đó.
+- Không suy luận rằng cấp API mới hơn luôn thay thế được mọi cấp cũ. API nêu rõ đối với động cơ diesel, cấp mới hơn thường nhưng không phải lúc nào cũng bao hàm cấp cũ.
+- Không dùng khuyến nghị cho một động cơ xăng để suy sang động cơ diesel, hoặc ngược lại.
 
-Không có một cấp nhớt hay chu kỳ thay dầu duy nhất phù hợp cho tất cả động cơ.
+## Nếu cần châm thêm dầu giữa hai kỳ bảo dưỡng
 
-## Khi nào cần kiểm tra lại?
+Ưu tiên loại dầu đúng yêu cầu của động cơ. Nếu không chắc dầu đang có trong máy là loại nào, không đổ thêm một sản phẩm chỉ vì cùng độ nhớt. Kiểm tra mức dầu theo đúng quy trình trong sổ tay, châm từng lượng nhỏ và đo lại; tránh châm vượt mức.
 
-Nếu xe hao dầu bất thường, có cảnh báo áp suất dầu, tiếng động cơ khác thường hoặc phát hiện rò rỉ, hãy kiểm tra nguyên nhân thay vì chỉ đổi sang dầu đặc hơn. Khi thay đổi loại dầu, cần chắc chắn sản phẩm mới vẫn nằm trong danh sách được nhà sản xuất xe cho phép.
+Nếu mức dầu giảm nhanh, có cảnh báo áp suất dầu, rò rỉ hoặc khói bất thường, cần tìm nguyên nhân. Đổi sang dầu đặc hơn không phải phép sửa chữa cho phớt rò, turbo, PCV hoặc mòn bên trong động cơ.
 
-**Kết luận:** Chọn dầu theo thứ tự **yêu cầu của động cơ → cấp nhớt → cấp hiệu năng/phê duyệt → sản phẩm cụ thể**. Thương hiệu chỉ nên được so sánh sau khi các điều kiện kỹ thuật đã phù hợp.
+## Chu kỳ thay dầu không có một con số cho mọi xe
 
-*Giới hạn bài viết: hướng dẫn chung để đọc và đối chiếu tiêu chuẩn. Không thay thế thông số dầu theo VIN, mã động cơ, thị trường hoặc tài liệu sửa chữa chính thức của từng xe.*
+Chu kỳ phụ thuộc động cơ, loại dầu được phê duyệt, hệ thống tính tuổi thọ dầu, điều kiện vận hành và lịch bảo dưỡng của xe. Đi phố quãng ngắn, thường xuyên nguội máy, bụi hoặc tải nặng có thể thuộc điều kiện sử dụng đặc biệt ở một số hãng. Hãy theo lịch bình thường/đặc biệt do nhà sản xuất xe quy định, không lấy một mốc kilomet trên mạng áp cho mọi xe.
+
+**Kết luận:** Chọn dầu theo thứ tự **đúng động cơ → SAE → API/ACEA → mã phê duyệt OEM → sản phẩm**. Thương hiệu và giá chỉ được so sánh sau khi dầu đã vượt qua các điều kiện kỹ thuật trên.
+
+*Giới hạn: bài viết không chỉ định một loại dầu cụ thể. Để chốt chính xác cần mã động cơ/VIN, năm xe, thị trường và tài liệu bảo dưỡng tương ứng.*

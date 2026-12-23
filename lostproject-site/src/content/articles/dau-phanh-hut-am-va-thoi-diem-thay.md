@@ -1,71 +1,99 @@
 ---
-title: "Dầu phanh hút ẩm: khi nào cần kiểm tra và thay?"
+title: "DOT 3, DOT 4, DOT 5 và DOT 5.1: khác nhau ở đâu?"
 slug: "dau-phanh-hut-am-va-thoi-diem-thay"
-description: "Dầu phanh gốc glycol hấp thụ hơi ẩm theo thời gian, làm giảm điểm sôi. Hiểu điều gì cần kiểm tra và vì sao không nên tự chọn DOT theo cảm tính."
+description: "Điểm sôi không phải yếu tố duy nhất. Phân biệt DOT 5 silicone với DOT 5.1 non-silicone, hiểu DOT 4 LV và cách chọn đúng dầu cho ABS/ESC."
 category: maintenance
 status: published
 pubDate: 2026-12-23
+updatedAt: 2026-12-23
 coverImage: "assets/images/maintenance/maintenance-workshop.webp"
-coverAlt: "Không gian xưởng bảo dưỡng ô tô với khu vực thao tác kỹ thuật"
+coverAlt: "Khu vực kỹ thuật trong xưởng bảo dưỡng ô tô"
 author: "LostProject Editorial"
-readingTime: "5 phút đọc"
-tags: ["dầu phanh", "hệ thống phanh", "bảo dưỡng", "DOT"]
+readingTime: "8 phút đọc"
+tags: ["dầu phanh", "DOT 3", "DOT 4", "DOT 5.1", "ABS", "ESC"]
 featured: false
 facebookCopy: |
-  Dầu phanh không chỉ cần đủ mức trong bình.
+  DOT 5 và DOT 5.1 không phải cùng một loại dầu.
 
-  Với nhiều loại dầu phanh gốc glycol, hơi ẩm hấp thụ theo thời gian có thể làm giảm điểm sôi. Khi phanh chịu nhiệt lớn, hơi có thể hình thành trong hệ thống và làm giảm khả năng truyền áp suất.
+  DOT 5 là silicone-based. DOT 5.1 là non-silicone-based. Nhìn nhầm con số có thể dẫn tới chọn sai loại dầu cho hệ thống phanh.
 
-  Hãy dùng đúng loại dầu xe yêu cầu và theo dõi lịch kiểm tra/thay trong tài liệu bảo dưỡng. Đừng tự nâng DOT chỉ vì nghĩ số cao hơn luôn tốt hơn.
+  Cũng đừng nghĩ DOT cao hơn luôn phù hợp hơn: một số hệ thống ABS/ESC cần dầu có độ nhớt thấp ở nhiệt độ thấp, ví dụ DOT 4 LV / ISO Class 6.
 
-  #LostProject #DauPhanh #AnToanOTo
+  Đọc đúng tiêu chuẩn của xe trước khi mua hoặc thay dầu phanh.
+
+  #LostProject #BrakeFluid #HeThongPhanh
 sources:
-  - title: "ATE – Brake fluids"
-    url: "https://www.ate-brakes.com/products/fluids-lubricants/brake-fluids/"
-    supports: "Dầu phanh được thiết kế theo ứng dụng; các loại có đặc tính độ nhớt và điểm sôi khác nhau, trong đó có sản phẩm dành cho hệ thống ABS/ESC."
-  - title: "ATE – The right choice for greater safety (PDF)"
-    url: "https://www.ate-brakes.com/media/2310/download_broschuere_bremsfluessigkeit_en.pdf"
-    supports: "Dầu phanh hút ẩm; nước làm giảm điểm sôi và có thể tạo bọt hơi có tính nén trong đường dầu khi nhiệt độ cao."
+  - title: "49 CFR § 571.116 – Motor vehicle brake fluids"
+    url: "https://ecfr.io/Title-49/Section-571.116"
+    supports: "Tiêu chuẩn Hoa Kỳ quy định yêu cầu hiệu năng, điểm sôi, độ nhớt, ghi nhãn và phân biệt DOT 5 silicone base với DOT 5.1 non-silicone base."
+  - title: "ATE – DOT 5.1 is glycol-based and must not be mixed with DOT 5 silicone"
+    url: "https://www.ate-brakes.com/news/2020-06-04-bremsfluessigkeit/"
+    supports: "ATE/Continental xác nhận Super DOT 5.1 là dầu gốc glycol ether và không được trộn với dầu phanh DOT 5 gốc silicone."
   - title: "Brembo – Brake fluid for cars"
     url: "https://www.brembo.com/en/solutions/for-your-car/brake-fluid-car"
-    supports: "Khuyến nghị chọn dầu theo sổ tay xe, không xem các loại là tự do thay thế; Brembo nêu chu kỳ khuyến nghị chung của hãng nhưng vẫn đặt lịch xe lên trước."
+    supports: "Hệ thống phanh được thiết kế cho loại dầu cụ thể; cần theo chất lỏng OEM chỉ định và không tự xem các loại DOT là thay thế phổ quát."
+  - title: "ATE – Brake fluids"
+    url: "https://www.ate-brakes.com/brakefluid"
+    supports: "Các dòng dầu DOT 3, DOT 4 và DOT 5.1 theo ứng dụng; sản phẩm độ nhớt thấp dành cho một số hệ thống ESC/ABS/ASR."
+  - title: "ATE – Hydraulic Components Catalogue 2023, Brake fluid properties"
+    url: "https://www.ate-brakes.com/media/4901/catalogue-ate-hydraulic-components-bremshydraulik-2023.pdf"
+    supports: "Thông số minh họa theo từng sản phẩm ATE: điểm sôi khô/ướt, độ nhớt ở -40°C và khuyến nghị chu kỳ của riêng sản phẩm; phải ưu tiên yêu cầu xe."
 ---
 
-## Dầu phanh làm gì?
+## DOT là phân cấp hiệu năng, không phải thang nâng cấp tùy ý
 
-Khi đạp phanh, hệ thống thủy lực truyền lực từ bàn đạp đến các cơ cấu phanh ở bánh xe. Dầu phanh phải truyền áp suất ổn định trong điều kiện nhiệt độ thay đổi lớn.
+Dầu phanh thủy lực phải truyền áp suất ổn định, chịu nhiệt, bảo vệ chi tiết kim loại và tương thích với vật liệu làm kín trong hệ thống. Chỉ nhìn chữ DOT hoặc một con số điểm sôi quảng cáo là chưa đủ để chọn.
 
-Nhiều loại dầu phanh dùng trên ô tô là loại gốc glycol và có tính hút ẩm. Theo thời gian, hơi ẩm đi vào hệ thống có thể làm giảm điểm sôi của dầu. Khi phanh liên tục hoặc nhiệt độ hệ thống tăng cao, dầu có điểm sôi thấp hơn có nguy cơ tạo bọt hơi. Khác với chất lỏng, bọt hơi có thể bị nén, làm bàn đạp phanh mềm và giảm hiệu quả truyền lực.
+Hai chỉ số cần hiểu:
 
-Đây là lý do dầu phanh cần được kiểm tra và thay theo lịch bảo dưỡng, kể cả khi xe không chạy nhiều.
+- **Điểm sôi khô (dry boiling point):** điểm sôi của dầu mới theo phép thử tiêu chuẩn.
+- **Điểm sôi ướt (wet boiling point):** điểm sôi sau điều kiện thử có bổ sung độ ẩm theo tiêu chuẩn. Đây là chỉ số quan trọng vì nhiều dầu phanh gốc glycol hấp thụ nước theo thời gian.
 
-## Không chọn dầu chỉ theo số DOT
+Khi dầu có điểm sôi thấp hơn bị nung nóng mạnh, hơi có thể hình thành trong hệ thống. Hơi dễ nén hơn chất lỏng, có thể làm hành trình bàn đạp dài hoặc cảm giác phanh thay đổi. Đây là một cơ chế gây suy giảm phanh khi nhiệt cao, không phải lời giải thích cho mọi trường hợp bàn đạp mềm.
 
-DOT là phân loại yêu cầu hiệu năng của dầu phanh, không phải bảng xếp hạng đơn giản kiểu số càng lớn thì càng phù hợp cho mọi xe.
+## DOT 5 và DOT 5.1 là hai thứ khác nhau
 
-Nhà sản xuất thiết kế phớt, đường ống và cụm thủy lực theo loại dầu được chỉ định. Một số hệ thống điện tử cũng có yêu cầu về độ nhớt ở nhiệt độ thấp. Vì vậy:
+| Nhãn dầu | Nền hóa học/đặc điểm | Điều cần nhớ |
+|---|---|---|
+| DOT 3 | Dầu phanh gốc glycol/không silicone | Chỉ dùng nếu xe cho phép |
+| DOT 4 | Gốc glycol/không silicone | Có nhiều phiên bản, kể cả loại độ nhớt thấp |
+| DOT 5 | Silicone-based | Không phải bản cao cấp hơn của DOT 4; không trộn tùy tiện với dầu glycol |
+| DOT 5.1 | Non-silicone-based, thường thuộc nhóm glycol/borate ester | Không phải DOT 5; vẫn phải đáp ứng yêu cầu hệ thống |
 
-- Xem đúng loại dầu trong sổ tay hoặc tài liệu sửa chữa của xe.
-- Chỉ dùng sản phẩm đáp ứng đúng tiêu chuẩn được yêu cầu.
-- Không tự đổi sang loại khác chỉ vì thấy DOT cao hơn hoặc quảng cáo “hiệu năng cao”.
-- Không dùng màu dầu làm phép đo duy nhất để kết luận dầu còn tốt.
+Tiêu chuẩn FMVSS 116 của Hoa Kỳ yêu cầu trên nhãn phân biệt “DOT 5 SILICONE BASE” và “DOT 5.1 NON-SILICONE BASE”. Đây là khác biệt quan trọng nhất cần nhớ khi đọc chai dầu. Không dùng dầu DOT 5 silicone để thay thế tùy ý dầu DOT 3/4/5.1, và không trộn hai nền dầu này.
 
-ATE cung cấp các loại dầu với đặc tính khác nhau, trong đó có dòng độ nhớt thấp dành cho một số hệ thống ABS/ESC. Điều này cho thấy lựa chọn phải dựa trên yêu cầu của hệ thống, không chỉ dựa vào con số trên chai.
+## Điểm sôi cao hơn chưa đủ để kết luận phù hợp
 
-## Bao lâu cần thay?
+FMVSS 116 đặt các mức tối thiểu cho DOT 3, DOT 4 và DOT 5 trong phép thử của tiêu chuẩn Hoa Kỳ:
 
-Không có một mốc duy nhất áp dụng cho toàn bộ xe. Hãy theo lịch trong sổ tay, hệ thống nhắc bảo dưỡng hoặc tài liệu sửa chữa của đúng mẫu xe.
+| Cấp trong FMVSS 116 | Điểm sôi khô tối thiểu | Điểm sôi ướt tối thiểu |
+|---|---:|---:|
+| DOT 3 | 205°C | 140°C |
+| DOT 4 | 230°C | 155°C |
+| DOT 5 silicone | 260°C | 180°C |
 
-Brembo đưa ra khuyến nghị chung 2–3 năm cho sản phẩm và hướng dẫn của hãng, nhưng đồng thời yêu cầu ưu tiên chu kỳ do nhà sản xuất xe quy định. Không nên lấy con số này áp cho mọi mẫu xe, mọi loại dầu hoặc mọi điều kiện sử dụng.
+Không dùng bảng này để suy ra mọi chai DOT 5.1 có cùng điểm sôi hoặc để so sánh mọi sản phẩm. DOT 5.1 có tiêu chuẩn/nhãn và dữ liệu sản phẩm riêng; hãy đọc datasheet cụ thể.
 
-Nếu xe thường xuyên chạy đường đèo, chở nặng hoặc tham gia hoạt động có tải phanh cao, cần kiểm tra theo hướng dẫn dành riêng cho điều kiện vận hành đó. Không tự kéo dài chu kỳ chỉ vì xe ít đi.
+## Vì sao có DOT 4 LV hoặc ISO Class 6?
 
-## Dấu hiệu nào cần kiểm tra ngay?
+Một số hệ thống ABS/ESC/ASR cần dầu có độ nhớt thấp ở nhiệt độ thấp để đáp ứng tốc độ phản ứng thủy lực theo thiết kế. ATE có dòng SL.6 là DOT 4, ISO Class 6, và dòng SUPER DOT 5.1 với giới hạn độ nhớt thấp; datasheet công bố thông số riêng của từng sản phẩm.
 
-Nếu bàn đạp phanh đột nhiên mềm, hành trình dài bất thường, đèn cảnh báo phanh bật, có vết rò rỉ hoặc khả năng phanh giảm, hãy dừng xe ở nơi an toàn và yêu cầu kiểm tra hệ thống. Đừng coi thay dầu phanh là cách sửa mặc định: nguyên nhân có thể nằm ở rò rỉ, khí trong đường dầu, má/đĩa phanh hoặc bộ phận khác.
+Điều đó cho thấy “DOT 4” không phải lúc nào cũng mô tả hết đặc tính mà hệ thống cần. Nếu nhà sản xuất xe yêu cầu DOT 4 LV hoặc ISO Class 6, không tự thay bằng một DOT 4 thông thường chỉ vì cùng số DOT.
 
-Việc kiểm tra điểm sôi bằng thiết bị phù hợp có thể cung cấp thêm dữ liệu về tình trạng dầu. Quan sát màu sắc bằng mắt không thay thế phép kiểm tra này.
+## Chọn và thay thế như thế nào?
 
-**Kết luận:** Dùng đúng loại dầu, kiểm tra theo lịch của xe và xử lý ngay khi có dấu hiệu bất thường. Dầu phanh là hạng mục an toàn, không phải nơi để thử nghiệm bằng cách tự nâng cấp thông số.
+1. Tra sổ tay hoặc tài liệu sửa chữa của đúng xe, năm sản xuất và hệ thống phanh.
+2. Xác nhận cấp DOT, tiêu chuẩn độ nhớt/ISO và yêu cầu riêng nếu có.
+3. Mua chai còn niêm phong, nhãn rõ ràng, đúng tiêu chuẩn và đúng ứng dụng. Dầu đã mở nắp có thể hấp thụ ẩm trong quá trình bảo quản; không đổ lại dầu thừa vào chai mới.
+4. Tuân thủ lịch thay của nhà sản xuất xe. Không lấy một chu kỳ của hãng dầu hoặc một xe khác làm mốc chung.
+5. Xả/thay dầu và kích hoạt quy trình ABS/ESC nếu tài liệu sửa chữa yêu cầu. Việc này cần dụng cụ, quy trình và người có chuyên môn.
 
-*Giới hạn bài viết: không đưa ra một chu kỳ thay dầu phanh chung cho mọi xe. Thông số và quy trình xả gió phải theo tài liệu của đúng hệ thống phanh; việc thay dầu nên do người có dụng cụ và chuyên môn phù hợp thực hiện.*
+## Khi nào cần dừng xe và kiểm tra?
+
+Bàn đạp phanh mềm bất thường, hành trình dài, đèn cảnh báo phanh/ABS, vết rò rỉ hoặc khả năng phanh giảm là lý do cần dừng ở nơi an toàn và kiểm tra. Không mặc định thay dầu sẽ chữa được lỗi: có thể có khí trong đường dầu, rò rỉ, hư hỏng xy-lanh, ống mềm, cùm phanh hoặc các vấn đề cơ khí.
+
+Đo điểm sôi/độ ẩm có thể hỗ trợ đánh giá tình trạng dầu, nhưng cần biết thiết bị đang đo gì và phương pháp có phù hợp với loại dầu không. Bút đo độ dẫn điện ước lượng không tương đương phép đo trực tiếp điểm sôi trong mọi trường hợp. Màu dầu bằng mắt cũng không đủ để xác nhận chất lượng.
+
+**Kết luận:** Hãy phân biệt DOT 5 silicone với DOT 5.1 non-silicone, đọc yêu cầu DOT/độ nhớt của xe và chỉ dùng đúng loại được chỉ định. Số DOT cao hơn không tự động đồng nghĩa tương thích hơn hoặc an toàn hơn cho mọi hệ thống.
+
+*Giới hạn: các ngưỡng trong bảng là mức tối thiểu của FMVSS 116 tại Hoa Kỳ, không phải quy định pháp lý Việt Nam hay bảng so sánh toàn bộ sản phẩm. Thông số, chu kỳ và quy trình xả gió phải theo tài liệu của đúng xe.*
