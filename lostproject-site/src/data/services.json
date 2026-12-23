@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Rửa xe chi tiết",
+    "slug": "detail-wash",
+    "group": "autocare",
+    "category": "AUTOCARE",
+    "summary": "Thông tin về quy trình làm sạch ngoại thất và các khu vực thường tích tụ bụi bẩn.",
+    "coverImage": "assets/images/autocare/autocare-exterior-wash.webp",
+    "coverAlt": "Xe được phủ bọt trong quy trình rửa",
+    "availabilityStatus": "information",
+    "scope": [
+      "Làm sạch ngoại thất theo quy trình phù hợp với bề mặt và tình trạng xe.",
+      "Chú ý các khu vực dễ tích tụ bụi bẩn như khe, mép và bánh xe."
+    ],
+    "limitations": [
+      "Không thay thế xử lý khuyết điểm sơn hoặc hiệu chỉnh bề mặt.",
+      "Quy trình và hoá chất cần phụ thuộc vật liệu, tình trạng xe và hướng dẫn sản phẩm."
+    ],
+    "description": "Rửa xe chi tiết không chỉ là xịt nước và lau khô. Việc lựa chọn dụng cụ, hoá chất, thứ tự thao tác và cách hạn chế kéo lê bụi bẩn đều ảnh hưởng tới bề mặt sơn."
+  },
+  {
+    "name": "Vệ sinh nội thất",
+    "slug": "interior-care",
+    "group": "autocare",
+    "category": "AUTOCARE",
+    "summary": "Thông tin chăm sóc ghế, bề mặt và các khu vực tiếp xúc thường xuyên trong cabin.",
+    "coverImage": "assets/images/autocare/autocare-interior-seat.webp",
+    "coverAlt": "Vệ sinh ghế ô tô bằng khăn chuyên dụng",
+    "availabilityStatus": "information",
+    "scope": [
+      "Đánh giá vật liệu và tình trạng bề mặt trước khi làm sạch.",
+      "Làm sạch các khu vực nội thất theo phương pháp phù hợp từng vật liệu."
+    ],
+    "limitations": [
+      "Không dùng chung một hoá chất cho da, nhựa, vải và màn hình.",
+      "Cần thử ở vùng khuất khi sản phẩm yêu cầu và tránh làm ướt quá mức các chi tiết điện."
+    ],
+    "description": "Vệ sinh nội thất cần phân biệt da, nỉ, nhựa, cao su, kính và màn hình. Mục tiêu là làm sạch đúng vật liệu, không để lại bề mặt bóng nhờn hoặc gây hư hại."
+  },
+  {
+    "name": "Hiệu chỉnh sơn",
+    "slug": "paint-correction",
+    "group": "autocare",
+    "category": "AUTOCARE",
+    "summary": "Kiến thức về đánh giá khuyết điểm sơn và lựa chọn mức độ hiệu chỉnh phù hợp.",
+    "coverImage": "assets/images/autocare/autocare-paint-correction.webp",
+    "coverAlt": "Máy đánh bóng bề mặt sơn xe",
+    "availabilityStatus": "information",
+    "scope": [
+      "Kiểm tra bề mặt, ánh sáng, độ sâu và phân bố khuyết điểm trước khi xử lý.",
+      "Lựa chọn tổ hợp pad, máy và dung dịch theo thử nghiệm trên vùng nhỏ."
+    ],
+    "limitations": [
+      "Không phải vết xước nào cũng có thể xử lý bằng đánh bóng.",
+      "Không nên cam kết loại bỏ toàn bộ khuyết điểm nếu chưa đánh giá độ dày và tình trạng lớp sơn."
+    ],
+    "description": "Hiệu chỉnh sơn là quá trình xử lý có kiểm soát các khuyết điểm bề mặt. Cần đánh giá trước và chọn phương án vừa đủ, tránh loại bỏ vật liệu sơn không cần thiết."
+  },
+  {
+    "name": "Phủ bảo vệ sơn",
+    "slug": "paint-protection",
+    "group": "autocare",
+    "category": "AUTOCARE",
+    "summary": "Thông tin về các lớp phủ bảo vệ bề mặt và cách phân biệt quảng cáo với điều kiện sử dụng thực tế.",
+    "coverImage": "assets/images/autocare/autocare-paint-correction.webp",
+    "coverAlt": "Chăm sóc bề mặt sơn xe bằng máy chuyên dụng",
+    "availabilityStatus": "information",
+    "scope": [
+      "Làm rõ bề mặt cần chuẩn bị trước khi phủ.",
+      "Phân biệt các nhóm sản phẩm bảo vệ và yêu cầu bảo dưỡng của nhà sản xuất."
+    ],
+    "limitations": [
+      "Không mặc định mọi lớp phủ đều có cùng thời gian bảo vệ.",
+      "Không đưa ra cam kết tuổi thọ nếu chưa có sản phẩm, điều kiện thi công và chế độ chăm sóc cụ thể."
+    ],
+    "description": "Các sản phẩm phủ bảo vệ khác nhau về thành phần, cách thi công và yêu cầu bảo dưỡng. Cần đọc đúng tài liệu kỹ thuật thay vì chỉ dựa vào thời gian quảng cáo."
+  },
+  {
+    "name": "Chăm sóc mâm và lốp",
+    "slug": "wheel-and-tire-care",
+    "group": "autocare",
+    "category": "AUTOCARE",
+    "summary": "Thông tin làm sạch mâm, chăm sóc hông lốp và quan sát tình trạng bánh xe.",
+    "coverImage": "assets/images/tires/tires-tread.webp",
+    "coverAlt": "Cận cảnh bề mặt gai lốp ô tô",
+    "availabilityStatus": "information",
+    "scope": [
+      "Làm sạch bề mặt mâm bằng sản phẩm phù hợp lớp hoàn thiện.",
+      "Quan sát hông lốp, gai lốp và dấu hiệu hư hỏng nhìn thấy được."
+    ],
+    "limitations": [
+      "Không dùng hoá chất không rõ tương thích với lớp phủ hoặc vật liệu mâm.",
+      "Vệ sinh không thay thế kiểm tra kỹ thuật về nứt, phồng, độ mòn hoặc áp suất."
+    ],
+    "description": "Mâm và lốp cần được chăm sóc riêng theo vật liệu và tình trạng. Khi thấy phồng, nứt sâu hoặc lộ bố, cần chuyển sang đánh giá an toàn thay vì chỉ làm sạch."
+  },
+  {
+    "name": "Thay dầu động cơ",
+    "slug": "engine-oil",
+    "group": "maintenance",
+    "category": "MAINTENANCE",
+    "summary": "Kiến thức lựa chọn dầu động cơ theo tiêu chuẩn và khuyến nghị của nhà sản xuất xe.",
+    "coverImage": "assets/images/maintenance/maintenance-oil-change.webp",
+    "coverAlt": "Dầu động cơ được châm vào xe",
+    "availabilityStatus": "information",
+    "scope": [
+      "Đối chiếu cấp độ nhớt và tiêu chuẩn được nhà sản xuất xe phê duyệt.",
+      "Kiểm tra lịch sử bảo dưỡng, dung tích và điều kiện vận hành."
+    ],
+    "limitations": [
+      "Không chọn dầu chỉ theo độ nhớt mà bỏ qua tiêu chuẩn phê duyệt.",
+      "Không áp dụng một loại dầu hoặc chu kỳ thay cho mọi động cơ."
+    ],
+    "description": "Dầu động cơ cần phù hợp với thiết kế động cơ, tiêu chuẩn kỹ thuật và điều kiện sử dụng. Cấp độ nhớt đơn lẻ không đủ để xác định sản phẩm phù hợp."
+  },
+  {
+    "name": "Lọc dầu và lọc gió",
+    "slug": "filters",
+    "group": "maintenance",
+    "category": "MAINTENANCE",
+    "summary": "Thông tin về chức năng, lịch kiểm tra và lựa chọn lọc đúng mã cho xe.",
+    "coverImage": "assets/images/maintenance/maintenance-workshop.webp",
+    "coverAlt": "Kỹ thuật viên làm việc trong xưởng ô tô",
+    "availabilityStatus": "information",
+    "scope": [
+      "Đối chiếu mã phụ tùng và yêu cầu của nhà sản xuất.",
+      "Kiểm tra tình trạng, độ kín và lịch sử thay thế."
+    ],
+    "limitations": [
+      "Không chọn lọc chỉ vì kích thước bên ngoài tương tự.",
+      "Khoảng thay thế phụ thuộc cấu hình xe, môi trường và hướng dẫn kỹ thuật."
+    ],
+    "description": "Lọc dầu và lọc gió có mã, cấu trúc và tiêu chuẩn phù hợp từng động cơ. Cần tra đúng mã ứng dụng, không thay thế bằng sản phẩm gần giống khi chưa kiểm chứng."
+  },
+  {
+    "name": "Kiểm tra tổng quát",
+    "slug": "general-inspection",
+    "group": "maintenance",
+    "category": "MAINTENANCE",
+    "summary": "Danh mục những điểm cơ bản cần kiểm tra trước các chuyến đi và trong bảo dưỡng định kỳ.",
+    "coverImage": "assets/images/maintenance/maintenance-workshop.webp",
+    "coverAlt": "Kỹ thuật viên kiểm tra xe trong xưởng",
+    "availabilityStatus": "information",
+    "scope": [
+      "Quan sát tình trạng lốp, đèn, cần gạt và dấu hiệu rò rỉ nhìn thấy được.",
+      "Đối chiếu cảnh báo trên xe và lịch bảo dưỡng."
+    ],
+    "limitations": [
+      "Kiểm tra quan sát không thay thế chẩn đoán chuyên sâu.",
+      "Các hệ thống an toàn cần được kiểm tra bằng quy trình và thiết bị phù hợp."
+    ],
+    "description": "Kiểm tra tổng quát giúp phát hiện sớm dấu hiệu bất thường. Kết quả kiểm tra quan sát cần được phân biệt rõ với chẩn đoán chuyên sâu và sửa chữa."
+  }
+]
