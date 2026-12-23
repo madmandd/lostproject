@@ -12,7 +12,7 @@ const categoryInfo = {
   projects: { title: 'Dự án & trải nghiệm', description: 'Nhật ký xe, dự án thực tế và những ghi nhận từ quá trình làm việc.', eyebrow: 'KNOWLEDGE / PROJECTS' },
 };
 export async function getStaticPaths() {
-  return Object.keys(categoryInfo).map((category) => ({ params: { category } }));
+  return ['tires', 'autocare', 'maintenance', 'projects'].map((category) => ({ params: { category } }));
 }
 const { category } = Astro.params;
 const info = categoryInfo[category];
