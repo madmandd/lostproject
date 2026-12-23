@@ -67,7 +67,7 @@ const latestArticles = publishedArticles.sort((a, b) => b.data.pubDate.valueOf()
     <SectionIntro {...page} />
     {section === 'tires' && <section class="content-panel" data-reveal>
       <p class="eyebrow">BRAND DIRECTORY</p><h2>Thương hiệu lốp</h2>
-      <div class="brand-directory">{brands.map((name, index) => <a href={`${base}tires/brands/`}><span>0{index + 1}</span><strong>{name}</strong><b>↗</b></a>)}</div>
+      <div class="brand-directory">{brandData.map((item, index) => <a href={`${base}tires/brands/${item.slug}/`}><span>0{index + 1}</span><strong>{item.name}</strong><b>↗</b></a>)}</div>
       <p class="service-disclaimer">Mỗi hồ sơ thương hiệu cần được kiểm chứng bằng thông tin nhà sản xuất và dữ liệu đúng dòng sản phẩm.</p>
     </section>}
     {['autocare','maintenance'].includes(section) && <section class="content-panel">
