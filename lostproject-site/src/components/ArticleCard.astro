@@ -11,8 +11,9 @@ interface Props {
   categoryKey?: string;
   topicGroup?: string;
   showTags?: boolean;
+  searchText?: string;
 }
-const { category, title, summary, date, image, alt, href, tags = [], categoryKey = '', topicGroup = '', showTags = false } = Astro.props;
+const { category, title, summary, date, image, alt, href, tags = [], categoryKey = '', topicGroup = '', showTags = false, searchText = '' } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const imageUrl = image.startsWith('http') ? image : `${base}${image}`;
 const hrefUrl = href.startsWith('http') ? href : `${base}${href.replace(/^\//, '')}`;
@@ -23,7 +24,7 @@ const hrefUrl = href.startsWith('http') ? href : `${base}${href.replace(/^\//, '
   data-knowledge-category={categoryKey}
   data-knowledge-topic={topicGroup}
   data-knowledge-tags={tags.join('|')}
-  data-knowledge-search={`${title} ${summary} ${tags.join(' ')}`}
+  data-knowledge-search={`${title} ${summary} ${searchText} ${tags.join(' ')}`}
 >
   <a class="article-image" href={hrefUrl}><img src={imageUrl} alt={alt} loading="lazy" /><span>{category}</span></a>
   <div class="article-copy">

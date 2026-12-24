@@ -7,6 +7,7 @@ export const knowledgeCategories = {
       { id: 'selection', label: 'Chọn mua & so sánh', description: 'Chọn thương hiệu, mã sản phẩm và giá trị sử dụng.' },
       { id: 'specifications', label: 'Thông số & tiêu chuẩn', description: 'Kích thước, tải trọng, tốc độ, mã DOT và homologation.' },
       { id: 'condition', label: 'Độ mòn & sửa chữa', description: 'Đo gai, lão hóa, hư hỏng và giới hạn sửa lốp.' },
+      { id: 'tire-maintenance', label: 'Đảo lốp & bảo dưỡng', description: 'Chu kỳ đảo lốp, kiểu đảo, kiểm tra mòn lệch và thay thế theo cặp.' },
       { id: 'pressure', label: 'Áp suất & TPMS', description: 'Áp suất nguội, tải trọng và giám sát áp suất.' },
       { id: 'performance', label: 'An toàn & hiệu năng', description: 'Phanh ướt, aquaplaning, độ bám và độ ồn.' },
       { id: 'fitment', label: 'Mâm & fitment', description: 'Kích thước bánh, offset, độ rộng và khoảng hở.' },

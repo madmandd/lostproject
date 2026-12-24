@@ -39,7 +39,7 @@ const base = import.meta.env.BASE_URL;
       <div class="knowledge-search-row">
         <label class="knowledge-search-field">
           <span>Tìm trong danh mục {info.label}</span>
-          <input type="search" data-knowledge-query placeholder="Ví dụ: DOT 4, áp suất, phồng hông, 5W-30..." autocomplete="off" />
+          <input type="search" data-knowledge-query placeholder="Ví dụ: Primacy 5, UC7, đảo lốp, phanh ướt..." autocomplete="off" />
         </label>
         <button type="button" class="filter-reset" data-knowledge-clear>Đặt lại bộ lọc</button>
       </div>
@@ -66,6 +66,7 @@ const base = import.meta.env.BASE_URL;
           showTags
           title={post.data.title}
           summary={post.data.description}
+          searchText={post.body}
           date={post.data.pubDate.toLocaleDateString('vi-VN')}
           image={post.data.coverImage}
           alt={post.data.coverAlt}

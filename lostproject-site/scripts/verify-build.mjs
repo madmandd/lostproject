@@ -12,6 +12,9 @@ const required = [
   'assets/images/hero/hero-workshop.webp','assets/images/tires/tires-tread.webp','assets/images/tires/tires-stack.webp','assets/images/tires/tread-depth-gauge.webp','assets/images/tires/worn-tire.webp','assets/images/tires/tire-pressure-monitoring.webp',
   'assets/images/autocare/autocare-exterior-wash.webp','assets/images/autocare/autocare-interior-seat.webp','assets/images/autocare/autocare-paint-correction.webp','assets/images/maintenance/maintenance-oil-change.webp','assets/images/maintenance/maintenance-workshop.webp','assets/images/projects/projects-night-drive.webp',
   'bai-viet/lop-dat-tien-co-phai-luon-tot-hon/index.html','bai-viet/dung-chon-lop-chi-vi-thuong-hieu/index.html','bai-viet/lop-mon-khi-nao-nen-thay/index.html','bai-viet/ap-suat-lop-khong-lay-theo-hong-lop/index.html',
+  'bai-viet/doc-thong-so-lop-205-55-r16/index.html','bai-viet/hydroplaning-vi-sao-xe-truot-nuoc/index.html','bai-viet/dao-lop-dinh-ky-khi-nao-va-the-nao/index.html','bai-viet/thay-hai-lop-moi-lap-o-truc-sau/index.html',
+  'bai-viet/michelin-primacy-5-vs-bridgestone-turanza-6/index.html','bai-viet/michelin-primacy-5-vs-continental-ultracontact-uc7/index.html','bai-viet/continental-uc7-vs-hankook-ventus-prime4/index.html',
+  'bai-viet/michelin-primacy-5-vs-pilot-sport-5/index.html','bai-viet/bridgestone-turanza-6-vs-potenza-sport/index.html','bai-viet/continental-sportcontact-7-vs-michelin-pilot-sport-5/index.html',
   'bai-viet/chon-dau-dong-co-khong-chi-nhin-5w30/index.html','bai-viet/dau-phanh-hut-am-va-thoi-diem-thay/index.html','bai-viet/nuoc-lam-mat-khong-chon-theo-mau/index.html'
 ];
 const missing = required.filter((file) => !fs.existsSync(path.join(root,file)));
