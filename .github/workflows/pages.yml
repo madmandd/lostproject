@@ -27,6 +27,20 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Set up Python for image generation
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install social thumbnail renderer
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core
+          python -m pip install --disable-pip-version-check Pillow
+
+      - name: Generate editorial collages and social thumbnails
+        run: python lostproject-site/scripts/build-knowledge-photo-collages.py
+
       - name: Build LOSTPROJECT for repository root
         working-directory: lostproject-site
         run: |
