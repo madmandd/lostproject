@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/wet-tire.webp"
 coverAlt: "Lốp ô tô tiếp xúc với mặt đường có nước"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
-tags: ["hydroplaning", "aquaplaning", "đường mưa", "thoát nước", "độ sâu gai", "an toàn lốp"]
+tags: ["aquaplaning", "đường mưa", "thoát nước", "độ sâu gai", "an toàn lốp"]
 featured: false
 facebookCopy: |
   Xe trượt nước không đơn giản là vì đường quá trơn.
