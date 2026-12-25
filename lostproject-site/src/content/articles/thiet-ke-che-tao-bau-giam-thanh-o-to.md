@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/exhaust-welding.webp"
 coverAlt: "Thợ hàn đang gia công một đoạn ống kim loại trong xưởng"
 author: "LostProject Editorial"
 readingTime: "12 phút đọc"
-tags: ["chế tạo bầu pô", "bầu giảm thanh", "muffler", "resonator", "áp suất ngược", "gia công ống xả"]
+tags: ["bầu giảm thanh", "muffler", "thiết kế âm học", "áp suất ngược", "gia công ống xả"]
 featured: true
 facebookCopy: |
   Làm một chiếc bầu pô không phải chỉ hàn một cái vỏ và tạo tiếng lớn hơn.
