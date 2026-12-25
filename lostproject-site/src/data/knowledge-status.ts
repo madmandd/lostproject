@@ -21,7 +21,7 @@ export function getKnowledgeFreshness(
   const ageInDays = (value: Date) =>
     Math.floor((utcDay(now) - utcDay(value)) / day);
 
-  const hasLaterUpdate = Boolean(updatedAt && utcDay(updatedAt) > utcDay(pubDate));
+  const hasLaterUpdate = Boolean(updatedAt && updatedAt.getTime() > pubDate.getTime());
   if (hasLaterUpdate && updatedAt && ageInDays(updatedAt) >= 0 && ageInDays(updatedAt) <= 30) {
     return { kind: 'updated', label: 'ĐÃ CẬP NHẬT' };
   }
