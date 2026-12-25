@@ -7,7 +7,7 @@ topicGroup: performance
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-24
-coverImage: "assets/images/tires/tires-tread.webp"
+coverImage: "assets/images/knowledge/hydroplaning-vi-sao-xe-truot-nuoc.svg"
 coverAlt: "Rãnh gai lốp ô tô có nhiệm vụ thoát nước trên mặt đường ướt"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"

@@ -7,7 +7,7 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-24
-coverImage: "assets/images/tires/tires-stack.webp"
+coverImage: "assets/images/knowledge/michelin-primacy-5-vs-pilot-sport-5.svg"
 coverAlt: "Các dòng lốp Michelin được đặt cạnh nhau để so sánh"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"

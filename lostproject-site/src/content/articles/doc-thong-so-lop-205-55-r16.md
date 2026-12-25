@@ -7,7 +7,7 @@ topicGroup: specifications
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-24
-coverImage: "assets/images/tires/tires-tread.webp"
+coverImage: "assets/images/knowledge/doc-thong-so-lop-205-55-r16.svg"
 coverAlt: "Cận cảnh thông số và bề mặt gai lốp ô tô"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"

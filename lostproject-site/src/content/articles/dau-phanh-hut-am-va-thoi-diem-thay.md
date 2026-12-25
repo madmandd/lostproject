@@ -7,7 +7,7 @@ topicGroup: brake-fluid
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
-coverImage: "assets/images/maintenance/maintenance-workshop.webp"
+coverImage: "assets/images/knowledge/dau-phanh-hut-am-va-thoi-diem-thay.svg"
 coverAlt: "Khu vực kỹ thuật trong xưởng bảo dưỡng ô tô"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"

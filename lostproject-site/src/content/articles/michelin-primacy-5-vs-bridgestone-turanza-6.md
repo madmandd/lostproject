@@ -7,7 +7,7 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-24
-coverImage: "assets/images/tires/tires-stack.webp"
+coverImage: "assets/images/knowledge/michelin-primacy-5-vs-bridgestone-turanza-6.svg"
 coverAlt: "Các mẫu lốp ô tô touring được đặt cạnh nhau để đối chiếu"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"

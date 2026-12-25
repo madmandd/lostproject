@@ -7,7 +7,7 @@ topicGroup: condition
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-24
-coverImage: "assets/images/tires/worn-tire.webp"
+coverImage: "assets/images/knowledge/thay-hai-lop-moi-lap-o-truc-sau.svg"
 coverAlt: "Lốp xe đã mòn được kiểm tra trước khi thay thế"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"

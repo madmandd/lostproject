@@ -7,7 +7,7 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-24
-coverImage: "assets/images/tires/tires-stack.webp"
+coverImage: "assets/images/knowledge/bridgestone-turanza-6-vs-potenza-sport.svg"
 coverAlt: "Lốp Bridgestone được đặt cạnh nhau để so sánh mục tiêu sử dụng"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"

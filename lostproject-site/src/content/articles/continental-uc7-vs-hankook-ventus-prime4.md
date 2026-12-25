@@ -7,7 +7,7 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-24
-coverImage: "assets/images/tires/tires-stack.webp"
+coverImage: "assets/images/knowledge/continental-uc7-vs-hankook-ventus-prime4.svg"
 coverAlt: "Lốp touring đặt cạnh nhau để kiểm tra và so sánh"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"

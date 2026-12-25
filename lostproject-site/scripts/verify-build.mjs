@@ -11,11 +11,59 @@ const required = [
   'sitemap.xml','robots.txt','search-index.json','assets/brand/lostproject-favicon.svg',
   'assets/images/hero/hero-workshop.webp','assets/images/tires/tires-tread.webp','assets/images/tires/tires-stack.webp','assets/images/tires/tread-depth-gauge.webp','assets/images/tires/worn-tire.webp','assets/images/tires/tire-pressure-monitoring.webp',
   'assets/images/autocare/autocare-exterior-wash.webp','assets/images/autocare/autocare-interior-seat.webp','assets/images/autocare/autocare-paint-correction.webp','assets/images/maintenance/maintenance-oil-change.webp','assets/images/maintenance/maintenance-workshop.webp','assets/images/projects/projects-night-drive.webp',
+  'assets/images/knowledge/doc-thong-so-lop-205-55-r16.svg',
+  'assets/images/knowledge/hydroplaning-vi-sao-xe-truot-nuoc.svg',
+  'assets/images/knowledge/dao-lop-dinh-ky-khi-nao-va-the-nao.svg',
+  'assets/images/knowledge/thay-hai-lop-moi-lap-o-truc-sau.svg',
+  'assets/images/knowledge/michelin-primacy-5-vs-bridgestone-turanza-6.svg',
+  'assets/images/knowledge/michelin-primacy-5-vs-continental-ultracontact-uc7.svg',
+  'assets/images/knowledge/continental-uc7-vs-hankook-ventus-prime4.svg',
+  'assets/images/knowledge/michelin-primacy-5-vs-pilot-sport-5.svg',
+  'assets/images/knowledge/bridgestone-turanza-6-vs-potenza-sport.svg',
+  'assets/images/knowledge/continental-sportcontact-7-vs-michelin-pilot-sport-5.svg',
+  'assets/images/knowledge/hankook-ventus-prime4-vs-s1-evo3.svg',
+  'assets/images/knowledge/bridgestone-turanza-6-vs-t005a.svg',
+  'assets/images/knowledge/michelin-primacy-5-vs-primacy-4-plus.svg',
+  'assets/images/knowledge/goodyear-efficientgrip-performance-2-vs-primacy-5.svg',
+  'assets/images/knowledge/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.svg',
+  'assets/images/knowledge/ky-hieu-oe-homologation-lop-xe.svg',
+  'assets/images/knowledge/standard-load-vs-xl-extra-load.svg',
+  'assets/images/knowledge/runflat-vs-lop-thuong.svg',
+  'assets/images/knowledge/lo-self-sealing-vs-bo-va-khan-cap.svg',
+  'assets/images/knowledge/cong-nghe-foam-giam-on-lop-xe.svg',
+  'assets/images/knowledge/do-bam-duong-uot-vs-luc-can-lan.svg',
+  'assets/images/knowledge/nhan-do-on-lop-eu-vs-do-on-trong-cabin.svg',
+  'assets/images/knowledge/doc-bai-test-lop-doc-lap-va-quang-cao-hang.svg',
+  'assets/images/knowledge/utqg-vs-nhan-lop-eu.svg',
+  'assets/images/knowledge/lop-suv-ht-vs-at.svg',
+  'assets/images/knowledge/chon-lop-theo-di-pho-hay-cao-toc.svg',
+  'assets/images/knowledge/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.svg',
+  'assets/images/knowledge/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.svg',
+  'assets/images/knowledge/dau-phanh-hut-am-va-thoi-diem-thay.svg',
+  'assets/images/knowledge/nuoc-lam-mat-khong-chon-theo-mau.svg',
   'bai-viet/lop-dat-tien-co-phai-luon-tot-hon/index.html','bai-viet/dung-chon-lop-chi-vi-thuong-hieu/index.html','bai-viet/lop-mon-khi-nao-nen-thay/index.html','bai-viet/ap-suat-lop-khong-lay-theo-hong-lop/index.html',
   'bai-viet/doc-thong-so-lop-205-55-r16/index.html','bai-viet/hydroplaning-vi-sao-xe-truot-nuoc/index.html','bai-viet/dao-lop-dinh-ky-khi-nao-va-the-nao/index.html','bai-viet/thay-hai-lop-moi-lap-o-truc-sau/index.html',
   'bai-viet/michelin-primacy-5-vs-bridgestone-turanza-6/index.html','bai-viet/michelin-primacy-5-vs-continental-ultracontact-uc7/index.html','bai-viet/continental-uc7-vs-hankook-ventus-prime4/index.html',
   'bai-viet/michelin-primacy-5-vs-pilot-sport-5/index.html','bai-viet/bridgestone-turanza-6-vs-potenza-sport/index.html','bai-viet/continental-sportcontact-7-vs-michelin-pilot-sport-5/index.html',
-  'bai-viet/chon-dau-dong-co-khong-chi-nhin-5w30/index.html','bai-viet/dau-phanh-hut-am-va-thoi-diem-thay/index.html','bai-viet/nuoc-lam-mat-khong-chon-theo-mau/index.html'
+  'bai-viet/chon-dau-dong-co-khong-chi-nhin-5w30/index.html','bai-viet/dau-phanh-hut-am-va-thoi-diem-thay/index.html','bai-viet/nuoc-lam-mat-khong-chon-theo-mau/index.html',
+  'bai-viet/hankook-ventus-prime4-vs-s1-evo3/index.html',
+  'bai-viet/bridgestone-turanza-6-vs-t005a/index.html',
+  'bai-viet/michelin-primacy-5-vs-primacy-4-plus/index.html',
+  'bai-viet/goodyear-efficientgrip-performance-2-vs-primacy-5/index.html',
+  'bai-viet/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4/index.html',
+  'bai-viet/ky-hieu-oe-homologation-lop-xe/index.html',
+  'bai-viet/standard-load-vs-xl-extra-load/index.html',
+  'bai-viet/runflat-vs-lop-thuong/index.html',
+  'bai-viet/lo-self-sealing-vs-bo-va-khan-cap/index.html',
+  'bai-viet/cong-nghe-foam-giam-on-lop-xe/index.html',
+  'bai-viet/do-bam-duong-uot-vs-luc-can-lan/index.html',
+  'bai-viet/nhan-do-on-lop-eu-vs-do-on-trong-cabin/index.html',
+  'bai-viet/doc-bai-test-lop-doc-lap-va-quang-cao-hang/index.html',
+  'bai-viet/utqg-vs-nhan-lop-eu/index.html',
+  'bai-viet/lop-suv-ht-vs-at/index.html',
+  'bai-viet/chon-lop-theo-di-pho-hay-cao-toc/index.html',
+  'bai-viet/bao-gia-lop-gia-tron-goi-va-chi-phi-lap/index.html',
+  'bai-viet/lop-cao-cap-vs-tam-trung-chi-phi-moi-km/index.html',
 ];
 const missing = required.filter((file) => !fs.existsSync(path.join(root,file)));
 if (missing.length) { console.error('Missing build output:',missing); process.exit(1); }
@@ -102,17 +150,23 @@ const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), {
   const slug = raw.match(/^slug: *"([^"]+)" *$/m)?.[1] ?? '';
   const tagLine = raw.match(/^tags: *\[([^\]]*)\] *$/m)?.[1] ?? '';
   const tags = [...tagLine.matchAll(/"([^"]+)"/g)].map((match) => match[1]);
-  return { file: file.name, category, topicGroup, slug, tags };
+  const coverImage = raw.match(/^coverImage: "([^"]+)" *$/m)?.[1] ?? '';
+  return { file: file.name, category, topicGroup, slug, tags, coverImage };
 }).filter(Boolean);
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
 const taxonomyErrors = [];
+const coverUsage = new Map();
 for (const article of publishedArticles) {
   if (!['tires', 'maintenance', 'autocare', 'projects'].includes(article.category)) taxonomyErrors.push(`${article.file}: invalid category ${article.category}`);
   if (!validTopicGroups.has(article.topicGroup)) taxonomyErrors.push(`${article.file}: unknown topicGroup ${article.topicGroup}`);
-  if (!article.slug || !article.tags.length) taxonomyErrors.push(`${article.file}: missing slug or tags`);
+  if (!article.slug || !article.tags.length || !article.coverImage) taxonomyErrors.push(`${article.file}: missing slug, tags or cover image`);
+  if (article.coverImage) coverUsage.set(article.coverImage, [...(coverUsage.get(article.coverImage) || []), article.file]);
   const indexed = articleSearchDocs.find((item) => new URL(item.url).pathname.endsWith(`/bai-viet/${article.slug}/`));
   if (!indexed || indexed.category !== article.category || indexed.topicGroup !== article.topicGroup) taxonomyErrors.push(`${article.file}: category/topic metadata missing from search index`);
   if (indexed && article.tags.some((tag) => !(indexed.tags || []).includes(tag))) taxonomyErrors.push(`${article.file}: one or more tags missing from search index`);
+}
+for (const [cover, files] of coverUsage.entries()) {
+  if (files.length > 1) taxonomyErrors.push(`duplicate cover image ${cover}: ${files.join(', ')}`);
 }
 if (taxonomyErrors.length) {
   console.error('Knowledge taxonomy/search checks failed:', taxonomyErrors);
@@ -141,7 +195,7 @@ const checks=[
  ['four main domains',/TIRES[\s\S]*AUTOCARE[\s\S]*MAINTENANCE[\s\S]*PROJECTS/i.test(home)],
  ['published articles match generated routes',articleDirs===publishedSourceCount],
  ['search index contains metadata for every published article',articleSearchDocs.length===publishedSourceCount],
- ['every published article has valid category, topic group and tags',taxonomyErrors.length===0],
+ ['every published article has valid category, topic group, tags and a unique cover image',taxonomyErrors.length===0],
  ['robots points to sitemap',robots.includes('/lostproject/sitemap.xml')],
  ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],

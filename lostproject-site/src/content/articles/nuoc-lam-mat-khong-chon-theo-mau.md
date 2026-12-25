@@ -7,7 +7,7 @@ topicGroup: coolant
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-23
-coverImage: "assets/images/maintenance/maintenance-workshop.webp"
+coverImage: "assets/images/knowledge/nuoc-lam-mat-khong-chon-theo-mau.svg"
 coverAlt: "Khu vực kỹ thuật bảo dưỡng hệ thống làm mát ô tô"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"

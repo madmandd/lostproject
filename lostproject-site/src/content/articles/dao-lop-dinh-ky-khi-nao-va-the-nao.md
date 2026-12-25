@@ -7,7 +7,7 @@ topicGroup: tire-maintenance
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-24
-coverImage: "assets/images/tires/tires-stack.webp"
+coverImage: "assets/images/knowledge/dao-lop-dinh-ky-khi-nao-va-the-nao.svg"
 coverAlt: "Bộ lốp ô tô được xếp trong khu vực kiểm tra và bảo dưỡng"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
