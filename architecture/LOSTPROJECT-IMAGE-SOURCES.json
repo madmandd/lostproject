@@ -354,6 +354,42 @@
       "source": "https://images.unsplash.com/photo-1781890381002-8cdb499b406a",
       "description": "Hand washing a dark BMW E46 with soap suds",
       "width": 1600
+    },
+    {
+      "file": "autocare-snow-foam-cover.webp",
+      "path": "autocare/autocare-snow-foam-cover.webp",
+      "photographer": "Clarence Tioh",
+      "page": "https://unsplash.com/photos/a-dark-car-being-washed-with-foam-and-water-kQdY2pR-ic8",
+      "source": "https://images.unsplash.com/photo-1762933855598-273a51b47649",
+      "description": "A dark car being washed with foam and water",
+      "width": 1600
+    },
+    {
+      "file": "snow-foam-cannon.webp",
+      "path": "knowledge/photography/snow-foam-cannon.webp",
+      "photographer": "Anastase Maragos",
+      "page": "https://unsplash.com/photos/wall-mounted-hose-reel-and-foam-cannon-stRWZxXGDnE",
+      "source": "https://images.unsplash.com/photo-1782235869333-096a75594e57",
+      "description": "Wall-mounted hose reel and foam cannon equipment",
+      "width": 1600
+    },
+    {
+      "file": "snow-foam-application.webp",
+      "path": "knowledge/photography/snow-foam-application.webp",
+      "photographer": "Willian Cittadin",
+      "page": "https://unsplash.com/photos/two-cars-being-washed-with-foam-DtrI63-Z46I",
+      "source": "https://images.unsplash.com/photo-1761312834165-c27d037b3a6b",
+      "description": "Two cars being washed with foam",
+      "width": 1600
+    },
+    {
+      "file": "snow-foam-rinse.webp",
+      "path": "knowledge/photography/snow-foam-rinse.webp",
+      "photographer": "RN Studiox Official",
+      "page": "https://unsplash.com/photos/black-car-being-washed-with-water-c9QxkSh-L0g",
+      "source": "https://images.unsplash.com/photo-1795165308681-373caf3c3640",
+      "description": "Black car being washed with water and soap suds",
+      "width": 1600
     }
   ]
 }
