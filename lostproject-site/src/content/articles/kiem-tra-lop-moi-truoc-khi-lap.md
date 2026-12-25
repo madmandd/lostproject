@@ -1,74 +1,98 @@
 ---
 title: "Nhận lốp mới tại xưởng: 8 điểm cần kiểm tra trước khi lắp"
 slug: "kiem-tra-lop-moi-truoc-khi-lap"
-description: "Checklist kiểm tra đúng kích thước, chỉ số tải/tốc độ, mã DOT, ký hiệu OE, tình trạng hông lốp và chiều lắp trước khi lốp lên mâm."
+description: "Checklist nhận lốp gồm đúng mã, size, tải/tốc độ, DOT/TIN, tình trạng hông–bead–mặt gai, tính đồng bộ, điều kiện lưu kho và nghiệm thu sau khi lắp."
 category: tires
-topicGroup: selection
+topicGroup: condition
 status: published
 pubDate: 2026-12-25
-updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp"
-coverAlt: "Kỹ thuật viên lắp lốp ô tô lên mâm bằng máy chuyên dụng"
+updatedAt: "2026-12-25T22:22:00+07:00"
+coverImage: "assets/images/tires/new-tire-inspection.webp"
+coverAlt: "Lốp ô tô mới đặt tại khu vực kiểm tra trước khi lắp"
 author: "LostProject Editorial"
-readingTime: "6 phút đọc"
-tags: ["mua lốp", "kiểm tra lốp mới", "DOT", "chỉ số tải", "lắp lốp"]
+readingTime: "10 phút đọc"
+tags: ["kiểm tra lốp mới", "DOT/TIN", "Load Index", "lắp lốp", "nghiệm thu"]
 featured: false
 facebookCopy: |
-  Trước khi lốp mới được lắp lên mâm, hãy kiểm tra đủ thông tin trên từng chiếc.
+  Lốp mới không chỉ cần đúng kích thước và còn nguyên nilon.
 
-  Đúng kích thước chưa đủ. Cần xác nhận chỉ số tải và tốc độ, mã DOT, phiên bản OE nếu xe yêu cầu, tình trạng hông/gai, chiều quay và cấu hình trước/sau.
+  Trước khi lắp, hãy đối chiếu mã sản phẩm, size, tải/tốc độ, DOT/TIN, hông lốp, bead, mặt gai và tình trạng lưu kho. Sau khi lắp cần kiểm tra kín khí, chiều quay, áp suất, cân bằng và TPMS.
 
-  Chụp lại mã DOT và ghi nhận mã sản phẩm sẽ giúp bạn đối chiếu khi cần bảo hành hoặc tra cứu sau này.
-
-  #LostProject #TireBuying #TireInspection
+  #LostProject #TireInspection #NewTyres
 sources:
-  - title: "USTMA – Replacing Your Tires"
-    url: "https://www.ustires.org/tire-care-safety/replacing-tires"
-    supports: "Yêu cầu kiểm tra đúng kích thước, chỉ số tải và tốc độ theo thông số của xe; hướng dẫn khi thay ít hơn bốn lốp."
-  - title: "NHTSA – Tire Safety Ratings and Awareness"
+  - title: "Michelin – Visual Inspection Before Mounting"
+    url: "https://www.michelinman.com/auto/auto-tips-and-advice/tire-maintenance/visual-inspection"
+    supports: "Danh sách kiểm tra lốp trước khi lắp, gồm bead, hư hỏng cấu trúc, rim compatibility và loại trừ lốp có lỗi."
+  - title: "USTMA – Tire Facts"
+    url: "https://www.ustires.org/tires-101/tire-facts"
+    supports: "Điều kiện lưu kho phù hợp: nơi mát, khô, thông thoáng, tránh nắng, nhiệt và hóa chất/nguồn ozone; dấu hiệu tình trạng cần người có chuyên môn kiểm tra."
+  - title: "NHTSA – Tire Safety"
     url: "https://www.nhtsa.gov/vehicle-safety/tires"
-    supports: "Cách đọc bốn chữ số cuối của TIN/DOT để xác định tuần và năm sản xuất, cùng hướng dẫn kiểm tra và bảo dưỡng lốp."
-  - title: "Michelin – Tire Load Rating and Speed Rating"
-    url: "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-load-rating-speed-rating"
-    supports: "Ý nghĩa chỉ số tải và tốc độ trên hông lốp, vị trí tra thông số khuyến nghị ở tem xe và sổ tay."
-  - title: "Continental – Fitting tyres"
-    url: "https://www.continental-tires.com/au/en/tyre-knowledge/fitting-tires/"
-    supports: "Kiểm tra chiều quay directional, mặt OUTSIDE của asymmetric và các bước quan sát khi lắp bánh."
+    supports: "Mã TIN/DOT nhận diện lốp và lưu ý kiểm tra tình trạng, nhãn thông số; không suy ra một hạn sử dụng chung từ ngày sản xuất."
+  - title: "USTMA – Replacing Tires"
+    url: "https://www.ustires.org/tire-care-safety/replacing-tires"
+    supports: "Xác nhận kích thước, load index và speed rating theo thông số xe; không thay lốp bằng sản phẩm có khả năng tải thấp hơn."
 ---
 
-Đừng đợi đến khi lốp đã lên mâm mới bắt đầu kiểm tra. Trước khi lắp, bạn có thể đối chiếu từng chiếc với tem thông số trên xe, mã sản phẩm trên báo giá và tình trạng thực tế. Đây là thời điểm dễ phát hiện nhầm kích thước, thiếu chỉ số, sai phiên bản hoặc hư hỏng nhìn thấy được.
+## “Lốp mới” cần được kiểm tra trước khi đưa lên mâm
+
+Lốp chưa chạy trên đường không đồng nghĩa tự động đạt yêu cầu. Trong quá trình vận chuyển, lưu kho hoặc thao tác, lốp vẫn có thể bị móp biến dạng, hỏng bead, rách hông, cắt gai hoặc nhiễm dầu/hóa chất. Một sản phẩm đúng mã nhưng có hư hỏng cấu trúc vẫn không nên lắp lên xe.
+
+Việc kiểm tra nên thực hiện trước khi đưa lốp lên máy ra vào, để người mua và xưởng xác nhận tình trạng ngay khi nhận hàng.
 
 <figure class="article-photo-collage">
-  <img src="/lostproject/assets/images/knowledge/editorial/kiem-tra-lop-moi-truoc-khi-lap.webp" alt="Thao tác lắp lốp mới, đo gai và đọc thông số hông lốp." width="1600" height="900" loading="lazy" />
-  <figcaption>Ảnh tư liệu về quy trình chuẩn bị lốp mới; vẫn phải kiểm tra trực tiếp từng lốp. Ảnh tư liệu: <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> / Unsplash.</figcaption>
+  <img src="/lostproject/assets/images/knowledge/editorial/kiem-tra-lop-moi-truoc-khi-lap.webp" alt="Lốp ô tô mới và dụng cụ kiểm tra tình trạng bánh xe." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu minh họa việc tiếp nhận và kiểm tra lốp; không phải hình ảnh hàng hóa của một nhà bán cụ thể. Ảnh: <a href="https://unsplash.com/photos/new-car-tire-standing-in-a-workshop-8s0m0wQW6cA" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
 </figure>
 
-## Checklist 8 điểm trước khi lắp
+## 8 điểm kiểm tra khi nhận lốp
 
-**1. Kích thước có đúng không?** So mã trên hông lốp mới với tem thông số ở cột cửa, nắp bình xăng hoặc sổ tay. Nếu xe có cấu hình staggered (trước/sau khác kích thước), đối chiếu từng trục riêng.
+| # | Hạng mục | Cách xác minh | Dấu hiệu cần dừng lắp |
+|---|---|---|---|
+| 1 | Mã sản phẩm | Đối chiếu hãng, dòng, size, phiên bản với báo giá/đơn hàng | Sai dòng, sai size hoặc nhầm bản OE/XL/run-flat |
+| 2 | Size | Đọc toàn bộ mã trên hông lốp | Size không nằm trong lựa chọn được xe phê duyệt |
+| 3 | Load Index / Speed Symbol | So với tem xe và tài liệu OEM | Tải/tốc độ thấp hơn yêu cầu hoặc sai cấu hình trục |
+| 4 | DOT/TIN | Ghi lại bốn số cuối của mã date code | Mã không đọc được, bị mài/xóa hoặc có dấu hiệu bất thường |
+| 5 | Hông lốp và mặt gai | Quan sát đủ vòng 360°, cả hai bên | Phồng, cắt sâu, nứt, lộ bố, dị vật hoặc biến dạng nghi ngờ |
+| 6 | Bead | Quan sát hai mép bead trước khi lắp | Rách, biến dạng, cao su bong hoặc hư hại do vận chuyển |
+| 7 | Tính đồng bộ | So sánh bốn lốp cùng trục/bộ: mã, cấu hình, ngày sản xuất, công nghệ | Giao sai hỗn hợp sản phẩm hoặc khác phiên bản không được phép |
+| 8 | Lưu kho và dấu vết | Kiểm tra bề mặt, biến dạng, nhiễm dầu/hóa chất, ánh nắng/nhiệt | Có hư hại, lão hóa hoặc biến dạng cần chuyên gia đánh giá |
 
-**2. Chỉ số tải và tốc độ có đạt yêu cầu không?** Hai lốp có cùng kích thước vẫn có thể khác chỉ số tải hoặc tốc độ. Không tự chọn chỉ số thấp hơn cấu hình nhà sản xuất quy định; việc nâng cấp chỉ số cũng cần xem ứng dụng và tải trọng.
+## 1. Kiểm tra đúng mã, không chỉ đúng tên thương hiệu
 
-**3. Mã DOT/TIN có đọc được không?** Bốn chữ số cuối của TIN thường cho biết tuần và năm sản xuất đối với lốp thuộc hệ thống đánh dấu này. Mã đầy đủ có thể chỉ nằm ở một bên hông, vì vậy cần kiểm tra trước khi lắp. Ngày sản xuất là một yếu tố cần ghi nhận, không tự nó kết luận lốp tốt hay xấu.
+Một dòng lốp có thể có nhiều biến thể cùng tên thương mại: size khác, LI/SI khác, SL/XL, run-flat, self-sealing, OE marking hoặc cấu trúc dành cho thị trường khác. Người mua nên yêu cầu mã sản phẩm đầy đủ và ghi trên phiếu giao hàng, không chỉ ghi tên thương hiệu và dòng lốp.
 
-**4. Có ký hiệu OE hoặc phiên bản đặc biệt không?** Nếu xe yêu cầu mã homologation hoặc cấu hình lốp đặc thù, hãy so đúng mã được khuyến nghị. Một dấu OE không thay thế việc kiểm tra kích thước, tải và tốc độ.
+Đối chiếu theo tem xe trước. Nếu xe dùng trước/sau khác kích thước, phải kiểm tra từng trục. USTMA khuyến nghị lốp thay thế phải cùng size, load index và speed rating theo yêu cầu xe trong phạm vi hướng dẫn của tổ chức này.
 
-**5. Hông lốp, gai và mép tanh có nguyên vẹn?** Kiểm tra vết cắt, phồng, nứt, biến dạng, vật nhọn, mép tanh và phần cao su có dấu hiệu hư hại. Nếu nghi có lỗi kết cấu, không lắp để “chạy thử”.
+## 2. Đọc DOT/TIN để biết tuần và năm sản xuất
 
-**6. Bốn lốp có đồng nhất theo yêu cầu xe?** Kiểm tra model, kích thước, chỉ số và cấu hình trước/sau. Đừng chỉ so logo thương hiệu; một hãng có nhiều dòng và phiên bản khác nhau.
+Trên lốp hiện đại, bốn chữ số cuối của TIN/DOT biểu thị tuần và năm sản xuất. Ví dụ, số 2425 tương ứng tuần thứ 24 của năm 2025. Mã đầy đủ có thể chỉ được đúc ở một bên hông; cần kiểm tra đúng vị trí.
 
-**7. Chiều lắp có đúng?** Với directional, kiểm tra mũi tên ROTATION. Với asymmetric, đặt mặt OUTSIDE ra ngoài. Nếu lốp có cả hai dấu, phải đáp ứng cả hai.
+Ngày sản xuất là thông tin truy xuất, không phải một “hạn sử dụng” chung cho mọi thương hiệu. Không nên tự kết luận lốp phải bỏ sau một số năm cố định chỉ dựa vào DOT. Hãy đối chiếu quy định nhà sản xuất, điều kiện lưu kho, dấu hiệu lão hóa và tình trạng thực tế.
 
-**8. Báo giá và thông tin nhận hàng đã khớp?** Đối chiếu số lượng, mã lốp, chi phí lắp, van, cân bằng và hạng mục được báo trước. Lưu ảnh DOT và hóa đơn/mã hàng để tiện tra cứu.
+## 3. Bead là vùng không được bỏ qua
 
-## Đọc tuổi lốp đúng cách
+Bead là vùng mép lốp tiếp xúc với vành mâm để tạo độ kín và giữ lốp đúng vị trí. Rách hoặc biến dạng ở bead có thể làm lốp không ngồi đúng, rò khí hoặc rung. Michelin yêu cầu kiểm tra bead trước khi lắp và không lắp lốp có hư hỏng cấu trúc.
 
-NHTSA hướng dẫn dùng bốn chữ số cuối của Tire Identification Number để nhận biết tuần và năm sản xuất. Ví dụ, “3525” biểu thị tuần thứ 35 của năm 2025. Không nên lấy một mốc tuổi cố định áp dụng cho mọi thương hiệu, điều kiện lưu kho và mọi thị trường. Hãy hỏi nhà sản xuất về khuyến nghị tuổi thọ và lưu kho cho sản phẩm cụ thể, đồng thời kiểm tra tình trạng vật lý.
+Không cố dùng máy ra vào lốp để “ép” một bead bị hư vào mâm. Nếu thấy rách, nứt, tách lớp hoặc biến dạng nghi ngờ, cần dừng và nhờ kỹ thuật viên đánh giá.
 
-## Sau khi lắp vẫn còn việc cần xác nhận
+## 4. Lưu kho cũng là một phần của chất lượng
 
-Yêu cầu kiểm tra độ kín khí, áp suất nguội theo tem xe, cân bằng cụm bánh, van và cảm biến TPMS nếu có. Nếu xe có hệ thống giám sát áp suất hoặc yêu cầu khởi tạo sau khi thay lốp, hãy xác nhận quy trình với tài liệu đúng đời xe.
+USTMA khuyến nghị lưu lốp ở nơi sạch, khô, mát và thông thoáng; tránh ánh nắng trực tiếp, nhiệt độ khắc nghiệt, dầu mỏ, dung môi và các nguồn tạo ozone. Những điều kiện này có thể ảnh hưởng tới hợp chất cao su và tuổi thọ sản phẩm.
 
-**Kết luận:** Kiểm tra lốp trước khi lắp là bước đối chiếu mã hàng và kiểm tra an toàn, không phải thủ tục hình thức. Hãy lưu lại thông tin từng lốp, yêu cầu giải thích khi mã không khớp và chỉ cho phép lắp khi cấu hình đã được xác nhận.
+Không thể xác định chất lượng lốp chỉ bằng việc nhìn DOT mới hay cũ. Cần xét cả lịch sử lưu kho, bề mặt, biến dạng và chính sách nhà sản xuất.
 
-*Giới hạn: checklist không thay thế kiểm tra của kỹ thuật viên. Cấu hình, ký hiệu OE, áp suất và yêu cầu TPMS phụ thuộc phiên bản, năm sản xuất và thị trường của xe.*
+## 5. Nghiệm thu sau khi lắp
+
+Khi lốp đã lắp lên mâm, cần kiểm tra tương thích mâm/lốp, bead seating, kín khí, chiều quay hoặc mặt INSIDE/OUTSIDE, cân bằng và áp suất nguội. Nếu xe dùng TPMS, xác minh cảm biến/van, ID và relearn theo đúng hệ thống xe.
+
+Trước khi thanh toán, người mua nên giữ lại:
+- Báo giá/phiếu giao có mã sản phẩm đầy đủ.
+- Ảnh mã DOT/TIN của từng lốp.
+- Phiếu dịch vụ ghi vị trí lắp, áp suất, cân bằng và TPMS.
+- Hóa đơn và điều kiện bảo hành/đổi trả.
+- Biên bản hoặc ảnh nếu phát hiện lỗi trước lắp.
+
+**Kết luận:** Kiểm tra lốp mới nên diễn ra trước khi lắp, không phải sau khi phát hiện xe rung hoặc rò khí. Đúng mã, đúng tải, đúng ngày truy xuất và bead/hông/mặt gai không hư hỏng mới là điểm bắt đầu; sau đó cần nghiệm thu lắp đặt.
+
+*Giới hạn: ngày sản xuất không tự xác định hạn sử dụng. Quyết định nhận/loại phải dựa trên hư hỏng thực tế, điều kiện lưu kho, yêu cầu của nhà sản xuất và chính sách bán hàng áp dụng.*
