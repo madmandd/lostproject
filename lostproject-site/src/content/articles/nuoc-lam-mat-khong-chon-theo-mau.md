@@ -23,11 +23,11 @@ facebookCopy: |
   #LostProject #Coolant #BaoDuongOTo
 sources:
   - title: "BASF GLYSANTIN – Usage and Maintenance FAQ"
-    url: "https://www.glysantin.com/global/en/faq/usage-maintenance"
-    supports: "Màu coolant không xác định tính chất hóa học/tương thích; cần theo yêu cầu của nhà sản xuất xe và tiêu chuẩn sản phẩm."
-  - title: "ASTM D3306-20 – Standard Specification for Glycol Base Engine Coolant"
-    url: "https://store.astm.org/d3306-20.html"
-    supports: "Phạm vi và yêu cầu của coolant nền ethylene glycol/propylene glycol cho ô tô và xe hạng nhẹ; phân biệt dạng concentrate và prediluted."
+    url: "https://www.basf.com/eastafrica/en/products/campaign/coolant"
+    supports: "BASF nêu rõ màu sắc không cho biết tính chất hóa học/kỹ thuật của coolant; cần dựa trên hiệu năng và specification/approval của nhà sản xuất xe."
+  - title: "ASTM D3306-21 – Standard Specification for Glycol Base Engine Coolant for Automobile and Light-Duty Service"
+    url: "https://store.astm.org/d3306-21.html"
+    supports: "Phạm vi và yêu cầu đối với coolant nền ethylene glycol/propylene glycol cho ô tô và xe hạng nhẹ; phân biệt dạng concentrate và prediluted. ASTM D3306-21 là phiên bản được ASTM hiển thị là Active; tiêu chuẩn này không thay thế phê duyệt coolant riêng của OEM."
   - title: "Toyota Camry 2023 Owner's Manual – Engine coolant"
     url: "https://techinfo.toyota.com/t3Portal/document/om-s/OM06244U/pdf/OM06244U.pdf"
     supports: "Ví dụ chỉ dẫn OEM về kiểm tra/bổ sung coolant, loại dung dịch được khuyến nghị và cảnh báo không mở nắp khi động cơ nóng; chỉ áp dụng cho xe trong tài liệu."
