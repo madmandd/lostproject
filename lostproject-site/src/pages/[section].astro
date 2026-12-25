@@ -89,6 +89,12 @@ const knowledgeTopicStats = knowledgeCategoryKeys.flatMap((key) => knowledgeCate
   count: publishedArticles.filter((post) => post.data.category === key && post.data.topicGroup === group.id).length,
 }))).filter((group) => group.count > 0);
 const knowledgeTags = [...new Set(publishedArticles.flatMap((post) => post.data.tags))].sort((a, b) => a.localeCompare(b, 'vi'));
+const toSearchText = (body) => body
+  .replace(/<figure\b[\s\S]*?<\/figure>/gi, ' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/!\[[^\]]*\]\([^)]+\)/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim();
 ---
 <SiteLayout title={`${page.eyebrow.split('/').pop()?.trim() || 'LostProject'} | LostProject`} description={page.description}>
   <div class="page-wrap">
@@ -154,7 +160,7 @@ const knowledgeTags = [...new Set(publishedArticles.flatMap((post) => post.data.
             showTags
             title={post.data.title}
             summary={post.data.description}
-          searchText={post.body}
+          searchText={toSearchText(post.body)}
             date={post.data.pubDate.toLocaleDateString('vi-VN')}
             image={post.data.coverImage}
             alt={post.data.coverAlt}

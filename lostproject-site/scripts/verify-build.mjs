@@ -75,7 +75,8 @@ walk(root);
 const imageErrors=[];
 for(const file of htmlFiles){
   const html=fs.readFileSync(file,'utf8');
-  for(const tag of [...html.matchAll(/<img\b[^>]*>/gi)].map(x=>x[0])){
+  const markupForImageScan = html.replace(/\sdata-knowledge-search="[^"]*"/gi, ' ');
+  for(const tag of [...markupForImageScan.matchAll(/<img\b[^>]*>/gi)].map(x=>x[0])){
     const src=tag.match(/\bsrc="([^"]*)"/i)?.[1]??'';
     const alt=tag.match(/\balt="([^"]*)"/i)?.[1]?.trim()??'';
     if(!src)imageErrors.push(`${path.relative(root,file)}: img missing src`);
