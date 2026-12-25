@@ -4,7 +4,7 @@ Phiên bản 1.0 · 23/12/2026
 
 ## Cách dùng
 
-Đây là bản đồ biên tập và tăng trưởng nội dung, không phải lịch tự động xuất bản 100 bài. Thư viện hiện có 46 bài `published` (38 bài về lốp, 8 bài bảo dưỡng). Bản roadmap vẫn là khung ưu tiên, không phải lịch xuất bản hàng loạt; các chủ đề đã có bài tương ứng được ghi nhận bên dưới. Mỗi bài mới phải qua nghiên cứu nguồn, đối chiếu đúng ứng dụng và CI trước khi chuyển sang `published`.
+Đây là bản đồ biên tập và tăng trưởng nội dung, không phải lịch tự động xuất bản 100 bài. Thư viện hiện có 47 bài `published` (38 bài về lốp, 8 bài bảo dưỡng và 1 bài chăm sóc xe). Bản roadmap vẫn là khung ưu tiên, không phải lịch xuất bản hàng loạt; các chủ đề đã có bài tương ứng được ghi nhận bên dưới. Mỗi bài mới phải qua nghiên cứu nguồn, đối chiếu đúng ứng dụng và CI trước khi chuyển sang `published`.
 
 **Mã ý định:** A = thu hút người có vấn đề/câu hỏi; T = xây niềm tin bằng giải thích và bằng chứng; C = hỗ trợ quyết định mua/sửa/chọn dịch vụ; R = chăm sóc sau mua/sau dịch vụ và quay lại.
 
@@ -12,7 +12,7 @@ Phiên bản 1.0 · 23/12/2026
 
 Không dùng marketing để tạo nỗi sợ giả, tự khen dịch vụ, dựng review, bịa giá hoặc biến bài kiến thức thành quảng cáo. CTA tốt là bước kiểm tra, tài liệu cần xem, câu hỏi cần hỏi xưởng hoặc tiêu chí ra quyết định.
 
-### Trạng thái triển khai tại 25/12/2026
+### Trạng thái triển khai tại 26/12/2026
 
 Cụm bổ sung về hiệu năng động cơ và hệ thống xả được phát triển ngoài 100 chủ đề ban đầu do phát hiện khoảng trống nội dung kỹ thuật. Năm bài đã xuất bản được ghi nhận ở mục bổ sung sau danh mục, không thay đổi thứ tự hoặc số hiệu của roadmap gốc.
 
@@ -189,7 +189,7 @@ Các bài dưới đây mở rộng Knowledge sang kỹ thuật chăm sóc xe th
 
 | Chủ đề | Topic group | Ưu tiên | Ý định | Trạng thái |
 |---|---|:---:|:---:|---|
-| Rửa xe đúng quy trình: giảm nguy cơ xước sơn từ bước đầu tiên | washing | P0 | A/T | Batch 7 — bài đầu tiên, đang kiểm tra |
+| Rửa xe đúng quy trình: giảm nguy cơ xước sơn từ bước đầu tiên | washing | P0 | A/T | Đã xuất bản: `rua-xe-dung-quy-trinh-tranh-xuoc-son` |
 | Bọt tuyết nhiều có làm sạch tốt hơn? Surfactant, pha loãng và dwell time | washing | P1 | T | Backlog |
 | Water spot: cặn khoáng trên bề mặt hay clearcoat đã bị etching? | paint | P0 | A | Backlog |
 | Phân chim, xác côn trùng và nhựa cây: xử lý trước khi ăn mòn sơn | washing | P0 | A | Backlog |
