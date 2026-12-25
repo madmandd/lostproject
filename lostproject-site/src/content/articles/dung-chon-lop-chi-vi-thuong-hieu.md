@@ -12,7 +12,7 @@ coverAlt: "Chi tiết mâm hợp kim và lốp xe"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["chọn lốp", "mã sản phẩm", "thông số lốp", "homologation"]
-featured: true
+featured: false
 facebookCopy: |
   Chọn Michelin, Bridgestone hay Continental chưa phải là bước cuối.
 
