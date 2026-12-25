@@ -7,8 +7,8 @@ export interface KnowledgeFreshness {
 
 /**
  * Distinguishes a newly published article, a recently revised article,
- * and an established reference. Dates are compared at UTC-day precision so
- * build machines in different time zones do not produce different labels.
+ * and an established reference. Publication/update instants are compared as dates,
+ * while age windows are calculated at UTC-day precision for stable static builds.
  */
 export function getKnowledgeFreshness(
   pubDate: Date,
@@ -35,10 +35,12 @@ export function getKnowledgeFreshness(
 }
 
 export function formatKnowledgeDate(value: Date): string {
+  const hasTime = value.getUTCHours() !== 0 || value.getUTCMinutes() !== 0 || value.getUTCSeconds() !== 0;
   return new Intl.DateTimeFormat('vi-VN', {
     day: '2-digit',
     month: '2-digit',
     year: 'numeric',
-    timeZone: 'UTC',
+    ...(hasTime ? { hour: '2-digit', minute: '2-digit', hour12: false } : {}),
+    timeZone: 'Asia/Ho_Chi_Minh',
   }).format(value);
 }
