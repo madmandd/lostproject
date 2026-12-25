@@ -50,7 +50,7 @@ sources:
 
 ## Không có mẫu thắng mọi phép đo
 
-Goodyear EfficientGrip Performance 2 và Michelin Primacy 5 đều là lốp mùa hè cho xe du lịch, nhưng không thể kết luận mẫu nào tốt hơn chỉ bằng thương hiệu, điểm tổng hợp hoặc một con số tuổi thọ. Bài ADAC 2026 là điểm so sánh trực tiếp hữu ích vì cả hai được thử trên cùng xe Audi A4, cùng cỡ 225/50 R17 và cùng điều kiện thử nghiệm.
+Goodyear EfficientGrip Performance 2 và Michelin Primacy 5 đều là lốp mùa hè cho xe du lịch, nhưng không thể kết luận mẫu nào tốt hơn chỉ bằng thương hiệu, điểm tổng hợp hoặc một con số tuổi thọ. Bài ADAC 2026 là điểm so sánh trực tiếp hữu ích vì cả hai được thử trên cùng xe Audi A4, cùng cỡ 225/50 R17 và cùng service description 98W.
 
 <figure class="article-photo-collage">
   <img src="/lostproject/assets/images/knowledge/editorial/goodyear-efficientgrip-performance-2-vs-primacy-5.webp" alt="Đường ướt, mặt gai lốp và bánh xe du lịch." width="1600" height="900" loading="lazy" />
@@ -85,8 +85,8 @@ ADAC chấm tổng thể theo trọng số 70% an toàn và 30% môi trường; 
 Tyre Reviews ghi nhận bốn chương trình thử có cả hai mẫu trong giai đoạn 2024–2026: Autozurnal 2026, ADAC 2026, DEKRA 2025 và TÜV SÜD/DEKRA 2024. Tổng hợp của trang này chia kết quả chung 2–2; Goodyear thường có kết quả khô tốt hơn trong một số phép đo, Michelin có lợi thế ở một số phép đo aquaplaning và abrasion. Đây là bảng tổng hợp của một đơn vị biên tập, không phải một bài test duy nhất.
 
 Cần đọc kỹ nguồn của từng chương trình:
-- TÜV SÜD 2024 ghi nhận Michelin cung cấp Primacy 5, còn TÜV SÜD mua các lốp đối thủ trên thị trường. Báo cáo không tự đưa ra một thứ hạng tổng thể như bảng tổng hợp của Tyre Reviews.
-- DEKRA 2025 là thử nghiệm mài mòn do Michelin đặt hàng. Nó hữu ích để xem abrasion và tuổi thọ dự báo trong cấu hình đó, nhưng không phải bài thử toàn diện về phanh, handling hay aquaplaning.
+- Trong bộ dữ liệu 2024, TÜV SÜD ghi Michelin cung cấp Primacy 5, còn các lốp đối thủ được TÜV SÜD mua trên thị trường để đo phanh và lực cản lăn. Phần DEKRA đo mài mòn trong cùng bộ dữ liệu là một thử nghiệm riêng do Michelin đặt hàng. TÜV SÜD và DEKRA không tự đưa ra một thứ hạng tổng thể như cách Tyre Reviews tự tổng hợp.
+- DEKRA 2025 cũng là thử nghiệm mài mòn do Michelin đặt hàng, trên cỡ 215/55 R18 và xe VW ID.3. Hai thử nghiệm DEKRA này hữu ích để đọc abrasion/tuổi thọ dự báo trong cấu hình tương ứng, nhưng không phải bài thử toàn diện về phanh, handling hay aquaplaning.
 - ADAC 2026 là phép thử độc lập cùng kích thước và có dữ liệu cho nhiều chỉ tiêu; vì thế nên dùng nó làm mốc so trực tiếp chính, sau đó mới đọc các bài khác để xem xu hướng có lặp lại không.
 
 Không được cộng mọi vị trí xếp hạng thành một “điểm thắng” duy nhất nếu chưa xem cách tính, loại phép đo và mức độ độc lập của từng chương trình.
