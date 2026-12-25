@@ -84,6 +84,10 @@ jobs:
           download_image "https://images.unsplash.com/photo-1683647115932-b33455fe6a3e" "lostproject-site/public/assets/images/knowledge/photography/wash-pre-rinse.webp" 1600
           download_image "https://images.unsplash.com/photo-1694678505383-676d78ea3b96" "lostproject-site/public/assets/images/knowledge/photography/wash-contact.webp" 1600
           download_image "https://images.unsplash.com/photo-1781890381002-8cdb499b406a" "lostproject-site/public/assets/images/knowledge/photography/wash-rinse.webp" 1600
+          download_image "https://images.unsplash.com/photo-1762933855598-273a51b47649" "lostproject-site/public/assets/images/autocare/autocare-snow-foam-cover.webp" 1600
+          download_image "https://images.unsplash.com/photo-1782235869333-096a75594e57" "lostproject-site/public/assets/images/knowledge/photography/snow-foam-cannon.webp" 1600
+          download_image "https://images.unsplash.com/photo-1761312834165-c27d037b3a6b" "lostproject-site/public/assets/images/knowledge/photography/snow-foam-application.webp" 1600
+          download_image "https://images.unsplash.com/photo-1795165308681-373caf3c3640" "lostproject-site/public/assets/images/knowledge/photography/snow-foam-rinse.webp" 1600
 
 
 

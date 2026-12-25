@@ -220,6 +220,34 @@
       "page": "https://unsplash.com/photos/hand-washing-a-dark-bmw-car-with-soap-suds-tGM8nCQdnq0",
       "description": "Rửa tay một chiếc BMW E46 màu tối",
       "alt": "Thân xe BMW E46 màu tối được rửa tay với dung dịch bọt"
+    },
+    "snow_foam_cover": {
+      "path": "autocare/autocare-snow-foam-cover.webp",
+      "photographer": "Clarence Tioh",
+      "page": "https://unsplash.com/photos/a-dark-car-being-washed-with-foam-and-water-kQdY2pR-ic8",
+      "description": "Xe màu tối được phủ dung dịch bọt trong quá trình rửa",
+      "alt": "Thân xe màu tối đang được phủ dung dịch bọt rửa xe"
+    },
+    "snow_foam_cannon": {
+      "path": "knowledge/photography/snow-foam-cannon.webp",
+      "photographer": "Anastase Maragos",
+      "page": "https://unsplash.com/photos/wall-mounted-hose-reel-and-foam-cannon-stRWZxXGDnE",
+      "description": "Thiết bị foam cannon và cuộn dây cấp nước",
+      "alt": "Thiết bị foam cannon gắn trên tường cạnh cuộn dây cấp nước"
+    },
+    "snow_foam_application": {
+      "path": "knowledge/photography/snow-foam-application.webp",
+      "photographer": "Willian Cittadin",
+      "page": "https://unsplash.com/photos/two-cars-being-washed-with-foam-DtrI63-Z46I",
+      "description": "Hai ô tô đang được phủ bọt trong khu vực rửa xe",
+      "alt": "Hai xe đang được phủ dung dịch bọt trước khi xả rửa"
+    },
+    "snow_foam_rinse": {
+      "path": "knowledge/photography/snow-foam-rinse.webp",
+      "photographer": "RN Studiox Official",
+      "page": "https://unsplash.com/photos/black-car-being-washed-with-water-c9QxkSh-L0g",
+      "description": "Xe màu đen được xịt nước rửa sạch bọt",
+      "alt": "Nước đang được xịt lên thân xe màu đen để rửa trôi bọt"
     }
   },
   "articles": {
@@ -692,6 +720,16 @@
       ],
       "alt": "Các bước xả trôi bụi bẩn, rửa tiếp xúc và làm sạch thân xe.",
       "caption": "Ảnh tư liệu minh họa quy trình rửa ngoại thất; không phải ảnh một ca dịch vụ hoặc thử nghiệm của LOSTPROJECT."
+    },
+    "bot-tuyet-surfactant-ty-le-pha-dwell-time": {
+      "cover": "snow_foam_cover",
+      "tiles": [
+        "snow_foam_cannon",
+        "snow_foam_application",
+        "snow_foam_rinse"
+      ],
+      "alt": "Thiết bị tạo bọt, lớp dung dịch trên thân xe và bước xả rửa trong quá trình pre-wash.",
+      "caption": "Ảnh tư liệu minh họa thiết bị và các trạng thái khi dùng snow foam; không phải quy trình thử nghiệm, xe khách hàng hay ca dịch vụ của LOSTPROJECT."
     }
   }
 }
