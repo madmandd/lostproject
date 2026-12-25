@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/engine-bay-detail.webp"
 coverAlt: "Khoang động cơ ô tô mở với các đường ống và chi tiết cơ khí"
 author: "LostProject Editorial"
 readingTime: "12 phút đọc"
-tags: ["remap ECU", "Stage 1", "tăng công suất", "động cơ turbo", "dyno", "wideband lambda"]
+tags: ["remap ECU", "Stage 1", "động cơ turbo", "dyno", "wideband lambda"]
 featured: false
 facebookCopy: |
   Stage 1 không phải một chuẩn công suất chung cho mọi chiếc xe.
