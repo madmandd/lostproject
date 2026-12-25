@@ -131,7 +131,7 @@ This batch revises ten of the 46 currently published articles. The other 36 arti
 ## Knowledge editorial depth batch 2 · 25 December 2026
 
 **Working branch:** `improve/knowledge-depth-batch-2`  
-**Status:** prepared for PR review; this batch is not yet part of production in this audit snapshot.
+**Status:** merged into production in PR #12; main CI and both Pages deployment workflows completed successfully.
 
 The first Knowledge revision (PR #11) addressed the interface and rewrote ten high-impact articles. This second batch extends technical depth across another ten posts. On merge, the cumulative substantive rewrite count will be 20 of 46 published articles; the remaining 26 will still require staged review. Do not treat a word-count increase as proof of editorial quality.
 
@@ -177,3 +177,53 @@ The content scan records approximately 765–1,192 words per article, but word c
 - Second rewrite batch: 10 articles, pending PR/release in this branch.
 - Cumulative after batch 2 merges: 20/46 substantially rewritten.
 - Remaining: 26 published articles still require article-specific depth review. Prioritise safety, maintenance, diagnosis and vehicle compatibility before low-impact product overview pieces.
+
+---
+
+## Knowledge editorial depth batch 3 · 25 December 2026
+
+**Working branch:** `improve/knowledge-depth-batch-3`  
+**Status:** ten article rewrites prepared for PR review; this batch is not production until the PR merges and Pages deployment is confirmed.
+
+### Ten additional articles in batch 3
+
+| Article slug | Main depth improvements |
+|---|---|
+| `doc-thong-so-lop-205-55-r16` | Width, aspect ratio, radial construction, rim diameter, LI/SI; nominal size vs actual envelope; fitment verification and why a tyre-size calculator is not OEM approval. |
+| `kiem-tra-lop-moi-truoc-khi-lap` | Eight-point receiving checklist; exact product code, size/load/speed, TIN, sidewall, bead, storage and post-fit acceptance record. |
+| `runflat-vs-lop-thuong` | Self-supporting vs support-ring designs, TPMS and OEM fitment, product-specific distance/speed limits, run-flat inspection and repair restrictions. |
+| `lo-self-sealing-vs-bo-va-khan-cap` | Integrated sealant vs run-flat vs emergency bottle kit; ContiSeal/Michelin product-specific puncture limits; inspection and structural rejection boundary. |
+| `do-bam-duong-uot-vs-luc-can-lan` | Wet grip vs rolling resistance; hysteresis and water evacuation; EU-label scope; why a label grade is not a whole-tyre performance ranking. |
+| `kiem-dinh-khi-thai-o-to-2027-he-thong-xa` | Exact 01/01/2027 cohort and geography; QCVN in-use vs Euro new-vehicle type approval; petrol/diesel test groups and a diagnostic preparation sequence. |
+| `lop-suv-ht-vs-at` | H/T vs A/T as use-positioning, tread/shoulder/void design trends, noise/road trade-offs, 3PMSF distinction and model-specific fitment. |
+| `lop-cao-cap-vs-tam-trung-chi-phi-moi-km` | Cost/km formula based on total installed set cost and actual service distance; test mileage vs field life; safety/comfort/efficiency dimensions. |
+| `lop-dat-tien-co-phai-luon-tot-hon` | Value decision independent of price; fitment-first; test methods, scores/weights, use profile, warranty exclusions and when premium pricing is justified. |
+| `nhan-do-on-lop-eu-vs-do-on-trong-cabin` | EU external noise measurement vs cabin noise/cavity resonance; air-borne and structure-borne paths; controlled vehicle comparison method. |
+
+### Source and scope discipline
+
+- The 2027 emissions schedule is attributed to the Ministry of Construction announcement and Decision 43/2025/QĐ-TTg. The 01/01/2027 Level 4 change is limited to 2017–2021 manufacture vehicles circulating in Hanoi and HCMC under the published route. QCVN 85:2025/BNNMT is distinguished from new-vehicle Euro type approval.
+- Manufacturer run-flat/self-sealing thresholds (including examples of 80 km/80 km/h, 50 miles/50 mph, 5 mm and 6 mm) are explicitly marked as product- and model-specific, not universal specifications.
+- The H/T and A/T labels are described as common product/use positioning, not a single legally standardized quality scale.
+- ADAC mileage projection is described as a test-method estimate, not a guaranteed real-world life or Vietnamese market average.
+- EU external rolling noise is distinguished from cabin noise; the article does not convert label dB into a cabin dB guarantee.
+- Existing article slugs and original cover/collage assets were preserved. No fabricated local prices, tyre mileage guarantees or universal vehicle fitment values were added.
+
+### Batch 3 editorial QA target
+
+Each post is expected to pass:
+- 3–5 focused tags;
+- at least three claim-scoped references;
+- one original, unique in-body collage from the established image map;
+- a scope/limitation statement;
+- substantive `updatedAt` while preserving first `pubDate`;
+- no unreviewed featured status.
+
+### Cumulative scope if batch 3 merges
+
+- Production rewrite batches 1 and 2: 20/46 articles.
+- Batch 3 pending: 10 articles.
+- Cumulative after batch 3: 30/46 substantially rewritten.
+- Remaining depth audit: 16 articles.
+
+Do not claim that all 46 articles have been fully rewritten. Continue with claim-by-claim review rather than adding words solely to increase article length.
