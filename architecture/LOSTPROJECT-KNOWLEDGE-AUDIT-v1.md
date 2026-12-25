@@ -235,3 +235,44 @@ Do not claim that all 46 articles have been fully rewritten. Continue with claim
 ## Autocare workstream start condition · 26 December 2026
 
 Autocare has five controlled topic groups in `lostproject-site/src/data/knowledge-taxonomy.ts` (`washing`, `interior`, `paint`, `protection`, `wheels`) but zero published Knowledge articles at this snapshot. Do not infer that service records or Autocare landing-page copy count as Knowledge articles. Before selecting a new topic, inspect the live article collection and use `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md`. Every Autocare draft must meet Editorial Standard v2.0, pass the duplicate-intent check, include at least three credible claim-scoped source records where available, and follow the current local three-photo collage/social-preview pipeline. The research backlog in that protocol is a set of candidates, not a committed publication schedule.
+
+
+---
+
+## Technical depth batch 4 · 26 December 2026
+
+**Working branch:** `content/technical-depth-batch-4`  
+**Status:** editorial changes committed to the working branch; PR and deployment status must be checked before calling this batch published in production.
+
+### Four substantive article updates
+
+| Article slug | Main changes |
+|---|---|
+| `bao-gia-lop-gia-tron-goi-va-chi-phi-lap` | Expanded quote checklist into a workshop service sequence: vehicle/specification identification, valve and TPMS, safe demount/mount and bead seating, dynamic balancing, wheel fastening to exact OEM torque, pressure setting, TPMS relearn and handover acceptance. Owner-facing sections explain what each billed item means and what evidence to request. |
+| `bridgestone-turanza-6-vs-t005a` | Corrected the evidence table to the three accessible Bridgestone internal benchmarks: 8% comfort, up to 8% noise reduction and 14% wet handling at reference size 215/55 R17. Removed the 15% rolling-resistance and 14% tyre-life figures because the accessible official source set in this review did not substantiate those exact percentages. Added test-scope and technician comparison limitations. |
+| `michelin-primacy-5-vs-primacy-4-plus` | Added a separate evidence matrix for wet braking, mileage and rolling resistance, naming the commissioning party, test organisation, date, tyre size, vehicle/method and the limits of each result. Clearly labels TÜV SÜD/DEKRA testing as commissioned by Michelin, not as a fully uncommissioned independent comparison. Added a practical workshop inspection sequence and owner decision guide. |
+| `chon-dau-dong-co-khong-chi-nhin-5w30` | Current standards correction: API SQ and ILSAC GF-7A/GF-7B, the 0W-16-only scope of GF-7B and the 1 October 2026 obsolescence note for GF-6A/GF-6B in the API guide. Expanded the exact-vehicle/OEM lookup and service-record workflow. The article had already been rewritten in batch 2; this is a standards update, not a fifth article counted against the original 16-item backlog. |
+
+The first three articles above were on the 16-article outstanding list. Subject to PR/CI review, the formal backlog therefore moves from 16 to **13 articles**; the cumulative count of substantially rewritten articles moves from 30/46 to **33/46**. This is an editorial accounting update, not a claim that the remaining 33 have all been re-certified against every current source.
+
+### Editorial Standard v2.1
+
+Added a dual-audience publishing gate:
+- Owner-facing explanation: practical answer, plain-language terms, safe owner checks, transparent quote interpretation and escalation boundary.
+- Technician-facing workflow: exact vehicle/product identification, OEM reference, equipment and measurement conditions, evidence, interpretation, action and post-work verification.
+- Diagnostic separation between observation, hypothesis, discriminating check, finding, action and verification.
+- No generic torque, pressure, fluid or service values where the exact vehicle or component changes the specification.
+- Final review must confirm that both the non-specialist owner and qualified technician can use the same article for their distinct tasks.
+
+### Evidence and safety notes
+
+- API claims use API's current Motor Oil Guide and API 1509 source set; API SQ/GF-7 is not presented as a universal oil recommendation or as a replacement for OEM approvals.
+- Bridgestone percentages remain manufacturer-reported internal benchmark data, not independent test outcomes or universal performance guarantees.
+- Michelin test data are shown with the exact available test notes and their scope; actual mileage, braking distance and energy savings must not be promised for a different vehicle.
+- USTMA mounting/balancing/torque guidance is identified as a US industry reference, not Vietnamese law and not a replacement for the applicable OEM, tyre, wheel, sensor or equipment instructions.
+
+### Production integrity
+
+- Existing slugs, routes, taxonomy, cover images and unique article collage paths are preserved.
+- No article image or social preview asset was changed; the existing image-sync workflow is therefore not required for this content-only batch.
+- Build, verifier and PR checks remain the release gate. Do not describe these edits as live until the PR is merged and the required production workflows have passed.
