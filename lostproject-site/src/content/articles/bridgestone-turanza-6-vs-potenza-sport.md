@@ -12,7 +12,7 @@ coverAlt: "Cùm phanh màu đỏ phía sau mâm xe"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["Bridgestone Turanza 6", "Bridgestone Potenza Sport", "touring", "UHP", "lốp thể thao", "so sánh lốp"]
-featured: true
+featured: false
 facebookCopy: |
   Bridgestone Turanza 6 và Potenza Sport không phải hai mẫu lốp cùng mục tiêu.
 
