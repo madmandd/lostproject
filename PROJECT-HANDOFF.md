@@ -5,7 +5,7 @@
 **Production branch:** `main`  
 **Primary site:** https://madmandd.github.io/lostproject/  
 **Knowledge hub:** https://madmandd.github.io/lostproject/knowledge/  
-**Latest verified production code + social assets baseline:** `8d2ac3185a09c7a8a3bd5d9376c46cb8744243cd`
+**Latest verified production code + social assets baseline:** `ed9eb6924cf680eff784027d43a205ddd4b47e99`
 
 > Read this file at the start of a new ChatGPT conversation before discussing or changing the project. This is the compact project memory. The implementation and source files remain authoritative where details differ.
 
@@ -52,14 +52,17 @@ The repository is public: https://github.com/madmandd/lostproject
 
 The Pages workflow builds LOSTPROJECT into the publication root and stages the previous TIRE HUB files in `/tire-hub/`. Keep the Astro base path and SEO generator base path aligned at `/lostproject`.
 
-Latest production build and deployment on 25 December 2026 succeeded after PR #9 was merged:
+Latest production build and deployment on 25 December 2026 succeeded after PR #10 was merged:
 - Social thumbnail implementation PR: https://github.com/madmandd/lostproject/pull/9 — merged.
-- Social preview code commit: `c839ade18c6a53d2a3f4b4e2f7d30f6c8d3c1a8d`.
-- Asset-sync commit containing 41 local social JPEGs: `8d2ac3185a09c7a8a3bd5d9376c46cb8744243cd`.
-- LOSTPROJECT CI (build, verify and combined Pages staging): https://github.com/madmandd/lostproject/actions/runs/51752243573 — success.
-- GitHub Pages deploy workflow: https://github.com/madmandd/lostproject/actions/runs/51752243527 — success.
-- Asset-sync (photo download, collage/social generation, local image commit and build verification): https://github.com/madmandd/lostproject/actions/runs/51752243592 — success.
-- Latest GitHub Pages deployment after the local JPEGs were committed: https://github.com/madmandd/lostproject/actions/runs/51752348195 — success.
+- Engine-performance and exhaust knowledge PR: https://github.com/madmandd/lostproject/pull/10 — merged.
+- Latest content/code merge commit: `ee531a6b09ebc4fbb015a4f85867c0dd01538014`.
+- PR CI (build, verify and combined Pages staging): https://github.com/madmandd/lostproject/actions/runs/51754272159 — success.
+- Main CI after merge: https://github.com/madmandd/lostproject/actions/runs/51754451095 — success.
+- Main Pages workflow after merge: https://github.com/madmandd/lostproject/actions/runs/51754451174 — success.
+- Asset-sync (download three new exhaust photos, build all 46 collages/social thumbnails, commit local assets and run build/verify): https://github.com/madmandd/lostproject/actions/runs/51754451115 — success.
+- Latest image asset commit / production baseline: `ed9eb6924cf680eff784027d43a205ddd4b47e99`.
+- Latest GitHub Pages deployment after local image assets were committed: https://github.com/madmandd/lostproject/actions/runs/51754530030 — success.
+- Prior social-preview implementation commit and its 41-article baseline are retained in the Git history; the current release extends that pipeline to 46 published articles.
 
 Every current published article now has a dedicated 1200×630 JPEG social preview under `lostproject-site/public/assets/images/social/{slug}.jpg`. The images are generated from each article's unique documentary photo collage, with the LOSTPROJECT wordmark, category label, article title, short description, restrained signal-red accents and an illustrative-photo disclaimer. All 41 JPEGs are stored in the repository; example: `assets/images/social/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.jpg`.
 
@@ -231,6 +234,8 @@ The Knowledge image work has already moved away from generic mockups and synthet
 - Do not hotlink Unsplash images at runtime. Do not replace real photography with hand-drawn placeholder mockups or synthetic product renders. Use original diagrams only when a diagram genuinely explains something a photograph cannot.
 
 ### New technical content cluster · 25 December 2026
+Production publication was verified on 25 December 2026: PR #10 merged as `ee531a6b09ebc4fbb015a4f85867c0dd01538014`; main CI and Pages workflows passed; asset-sync committed the three exhaust WebP files as `ed9eb6924cf680eff784027d43a205ddd4b47e99`; final Pages deployment run `51754530030` completed successfully. All five article routes are included in the built sitemap/search index and are covered by the normal verifier.
+
 
 Five articles have been added under Maintenance, with two new topic groups, `performance` and `exhaust`:
 - Dyno measurement, wheel vs engine power and reading torque/power curves.
