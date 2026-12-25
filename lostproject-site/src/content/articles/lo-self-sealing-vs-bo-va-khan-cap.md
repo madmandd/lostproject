@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp"
-coverAlt: "Kỹ thuật viên kiểm tra và sửa lốp trong xưởng used as an editorial photograph for this article"
+coverAlt: "Kỹ thuật viên thao tác với lốp ô tô trong xưởng"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["self-sealing", "ContiSeal", "Michelin Selfseal", "bộ vá", "thủng lốp", "sửa lốp"]

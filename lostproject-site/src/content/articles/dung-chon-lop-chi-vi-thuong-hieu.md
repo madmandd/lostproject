@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/wheel-detail.webp"
-coverAlt: "Chi tiết mâm và bánh xe used as an editorial photograph for this article"
+coverAlt: "Chi tiết mâm hợp kim và lốp xe"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["chọn lốp", "mã sản phẩm", "thông số lốp", "homologation"]

@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tires-stack.webp"
-coverAlt: "Lốp xe xếp trong khu vực dịch vụ used as an editorial photograph for this article"
+coverAlt: "Các bộ lốp ô tô được xếp trong khu vực dịch vụ"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["lốp cao cấp", "lốp tầm trung", "chi phí mỗi km", "tuổi thọ lốp", "rolling resistance", "giá trị sử dụng"]

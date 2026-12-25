@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
-coverAlt: "Cận cảnh lốp và bánh xe ô tô used as an editorial photograph for this article"
+coverAlt: "Cận cảnh lốp và bánh xe ô tô"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"
 tags: ["run-flat", "lốp thường", "TPMS", "thủng lốp", "an toàn", "chọn lốp"]

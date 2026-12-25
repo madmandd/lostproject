@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tires-stack.webp"
-coverAlt: "Lốp xe xếp trong khu vực dịch vụ used as an editorial photograph for this article"
+coverAlt: "Các bộ lốp ô tô được xếp trong khu vực dịch vụ"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["báo giá lốp", "giá trọn gói", "lắp đặt", "cân bằng động", "TPMS", "mua lốp"]

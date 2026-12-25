@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tires-tread.webp"
-coverAlt: "Cận cảnh gai lốp ô tô used as an editorial photograph for this article"
+coverAlt: "Cận cảnh các rãnh và khối gai trên mặt lốp ô tô"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["Michelin", "Primacy 5", "Primacy 4+", "thế hệ lốp", "tuổi thọ", "phanh ướt"]

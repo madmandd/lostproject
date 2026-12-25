@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/sidewall-size.webp"
-coverAlt: "Thông số kích thước trên hông lốp used as an editorial photograph for this article"
+coverAlt: "Thông số kích thước được dập nổi trên hông lốp"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["Standard Load", "XL", "Extra Load", "Load Index", "áp suất lốp", "thông số lốp"]

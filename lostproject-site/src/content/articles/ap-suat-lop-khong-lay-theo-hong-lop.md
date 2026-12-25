@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tire-pressure-monitoring.webp"
-coverAlt: "Màn hình giám sát áp suất lốp used as an editorial photograph for this article"
+coverAlt: "Màn hình hiển thị thông tin áp suất của từng bánh xe"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["áp suất lốp", "PSI", "TPMS", "bảo dưỡng lốp"]

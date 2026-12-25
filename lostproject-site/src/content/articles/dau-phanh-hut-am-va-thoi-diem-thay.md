@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/brake-disc.webp"
-coverAlt: "Đĩa phanh và cùm phanh used as an editorial photograph for this article"
+coverAlt: "Đĩa phanh và cùm phanh trong cụm bánh xe"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["dầu phanh", "DOT", "ABS", "ESC", "hệ thống phanh"]

@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tread-depth-gauge.webp"
-coverAlt: "Đo độ sâu gai lốp bằng dụng cụ chuyên dụng used as an editorial photograph for this article"
+coverAlt: "Dụng cụ chuyên dụng đang đo độ sâu gai lốp"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["UTQG", "nhãn EU", "treadwear", "traction", "wet grip", "rolling resistance"]

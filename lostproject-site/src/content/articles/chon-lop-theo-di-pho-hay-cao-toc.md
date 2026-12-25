@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/wet-highway.webp"
-coverAlt: "Xe lưu thông trên cao tốc ướt mưa used as an editorial photograph for this article"
+coverAlt: "Ô tô lưu thông trên cao tốc trong điều kiện mặt đường ướt"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["đi phố", "cao tốc", "touring", "phanh ướt", "độ ồn", "chọn lốp"]

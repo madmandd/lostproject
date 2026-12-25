@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/rotation-arrow.webp"
-coverAlt: "Mũi tên ROTATION dập nổi trên hông lốp used as an editorial photograph for this article"
+coverAlt: "Mũi tên chỉ chiều quay trên hông lốp"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["đảo lốp", "bảo dưỡng lốp", "mòn không đều", "FWD", "RWD", "AWD", "lốp directional"]

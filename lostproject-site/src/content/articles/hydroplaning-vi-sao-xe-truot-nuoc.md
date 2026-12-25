@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/wet-tire.webp"
-coverAlt: "Lốp xe trên nền đường ướt used as an editorial photograph for this article"
+coverAlt: "Lốp ô tô tiếp xúc với mặt đường có nước"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
 tags: ["hydroplaning", "aquaplaning", "đường mưa", "thoát nước", "độ sâu gai", "an toàn lốp"]

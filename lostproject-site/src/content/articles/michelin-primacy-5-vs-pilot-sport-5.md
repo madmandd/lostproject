@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/brake-caliper.webp"
-coverAlt: "Chi tiết cùm phanh và bánh xe used as an editorial photograph for this article"
+coverAlt: "Cùm phanh màu đỏ phía sau mâm xe"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"
 tags: ["Michelin Primacy 5", "Michelin Pilot Sport 5", "touring", "UHP", "cảm giác lái", "so sánh lốp"]

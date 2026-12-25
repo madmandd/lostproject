@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
-coverAlt: "Cận cảnh lốp và bánh xe ô tô used as an editorial photograph for this article"
+coverAlt: "Cận cảnh lốp và bánh xe ô tô"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"
 tags: ["Michelin Primacy 5", "Continental UC7", "UltraContact UC7", "touring", "so sánh lốp", "độ ồn"]

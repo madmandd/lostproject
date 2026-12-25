@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/sidewall-size.webp"
-coverAlt: "Thông số kích thước trên hông lốp used as an editorial photograph for this article"
+coverAlt: "Thông số kích thước được dập nổi trên hông lốp"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
 tags: ["thông số lốp", "205/55 R16", "kích thước lốp", "chỉ số tải", "chỉ số tốc độ", "chọn lốp"]

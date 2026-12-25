@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/wet-tire.webp"
-coverAlt: "Lốp xe trên nền đường ướt used as an editorial photograph for this article"
+coverAlt: "Lốp ô tô tiếp xúc với mặt đường có nước"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["độ bám ướt", "lực cản lăn", "nhãn EU", "hiệu quả nhiên liệu", "an toàn"]

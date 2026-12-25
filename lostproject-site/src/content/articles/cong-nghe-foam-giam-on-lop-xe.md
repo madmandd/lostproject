@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tires-tread.webp"
-coverAlt: "Cận cảnh gai lốp ô tô used as an editorial photograph for this article"
+coverAlt: "Cận cảnh các rãnh và khối gai trên mặt lốp ô tô"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["foam chống ồn", "ContiSilent", "Michelin Acoustic", "độ ồn lốp", "tiện nghi"]

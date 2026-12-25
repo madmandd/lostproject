@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp"
-coverAlt: "Kỹ thuật viên lắp lốp lên mâm used as an editorial photograph for this article"
+coverAlt: "Kỹ thuật viên lắp lốp ô tô lên mâm bằng máy chuyên dụng"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["thay 2 lốp", "lốp mới", "trục sau", "oversteer", "AWD", "an toàn đường ướt"]

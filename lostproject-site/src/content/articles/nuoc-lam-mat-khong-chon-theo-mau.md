@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/body/binh-nuoc-lam-mat.webp"
-coverAlt: "Bình chứa nước làm mát trong khoang động cơ used as an editorial photograph for this article"
+coverAlt: "Bình chứa nước làm mát trong khoang động cơ"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["nước làm mát", "coolant", "hệ thống làm mát", "quá nhiệt"]

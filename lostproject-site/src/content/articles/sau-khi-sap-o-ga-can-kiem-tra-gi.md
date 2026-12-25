@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/tires/worn-tire.webp"
-coverAlt: "Lốp xe đã mòn và mâm used as an editorial photograph for this article"
+coverAlt: "Lốp ô tô đã mòn và mâm bánh xe"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["ổ gà", "phồng hông lốp", "mâm xe", "rung vô lăng", "căn chỉnh"]

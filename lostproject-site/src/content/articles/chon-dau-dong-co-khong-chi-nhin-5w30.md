@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp"
-coverAlt: "Kiểm tra que thăm dầu động cơ used as an editorial photograph for this article"
+coverAlt: "Que thăm dầu động cơ đang được kiểm tra dưới nắp ca-pô"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["dầu động cơ", "SAE", "API", "ACEA", "tiêu chuẩn OEM"]

@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/photography/wheel-balancing.webp"
-coverAlt: "Lốp xe cạnh máy cân bằng trong xưởng used as an editorial photograph for this article"
+coverAlt: "Kỹ thuật viên dùng máy cân bằng bánh xe trong xưởng"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
 tags: ["cân bằng động", "căn chỉnh góc đặt bánh", "alignment", "rung vô lăng", "mòn lốp"]
