@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: "2026-12-25T22:22:00+07:00"
-coverImage: "assets/images/tires/runflat-sidewall.webp"
-coverAlt: "Hông lốp run-flat với phần thành lốp gia cường"
+coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
+coverAlt: "Cận cảnh lốp và bánh xe ô tô"
 author: "LostProject Editorial"
 readingTime: "11 phút đọc"
 tags: ["run-flat", "lốp thường", "TPMS", "hỏng áp suất", "chọn lốp"]
@@ -41,8 +41,8 @@ Run-flat là tên gọi chung cho các công nghệ cho phép một lốp tiếp
 Lốp thường dựa phần lớn vào áp suất khí để giữ hình dạng và tải. Khi thủng, lốp có thể biến dạng mạnh, mất khả năng điều khiển và hư hỏng nhanh nếu tiếp tục chạy. Run-flat được phát triển để giảm nguy cơ phải dừng ngay tại vị trí không an toàn, nhưng người lái vẫn phải giảm tốc và đến nơi sửa chữa phù hợp.
 
 <figure class="article-photo-collage">
-  <img src="/lostproject/assets/images/knowledge/editorial/runflat-vs-lop-thuong.webp" alt="Lốp run-flat, lốp thường và thao tác kiểm tra bánh." width="1600" height="900" loading="lazy" />
-  <figcaption>Ảnh tư liệu minh họa cấu trúc và thao tác kiểm tra lốp; không phải phép thử run-flat. Ảnh: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
+  <img src="/lostproject/assets/images/knowledge/editorial/runflat-vs-lop-thuong.webp" alt="Lốp, bánh xe và ký hiệu trên hông lốp." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa lốp và bánh xe; không thể xác định run-flat chỉ bằng hình dáng bên ngoài. Ảnh tư liệu: <a href="https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk" target="_blank" rel="noopener noreferrer">Zac Nielson</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/car-tire-with-rotation-arrow-DscZ46KS484" target="_blank" rel="noopener noreferrer">Erik Mclean</a> / Unsplash.</figcaption>
 </figure>
 
 ## Cơ chế: thành lốp tự hỗ trợ khi áp suất giảm
