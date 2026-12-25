@@ -1,13 +1,16 @@
 # LOSTPROJECT — Project Handoff / Source of Truth
 
-**Snapshot:** 25 December 2026  
+**Snapshot:** 26 December 2026  
 **Repository:** `madmandd/lostproject`  
 **Production branch:** `main`  
 **Primary site:** https://madmandd.github.io/lostproject/  
 **Knowledge hub:** https://madmandd.github.io/lostproject/knowledge/  
-**Latest verified production code + social assets baseline:** `9ec0104ab86d66eca43488092345b9d1338b71e5`
+**Latest verified production code + social assets baseline:** `1e95d539a21050572cac6a89aae77c518a0749c0`
 
 > Read this file at the start of a new ChatGPT conversation before discussing or changing the project. This is the compact project memory. The implementation and source files remain authoritative where details differ.
+
+
+> **Operational correction — 26 December 2026 (supersedes older status statements below):** PR #12 (Knowledge depth batch 2) and PR #13 (Knowledge depth batch 3) were both merged to `main` on 25 December 2026. The current `main` head is `1e95d539a21050572cac6a89aae77c518a0749c0`. Knowledge remains 46 published articles (38 Tires, 8 Maintenance, 0 Autocare, 0 Projects); 30/46 have been substantively rewritten in the three depth batches, leaving 16 for staged audit. Autocare has five existing taxonomy groups but no published Knowledge articles. Main CI, combined deployment and GitHub Pages deployment for the current head succeeded: [CI 51814918593](https://github.com/madmandd/lostproject/actions/runs/51814918593), [combined deployment 51814918586](https://github.com/madmandd/lostproject/actions/runs/51814918586), [Pages deployment 51814915932](https://github.com/madmandd/lostproject/actions/runs/51814915932). For all future sessions, this 26 December snapshot and the live `main` sources override older pending-merge statements in the historical sections below. No Autocare Knowledge article has been drafted or published by this handoff update.
 
 ---
 
@@ -266,6 +269,7 @@ The content avoids universal power-gain figures and generic ECU calibration valu
 
 Before writing or publishing any technical article, read:
 - `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`
+- `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md` — mandatory deep research, claim-scoped evidence and local photo workflow for Autocare articles.
 - `architecture/LOSTPROJECT-CONTENT-UPDATE-PROTOCOL-v1.md`
 - `architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md`
 - `architecture/LOSTPROJECT-100-TOPIC-ROADMAP-v1.md`
@@ -354,14 +358,14 @@ Do not assume the Knowledge page needs to be rebuilt from scratch; the category 
 1. Inspect the live Knowledge page and mobile layout against this repository snapshot; make only evidence-based UI fixes.
 2. Decide whether the global search page needs result pagination; it currently limits display to 30 matches.
 3. Continue the 100-topic roadmap only where it adds a distinct reader decision and verifiable sources; current published coverage is heavily weighted to tyres.
-4. Add Autocare and Projects editorial content only after strong source/photo evidence is available. Do not backfill empty categories with generic articles or fictional projects.
+4. Start Autocare with source-backed research under `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md`. No generic filler: every article must pass Editorial Standard v2.0, have at least three claim-scoped sources where available, a topic-specific local cover and unique three-photo body collage, and all automatic Knowledge/SEO/social features must be verified. Projects remain empty until genuine project material exists.
 5. Confirm official contact/service operations before promoting any enquiry or booking conversion.
 
 ## 12. New-chat starting instruction
 
 Paste the following at the start of a new chat, then give the specific task:
 
-> Continue the LOSTPROJECT project in repository `madmandd/lostproject`, branch `main`, primary implementation under `lostproject-site/`. Read `PROJECT-HANDOFF.md` first and use it as the project context. Do not work on CHĂM CHÚT or the legacy TIRE HUB archive unless explicitly asked. Before editing, inspect the relevant current source files and latest GitHub Actions status. Preserve the existing Astro/GitHub Pages base path `/lostproject`, article slugs, editorial evidence rules, local image/attribution pipeline and build verifier. Make the smallest complete change, validate with `npm run build` and `npm run verify`, and report exactly what changed and what was not verified.
+> Continue the LOSTPROJECT project in repository `madmandd/lostproject`, branch `main`, primary implementation under `lostproject-site/`. Read `PROJECT-HANDOFF.md` first and use it as the project context; note the 26 December 2026 operational correction at the top. Read `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md` before researching or drafting any Autocare article. Do not work on CHĂM CHÚT or the legacy TIRE HUB archive unless explicitly asked. Before editing, inspect the relevant current source files, published article inventory, image map/manifest/workflow and latest GitHub Actions status. Preserve the existing Astro/GitHub Pages base path `/lostproject`, article slugs, Editorial Standard v2.0, at least three claim-scoped sources where available, the one-figure/unique three-photo local collage rule, image attribution pipeline, Knowledge search/taxonomy/freshness/related-content/OG-social integrations and build verifier. Do not publish generic or shallow articles. Make the smallest complete change, validate with `npm run build` and `npm run verify`, and report exactly what changed and what was not verified.
 
 ## 13. Knowledge editorial and discovery revision · 25 December 2026
 
@@ -484,3 +488,28 @@ The existing public slugs are unchanged. The original cover image, descriptive a
 - 16 articles remain for later review. Do not state that all 46 are fully rewritten.
 
 Next: inspect PR diff, require all CI checks, merge only after success, confirm main CI, combined LOSTPROJECT/TIRE HUB deployment and GitHub Pages deployment, then update this handoff with exact merge SHA and run IDs.
+
+
+## 16. Current snapshot and Autocare research gate · 26 December 2026
+
+### Production state correction
+- Current `main`: `1e95d539a21050572cac6a89aae77c518a0749c0`.
+- PR #12: [Deepen maintenance and tyre-safety Knowledge articles](https://github.com/madmandd/lostproject/pull/12) — merged 25 December 2026 at 16:08:20Z; merge commit `d658a2564235110add4ccd0b5a17c8d73a99aeb4`.
+- PR #13: [Deepen tyre selection, cost, noise and emissions Knowledge articles](https://github.com/madmandd/lostproject/pull/13) — merged 25 December 2026 at 16:30:58Z; current main head `1e95d539a21050572cac6a89aae77c518a0749c0`.
+- Current-head checks: [LOSTPROJECT CI](https://github.com/madmandd/lostproject/actions/runs/51814918593), [LOSTPROJECT + TIRE HUB deployment](https://github.com/madmandd/lostproject/actions/runs/51814918586), [GitHub Pages deployment](https://github.com/madmandd/lostproject/actions/runs/51814915932) — all completed successfully.
+- Cumulative depth-audit position: 30 of 46 published Knowledge articles substantially rewritten across PRs #11–#13; 16 remain for staged review. Do not claim all 46 have been fully rewritten.
+- Current category inventory: 46 published = 38 Tires + 8 Maintenance + 0 Autocare + 0 Projects. The Autocare landing/service information exists, but there are no published Autocare Knowledge articles yet.
+
+### Mandatory Autocare research and image protocol
+- Read `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md` before proposing, researching, drafting or updating an Autocare article.
+- Require the Editorial Standard v2.0 seven-part depth test: decision, mechanism, variables, verification, interpretation, decision boundary and uncertainty.
+- Use at least three credible, claim-scoped sources where available; distinguish OEM instructions, laws/standards, independent testing, manufacturer documentation and personal experience.
+- Research and select relevant licensed images before writing. Keep photographer, source page, license and local path in the source register and map. Do not hotlink images, use unlicensed Google Images results or present stock imagery as LOSTPROJECT work.
+- Current photo map has 46 article entries and 27 source-photo keys; source manifest has 35 asset records. Each published article has one unique local 1600×900 three-photo WebP collage in its body and one dedicated 1200×630 social JPEG.
+- Current image download workflow uses explicit download commands. When adding Autocare images, update the image source manifest, photo map and the approved download step in `.github/workflows/lostproject-assets-sync.yml`, then run the collage/social generator and verify the built assets. Do not assume the workflow dynamically consumes every JSON source record.
+- The build verifier requires exactly one body image with alt and caption, the unique local collage path `/lostproject/assets/images/knowledge/editorial/{slug}.webp`, at least three valid claim-scoped sources, local cover, unique 1200×630 social preview, complete OG/Twitter metadata, valid taxonomy, no more than five tags and no more than three featured articles.
+
+### New-chat recovery instruction
+Paste this when starting a replacement ChatGPT conversation:
+
+> Continue LOSTPROJECT in `madmandd/lostproject`, production branch `main`. First read `PROJECT-HANDOFF.md`, especially its 26 December 2026 operational correction, then inspect the live main SHA and latest CI/Pages runs. For Autocare work, read `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md` before writing anything. Current Knowledge state is 46 published articles: 38 Tires, 8 Maintenance, 0 Autocare, 0 Projects; 30/46 substantively rewritten and 16 still needing audit. Maintain deep technical coverage, claim-scoped sources, locally stored and attributed topic-specific imagery, exactly one unique three-photo body collage, and all existing Astro Knowledge/search/taxonomy/freshness/related/SEO/social features. Inspect current source code and the complete article inventory before selecting a topic. Do not edit CHĂM CHÚT or legacy TIRE HUB unless explicitly requested. Use a task-specific branch and PR, preserve existing slugs and `/lostproject` base path, and require build, verify, asset and Pages checks before calling content live.
