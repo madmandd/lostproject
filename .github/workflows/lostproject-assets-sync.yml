@@ -79,8 +79,10 @@ jobs:
           download_image "https://images.unsplash.com/photo-1795575634508-17cb6f59f37d" "lostproject-site/public/assets/images/knowledge/photography/rotation-arrow.webp" 1600
 
 
-      - name: Build editorial photo collages from licensed photography
+      - name: Build editorial photo collages and social thumbnails from licensed photography
         run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core
           python3 -m pip install --quiet Pillow
           python3 lostproject-site/scripts/build-knowledge-photo-collages.py
 

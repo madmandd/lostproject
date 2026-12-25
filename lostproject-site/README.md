@@ -53,6 +53,20 @@ Knowledge uses four primary categories: `tires`, `maintenance`, `autocare`, and 
 
 Use existing tag spellings where possible. Do not create near-duplicate labels such as `DOT5.1`, `DOT 5.1` and `DOT5-1` for the same concept. Add or rename a topic group centrally in `knowledge-taxonomy.ts`, then use its stable id in article frontmatter. The search index is generated from built article metadata; no backend or tracking service is required.
 
+
+## Social sharing previews
+
+Published article pages use a dedicated local 1200×630 JPEG social thumbnail at `public/assets/images/social/{slug}.jpg`. The generator builds each preview from the article's own three-photo editorial collage plus the article title, category label and LOSTPROJECT branding.
+
+Before local builds, generate image assets from the repository root:
+
+```sh
+python3 -m pip install Pillow
+python3 lostproject-site/scripts/build-knowledge-photo-collages.py
+```
+
+The GitHub Actions CI and Pages workflows run this automatically. Article templates emit Open Graph image URL/type/dimensions/alt metadata and Twitter/X `summary_large_image` metadata. See `../architecture/LOSTPROJECT-CONTENT-UPDATE-PROTOCOL-v1.md` for the publishing procedure and Facebook Sharing Debugger step.
+
 ## SEO output
 - Build script creates canonical URLs for all indexable pages.
 - `dist/sitemap.xml` is generated automatically; 404 is excluded.

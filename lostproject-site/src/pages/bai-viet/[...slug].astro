@@ -17,6 +17,8 @@ const topicGroupLabel = getTopicGroupLabel(article.category, article.topicGroup)
 const base = import.meta.env.BASE_URL;
 const canonical = new URL(`${base}bai-viet/${article.slug}/`, Astro.site ?? 'https://madmandd.github.io').toString();
 const imageUrl = new URL(`${base}${article.coverImage}`, Astro.site ?? 'https://madmandd.github.io').toString();
+const socialImageUrl = new URL(`${base}assets/images/social/${article.slug}.jpg`, Astro.site ?? 'https://madmandd.github.io').toString();
+const socialImageAlt = `Ảnh xem trước bài viết "${article.title}" của LOSTPROJECT, thiết kế trên ảnh tư liệu ô tô.`;
 const allPosts = await getCollection('articles', ({ data }) => data.status === 'published');
 const relatedPosts = allPosts
   .filter((item) => item.data.slug !== article.slug && item.data.category === article.category)
@@ -32,10 +34,25 @@ const schema = {
   author: { '@type': 'Organization', name: article.author },
   publisher: { '@type': 'Organization', name: 'LostProject' },
   mainEntityOfPage: canonical,
-  image: imageUrl,
+  image: [imageUrl, socialImageUrl],
 };
 ---
-<SiteLayout title={`${article.title} | LostProject`} description={article.description} canonical={canonical} image={imageUrl} type="article" knowledgeCategory={article.category} knowledgeTopicGroup={article.topicGroup} knowledgeTags={article.tags}>
+<SiteLayout
+  title={`${article.title} | LOSTPROJECT`}
+  description={article.description}
+  canonical={canonical}
+  image={socialImageUrl}
+  imageAlt={socialImageAlt}
+  imageWidth={1200}
+  imageHeight={630}
+  imageType="image/jpeg"
+  socialTitle={article.title}
+  socialDescription={article.description}
+  type="article"
+  knowledgeCategory={article.category}
+  knowledgeTopicGroup={article.topicGroup}
+  knowledgeTags={article.tags}
+>
   <article class="article-detail page-wrap">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href={base}>Trang chủ</a><span>/</span><a href={`${base}knowledge/`}>Kiến thức</a><span>/</span><span>{articleCategoryLabels[article.category]}</span>

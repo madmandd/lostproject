@@ -139,10 +139,45 @@ const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), {
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
 const taxonomyErrors = [];
 const bodyImageUsage = new Map();
+const socialImageUsage = new Set();
+const socialMetaValue = (html, attribute, name) => {
+  const selector = attribute + '="' + name + '"';
+  const tag = [...html.matchAll(/<meta\b[^>]*>/gi)].map((match) => match[0]).find((item) => item.includes(selector));
+  return tag?.match(/\bcontent="([^"]*)"/i)?.[1] ?? '';
+};
 for (const article of publishedArticles) {
   if (!['tires', 'maintenance', 'autocare', 'projects'].includes(article.category)) taxonomyErrors.push(`${article.file}: invalid category ${article.category}`);
   if (!validTopicGroups.has(article.topicGroup)) taxonomyErrors.push(`${article.file}: unknown topicGroup ${article.topicGroup}`);
-  if (!article.slug || !article.tags.length || !article.coverImage) taxonomyErrors.push(`${article.file}: missing slug, tags or cover image`);
+  if (!article.slug || !article.tags.length || !article.coverImage) taxonomyErrors.push(article.file + ': missing slug, tags or cover image');
+  const socialRelative = 'assets/images/social/' + article.slug + '.jpg';
+  const socialAbsolute = baseOrigin + basePath + '/' + socialRelative;
+  const socialFile = path.join(root, socialRelative);
+  if (!fs.existsSync(socialFile)) {
+    taxonomyErrors.push(article.file + ': missing dedicated social thumbnail ' + socialRelative);
+  } else {
+    const stat = fs.statSync(socialFile);
+    if (stat.size < 10_000 || stat.size > 650_000) taxonomyErrors.push(article.file + ': social thumbnail file size outside 10–650 KB (' + stat.size + ')');
+    socialImageUsage.add(socialRelative);
+  }
+  const articleHtmlPath = path.join(root, 'bai-viet', article.slug, 'index.html');
+  if (!fs.existsSync(articleHtmlPath)) {
+    taxonomyErrors.push(article.file + ': generated article route missing while checking social metadata');
+  } else {
+    const articleHtml = fs.readFileSync(articleHtmlPath, 'utf8');
+    const ogImage = socialMetaValue(articleHtml, 'property', 'og:image');
+    const ogSecureImage = socialMetaValue(articleHtml, 'property', 'og:image:secure_url');
+    const ogType = socialMetaValue(articleHtml, 'property', 'og:image:type');
+    const ogWidth = socialMetaValue(articleHtml, 'property', 'og:image:width');
+    const ogHeight = socialMetaValue(articleHtml, 'property', 'og:image:height');
+    const ogAlt = socialMetaValue(articleHtml, 'property', 'og:image:alt');
+    const twitterCard = socialMetaValue(articleHtml, 'name', 'twitter:card');
+    const twitterImage = socialMetaValue(articleHtml, 'name', 'twitter:image');
+    const twitterAlt = socialMetaValue(articleHtml, 'name', 'twitter:image:alt');
+    if (ogImage !== socialAbsolute || ogSecureImage !== socialAbsolute) taxonomyErrors.push(article.file + ': Open Graph image must use its unique absolute social JPEG URL');
+    if (ogType !== 'image/jpeg' || ogWidth !== '1200' || ogHeight !== '630') taxonomyErrors.push(article.file + ': Open Graph image MIME type or 1200x630 dimensions are missing');
+    if (!ogAlt || !twitterAlt) taxonomyErrors.push(article.file + ': social preview image alt text is missing');
+    if (twitterCard !== 'summary_large_image' || twitterImage !== socialAbsolute) taxonomyErrors.push(article.file + ': Twitter/X large-image metadata is missing or mismatched');
+  }
   if (!article.coverImage || !article.coverImage.startsWith('assets/images/') || !article.coverImage.endsWith('.webp') || !fs.existsSync(path.join(root, article.coverImage))) taxonomyErrors.push(`${article.file}: cover must be a local photographic WebP asset`);
   if (article.sourceCount < 3 || article.sourceUrlCount !== article.sourceCount || article.sourceSupportCount !== article.sourceCount || article.sourceUrls.some((url) => !/^https:\/\//.test(url))) taxonomyErrors.push(`${article.file}: requires at least three valid, claim-scoped source references`);
   if (article.inlineImageCount !== 1 || !article.bodyImage || !article.bodyAlt || !article.hasFigureCaption) taxonomyErrors.push(`${article.file}: must include exactly one inline image with alt text and a figure caption`);
@@ -192,7 +227,8 @@ const checks=[
  ['four main domains',/TIRES[\s\S]*AUTOCARE[\s\S]*MAINTENANCE[\s\S]*PROJECTS/i.test(home)],
  ['published articles match generated routes',articleDirs===publishedSourceCount],
  ['search index contains metadata for every published article',articleSearchDocs.length===publishedSourceCount],
- ['every published article has valid taxonomy, 3+ claim-scoped sources, photo cover and unique photo collage',taxonomyErrors.length===0],
+ ['every published article has valid taxonomy, 3+ claim-scoped sources, photo cover, unique photo collage and complete social metadata',taxonomyErrors.length===0],
+ ['every published article has a unique 1200x630 JPEG social thumbnail',socialImageUsage.size===publishedSourceCount],
  ['every published article has one local three-photo collage with alt text and caption',publishedArticles.every(article=>article.inlineImageCount===1&&article.bodyImage&&article.bodyAlt&&article.hasFigureCaption)],
  ['Knowledge archive and category archives include pagination controls',htmlFiles.filter(file=>file==='knowledge/index.html'||/^knowledge\/(?:tires|maintenance|autocare|projects)\/index\.html$/.test(file)).every(file=>fs.readFileSync(file,'utf8').includes('knowledge-pagination'))],
  ['robots points to sitemap',robots.includes('/lostproject/sitemap.xml')],
@@ -203,4 +239,4 @@ const checks=[
 ];
 const failed=checks.filter(([,passed])=>!passed);
 if(failed.length){console.error('Build checks failed:',failed.map(([name])=>name));if(canonicalMissing.length)console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));console.error('Sitemap URLs:',sitemapCount);process.exit(1);}
-console.log(`Build verification passed: ${required.length} required files, ${publishedSourceCount} published articles with unique photographic collages, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs, ${checks.length} checks and zero broken internal links.`);
+console.log(`Build verification passed: ${required.length} required files, ${publishedSourceCount} published articles with unique photographic collages and social previews, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs, ${checks.length} checks and zero broken internal links.`);
