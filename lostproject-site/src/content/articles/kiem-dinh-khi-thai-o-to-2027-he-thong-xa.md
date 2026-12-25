@@ -26,7 +26,7 @@ sources:
     url: "https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/178682/VanBanGoc_06-bnnmt-kem.pdf"
     supports: "Phạm vi và giới hạn khí thải của xe đang lưu hành; quy định thông số kiểm tra CO, HC với động cơ cháy cưỡng bức và độ khói với động cơ cháy do nén."
   - title: "Chính phủ – Nghị định 168/2024/NĐ-CP, Điều 13"
-    url: "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-trat-tu-atgt-duong-bo-119241231164556785.htm"
+    url: "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm"
     supports: "Quy định về xe ô tô không có bộ phận giảm thanh, giảm khói hoặc thiết bị không có tác dụng/không bảo đảm quy chuẩn môi trường về khí thải, tiếng ồn; nội dung được đối chiếu với các sửa đổi sau đó."
   - title: "Chính phủ – Nghị định 238/2026/NĐ-CP sửa đổi Nghị định 168/2024/NĐ-CP"
     url: "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-238-2026-nd-cp-sua-doi-quy-dinh-xu-phat-vi-pham-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe-119260630142033452.htm"
