@@ -5,7 +5,8 @@ import SectionIntro from '../components/SectionIntro.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { brand, articleCategoryLabels } from '../data/site';
-import { knowledgeCategories, knowledgeCategoryKeys } from '../data/knowledge-taxonomy';
+import { knowledgeCategories, knowledgeCategoryKeys, getTopicGroupLabel } from '../data/knowledge-taxonomy';
+import { formatKnowledgeDate, getKnowledgeFreshness } from '../data/knowledge-status';
 import brandData from '../data/brands.json';
 import serviceData from '../data/services.json';
 
@@ -75,6 +76,18 @@ const selectedServices = serviceData.filter((item) => item.group === section).ma
 const publishedArticles = (await getCollection('articles', ({ data }) => data.status === 'published'))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const latestArticles = publishedArticles.slice(0, 6);
+const featuredArticles = publishedArticles
+  .filter((post) => post.data.featured)
+  .sort((a, b) => (b.data.updatedAt ?? b.data.pubDate).valueOf() - (a.data.updatedAt ?? a.data.pubDate).valueOf())
+  .slice(0, 3);
+const getArticleCardMeta = (post) => {
+  const freshness = getKnowledgeFreshness(post.data.pubDate, post.data.updatedAt);
+  return {
+    freshnessLabel: freshness.label,
+    freshnessKind: freshness.kind,
+    updatedDate: post.data.updatedAt ? formatKnowledgeDate(post.data.updatedAt) : '',
+  };
+};
 const knowledgeCategoryStats = knowledgeCategoryKeys.map((key, index) => ({
   key,
   label: knowledgeCategories[key].label,
@@ -118,6 +131,30 @@ const toSearchText = (body) => body
         {knowledgeCategoryStats.map((item) => <a href={`${base}knowledge/${item.key}/`}><span>{item.number}</span><div><strong>{item.label}</strong><small>{item.count} bài viết</small></div><b>↗</b></a>)}
       </div>
 
+      {featuredArticles.length > 0 && <section class="featured-knowledge" aria-labelledby="featured-knowledge-title">
+        <div class="featured-knowledge-heading">
+          <div><p class="eyebrow">EDITOR'S SELECTION</p><h2 id="featured-knowledge-title">Nội dung nổi bật</h2><p>Các bài được chọn làm điểm bắt đầu cho từng chủ đề quan trọng.</p></div>
+          <span>{featuredArticles.length} BÀI CHỌN LỌC</span>
+        </div>
+        <div class="article-grid featured-knowledge-grid">
+          {featuredArticles.map((post) => <ArticleCard
+            category={articleCategoryLabels[post.data.category]}
+            categoryKey={post.data.category}
+            topicGroup={post.data.topicGroup}
+            topicGroupLabel={getTopicGroupLabel(post.data.category, post.data.topicGroup)}
+            tags={post.data.tags}
+            title={post.data.title}
+            summary={post.data.description}
+            searchText={toSearchText(post.body)}
+            date={formatKnowledgeDate(post.data.pubDate)}
+            image={post.data.coverImage}
+            alt={post.data.coverAlt}
+            href={`/bai-viet/${post.data.slug}/`}
+            {...getArticleCardMeta(post)}
+            featured
+          />)}
+        </div>
+      </section>}
       <section class="knowledge-browser content-panel" data-knowledge-browser data-default-category="all" data-page-size="9">
         <div class="knowledge-browser-head">
           <div><p class="eyebrow">FIND / FILTER / READ</p><h2>Tìm đúng nội dung</h2><p>Từ khóa có thể kết hợp với danh mục, nhóm chủ đề và tag. Tìm kiếm không phân biệt dấu tiếng Việt.</p></div>
@@ -144,12 +181,12 @@ const toSearchText = (body) => body
             {knowledgeTopicStats.map((item) => <button type="button" class="filter-chip" data-topic-filter={item.id} aria-pressed="false">{item.categoryLabel} · {item.label} <span>{item.count}</span></button>)}
           </div>
         </div>
-        <div class="knowledge-filter-group">
-          <p>TAGS / NHÃN NỘI DUNG</p>
+        <details class="knowledge-filter-group knowledge-tag-filter">
+          <summary><span>TAGS / NHÃN NỘI DUNG</span><small>{knowledgeTags.length} nhãn · mở khi cần lọc sâu</small></summary>
           <div class="knowledge-filter-chips">
             {knowledgeTags.map((tag) => <button type="button" class="filter-chip" data-tag-filter={tag} aria-pressed="false">{tag}</button>)}
           </div>
-        </div>
+        </details>
         <div class="knowledge-results-head"><p data-knowledge-status aria-live="polite">{publishedArticles.length} bài viết.</p><a href={`${base}search/`}>Tìm kiếm nâng cao ↗</a></div>
         <div class="article-grid knowledge-results-grid">
           {publishedArticles.map((post) => <ArticleCard
@@ -157,11 +194,13 @@ const toSearchText = (body) => body
             categoryKey={post.data.category}
             topicGroup={post.data.topicGroup}
             tags={post.data.tags}
-            showTags
+            topicGroupLabel={getTopicGroupLabel(post.data.category, post.data.topicGroup)}
             title={post.data.title}
             summary={post.data.description}
           searchText={toSearchText(post.body)}
-            date={post.data.pubDate.toLocaleDateString('vi-VN')}
+            date={formatKnowledgeDate(post.data.pubDate)}
+            {...getArticleCardMeta(post)}
+            featured={post.data.featured}
             image={post.data.coverImage}
             alt={post.data.coverAlt}
             href={`/bai-viet/${post.data.slug}/`}
