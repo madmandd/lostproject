@@ -192,6 +192,34 @@
       "page": "https://unsplash.com/photos/person-welding-brown-metal-pipe-m-VhHYQ4yFg",
       "description": "Thợ hàn đang gia công ống kim loại trong xưởng",
       "alt": "Thợ hàn gia công một đoạn ống kim loại trong xưởng"
+    },
+    "wash_safe_cover": {
+      "path": "autocare/autocare-wash-safe-cover.webp",
+      "photographer": "Emilijus Stelnionis",
+      "page": "https://unsplash.com/photos/person-washing-car-at-car-wash-gkke-ldQPtg",
+      "description": "Người rửa thân xe màu đen bằng vòi áp lực cao",
+      "alt": "Người đang rửa thân xe màu đen bằng vòi nước áp lực cao"
+    },
+    "wash_pre_rinse": {
+      "path": "knowledge/photography/wash-pre-rinse.webp",
+      "photographer": "Lorenzo Hamers",
+      "page": "https://unsplash.com/photos/a-car-being-washed-with-a-high-pressure-washer-OjToDRA8StA",
+      "description": "Xả trôi bụi bẩn trước khi rửa tiếp xúc",
+      "alt": "Thân xe được xả nước trước bước rửa tiếp xúc"
+    },
+    "wash_contact": {
+      "path": "knowledge/photography/wash-contact.webp",
+      "photographer": "Nik",
+      "page": "https://unsplash.com/photos/a-man-washing-a-car-with-a-sponge-phP5Qa0CauQ",
+      "description": "Rửa tiếp xúc bằng dụng cụ mềm",
+      "alt": "Người đang rửa bề mặt xe bằng dụng cụ tiếp xúc mềm"
+    },
+    "wash_rinse": {
+      "path": "knowledge/photography/wash-rinse.webp",
+      "photographer": "Sem Ramon",
+      "page": "https://unsplash.com/photos/hand-washing-a-dark-bmw-car-with-soap-suds-tGM8nCQdnq0",
+      "description": "Rửa tay một chiếc BMW E46 màu tối",
+      "alt": "Thân xe BMW E46 màu tối được rửa tay với dung dịch bọt"
     }
   },
   "articles": {
@@ -654,6 +682,16 @@
       ],
       "alt": "Bộ phận xử lý khí thải, đường ống dưới gầm và kỹ thuật viên trong xưởng.",
       "caption": "Ảnh tư liệu minh họa hệ thống xử lý khí thải; không phải ảnh xe đã kiểm định hoặc kết quả đo."
+    },
+    "rua-xe-dung-quy-trinh-tranh-xuoc-son": {
+      "cover": "wash_safe_cover",
+      "tiles": [
+        "wash_pre_rinse",
+        "wash_contact",
+        "wash_rinse"
+      ],
+      "alt": "Các bước xả trôi bụi bẩn, rửa tiếp xúc và làm sạch thân xe.",
+      "caption": "Ảnh tư liệu minh họa quy trình rửa ngoại thất; không phải ảnh một ca dịch vụ hoặc thử nghiệm của LOSTPROJECT."
     }
   }
 }
