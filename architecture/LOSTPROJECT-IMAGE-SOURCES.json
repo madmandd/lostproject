@@ -390,6 +390,42 @@
       "source": "https://images.unsplash.com/photo-1795165308681-373caf3c3640",
       "description": "Black car being washed with water and soap suds",
       "width": 1600
+    },
+    {
+      "file": "autocare-water-spot-cover.webp",
+      "path": "autocare/autocare-water-spot-cover.webp",
+      "photographer": "noir.",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-black-car-with-rain-drops-on-it-G0m1CCHb0_c",
+      "source": "https://images.unsplash.com/photo-1700393879502-37abcce5c500",
+      "description": "Close-up of rain droplets on a black car",
+      "width": 1600
+    },
+    {
+      "file": "water-spot-surface-drops.webp",
+      "path": "knowledge/photography/water-spot-surface-drops.webp",
+      "photographer": "Pix Tresa",
+      "page": "https://unsplash.com/photos/a-close-up-of-water-droplets-on-a-surface-VpzqM8V5ids",
+      "source": "https://images.unsplash.com/photo-1734557280462-26eb09e1f6ea",
+      "description": "Close-up of water droplets on a polished surface",
+      "width": 1600
+    },
+    {
+      "file": "water-spot-car-rain.webp",
+      "path": "knowledge/photography/water-spot-car-rain.webp",
+      "photographer": "Obi",
+      "page": "https://unsplash.com/photos/a-hyundai-car-front-close-up-on-a-rainy-day-_PlvaZqYn6Q",
+      "source": "https://images.unsplash.com/photo-1749250821771-06ca01d12619",
+      "description": "Close-up of a car front on a rainy day",
+      "width": 1600
+    },
+    {
+      "file": "water-spot-drying-microfiber.webp",
+      "path": "knowledge/photography/water-spot-drying-microfiber.webp",
+      "photographer": "GoGoNano",
+      "page": "https://unsplash.com/photos/a-microfiber-cloth-rests-on-a-shiny-blue-car-qy20XW0tSlw",
+      "source": "https://images.unsplash.com/photo-1761934658038-d0e6792378b1",
+      "description": "Microfiber cloth on a glossy blue car surface",
+      "width": 1600
     }
   ]
 }
