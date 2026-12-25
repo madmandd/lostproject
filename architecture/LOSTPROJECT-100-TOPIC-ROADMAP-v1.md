@@ -183,6 +183,25 @@ Tình trạng hình ảnh: 41/41 bài có một ảnh nội dung riêng, khác c
 
 Các chủ đề này tập trung vào phép đo, quy trình xác minh, chất lượng thiết kế và yêu cầu phát thải. Không dùng số công suất chung cho mọi động cơ; không khuyến khích tháo hoặc vô hiệu hóa catalyst, DPF, SCR, cảm biến lambda, OBD hay chức năng bảo vệ.
 
+## Cụm Autocare bổ sung — ưu tiên triển khai từ 26/12/2026
+
+Các bài dưới đây mở rộng Knowledge sang kỹ thuật chăm sóc xe thực tế. Đây là cụm chuyên môn riêng, không gộp với bảo dưỡng cơ khí hoặc bài quảng cáo dịch vụ.
+
+| Chủ đề | Topic group | Ưu tiên | Ý định | Trạng thái |
+|---|---|:---:|:---:|---|
+| Rửa xe đúng quy trình: giảm nguy cơ xước sơn từ bước đầu tiên | washing | P0 | A/T | Batch 7 — bài đầu tiên, đang kiểm tra |
+| Bọt tuyết nhiều có làm sạch tốt hơn? Surfactant, pha loãng và dwell time | washing | P1 | T | Backlog |
+| Water spot: cặn khoáng trên bề mặt hay clearcoat đã bị etching? | paint | P0 | A | Backlog |
+| Phân chim, xác côn trùng và nhựa cây: xử lý trước khi ăn mòn sơn | washing | P0 | A | Backlog |
+| Đo độ dày sơn: máy đo đang đọc lớp nào và giới hạn trên thép/nhôm/nhựa | paint | P0 | T | Backlog |
+| Swirl, haze, hologram và xước sâu: nhận diện trước khi đánh bóng | paint | P1 | A/T | Backlog |
+| Đánh bóng sơn: chọn pad, compound và mức correction theo phép test spot | paint | P0 | T | Backlog |
+| Ceramic coating, wax, sealant và PPF: chức năng và giới hạn bảo vệ | protection | P1 | C | Backlog |
+| Vệ sinh nội thất: phân biệt coated leather, vinyl, PU, textile và soft-touch | interior | P0 | A/T | Backlog |
+| Vệ sinh mâm và bụi phanh: chọn hóa chất theo loại finish | wheels | P1 | A/T | Backlog |
+
+Quy tắc hình ảnh: mỗi bài có cover riêng, collage nội dung riêng gồm ba ảnh nguồn riêng và social thumbnail riêng; không tái sử dụng cùng ảnh giữa các bài. Không dùng ảnh stock làm bằng chứng trước/sau hoặc nhận là ca thi công của LOSTPROJECT.
+
 ## Quy tắc triển khai theo đợt
 
 1. **Đợt 1 — P0:** ưu tiên an toàn, lỗi gây phát sinh lớn, lựa chọn phụ tùng/chất lỏng, fitment và quyết định thay/sửa. Mỗi bài cần nguồn từ nhà sản xuất/tiêu chuẩn và nguồn độc lập hoặc nhà cung cấp kỹ thuật có trách nhiệm khi phù hợp.
