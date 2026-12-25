@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/brake-disc.webp"
 coverAlt: "Đĩa phanh và cùm phanh trong cụm bánh xe"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
-tags: ["Continental SportContact 7", "Michelin Pilot Sport 5", "UHP", "lốp thể thao", "phanh khô", "aquaplaning"]
+tags: ["Continental SportContact 7", "Michelin Pilot Sport 5", "UHP", "phanh khô", "aquaplaning"]
 featured: false
 facebookCopy: |
   SportContact 7 hay Pilot Sport 5?
