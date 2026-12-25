@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
 coverAlt: "Cận cảnh lốp và bánh xe ô tô"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["Bridgestone", "Turanza 6", "T005A", "so sánh thế hệ", "touring", "ENLITEN"]
+tags: ["Bridgestone", "Turanza 6", "T005A", "so sánh thế hệ", "touring"]
 featured: false
 facebookCopy: |
   Turanza 6 có phải chỉ là T005A đổi tên?
