@@ -40,16 +40,19 @@ sources:
   - title: "Bridgestone Việt Nam – Turanza 6"
     url: "https://www.bridgestone.com.vn/en/tire/turanza-6"
     supports: "Định hướng touring, ENLITEN và các lợi ích do Bridgestone công bố; không dùng làm kết quả so sánh độc lập."
-  - title: "TÜV SÜD/DEKRA 2024 and DEKRA 2025 – test scope notes via Tyre Reviews"
+  - title: "Tyre Reviews – TÜV SÜD 2024 test scope and results"
     url: "https://www.tire-reviews.com/Tire-Tests/2024-TUV-and-DEKRA-Test-of-Michelin-Primacy-5-vs-Rivals.htm"
-    supports: "Phân biệt mẫu Michelin cung cấp, mẫu đối thủ được mua trên thị trường và thử nghiệm wear do Michelin đặt hàng; làm rõ giới hạn của thứ hạng tổng hợp."
+    supports: "TÜV SÜD ghi Michelin cung cấp Primacy 5, còn lốp đối thủ được mua trên thị trường; báo cáo không tự đưa ra thứ hạng tổng thể."
+  - title: "Tyre Reviews – DEKRA 2025 Primacy 5 Energy wear test"
+    url: "https://www.tire-reviews.com/Tire-Tests/2025-DEKRA-Wear-Test-of-Michelin-Primacy-5-Energy-vs-Rivals.htm"
+    supports: "DEKRA nêu thử nghiệm mài mòn cỡ 215/55 R18 trên VW ID.3 do Michelin đặt hàng; đây là wear test, không phải bài thử an toàn toàn diện."
 ---
 
 ## Hai lốp touring, nhưng kết quả không đồng nhất
 
 Michelin Primacy 5 và Bridgestone Turanza 6 đều hướng đến xe du lịch sử dụng hằng ngày. Tuy nhiên, “touring” không phải một chuẩn hiệu năng và không bảo đảm một mẫu sẽ êm hơn, bám ướt hơn hoặc bền hơn trong mọi kích thước.
 
-Bài ADAC 2026 cung cấp một phép so trực tiếp giữa hai mẫu trên cùng xe Audi A4 và cùng cỡ 225/50 R17. Các chương trình thử khác mở rộng bức tranh, nhưng phải tách từng phép đo và phương pháp trước khi kết luận.
+Bài ADAC 2026 cung cấp một phép so trực tiếp giữa hai mẫu trên cùng xe Audi A4 và cùng cỡ 225/50 R17; cả hai có load index 98 nhưng Primacy 5 được thử ở speed symbol W, Turanza 6 ở Y. Đây là so sánh hai phiên bản được ADAC thử, không có nghĩa hai service description hoàn toàn giống nhau. Các chương trình thử khác mở rộng bức tranh, nhưng phải tách từng phép đo và phương pháp trước khi kết luận.
 
 <figure class="article-photo-collage">
   <img src="/lostproject/assets/images/knowledge/editorial/michelin-primacy-5-vs-bridgestone-turanza-6.webp" alt="Đường ướt, bánh xe du lịch và cận cảnh mặt gai." width="1600" height="900" loading="lazy" />
