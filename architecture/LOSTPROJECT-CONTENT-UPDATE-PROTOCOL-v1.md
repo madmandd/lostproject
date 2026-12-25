@@ -49,7 +49,7 @@ sources:
 The example is a template only. Replace the sample URL with a real source; never publish invented references.
 
 
-## 7. Social sharing thumbnail / Open Graph workflow
+## 3. Social sharing thumbnail / Open Graph workflow
 
 - Every published article receives a dedicated social preview at `lostproject-site/public/assets/images/social/{slug}.jpg`.
 - The preview is generated automatically from the article's own three-photo documentary collage and its Markdown frontmatter (`title`, `description`, `category`, `slug`). The social image adds a restrained LOSTPROJECT wordmark, category label, title and short deck; it is not the in-body illustration.
@@ -63,7 +63,7 @@ The example is a template only. Replace the sample URL with a real source; never
 - When adding a new published article, add its three-photo mapping and verify its local photo sources first. The generator uses the published Markdown frontmatter; the build verifier checks that every published article has its own local social JPEG and complete Open Graph/Twitter metadata.
 - After publishing or replacing a social thumbnail, refresh Facebook's cache with [Sharing Debugger](https://developers.facebook.com/tools/debug/). Facebook caches images by URL; changing the file while keeping the same URL may require a scrape refresh. See [Meta's sharing documentation](https://developers.facebook.com/docs/sharing/webmasters/) and [Open Graph image properties](https://ogp.me/).
 
-## 3. Category behavior
+## 4. Category behavior
 
 - The category set is intentionally controlled and finite.
 - A published article automatically appears in its category archive.
@@ -71,7 +71,7 @@ The example is a template only. Replace the sample URL with a real source; never
 - Draft articles are excluded from generated public routes and category listings.
 - An empty category archive shows an explicit empty state; it does not invent content.
 
-## 4. Legacy URL preservation
+## 5. Legacy URL preservation
 
 Existing article slugs remain unchanged at:
 
@@ -79,7 +79,7 @@ Existing article slugs remain unchanged at:
 
 Do not rename a slug after publication without a deliberate redirect plan and sitemap review.
 
-## 5. Editorial rules
+## 6. Editorial rules
 
 - Separate manufacturer statements, independent testing and first-hand experience.
 - Technical claims require source URLs.
@@ -88,7 +88,7 @@ Do not rename a slug after publication without a deliberate redirect plan and si
 - Stock photography illustrates a subject; it is not evidence that LOSTPROJECT completed that work.
 - Publish images only after reviewing source license, photographer, trademarks and identifiable people.
 
-## 6. What ChatGPT should change
+## 7. What ChatGPT should change
 
 For an ordinary article request, ChatGPT should normally:
 - Add or revise the Markdown article.
@@ -97,7 +97,7 @@ For an ordinary article request, ChatGPT should normally:
 - Avoid editing shared UI components unless the user requests a design change.
 - Check that the build succeeds and that the new route exists before reporting completion.
 
-## 3. In-body figure and image rules
+## 8. In-body figure and image rules
 
 - A cover does not count as an in-body illustration. Every published article must contain at least one `<figure class="article-photo-collage">` within its Markdown body.
 - The body image must add explanatory value to the nearby section: a real subject photograph for inspection/workshop context, or an original diagram for structure, comparison, fitment, measurement or process.
@@ -109,7 +109,7 @@ For an ordinary article request, ChatGPT should normally:
 
 
 
-## 8. Mandatory Autocare research and image protocol
+## 9. Mandatory Autocare research and image protocol
 
 Before proposing, researching or drafting an Autocare article, read `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md`. It governs research depth, material and chemical compatibility, source hierarchy, photo selection/licensing, the current hardcoded asset-download workflow, and preservation of generated Knowledge features.
 
