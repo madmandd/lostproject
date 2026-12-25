@@ -313,8 +313,9 @@ def main() -> int:
             print(f" - {error}")
         return 1
 
-    if created != 41 or social_created != 41:
-        print(f"Expected 41 editorial collages and social thumbnails; created {created} and {social_created}")
+    expected = len(articles)
+    if expected == 0 or created != expected or social_created != expected:
+        print(f"Expected {expected} editorial collages and social thumbnails; created {created} and {social_created}")
         return 1
 
     total_bytes = sum(path.stat().st_size for path in SOCIAL_OUTPUT.glob("*.jpg"))
