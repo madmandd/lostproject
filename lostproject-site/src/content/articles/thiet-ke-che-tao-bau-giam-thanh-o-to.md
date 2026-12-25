@@ -6,7 +6,7 @@ category: maintenance
 topicGroup: exhaust
 status: published
 pubDate: 2026-12-25
-updatedAt: 2026-12-25
+updatedAt: "2026-12-25T22:22:00+07:00"
 coverImage: "assets/images/knowledge/photography/exhaust-welding.webp"
 coverAlt: "Thợ hàn đang gia công một đoạn ống kim loại trong xưởng"
 author: "LostProject Editorial"
