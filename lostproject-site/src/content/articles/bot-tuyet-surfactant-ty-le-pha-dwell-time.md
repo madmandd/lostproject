@@ -19,6 +19,9 @@ sources:
   - title: "Thompson, L. — The Role of Oil Detachment Mechanisms in Determining Optimum Detergency Conditions, Journal of Colloid and Interface Science (1994)"
     url: "https://www.sciencedirect.com/science/article/pii/S0021979784710800"
     supports: "Nghiên cứu cơ chế tách chất bẩn dạng dầu trong hệ chất hoạt động bề mặt; dùng để giải thích rằng điều kiện làm sạch phụ thuộc loại dầu, hệ hóa chất và điều kiện thử, không dùng làm bằng chứng so sánh hiệu quả của các loại snow foam trên sơn xe."
+  - title: "Kabin, Tolstedt, Sáez, Grant & Carbonell — Removal of Organic Films From Rotating Disks Using Aqueous Solutions of Nonionic Surfactants: Effect of Surfactant Molecular Structure, Journal of Colloid and Interface Science (1998)"
+    url: "https://drchristinegrant.wordpress.ncsu.edu/files/2016/09/1998-Removal-of-Organic-Films-From-Rotating-Disks-Using-Aqueous-Solutions-of-Nonionic-Surfactants-Effect-of-Surfactant-Molecular-Structure.pdf"
+    supports: "Nghiên cứu thực nghiệm về màng abietic acid trên đĩa laminate FR-4 quay trong dung dịch surfactant; cho thấy cơ chế/tốc độ làm sạch thay đổi theo cấu trúc phân tử, nồng độ và điều kiện dòng chảy. Đây là mô hình bề mặt công nghiệp, không phải thử nghiệm trên sơn ô tô."
   - title: "Bilt-Hamber Laboratories — Auto-Foam Technical Data Sheet"
     url: "https://bilthamber.com/wp-content/uploads/2020/04/auto-foam.pdf"
     supports: "Hướng dẫn riêng cho Auto-Foam về Panel Impact Ratio (PIR), hiệu chuẩn theo lưu lượng thực tế của thiết bị, dùng trên bề mặt mát và lưu lại trên bề mặt trước khi xả; tài liệu nêu bọt không phải điều kiện bắt buộc của cơ chế làm sạch sản phẩm này."
@@ -63,7 +66,7 @@ Với chất bẩn dạng dầu, các cơ chế thường được thảo luận
 | Nhũ hóa (emulsification) | Chất bẩn dầu được chia thành giọt nhỏ và phân tán trong pha nước | Tạo nhũ không tự bảo đảm giọt bẩn sẽ được xả hết nếu dòng nước và công thức không phù hợp |
 | Hòa tan/solubilization | Một phần chất bẩn hữu cơ có thể được giữ trong các cấu trúc tập hợp của chất hoạt động bề mặt như micelle | Không thể mặc định mọi snow foam đều có khả năng hòa tan mọi loại dầu hoặc nhựa đường |
 
-Đây là hóa học nền, không phải công thức duy nhất cho tất cả sản phẩm. Hiệu quả thực tế còn phụ thuộc thành phần phối trộn, loại đất bẩn, bản chất bề mặt, nồng độ làm việc, nhiệt độ và tác động cơ học của dòng nước. Nghiên cứu về cơ chế tách dầu trong hệ chất tẩy rửa cho thấy điều kiện tối ưu thay đổi theo loại dầu và hệ chất hoạt động bề mặt; không thể lấy một kết quả trong mô hình phòng thí nghiệm để khẳng định sản phẩm nào rửa xe tốt hơn.
+Đây là hóa học nền, không phải công thức duy nhất cho tất cả sản phẩm. Hiệu quả thực tế còn phụ thuộc thành phần phối trộn, loại đất bẩn, bản chất bề mặt, nồng độ làm việc, nhiệt độ và tác động cơ học của dòng nước. Trong nghiên cứu của Kabin và cộng sự (1998), nhóm tác giả khảo sát màng abietic acid trên đĩa laminate FR-4 quay trong dung dịch surfactant; cơ chế làm sạch và tốc độ thay đổi theo cấu trúc phân tử, nồng độ và điều kiện dòng chảy, và không phải mọi hệ surfactant đều có cùng chuỗi cơ chế. Đây là bằng chứng về tính phụ thuộc vào hệ hóa chất và chất bẩn trong mô hình bề mặt công nghiệp, không phải phép thử snow foam trên sơn ô tô. Nghiên cứu về cơ chế tách dầu trong hệ chất tẩy rửa cũng cho thấy điều kiện tối ưu thay đổi theo loại dầu và hệ chất hoạt động bề mặt; không thể lấy một kết quả trong mô hình phòng thí nghiệm để khẳng định sản phẩm nào rửa xe tốt hơn.
 
 Ngoài chất hoạt động bề mặt, công thức thương mại có thể chứa chất tạo phức, chất kiềm/điều chỉnh pH, dung môi, chất chống tái bám hoặc thành phần khác. Không thể suy ra công thức đầy đủ chỉ từ tên gọi, mùi, màu, pH hay hình ảnh bọt.
 
