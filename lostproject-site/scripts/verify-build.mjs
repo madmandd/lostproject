@@ -153,7 +153,7 @@ for (const article of publishedArticles) {
   if (!validTopicGroups.has(article.topicGroup)) taxonomyErrors.push(`${article.file}: unknown topicGroup ${article.topicGroup}`);
   if (!article.slug || !article.tags.length || !article.coverImage) taxonomyErrors.push(article.file + ': missing slug, tags or cover image');
   if (article.tags.length > 5) taxonomyErrors.push(article.file + ': no more than five focused tags are allowed');
-  const normalizedTags = article.tags.map((tag) => tag.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().trim());
+  const normalizedTags = article.tags.map((tag) => tag.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim());
   if (new Set(normalizedTags).size !== normalizedTags.length) taxonomyErrors.push(article.file + ': duplicate or accent-only duplicate tags');
   const socialRelative = 'assets/images/social/' + article.slug + '.jpg';
   const socialAbsolute = baseOrigin + basePath + '/' + socialRelative;
@@ -220,6 +220,7 @@ const cssDir=path.join(root,'_astro');
 const cssFiles=fs.existsSync(cssDir)?fs.readdirSync(cssDir).filter(n=>n.endsWith('.css')):[];
 const css=cssFiles.map(n=>fs.readFileSync(path.join(cssDir,n),'utf8')).join('\n');
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
+const knowledgeLanding=fs.readFileSync(path.join(root,'knowledge/index.html'),'utf8');
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 const sitemapCount=(sitemap.match(/<loc>/g)??[]).length;
 const canonicalMissing=htmlFiles.filter(file=>file.endsWith('404.html')?false:!(/rel="canonical"/.test(fs.readFileSync(file,'utf8'))));
@@ -234,6 +235,8 @@ const checks=[
  ['published articles match generated routes',articleDirs===publishedSourceCount],
  ['search index contains metadata for every published article',articleSearchDocs.length===publishedSourceCount],
  ['every published article has valid taxonomy, 3+ claim-scoped sources, photo cover, unique photo collage and complete social metadata',taxonomyErrors.length===0],
+ ['Knowledge landing visibly distinguishes fresh and updated content',knowledgeLanding.includes('Nội dung nổi bật')&&knowledgeLanding.includes('MỚI')&&knowledgeLanding.includes('ĐÃ CẬP NHẬT')],
+ ['tag set and featured selection stay compact',publishedArticles.every(article=>article.tags.length<=5)&&featuredCount<=3],
  ['every published article has a unique 1200x630 JPEG social thumbnail',socialImageUsage.size===publishedSourceCount],
  ['every published article has one local three-photo collage with alt text and caption',publishedArticles.every(article=>article.inlineImageCount===1&&article.bodyImage&&article.bodyAlt&&article.hasFigureCaption)],
  ['Knowledge archive and category archives include pagination controls',htmlFiles.filter(file=>file==='knowledge/index.html'||/^knowledge\/(?:tires|maintenance|autocare|projects)\/index\.html$/.test(file)).every(file=>fs.readFileSync(file,'utf8').includes('knowledge-pagination'))],
