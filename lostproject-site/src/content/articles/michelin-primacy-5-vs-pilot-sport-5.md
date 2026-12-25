@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/brake-caliper.webp"
 coverAlt: "Cùm phanh màu đỏ phía sau mâm xe"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"
-tags: ["Michelin Primacy 5", "Michelin Pilot Sport 5", "touring", "UHP", "cảm giác lái", "so sánh lốp"]
+tags: ["Michelin Primacy 5", "Michelin Pilot Sport 5", "touring", "UHP", "cảm giác lái"]
 featured: false
 facebookCopy: |
   Primacy 5 hay Pilot Sport 5? Đây không đơn giản là chọn dòng đắt hay rẻ.
