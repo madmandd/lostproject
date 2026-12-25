@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/engine-bay-detail.webp"
 coverAlt: "Khoang động cơ ô tô mở, nhìn thấy các chi tiết cơ khí và đường ống"
 author: "LostProject Editorial"
 readingTime: "11 phút đọc"
-tags: ["đo công suất", "dyno", "WHP", "BHP", "mô-men xoắn", "hiệu năng động cơ"]
+tags: ["đo công suất", "dyno", "WHP", "mô-men xoắn", "hiệu năng động cơ"]
 featured: false
 facebookCopy: |
   Một tờ dyno có con số công suất lớn chưa đủ chứng minh xe đã mạnh hơn.
