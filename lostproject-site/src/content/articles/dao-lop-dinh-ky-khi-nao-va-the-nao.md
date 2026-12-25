@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/rotation-arrow.webp"
 coverAlt: "Mũi tên chỉ chiều quay trên hông lốp"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["đảo lốp", "bảo dưỡng lốp", "mòn không đều", "FWD", "RWD", "AWD", "lốp directional"]
+tags: ["đảo lốp", "bảo dưỡng lốp", "mòn không đều", "dẫn động FWD/RWD/AWD", "lốp directional"]
 featured: false
 facebookCopy: |
   Đảo lốp không phải cứ đổi chéo bốn bánh là xong.
