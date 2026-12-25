@@ -11,7 +11,7 @@ coverImage: "assets/images/tires/tires-stack.webp"
 coverAlt: "Các bộ lốp ô tô được xếp trong khu vực dịch vụ"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["báo giá lốp", "giá trọn gói", "lắp đặt", "cân bằng động", "TPMS", "mua lốp"]
+tags: ["báo giá lốp", "giá trọn gói", "lắp đặt", "cân bằng động", "TPMS"]
 featured: false
 facebookCopy: |
   Hai cửa hàng báo cùng một mẫu lốp nhưng tổng giá khác nhau. Đừng chỉ nhìn giá một chiếc.
