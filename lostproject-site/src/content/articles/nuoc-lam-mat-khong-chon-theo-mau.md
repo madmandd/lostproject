@@ -28,9 +28,18 @@ sources:
   - title: "ASTM D3306-21 – Standard Specification for Glycol Base Engine Coolant for Automobile and Light-Duty Service"
     url: "https://store.astm.org/d3306-21.html"
     supports: "Phạm vi và yêu cầu đối với coolant nền ethylene glycol/propylene glycol cho ô tô và xe hạng nhẹ; phân biệt dạng concentrate và prediluted. ASTM D3306-21 là phiên bản được ASTM hiển thị là Active; tiêu chuẩn này không thay thế phê duyệt coolant riêng của OEM."
-  - title: "Toyota Camry 2023 Owner's Manual – Engine coolant"
+  - title: "BASF GLYSANTIN G48 – Technical Information"
+    url: "https://promo.basf.com/campaign/tasa/fichas-tecnicas/Glysantin%C2%AE%20G48%C2%AE%20-%20Engine%20Coolant%20Concentrate%20-%20TI.pdf"
+    supports: "Ví dụ sản phẩm coolant hybrid dùng gói phụ gia muối acid hữu cơ và silicate; BASF công bố các phê duyệt OEM theo specification cụ thể, cho thấy màu và tên công nghệ chung không thay thế mã phê duyệt."
+  - title: "BASF GLYSANTIN G30 – Technical Information"
+    url: "https://promo.basf.com/campaign/tasa/fichas-tecnicas/Glysantin%C2%AE%20G30%C2%AE%20-%20Engine%20Coolant%20Concentrate%20-%20TI_09-2023.pdf"
+    supports: "Ví dụ coolant OAT dựa trên muối acid hữu cơ và danh sách ASTM/OEM approval của một sản phẩm cụ thể."
+  - title: "BASF GLYSANTIN G40 – Technical Information"
+    url: "https://promo.basf.com/campaign/tasa/fichas-tecnicas/Glysantin%C2%AE%20G40%C2%AE%20-%20Engine%20Coolant%20Concentrate%20-%20TI_12-2023.pdf"
+    supports: "Ví dụ coolant Si-OAT có silicate và muối acid hữu cơ; phê duyệt OEM gắn với mã specification rõ ràng."
+  - title: "Toyota 2022 Camry Owner's Manual (OM06244U) – Engine coolant"
     url: "https://techinfo.toyota.com/t3Portal/document/om-s/OM06244U/pdf/OM06244U.pdf"
-    supports: "Ví dụ chỉ dẫn OEM về kiểm tra/bổ sung coolant, loại dung dịch được khuyến nghị và cảnh báo không mở nắp khi động cơ nóng; chỉ áp dụng cho xe trong tài liệu."
+    supports: "Ví dụ chỉ dẫn OEM cho đúng Camry 2022 về loại coolant tương thích, nồng độ premix theo thị trường, điểm kiểm mức và cảnh báo không mở nắp khi động cơ nóng; không phải thông số cho xe khác."
 ---
 
 ## Coolant không chỉ là chất chống đông
