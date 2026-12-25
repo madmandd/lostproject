@@ -5,10 +5,13 @@ export interface KnowledgeFreshness {
   label: string;
 }
 
+const VIETNAM_TIME_ZONE = 'Asia/Ho_Chi_Minh';
+
 /**
- * Distinguishes a newly published article, a recently revised article,
- * and an established reference. Publication/update instants are compared as dates,
- * while age windows are calculated at UTC-day precision for stable static builds.
+ * Distinguishes a newly published article, a recently substantively revised
+ * article, and an established reference. Age windows follow the Vietnam
+ * editorial timezone so static builds close to midnight remain consistent
+ * with the date readers see on the site.
  */
 export function getKnowledgeFreshness(
   pubDate: Date,
@@ -16,10 +19,17 @@ export function getKnowledgeFreshness(
   now: Date = new Date(),
 ): KnowledgeFreshness {
   const day = 24 * 60 * 60 * 1000;
-  const utcDay = (value: Date) =>
-    Date.UTC(value.getUTCFullYear(), value.getUTCMonth(), value.getUTCDate());
-  const ageInDays = (value: Date) =>
-    Math.floor((utcDay(now) - utcDay(value)) / day);
+  const localDay = (value: Date) => {
+    const parts = new Intl.DateTimeFormat('en-CA', {
+      timeZone: VIETNAM_TIME_ZONE,
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    }).formatToParts(value);
+    const part = (type: string) => Number(parts.find((item) => item.type === type)?.value);
+    return Date.UTC(part('year'), part('month') - 1, part('day'));
+  };
+  const ageInDays = (value: Date) => Math.floor((localDay(now) - localDay(value)) / day);
 
   const hasLaterUpdate = Boolean(updatedAt && updatedAt.getTime() > pubDate.getTime());
   if (hasLaterUpdate && updatedAt && ageInDays(updatedAt) >= 0 && ageInDays(updatedAt) <= 30) {
@@ -41,6 +51,6 @@ export function formatKnowledgeDate(value: Date): string {
     month: '2-digit',
     year: 'numeric',
     ...(hasTime ? { hour: '2-digit', minute: '2-digit', hour12: false } : {}),
-    timeZone: 'Asia/Ho_Chi_Minh',
+    timeZone: VIETNAM_TIME_ZONE,
   }).format(value);
 }
