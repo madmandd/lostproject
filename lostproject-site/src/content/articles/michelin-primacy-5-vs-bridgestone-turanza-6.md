@@ -78,7 +78,7 @@ ADAC thử 16 mẫu lốp mùa hè cỡ 225/50 R17. Dữ liệu dưới đây l�
 | Tiêu thụ nhiên liệu ở 100 km/h | 5,41 l/100 km | 5,5 l/100 km |
 | Tiếng ồn lăn ngoài xe | 72,0 dB(A) | 71,8 dB(A) |
 
-Điểm ADAC càng thấp càng tốt. Turanza 6 đạt điểm tổng thể 2,7 so với 2,8 của Primacy 5, nhưng cả hai đều ở mức “befriedigend” (đạt mức trung bình/khá theo thang ADAC), không phải một kết quả áp đảo.
+Điểm ADAC càng thấp càng tốt. Turanza 6 đạt điểm tổng thể 2,7 so với 2,8 của Primacy 5, nhưng cả hai đều ở mức “befriedigend” (đạt mức trung bình/khá theo thang ADAC), không phải một kết quả áp đảo. ADAC tính điểm tổng thể theo trọng số 70% an toàn và 30% môi trường; trong nhóm an toàn của lốp mùa hè, đường ướt chiếm 60% và đường khô 40%. Vì vậy, điểm tổng thể không phải phép cộng đều các hàng trong bảng.
 
 Trong bài thử này, Turanza 6 phanh khô và aquaplaning thẳng nhỉnh hơn một chút; Primacy 5 phanh ướt ngắn hơn, có abrasion thấp hơn và tiêu thụ nhiên liệu thấp hơn nhẹ. Tuổi thọ dự báo của hai mẫu gần nhau. Đây là những khác biệt có ý nghĩa trong đúng phép thử, không phải lời bảo đảm rằng xe của bạn sẽ có cùng kết quả.
 
