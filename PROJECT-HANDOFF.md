@@ -5,7 +5,7 @@
 **Production branch:** `main`  
 **Primary site:** https://madmandd.github.io/lostproject/  
 **Knowledge hub:** https://madmandd.github.io/lostproject/knowledge/  
-**Latest verified production code baseline:** `5e3aee25f54c68c18fe4bdbad53b96ce4f6e705e`
+**Latest verified production code + social assets baseline:** `8d2ac3185a09c7a8a3bd5d9376c46cb8744243cd`
 
 > Read this file at the start of a new ChatGPT conversation before discussing or changing the project. This is the compact project memory. The implementation and source files remain authoritative where details differ.
 
@@ -52,14 +52,20 @@ The repository is public: https://github.com/madmandd/lostproject
 
 The Pages workflow builds LOSTPROJECT into the publication root and stages the previous TIRE HUB files in `/tire-hub/`. Keep the Astro base path and SEO generator base path aligned at `/lostproject`.
 
-Latest production build and deployment on 25 December 2026 succeeded after PR #8 was merged:
-- Latest verified LOSTPROJECT code commit: `5e3aee25f54c68c18fe4bdbad53b96ce4f6e705e` (`Persist Knowledge search and filter state in URL`).
-- LOSTPROJECT CI (build, verify and combined Pages staging): https://github.com/madmandd/lostproject/actions/runs/51750713961 — success.
-- GitHub Pages deploy workflow: https://github.com/madmandd/lostproject/actions/runs/51750713870 — success.
-- GitHub Pages deployment: https://github.com/madmandd/lostproject/actions/runs/51750711497 — success.
-- Change PR: https://github.com/madmandd/lostproject/pull/8 — merged.
+Latest production build and deployment on 25 December 2026 succeeded after PR #9 was merged:
+- Social thumbnail implementation PR: https://github.com/madmandd/lostproject/pull/9 — merged.
+- Social preview code commit: `c839ade18c6a53d2a3f4b4e2f7d30f6c8d3c1a8d`.
+- Asset-sync commit containing 41 local social JPEGs: `8d2ac3185a09c7a8a3bd5d9376c46cb8744243cd`.
+- LOSTPROJECT CI (build, verify and combined Pages staging): https://github.com/madmandd/lostproject/actions/runs/51752243573 — success.
+- GitHub Pages deploy workflow: https://github.com/madmandd/lostproject/actions/runs/51752243527 — success.
+- Asset-sync (photo download, collage/social generation, local image commit and build verification): https://github.com/madmandd/lostproject/actions/runs/51752243592 — success.
+- Latest GitHub Pages deployment after the local JPEGs were committed: https://github.com/madmandd/lostproject/actions/runs/51752348195 — success.
 
-The Knowledge browser now persists `q`, `category`, `topic`, `tag` and `page` in the URL. Explicit category/topic/tag/page actions create browser-history entries; keyword typing replaces the current entry; `popstate` restores the selected state. Category archives remain route-scoped. An AbortController removes the old popstate listener before Astro View Transitions swap page content.
+Every current published article now has a dedicated 1200×630 JPEG social preview under `lostproject-site/public/assets/images/social/{slug}.jpg`. The images are generated from each article's unique documentary photo collage, with the LOSTPROJECT wordmark, category label, article title, short description, restrained signal-red accents and an illustrative-photo disclaimer. All 41 JPEGs are stored in the repository; example: `assets/images/social/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.jpg`.
+
+Article detail pages use the dedicated JPEG as `og:image` / `twitter:image`, with an absolute HTTPS URL, `image/jpeg`, 1200×630 dimensions and alt text. The visible page cover and in-body collage are unchanged. CI verifies the asset and metadata for every published article. If a previously shared URL has an old cached preview, refresh it once in [Meta Sharing Debugger](https://developers.facebook.com/tools/debug/).
+
+The Knowledge browser also persists `q`, `category`, `topic`, `tag` and `page` in the URL. Explicit category/topic/tag/page actions create browser-history entries; keyword typing replaces the current entry; `popstate` restores the selected state. Category archives remain route-scoped. An AbortController removes the old popstate listener before Astro View Transitions swap page content.
 
 At this snapshot, `main` is the deployed branch. Create a task-specific branch from current `main` for substantial code/content changes, then use a PR and require CI success before merging.
 
@@ -218,6 +224,17 @@ The Knowledge image work has already moved away from generic mockups and synthet
 - Captions link to photographer/source pages and must make clear that stock photos are illustrative only, not LOSTPROJECT customer work, a specific test, or a real job performed by the project.
 - The asset workflow fetches reviewed Unsplash photos locally, checks WebP MIME type and file size, builds collages with Pillow, commits generated assets and runs build/verification.
 - Do not hotlink Unsplash images at runtime. Do not replace real photography with hand-drawn placeholder mockups or synthetic product renders. Use original diagrams only when a diagram genuinely explains something a photograph cannot.
+
+## 5A. Social sharing thumbnails / Open Graph
+
+- A unique, locally stored social preview JPEG exists for every published article: `lostproject-site/public/assets/images/social/{slug}.jpg`.
+- Each file is exactly 1200×630 px and generated from its own three-photo editorial collage with a dark LOSTPROJECT title treatment, category, short deck, red accent and an `ẢNH TƯ LIỆU MINH HỌA` note.
+- Do not hand-create URLs in the article template. The template derives the social asset path from the stable article slug.
+- `SiteLayout.astro` publishes `og:image`, `og:image:secure_url`, MIME type, width, height, alt text, locale and Twitter/X `summary_large_image` metadata. The normal on-page cover and in-body collage remain separate and unchanged.
+- `build-knowledge-photo-collages.py` creates the documentary collages and social JPEGs from local licensed photos and published Markdown frontmatter. It requires Pillow and `fonts-dejavu-core`; CI, Pages and asset-sync workflows install these dependencies automatically.
+- Local manual generation from repository root: `python3 -m pip install Pillow`, then `python3 lostproject-site/scripts/build-knowledge-photo-collages.py`.
+- `verify-build.mjs` validates every published article's social JPEG, 10–650 KB size, absolute HTTPS OG URL, JPEG MIME, 1200×630 metadata, alt text and matching Twitter image.
+- Facebook caches URL previews. Refresh a previously scraped article using [Meta Sharing Debugger](https://developers.facebook.com/tools/debug/) after deployment.
 
 ## 6. Editorial and safety policy
 
