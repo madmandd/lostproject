@@ -1,5 +1,8 @@
 # LOSTPROJECT — Knowledge audit and rewrite log
 
+> **Current status correction — 26 December 2026:** PR #12 (batch 2) and PR #13 (batch 3) were merged into `main` on 25 December 2026. Current production contains 46 published articles: 38 Tires and 8 Maintenance; Autocare and Projects remain at zero. Batches 1–3 account for 30/46 substantive rewrites; 16 articles remain for staged depth audit. Current main head: `1e95d539a21050572cac6a89aae77c518a0749c0`. Current-head CI, combined Pages deployment and GitHub Pages deployment passed. This correction supersedes any historic sentence in this audit that describes batch 2 or batch 3 as pending.
+
+
 Version 1.0 · 23 December 2026
 
 ## Re-audit snapshot · 25 December 2026
@@ -174,16 +177,16 @@ The content scan records approximately 765–1,192 words per article, but word c
 
 - Published inventory: 46 articles.
 - First production rewrite batch: 10 articles, merged in PR #11.
-- Second rewrite batch: 10 articles, pending PR/release in this branch.
-- Cumulative after batch 2 merges: 20/46 substantially rewritten.
-- Remaining: 26 published articles still require article-specific depth review. Prioritise safety, maintenance, diagnosis and vehicle compatibility before low-impact product overview pieces.
+- Second rewrite batch: 10 articles, merged in PR #12.
+- Cumulative after batch 2: 20/46 substantially rewritten.
+- At the end of batch 2, 26 published articles remained for article-specific depth review; batch 3 then addressed ten of those. Prioritise safety, maintenance, diagnosis and vehicle compatibility before low-impact product overview pieces.
 
 ---
 
 ## Knowledge editorial depth batch 3 · 25 December 2026
 
 **Working branch:** `improve/knowledge-depth-batch-3`  
-**Status:** ten article rewrites prepared for PR review; this batch is not production until the PR merges and Pages deployment is confirmed.
+**Status:** merged into production in PR #13 on 25 December 2026; main CI and GitHub Pages deployment succeeded.
 
 ### Ten additional articles in batch 3
 
@@ -219,11 +222,10 @@ Each post is expected to pass:
 - substantive `updatedAt` while preserving first `pubDate`;
 - no unreviewed featured status.
 
-### Cumulative scope if batch 3 merges
+### Cumulative scope after batch 3 merged
 
-- Production rewrite batches 1 and 2: 20/46 articles.
-- Batch 3 pending: 10 articles.
-- Cumulative after batch 3: 30/46 substantially rewritten.
+- Production rewrite batches 1–3: 30/46 articles substantially rewritten.
+- Batch 3: 10 articles, merged in PR #13.
 - Remaining depth audit: 16 articles.
 
 Do not claim that all 46 articles have been fully rewritten. Continue with claim-by-claim review rather than adding words solely to increase article length.
