@@ -1,6 +1,6 @@
 # LOSTPROJECT — Image Asset Register v1.1
 
-Status: 48 unique article collages and 48 social previews generated; 43 registered photo assets; new source acquisition uses explicit download commands in GitHub Actions  
+Status: 49 unique article collages and 49 social previews generated; 47 registered photo assets; new source acquisition uses explicit download commands in GitHub Actions  
 Review date: 2026-12-26  
 License: [Unsplash License](https://unsplash.com/license)
 
@@ -128,3 +128,23 @@ The four sources are distinct from each other and from all previously registered
 - PR #20 merged as `a9f37f9af59cefd4a5f9a3b80b14186360b64d36`; optimized image assets and generated collage/social files were committed by asset-sync as `27c93f7bbc3cb67b700972cef962d860d0fbed13`.
 - PR CI [51842428132](https://github.com/madmandd/lostproject/actions/runs/51842428132), main CI [51842588179](https://github.com/madmandd/lostproject/actions/runs/51842588179), image-sync build/verify [51842588078](https://github.com/madmandd/lostproject/actions/runs/51842588078), combined LOSTPROJECT/TIRE HUB deployment [51842588066](https://github.com/madmandd/lostproject/actions/runs/51842588066), and final GitHub Pages deployment on the image-backed main SHA [51842685528](https://github.com/madmandd/lostproject/actions/runs/51842685528) all completed successfully.
 - The article has a unique local cover, three-source 1600×900 WebP body collage and dedicated 1200×630 social JPEG. No photo is reused between this article's cover/body set or from the previous article.
+
+
+## Third Autocare Knowledge article — 26 December 2026
+
+| Local asset | Purpose | Photographer | Source page |
+|---|---|---|---|
+| `autocare/autocare-water-spot-cover.webp` | Unique cover: rain droplets on black automotive paint | noir. | https://unsplash.com/photos/a-close-up-of-a-black-car-with-rain-drops-on-it-G0m1CCHb0_c |
+| `knowledge/photography/water-spot-surface-drops.webp` | In-body collage tile: water droplets on a polished surface | Pix Tresa | https://unsplash.com/photos/a-close-up-of-water-droplets-on-a-surface-VpzqM8V5ids |
+| `knowledge/photography/water-spot-car-rain.webp` | In-body collage tile: vehicle in rainy conditions | Obi | https://unsplash.com/photos/a-hyundai-car-front-close-up-on-a-rainy-day-_PlvaZqYn6Q |
+| `knowledge/photography/water-spot-drying-microfiber.webp` | In-body collage tile: microfiber care/drying context | GoGoNano | https://unsplash.com/photos/a-microfiber-cloth-rests-on-a-shiny-blue-car-qy20XW0tSlw |
+
+The four source images are distinct from one another and from earlier Knowledge articles. The cover is separate from the three in-body tiles. The collage/social derivatives are generated locally by the existing image pipeline. Stock images are captioned as illustrative context, not as defect diagnosis or LOSTPROJECT work evidence.
+
+## Production status after Autocare batch 9 — 26 December 2026
+
+- Published Knowledge inventory: 49 articles — 38 Tires, 8 Maintenance, 3 Autocare.
+- New route: `/bai-viet/water-spot-can-khoang-vs-clearcoat-etching/`.
+- PR #22 merged as `88d17692332977317ed90102002fa690471f5039`; optimized image assets and generated collage/social files were committed by asset-sync as `67f9f49a4681823500811bc94f71ef618923945c`.
+- PR CI [51843472586](https://github.com/madmandd/lostproject/actions/runs/51843472586), main CI [51843619489](https://github.com/madmandd/lostproject/actions/runs/51843619489), image-sync build/verify [51843619458](https://github.com/madmandd/lostproject/actions/runs/51843619458), combined LOSTPROJECT/TIRE HUB deployment [51843619472](https://github.com/madmandd/lostproject/actions/runs/51843619472), and final GitHub Pages deployment on the image-backed main SHA [51843708146](https://github.com/madmandd/lostproject/actions/runs/51843708146) all completed successfully.
+- The new article has one unique local cover, three different source photographs in its 1600×900 WebP body collage and a dedicated 1200×630 social JPEG. All six outputs are present in the main Git tree.
