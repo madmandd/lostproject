@@ -72,6 +72,10 @@ jobs:
           download_image "https://images.unsplash.com/photo-1759129396582-2060450eb51c" "lostproject-site/public/assets/images/knowledge/photography/rainy-road.webp" 1600
           download_image "https://images.unsplash.com/photo-1767898000286-41f5a92111df" "lostproject-site/public/assets/images/knowledge/photography/sidewall-size.webp" 1600
           download_image "https://images.unsplash.com/photo-1760836395811-d5dbcdce62aa" "lostproject-site/public/assets/images/knowledge/photography/sidewall-numbers.webp" 1600
+          download_image "https://images.unsplash.com/photo-1792792956964-560bf9bb5867" "lostproject-site/public/assets/images/knowledge/photography/wheel-balancing-action.webp" 1600
+          download_image "https://images.unsplash.com/photo-1795575634628-1cc7238d207b" "lostproject-site/public/assets/images/knowledge/photography/oil-dipstick-detail.webp" 1600
+          download_image "https://images.unsplash.com/photo-1783427402217-6450b45e0d82" "lostproject-site/public/assets/images/knowledge/photography/engine-bay-detail.webp" 1600
+          download_image "https://images.unsplash.com/photo-1760317890359-4e6bb111e501" "lostproject-site/public/assets/images/knowledge/photography/brake-suspension.webp" 1600
           download_image "https://images.unsplash.com/photo-1795575634508-17cb6f59f37d" "lostproject-site/public/assets/images/knowledge/photography/rotation-arrow.webp" 1600
 
 

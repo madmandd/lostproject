@@ -255,6 +255,42 @@
       "source": "https://images.unsplash.com/photo-1795575634508-17cb6f59f37d",
       "description": "ROTATION arrow on a tyre sidewall",
       "width": 1600
+    },
+    {
+      "file": "wheel-balancing-action.webp",
+      "path": "knowledge/photography/wheel-balancing-action.webp",
+      "photographer": "Xalo Mustafa",
+      "page": "https://unsplash.com/photos/person-balancing-car-tire-in-workshop-8IOn8x1zrGE",
+      "source": "https://images.unsplash.com/photo-1792792956964-560bf9bb5867",
+      "description": "Technician mounting a tyre onto a wheel-balancing machine",
+      "width": 1600
+    },
+    {
+      "file": "oil-dipstick-detail.webp",
+      "path": "knowledge/photography/oil-dipstick-detail.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/person-checking-car-oil-with-dipstick-xro1U863p64",
+      "source": "https://images.unsplash.com/photo-1795575634628-1cc7238d207b",
+      "description": "Mechanic checking an engine-oil dipstick under the hood",
+      "width": 1600
+    },
+    {
+      "file": "engine-bay-detail.webp",
+      "path": "knowledge/photography/engine-bay-detail.webp",
+      "photographer": "Bharat Vishawakarma",
+      "page": "https://unsplash.com/photos/a-detailed-view-of-an-open-car-engine-bay-GIPcinVIG7U",
+      "source": "https://images.unsplash.com/photo-1783427402217-6450b45e0d82",
+      "description": "Detailed open engine bay with mechanical components and fluid reservoirs",
+      "width": 1600
+    },
+    {
+      "file": "brake-suspension.webp",
+      "path": "knowledge/photography/brake-suspension.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/white-cars-disassembled-front-suspension-and-wheel-assembly-vJViWkq-klU",
+      "source": "https://images.unsplash.com/photo-1760317890359-4e6bb111e501",
+      "description": "Disassembled front suspension, wheel hub and brake assembly",
+      "width": 1600
     }
   ]
 }

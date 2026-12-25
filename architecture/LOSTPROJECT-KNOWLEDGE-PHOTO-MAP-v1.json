@@ -8,139 +8,162 @@
       "path": "tires/tires-tread.webp",
       "photographer": "Marvin Sagisi",
       "page": "https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs",
-      "description": "Cận cảnh gai lốp ô tô"
+      "description": "Cận cảnh gai lốp ô tô",
+      "alt": "Cận cảnh các rãnh và khối gai trên mặt lốp ô tô"
     },
     "tire_stack": {
       "path": "tires/tires-stack.webp",
       "photographer": "Erik Mclean",
       "page": "https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI",
-      "description": "Lốp xe xếp trong khu vực dịch vụ"
+      "description": "Lốp xe xếp trong khu vực dịch vụ",
+      "alt": "Các bộ lốp ô tô được xếp trong khu vực dịch vụ"
     },
     "worn_tire": {
       "path": "tires/worn-tire.webp",
       "photographer": "Da-shika",
       "page": "https://unsplash.com/photos/close-up-of-a-worn-car-tire-and-rim-f8ewEmPh60Y",
-      "description": "Lốp xe đã mòn và mâm"
+      "description": "Lốp xe đã mòn và mâm",
+      "alt": "Lốp ô tô đã mòn và mâm bánh xe"
     },
     "tread_depth": {
       "path": "tires/tread-depth-gauge.webp",
       "photographer": "Erik Mclean",
       "page": "https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk",
-      "description": "Đo độ sâu gai lốp bằng dụng cụ chuyên dụng"
+      "description": "Đo độ sâu gai lốp bằng dụng cụ chuyên dụng",
+      "alt": "Dụng cụ chuyên dụng đang đo độ sâu gai lốp"
     },
     "tpms_screen": {
       "path": "tires/tire-pressure-monitoring.webp",
       "photographer": "Erik Mclean",
       "page": "https://unsplash.com/photos/smartphone-displaying-car-tire-pressure-monitoring-system-DPNfzltNOeQ",
-      "description": "Màn hình giám sát áp suất lốp"
+      "description": "Màn hình giám sát áp suất lốp",
+      "alt": "Màn hình hiển thị thông tin áp suất của từng bánh xe"
     },
     "puncture_repair": {
       "path": "knowledge/body/kiem-tra-sua-lop-thung.webp",
       "photographer": "Frankie Cordoba",
       "page": "https://unsplash.com/photos/mechanic-fixing-a-car-tire-inside-a-garage-Pw31nry006Y",
-      "description": "Kỹ thuật viên kiểm tra và sửa lốp trong xưởng"
+      "description": "Kỹ thuật viên kiểm tra và sửa lốp trong xưởng",
+      "alt": "Kỹ thuật viên thao tác với lốp ô tô trong xưởng"
     },
     "tire_mounting": {
       "path": "knowledge/body/kiem-tra-lop-moi-tai-xuong.webp",
       "photographer": "Xalo Mustafa",
       "page": "https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE",
-      "description": "Kỹ thuật viên lắp lốp lên mâm"
+      "description": "Kỹ thuật viên lắp lốp lên mâm",
+      "alt": "Kỹ thuật viên lắp lốp ô tô lên mâm bằng máy chuyên dụng"
     },
     "oil_dipstick": {
       "path": "knowledge/body/kiem-tra-dau-dong-co-que-tham.webp",
       "photographer": "Erik Mclean",
       "page": "https://unsplash.com/photos/car-oil-dipstick-with-white-cloth-wqvimijWut0",
-      "description": "Kiểm tra que thăm dầu động cơ"
+      "description": "Kiểm tra que thăm dầu động cơ",
+      "alt": "Que thăm dầu động cơ đang được kiểm tra dưới nắp ca-pô"
     },
     "coolant_reservoir": {
       "path": "knowledge/body/binh-nuoc-lam-mat.webp",
       "photographer": "Erik Mclean",
       "page": "https://unsplash.com/photos/coolant-reservoir-with-yellow-cap-j_O3lq1mbJY",
-      "description": "Bình chứa nước làm mát trong khoang động cơ"
+      "description": "Bình chứa nước làm mát trong khoang động cơ",
+      "alt": "Bình chứa nước làm mát trong khoang động cơ"
     },
     "engine_workshop": {
       "path": "maintenance/maintenance-workshop.webp",
       "photographer": "Xalo Mustafa",
       "page": "https://unsplash.com/photos/mechanic-repairing-car-in-workshop-e-szzgHNNCs",
-      "description": "Thợ máy làm việc trong xưởng sửa chữa ô tô"
+      "description": "Thợ máy làm việc trong xưởng sửa chữa ô tô",
+      "alt": "Kỹ thuật viên làm việc trên một chiếc ô tô trong xưởng"
     },
     "engine_bay": {
       "path": "maintenance/maintenance-oil-change.webp",
       "photographer": "Dextar Studio",
       "page": "https://unsplash.com/photos/mechanic-pouring-oil-into-car-engine-gW34cv-Ojjs",
-      "description": "Thao tác bảo dưỡng trong khoang động cơ"
+      "description": "Thao tác bảo dưỡng trong khoang động cơ",
+      "alt": "Khoang động cơ mở với các chi tiết máy và bình chứa phụ trợ"
     },
     "wheel_balancing": {
       "path": "knowledge/photography/wheel-balancing.webp",
       "photographer": "Xalo Mustafa",
       "page": "https://unsplash.com/photos/tires-and-balancing-machine-in-workshop--ApM9rASMbA",
-      "description": "Lốp xe cạnh máy cân bằng trong xưởng"
+      "description": "Lốp xe cạnh máy cân bằng trong xưởng",
+      "alt": "Kỹ thuật viên dùng máy cân bằng bánh xe trong xưởng"
     },
     "wet_highway": {
       "path": "knowledge/photography/wet-highway.webp",
       "photographer": "Duc Van",
       "page": "https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM",
-      "description": "Xe lưu thông trên cao tốc ướt mưa"
+      "description": "Xe lưu thông trên cao tốc ướt mưa",
+      "alt": "Ô tô lưu thông trên cao tốc trong điều kiện mặt đường ướt"
     },
     "wet_tire": {
       "path": "knowledge/photography/wet-tire.webp",
       "photographer": "Shane Rounce",
       "page": "https://unsplash.com/photos/vehicle-tire-on-pavement-with-water-mgt2BlBgprI",
-      "description": "Lốp xe trên nền đường ướt"
+      "description": "Lốp xe trên nền đường ướt",
+      "alt": "Lốp ô tô tiếp xúc với mặt đường có nước"
     },
     "wheel_closeup": {
       "path": "knowledge/photography/wheel-closeup.webp",
       "photographer": "Zac Nielson",
       "page": "https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk",
-      "description": "Cận cảnh lốp và bánh xe ô tô"
+      "description": "Cận cảnh lốp và bánh xe ô tô",
+      "alt": "Cận cảnh lốp và bánh xe ô tô"
     },
     "wet_road_car": {
       "path": "knowledge/photography/wet-road-car.webp",
       "photographer": "Nils Limp",
       "page": "https://unsplash.com/photos/a-car-on-a-wet-road-t0w0jFumGtI",
-      "description": "Ô tô trên mặt đường ướt"
+      "description": "Ô tô trên mặt đường ướt",
+      "alt": "Ô tô di chuyển trên con đường ướt sau mưa"
     },
     "wheel_detail": {
       "path": "knowledge/photography/wheel-detail.webp",
       "photographer": "Nils Limp",
       "page": "https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw",
-      "description": "Chi tiết mâm và bánh xe"
+      "description": "Chi tiết mâm và bánh xe",
+      "alt": "Chi tiết mâm hợp kim và lốp xe"
     },
     "brake_disc": {
       "path": "knowledge/photography/brake-disc.webp",
       "photographer": "Erik Mclean",
       "page": "https://unsplash.com/photos/close-up-of-a-cars-brake-rotor-and-caliper-vS2shmNei2E",
-      "description": "Đĩa phanh và cùm phanh"
+      "description": "Đĩa phanh và cùm phanh",
+      "alt": "Đĩa phanh và cùm phanh trong cụm bánh xe"
     },
     "brake_caliper": {
       "path": "knowledge/photography/brake-caliper.webp",
       "photographer": "JIWON KANG",
       "page": "https://unsplash.com/photos/close-up-of-a-cars-red-brake-caliper-and-wheel-WLezGb9oazg",
-      "description": "Chi tiết cùm phanh và bánh xe"
+      "description": "Chi tiết cùm phanh và bánh xe",
+      "alt": "Cùm phanh màu đỏ phía sau mâm xe"
     },
     "rainy_road": {
       "path": "knowledge/photography/rainy-road.webp",
       "photographer": "MIROV",
       "page": "https://unsplash.com/photos/car-driving-on-wet-road-at-dusk-K6WUskDUpLg",
-      "description": "Ô tô chạy trên đường ướt lúc trời mưa"
+      "description": "Ô tô chạy trên đường ướt lúc trời mưa",
+      "alt": "Ô tô di chuyển trên đường trong điều kiện mưa"
     },
     "sidewall_size": {
       "path": "knowledge/photography/sidewall-size.webp",
       "photographer": "Komorebi Photo",
       "page": "https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8",
-      "description": "Thông số kích thước trên hông lốp"
+      "description": "Thông số kích thước trên hông lốp",
+      "alt": "Thông số kích thước được dập nổi trên hông lốp"
     },
     "sidewall_numbers": {
       "path": "knowledge/photography/sidewall-numbers.webp",
       "photographer": "Erik Mclean",
       "page": "https://unsplash.com/photos/close-up-of-a-car-tire-with-size-information-ebuE2Rhk3Gw",
-      "description": "Ký hiệu thông số trên thành lốp"
+      "description": "Ký hiệu thông số trên thành lốp",
+      "alt": "Các ký hiệu kỹ thuật trên hông lốp ô tô"
     },
     "rotation_arrow": {
       "path": "knowledge/photography/rotation-arrow.webp",
       "photographer": "Erik Mclean",
       "page": "https://unsplash.com/photos/car-tire-with-rotation-arrow-DscZ46KS484",
-      "description": "Mũi tên ROTATION dập nổi trên hông lốp"
+      "description": "Mũi tên ROTATION dập nổi trên hông lốp",
+      "alt": "Mũi tên chỉ chiều quay trên hông lốp"
     }
   },
   "articles": {
