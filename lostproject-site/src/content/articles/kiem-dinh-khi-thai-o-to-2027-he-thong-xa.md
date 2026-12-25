@@ -1,78 +1,105 @@
 ---
 title: "Kiểm định khí thải ô tô năm 2027: cần kiểm tra gì ở hệ thống xả?"
 slug: "kiem-dinh-khi-thai-o-to-2027-he-thong-xa"
-description: "Từ 01/01/2027, xe sản xuất 2017–2021 lưu thông tại Hà Nội và TP.HCM áp dụng mức khí thải 4. Hiểu lộ trình, phép đo và các điểm cần kiểm tra trước đăng kiểm."
+description: "Từ 01/01/2027, xe sản xuất 2017–2021 lưu thông tại Hà Nội và TP.HCM áp dụng mức khí thải 4 theo lộ trình hiện hành. Hiểu đúng đối tượng, phép đo và cách chuẩn bị xe."
 category: maintenance
 topicGroup: exhaust
 status: published
 pubDate: 2026-12-25
+updatedAt: "2026-12-25T22:22:00+07:00"
 coverImage: "assets/images/knowledge/photography/catalytic-components.webp"
 coverAlt: "Các bộ phận kim loại thuộc hệ thống xử lý khí thải ô tô"
 author: "LostProject Editorial"
-readingTime: "8 phút đọc"
+readingTime: "11 phút đọc"
 tags: ["kiểm định khí thải", "QCVN 85:2025", "đăng kiểm ô tô", "catalytic converter", "DPF"]
 featured: false
 facebookCopy: |
-  Từ 01/01/2027, xe sản xuất 2017–2021 lưu thông tại Hà Nội và TP.HCM áp dụng mức khí thải 4 theo lộ trình hiện hành.
+  Từ 01/01/2027, theo lộ trình hiện hành, ô tô sản xuất 2017–2021 lưu thông tại Hà Nội và TP.HCM chuyển sang mức khí thải 4.
 
-  Đừng đợi đến ngày đăng kiểm mới tìm cách xử lý khói, lỗi động cơ hoặc bộ xúc tác. Hãy kiểm tra tình trạng động cơ, cảm biến và thiết bị xử lý khí thải theo đúng cấu hình xe.
+  Hãy xác định đúng năm sản xuất và địa bàn áp dụng. Trước đăng kiểm, cần xử lý lỗi động cơ, rò hệ thống xả và các vấn đề ở thiết bị xử lý khí thải — không xóa lỗi để che cảnh báo.
 
   #LOSTPROJECT #KiemDinhKhiThai #QCVN852025
 sources:
   - title: "Bộ Xây dựng – Lộ trình kiểm định khí thải ô tô từ 01/03/2026"
     url: "https://moc.gov.vn/vn/Pages/chitiettin.aspx?ChuyenmucID=1184&IDNews=91780"
-    supports: "Các mức kiểm định khí thải áp dụng từ 01/03/2026 và mốc 01/01/2027 đối với xe sản xuất 2017–2021 lưu thông tại Hà Nội và TP.HCM."
+    supports: "Lộ trình theo năm sản xuất và địa bàn; mốc 01/01/2027 áp dụng mức 4 với xe sản xuất 2017–2021 lưu thông tại Hà Nội và TP.HCM theo thông báo của Bộ Xây dựng."
+  - title: "Thủ tướng Chính phủ – Quyết định 43/2025/QĐ-TTg"
+    url: "https://vanban.chinhphu.vn/?pageid=27160&docid=214190"
+    supports: "Văn bản ban hành lộ trình áp dụng quy chuẩn khí thải đối với xe ô tô tham gia giao thông đường bộ, có hiệu lực từ 01/03/2026."
   - title: "QCVN 85:2025/BNNMT – Khí thải xe ô tô tham gia giao thông đường bộ"
     url: "https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/178682/VanBanGoc_06-bnnmt-kem.pdf"
-    supports: "Phạm vi và giới hạn khí thải của xe đang lưu hành; quy định thông số kiểm tra CO, HC với động cơ cháy cưỡng bức và độ khói với động cơ cháy do nén."
-  - title: "Chính phủ – Nghị định 168/2024/NĐ-CP, Điều 13"
-    url: "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm"
-    supports: "Quy định về xe ô tô không có bộ phận giảm thanh, giảm khói hoặc thiết bị không có tác dụng/không bảo đảm quy chuẩn môi trường về khí thải, tiếng ồn; nội dung được đối chiếu với các sửa đổi sau đó."
-  - title: "Chính phủ – Nghị định 238/2026/NĐ-CP sửa đổi Nghị định 168/2024/NĐ-CP"
-    url: "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-238-2026-nd-cp-sua-doi-quy-dinh-xu-phat-vi-pham-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe-119260630142033452.htm"
-    supports: "Đối chiếu văn bản sửa đổi năm 2026 để xác định những nội dung của Nghị định 168 đã thay đổi; Điều 13 khoản 2 điểm c về bộ phận giảm thanh/giảm khói không nằm trong phần sửa đổi được nêu tại văn bản này."
+    supports: "Quy chuẩn kỹ thuật quốc gia áp dụng cho ô tô đang lưu hành và các loại thông số kiểm tra theo nhóm động cơ; cần đọc đúng phương pháp/phụ lục, không nhầm với tiêu chuẩn khí thải xe mới."
   - title: "Bosch Mobility – Wideband Lambda Sensor"
     url: "https://www.bosch-mobility.com/en/solutions/exhaust-gas-treatment/wideband-lambda-sensor/"
-    supports: "Vai trò đo oxy dư trong khí xả của cảm biến lambda và liên hệ với điều khiển hòa khí, phát thải và chẩn đoán trên xe."
+    supports: "Vai trò đo oxy dư trong khí xả và tín hiệu lambda trong điều khiển hòa khí/phát thải."
+  - title: "Bosch Mobility – Denoxtronic Exhaust-Gas Treatment System"
+    url: "https://www.bosch-mobility.com/en/solutions/exhaust-gas-treatment/denoxtronic-exhaust-gas-treatment-system/"
+    supports: "Ví dụ hệ thống xử lý khí thải diesel có DPF/SCR, cảm biến và chiến lược định lượng chất khử; kiến trúc thực tế phụ thuộc model/động cơ."
 ---
 
-## Mốc mới cần lưu ý từ ngày 01/01/2027
+## Mốc 01/01/2027 áp dụng cho nhóm xe nào?
 
-Theo thông tin lộ trình do Bộ Xây dựng công bố dựa trên Quyết định 43/2025/QĐ-TTg và QCVN 85:2025/BNNMT, từ ngày **01/01/2027**, ô tô sản xuất từ năm 2017 đến hết năm 2021 tham gia giao thông tại Hà Nội và Thành phố Hồ Chí Minh áp dụng mức khí thải 4.
+Theo lộ trình được Bộ Xây dựng công bố dựa trên Quyết định 43/2025/QĐ-TTg và QCVN 85:2025/BNNMT, từ ngày **01/01/2027**, ô tô sản xuất từ năm 2017 đến hết năm 2021 lưu thông tại **Hà Nội và Thành phố Hồ Chí Minh** phải áp dụng mức khí thải 4.
 
-Từ ngày 01/03/2026, lộ trình kiểm định trên toàn quốc đã phân nhóm theo năm sản xuất: xe trước năm 1999 áp dụng mức 1; xe 1999–2016 mức 2; xe 2017–2021 mức 3; xe từ năm 2022 mức 4. Các mốc tiếp theo có lộ trình riêng cho Hà Nội và TP.HCM. Hãy đối chiếu đúng năm sản xuất và địa bàn lưu thông của xe, không suy từ đăng ký lần đầu hoặc lời truyền miệng.
+Điểm cần đọc chính xác là ba điều kiện đồng thời:
+1. Năm sản xuất của xe nằm trong dải 2017–2021.
+2. Địa bàn lưu thông thuộc Hà Nội hoặc TP.HCM.
+3. Mốc kiểm định diễn ra từ ngày 01/01/2027 trở đi theo lộ trình đang được công bố.
+
+Không suy từ năm đăng ký lần đầu thay cho năm sản xuất. Không tự áp mức 4 của hai đô thị này cho toàn bộ xe cùng năm trên cả nước nếu văn bản phân kỳ theo địa bàn. Vì đây là quy định có thể được sửa đổi, cơ sở đăng kiểm và chủ xe cần kiểm tra thông báo chính thức ở thời điểm thực hiện.
 
 <figure class="article-photo-collage">
   <img src="/lostproject/assets/images/knowledge/editorial/kiem-dinh-khi-thai-o-to-2027-he-thong-xa.webp" alt="Bộ phận xử lý khí thải, đường ống xả dưới gầm xe và kỹ thuật viên trong xưởng được dùng minh họa cho kiểm tra khí thải." width="1600" height="900" loading="lazy" />
   <figcaption>Ảnh tư liệu minh họa bộ phận xử lý khí thải và đường ống; không phải ảnh một xe đã kiểm định hoặc kết quả đo khí thải. Ảnh: <a href="https://unsplash.com/photos/assortment-of-catalytic-converters-and-exhaust-system-parts-REXWw_IW0wo" target="_blank" rel="noopener noreferrer">engin akyurt</a> · <a href="https://unsplash.com/photos/underside-view-of-a-car-engine-and-exhaust-system-2fTXCO4Cz1A" target="_blank" rel="noopener noreferrer">Wesley Tingey</a> · <a href="https://unsplash.com/photos/mechanic-repairing-car-in-workshop-e-szzgHNNCs" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
 </figure>
 
-## Mức khí thải kiểm định không phải tem Euro của xe
+## Mức khí thải xe đang lưu hành không phải nhãn Euro xuất xưởng
 
-QCVN 85:2025/BNNMT là quy chuẩn cho khí thải xe ô tô tham gia giao thông đường bộ. Với động cơ cháy cưỡng bức, quy chuẩn xét các thông số như CO và HC; với động cơ cháy do nén, có phép đo độ khói. Đây là yêu cầu kiểm tra xe đang lưu hành, cần đọc theo đúng đối tượng và phương pháp thử trong quy chuẩn.
+QCVN 85:2025/BNNMT là quy chuẩn khí thải đối với xe ô tô tham gia giao thông đường bộ. Nó áp dụng cho hoạt động kiểm tra xe đang lưu hành theo lộ trình. Không được đồng nhất mức kiểm định theo QCVN với nhãn Euro hoặc chứng nhận khí thải của một kiểu loại xe mới khi được sản xuất/đưa ra thị trường.
 
-Không nên đánh đồng “mức khí thải kiểm định” với chứng nhận tiêu chuẩn khí thải mà xe đạt khi xuất xưởng. Mốc áp dụng phụ thuộc năm sản xuất và địa bàn theo lộ trình; kết quả thực tế còn phụ thuộc tình trạng động cơ và hệ thống xử lý khí thải hiện tại.
+Cách phân biệt này quan trọng vì một xe từng đáp ứng tiêu chuẩn xuất xưởng vẫn có thể phát thải vượt giới hạn sau nhiều năm vận hành do tình trạng động cơ, hệ thống nhiên liệu, cảm biến, bộ xúc tác hoặc bộ lọc hạt. Ngược lại, không thể chỉ nhìn năm sản xuất rồi kết luận xe chắc chắn đạt hay không đạt; kết quả phải dựa vào phép thử áp dụng và tình trạng xe tại thời điểm kiểm tra.
 
-## Trước khi kiểm định, nên kiểm tra những gì?
+## Phép đo khác nhau theo nhóm động cơ
 
-**1. Tình trạng động cơ.** Kiểm tra lỗi động cơ, hiện tượng misfire, khói bất thường, rò rỉ dầu/nhiên liệu, mức dầu và hệ thống làm mát. Một động cơ vận hành không đúng có thể làm khí thải thay đổi; đừng chỉ xử lý ở cuối ống xả.
+QCVN phân biệt nhóm động cơ cháy cưỡng bức (thường là xăng) và động cơ cháy do nén (thường là diesel). Các thông số và phương pháp kiểm tra không giống nhau; tài liệu quy chuẩn quy định cụ thể quy trình, điều kiện và giới hạn theo từng nhóm.
 
-**2. Hệ thống xả.** Kiểm tra mối nối, cổ ống, flex, vị trí cảm biến, dấu hiệu rò rỉ, va chạm hoặc hư hỏng vỏ bộ xúc tác/bộ lọc. Rò rỉ trước điểm đo hoặc trước cảm biến có thể làm sai lệch chẩn đoán.
+Ở mức khái quát:
+- Với động cơ xăng, các chỉ tiêu như CO và HC phản ánh thành phần sản phẩm cháy; kết quả chịu ảnh hưởng của hòa khí, đánh lửa, tình trạng động cơ và thiết bị xử lý khí thải.
+- Với động cơ diesel, phép đo độ khói liên quan lượng hạt/khói trong khí xả ở điều kiện thử quy định. Không thể thay thế phép đo này bằng đánh giá cảm tính về màu khói ở một lần đạp ga.
 
-**3. Cảm biến và dữ liệu OBD.** Nếu xe bật đèn MIL hoặc có mã lỗi lambda, catalyst, DPF, SCR hay nhiệt độ khí xả, cần đọc dữ liệu và xác minh nguyên nhân. Cảm biến lambda dải rộng đo lượng oxy dư trong khí xả và cung cấp dữ liệu để ECU điều khiển hòa khí; thay cảm biến mà không kiểm tra dây, nguồn, rò rỉ và điều kiện vận hành có thể không giải quyết được lỗi.
+Không dùng một bảng số liệu trên mạng để tự kết luận xe đạt mức nào. Cần xem đúng phiên bản QCVN, nhóm động cơ, điều kiện thử và thiết bị đo tại cơ sở kiểm định.
 
-**4. Bộ xử lý khí thải.** Xe xăng có thể sử dụng catalyst; xe diesel thế hệ mới hơn có thể có DOC/DPF/SCR. Cần xác định đúng thiết bị thực sự có trên xe. Không phải mọi xe đều có cùng cấu trúc, và không thể chẩn đoán tắc bộ lọc chỉ bằng cách nhìn khói hoặc nghe tiếng pô.
+## Trước kiểm định cần xác định bộ phận nào trên xe?
 
-## Không nên xử lý bằng cách che cảnh báo
+Cấu trúc hệ thống xả phụ thuộc nhiên liệu, mã động cơ, năm sản xuất và thị trường. Không phải mọi xe đều có catalyst, DPF hoặc SCR cùng lúc.
 
-Không tháo catalyst, DPF hoặc SCR; không giả lập cảm biến, ngắt chức năng OBD hay xóa lỗi để che tình trạng hệ thống. Đó không phải sửa chữa. Nó có thể khiến xe mất chức năng kiểm soát khí thải và làm việc truy tìm nguyên nhân khó hơn.
+| Bộ phận/dữ liệu | Cần kiểm tra | Vì sao liên quan |
+|---|---|---|
+| Động cơ và hệ nhiên liệu | Misfire, hòa khí, rò nhiên liệu, tiêu thụ dầu, nhiệt độ bất thường | Động cơ không khỏe có thể làm phát thải tăng và ảnh hưởng thiết bị xử lý sau động cơ. |
+| Đường ống xả | Rò mối nối, nứt flex, gioăng, va chạm, giá treo | Rò có thể làm sai lệch chẩn đoán, gây tiếng ồn và ảnh hưởng độ kín của hệ thống. |
+| Lambda/O2 | DTC, dây dẫn, nguồn, tín hiệu và điều kiện vận hành | ECU dùng dữ liệu oxy dư để kiểm soát hòa khí/giám sát catalyst tùy cấu hình. |
+| Catalyst | Mã lỗi hiệu suất, dấu hiệu quá nhiệt/nhiễm bẩn, nguyên nhân nền | Thay catalyst mà không xử lý misfire hoặc hòa khí bất thường có thể làm hỏng bộ phận mới. |
+| DPF/SCR nếu xe có | DTC, dữ liệu chênh áp/nhiệt độ/NOx và lịch sử tái sinh | Lỗi cảm biến hoặc điều kiện vận hành có thể gây cảnh báo và giảm hiệu quả xử lý khí thải. |
 
-Nghị định 168/2024/NĐ-CP tại Điều 13 đề cập hành vi điều khiển ô tô không có bộ phận giảm thanh, giảm khói hoặc có nhưng không có tác dụng, không bảo đảm quy chuẩn môi trường về khí thải, tiếng ồn. Văn bản này đã có Nghị định 238/2026/NĐ-CP sửa đổi một số nội dung; khi viện dẫn cần đọc cả văn bản gốc và văn bản sửa đổi, không dựa vào bảng phạt cũ trên mạng.
+Một mã lỗi catalyst efficiency không tự chứng minh lõi xúc tác phải thay. Rò khí, dữ liệu cảm biến sai, misfire hoặc vấn đề hòa khí cũng có thể khiến ECU ghi nhận hiệu suất ngoài ngưỡng. Cần đọc DTC, freeze-frame và dữ liệu liên quan trước khi kết luận.
 
-## Khi nào cần đưa xe tới cơ sở chuyên môn?
+## Quy trình chuẩn bị theo hướng chẩn đoán
 
-Nếu có đèn MIL, khói đen/xanh/trắng bất thường kéo dài, tiếng xả đột ngột lớn hơn, mùi khí xả lọt vào cabin, mất công suất hoặc cảnh báo nhiệt độ, hãy kiểm tra trước khi tiếp tục sử dụng. Nếu nghi rò khí xả vào khoang xe, dừng ở vị trí an toàn và xử lý ngay; không chạy thử trong không gian kín.
+1. Xác định năm sản xuất, nhiên liệu, mã động cơ và nhóm phương pháp kiểm định áp dụng.
+2. Đọc DTC và lưu freeze-frame trước khi xóa lỗi; ghi lại đèn MIL và trạng thái readiness nếu xe hỗ trợ.
+3. Kiểm tra động cơ ở trạng thái vận hành bình thường theo quy trình OEM; xử lý misfire, rò rỉ, quá nhiệt hoặc tiêu thụ dầu bất thường.
+4. Kiểm tra độ kín toàn tuyến xả và tình trạng các bộ phận xử lý khí thải thực sự có trên xe.
+5. Đối chiếu dữ liệu lambda, nhiệt độ, DPF/SCR và cảm biến khác theo đúng cấu hình; không thay cảm biến theo phỏng đoán.
+6. Nếu có kết quả đo trước đó, lưu giá trị, điều kiện thử và thiết bị để so sánh; không lấy một lượt đo không rõ phương pháp làm bằng chứng.
 
-**Kết luận:** Chuẩn bị đăng kiểm nên bắt đầu từ sức khỏe động cơ, tính toàn vẹn của đường ống, cảm biến và thiết bị xử lý khí thải. Thay một bầu pô không thể khắc phục mọi lỗi CO/HC hoặc độ khói.
+Không nên cố làm nóng động cơ quá mức, xóa lỗi hoặc can thiệp phần mềm để tắt cảnh báo trước khi vào đăng kiểm. Những hành động này không sửa nguyên nhân và có thể làm mất dữ liệu cần cho chẩn đoán.
 
-*Giới hạn: lộ trình được nêu theo thông tin Bộ Xây dựng công bố tại thời điểm cập nhật bài viết 25/12/2026. Khi có sửa đổi văn bản hoặc hướng dẫn kiểm định mới, cần kiểm tra lại nguồn chính thức. Bài viết không thay thế kết quả đo tại cơ sở đăng kiểm.*
+## Những việc không nên làm để “qua đăng kiểm”
+
+Không tháo catalyst, DPF hoặc SCR; không giả lập cảm biến; không vô hiệu hóa OBD/monitor; không xóa mã lỗi để che khuyết tật. Các thiết bị này là một phần của cấu hình kiểm soát phát thải theo xe. Nếu xe báo lỗi, cần xử lý nguyên nhân thật.
+
+Nếu có mùi khí xả lọt cabin, rò rỉ lớn, khói bất thường, mất công suất hoặc cảnh báo quá nhiệt, dừng ở nơi an toàn và kiểm tra. Không chạy thử trong gara kín.
+
+**Kết luận:** Với mốc 01/01/2027, chủ xe cần xác định đúng năm sản xuất và địa bàn trước khi chuẩn bị kiểm định. Phần kỹ thuật phải bắt đầu từ sức khỏe động cơ, độ kín đường xả, cảm biến và thiết bị xử lý khí thải — không phải thay bầu pô hay xóa đèn lỗi.
+
+*Giới hạn: thông tin lộ trình phản ánh văn bản/thông báo chính thức được công bố tới ngày cập nhật 25/12/2026. Bài viết không thay thế QCVN đầy đủ, hướng dẫn đăng kiểm tại thời điểm thực hiện hoặc kết quả đo tại cơ sở kiểm định.*
