@@ -112,14 +112,14 @@ At this snapshot, `main` is the deployed branch. Create a task-specific branch f
 
 This snapshot must be used instead of older article-count references:
 
-- **41 Markdown articles** in the production content collection.
-- **41 published**; no published count should be inferred from the old TIRE HUB pages.
+- **46 Markdown articles** in the production content collection.
+- **46 published**; no published count should be inferred from the old TIRE HUB pages.
 - **38 tyre articles**.
-- **3 maintenance articles**: engine oil, brake fluid and coolant.
+- **8 maintenance articles**: engine oil, brake fluid, coolant, dyno measurement, ECU remapping, exhaust architecture, muffler design and emissions inspection.
 - **0 published autocare articles** at this snapshot.
 - **0 published projects articles** at this snapshot.
 - Four controlled primary categories: `tires`, `autocare`, `maintenance`, `projects`.
-- 22 topic groups: tires 7, maintenance 7, autocare 5, projects 3.
+- 24 topic groups: tires 7, maintenance 9, autocare 5, projects 3.
 - Article statuses are controlled by frontmatter. Only `status: published` appears in public routes, category counts and the generated search index.
 
 ### Knowledge landing page
@@ -207,6 +207,11 @@ Maintenance:
 - `chon-dau-dong-co-khong-chi-nhin-5w30`
 - `dau-phanh-hut-am-va-thoi-diem-thay`
 - `nuoc-lam-mat-khong-chon-theo-mau`
+- `do-cong-suat-o-to-whp-bhp-dyno`
+- `remap-ecu-stage-1-quy-trinh-do-kiem`
+- `cau-truc-he-thong-xa-o-to-catalytic-resonator-muffler`
+- `thiet-ke-che-tao-bau-giam-thanh-o-to`
+- `kiem-dinh-khi-thai-o-to-2027-he-thong-xa`
 
 The 100-topic roadmap is a backlog and prioritisation plan, **not** a set of 100 published posts. Do not automatically create 59 more articles just to reach 100. Check the current collection and topic intent before proposing new work; merge duplicate intent instead of creating near-duplicates.
 
@@ -215,15 +220,26 @@ The 100-topic roadmap is a backlog and prioritisation plan, **not** a set of 100
 The Knowledge image work has already moved away from generic mockups and synthetic UI-style illustrations.
 
 - The article map is `architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json`.
-- It defines **41 article entries**, each with a cover photo key and exactly three distinct photographic tiles.
-- The map currently contains 23 source-photo records; the collage builder creates 41 unique, topic-specific 1600×900 WebP collages.
+- It defines **46 article entries**, each with a cover photo key and exactly three distinct photographic tiles.
+- The map currently contains 27 source-photo records; the collage builder creates 46 unique, topic-specific 1600×900 WebP collages.
 - Local originals and generated collages live under `lostproject-site/public/assets/images/knowledge/`.
 - General image source metadata lives in `architecture/LOSTPROJECT-IMAGE-SOURCES.json`.
 - The broader image asset register is `architecture/LOSTPROJECT-IMAGE-ASSET-REGISTER-v1.md`.
-- Each article Markdown body contains one unique `<figure class="article-inline-figure">` and the collage is distinct from its cover.
+- Each article Markdown body contains one unique `<figure class="article-photo-collage">` and the collage is distinct from its cover.
 - Captions link to photographer/source pages and must make clear that stock photos are illustrative only, not LOSTPROJECT customer work, a specific test, or a real job performed by the project.
 - The asset workflow fetches reviewed Unsplash photos locally, checks WebP MIME type and file size, builds collages with Pillow, commits generated assets and runs build/verification.
 - Do not hotlink Unsplash images at runtime. Do not replace real photography with hand-drawn placeholder mockups or synthetic product renders. Use original diagrams only when a diagram genuinely explains something a photograph cannot.
+
+### New technical content cluster · 25 December 2026
+
+Five articles have been added under Maintenance, with two new topic groups, `performance` and `exhaust`:
+- Dyno measurement, wheel vs engine power and reading torque/power curves.
+- ECU remapping / Stage 1, pre-checks, logging and before/after validation.
+- Exhaust-system functions, distinguishing catalyst/after-treatment from sound silencing.
+- Muffler design and fabrication quality: acoustic loss, backpressure, drawings, material traceability, fitment, leak/rattle checks and validation.
+- Vietnam's 2027 in-use emissions-inspection schedule and exhaust-system checks.
+
+The content avoids universal power-gain figures and generic ECU calibration values. It does not guide removal or defeat of catalysts, DPF, SCR, lambda sensors or OBD. Vietnam's emissions schedule is sourced to the Ministry of Construction and QCVN 85:2025/BNNMT; international SAE/UNECE and manufacturer references support the engineering explanations and are not represented as automatically binding Vietnamese law.
 
 ## 5A. Social sharing thumbnails / Open Graph
 

@@ -1,7 +1,7 @@
 # LOSTPROJECT — Image Asset Register v1.1
 
-Status: source pages and license terms reviewed; acquisition of four new article photographs automated by GitHub Actions  
-Review date: 2026-12-23  
+Status: source pages and license terms reviewed; acquisition of seven additional article photographs automated by GitHub Actions  
+Review date: 2026-12-25  
 License: [Unsplash License](https://unsplash.com/license)
 
 ## Licensing and editorial rules
@@ -39,6 +39,16 @@ The image sync workflow is limited to changes in this manifest and its own workf
 - Source author, description, original photo page and local path are registered in `architecture/LOSTPROJECT-IMAGE-SOURCES.json`. The article-to-photo map is `architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json`.
 - Collages are rebuilt by `lostproject-site/scripts/build-knowledge-photo-collages.py` in the asset-sync workflow. Build verification rejects missing source photos, missing cover assets, repeated body collages or absent captions.
 - Stock images are illustrative only; captions do not present them as LOSTPROJECT customer work, exact product samples or independent test evidence.
+
+## Exhaust and performance article photography · 25 December 2026
+
+| Local asset | Purpose | Photographer | Source page |
+|---|---|---|---|
+| `knowledge/photography/exhaust-underside.webp` | Exhaust routing and underbody context | Wesley Tingey | [Unsplash](https://unsplash.com/photos/underside-view-of-a-car-engine-and-exhaust-system-2fTXCO4Cz1A) |
+| `knowledge/photography/catalytic-components.webp` | Exhaust after-treatment components | engin akyurt | [Unsplash](https://unsplash.com/photos/assortment-of-catalytic-converters-and-exhaust-system-parts-REXWw_IW0wo) |
+| `knowledge/photography/exhaust-welding.webp` | Metal fabrication context | Nazarii Yurkov | [Unsplash](https://unsplash.com/photos/person-welding-brown-metal-pipe-m-VhHYQ4yFg) |
+
+The photo-source manifest and article-photo map retain photographer, original source page, source URL, local path, description and width. The three new files are downloaded as local WebP assets during CI, Pages and asset-sync builds. Stock photography remains illustrative: it does not document a LOSTPROJECT fabrication job, an actual emissions test or a specific vehicle's exhaust layout.
 
 ## Source records
 

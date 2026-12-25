@@ -77,6 +77,9 @@ jobs:
           download_image "https://images.unsplash.com/photo-1783427402217-6450b45e0d82" "lostproject-site/public/assets/images/knowledge/photography/engine-bay-detail.webp" 1600
           download_image "https://images.unsplash.com/photo-1760317890359-4e6bb111e501" "lostproject-site/public/assets/images/knowledge/photography/brake-suspension.webp" 1600
           download_image "https://images.unsplash.com/photo-1795575634508-17cb6f59f37d" "lostproject-site/public/assets/images/knowledge/photography/rotation-arrow.webp" 1600
+          download_image "https://images.unsplash.com/photo-1764869427606-529d29e9c9a3" "lostproject-site/public/assets/images/knowledge/photography/exhaust-underside.webp" 1600
+          download_image "https://images.unsplash.com/photo-1759419281419-b04552b2691a" "lostproject-site/public/assets/images/knowledge/photography/catalytic-components.webp" 1600
+          download_image "https://images.unsplash.com/photo-1549286216-6560eb63b329" "lostproject-site/public/assets/images/knowledge/photography/exhaust-welding.webp" 1600
 
 
       - name: Build editorial photo collages and social thumbnails from licensed photography

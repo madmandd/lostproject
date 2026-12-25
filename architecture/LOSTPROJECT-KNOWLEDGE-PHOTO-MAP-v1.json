@@ -164,6 +164,34 @@
       "page": "https://unsplash.com/photos/car-tire-with-rotation-arrow-DscZ46KS484",
       "description": "Mũi tên ROTATION dập nổi trên hông lốp",
       "alt": "Mũi tên chỉ chiều quay trên hông lốp"
+    },
+    "engine_bay_detail": {
+      "path": "knowledge/photography/engine-bay-detail.webp",
+      "photographer": "Bharat Vishawakarma",
+      "page": "https://unsplash.com/photos/a-detailed-view-of-an-open-car-engine-bay-GIPcinVIG7U",
+      "description": "Khoang động cơ mở với các chi tiết cơ khí và bình chứa phụ trợ",
+      "alt": "Khoang động cơ ô tô mở với các chi tiết cơ khí và đường ống"
+    },
+    "exhaust_underside": {
+      "path": "knowledge/photography/exhaust-underside.webp",
+      "photographer": "Wesley Tingey",
+      "page": "https://unsplash.com/photos/underside-view-of-a-car-engine-and-exhaust-system-2fTXCO4Cz1A",
+      "description": "Mặt dưới ô tô với đường ống và hệ thống xả",
+      "alt": "Mặt dưới ô tô với đường ống xả chạy dọc gầm xe"
+    },
+    "catalytic_components": {
+      "path": "knowledge/photography/catalytic-components.webp",
+      "photographer": "engin akyurt",
+      "page": "https://unsplash.com/photos/assortment-of-catalytic-converters-and-exhaust-system-parts-REXWw_IW0wo",
+      "description": "Các bộ phận kim loại thuộc hệ thống xử lý khí thải ô tô",
+      "alt": "Các chi tiết kim loại của bộ xử lý khí thải và đường xả"
+    },
+    "exhaust_welding": {
+      "path": "knowledge/photography/exhaust-welding.webp",
+      "photographer": "Nazarii Yurkov",
+      "page": "https://unsplash.com/photos/person-welding-brown-metal-pipe-m-VhHYQ4yFg",
+      "description": "Thợ hàn đang gia công ống kim loại trong xưởng",
+      "alt": "Thợ hàn gia công một đoạn ống kim loại trong xưởng"
     }
   },
   "articles": {
@@ -576,6 +604,56 @@
       ],
       "alt": "Thao tác sửa lốp, tháo lắp và đo độ sâu gai.",
       "caption": "Ảnh thực tế về sửa chữa và kiểm tra; khả năng sửa phải được kết luận sau khi tháo lốp."
+    },
+    "do-cong-suat-o-to-whp-bhp-dyno": {
+      "cover": "engine_bay_detail",
+      "tiles": [
+        "engine_bay_detail",
+        "engine_workshop",
+        "oil_dipstick"
+      ],
+      "alt": "Khoang động cơ mở, khu vực xưởng và thao tác kiểm tra động cơ.",
+      "caption": "Ảnh tư liệu minh họa động cơ và công việc kỹ thuật; không phải hình ảnh một phép đo dyno hoặc kết quả thử nghiệm."
+    },
+    "remap-ecu-stage-1-quy-trinh-do-kiem": {
+      "cover": "engine_bay_detail",
+      "tiles": [
+        "engine_bay_detail",
+        "engine_workshop",
+        "catalytic_components"
+      ],
+      "alt": "Khoang động cơ, khu vực kỹ thuật và các bộ phận xử lý khí thải.",
+      "caption": "Ảnh tư liệu minh họa khoang động cơ và linh kiện khí thải; không phải một ca remap thực tế."
+    },
+    "cau-truc-he-thong-xa-o-to-catalytic-resonator-muffler": {
+      "cover": "exhaust_underside",
+      "tiles": [
+        "exhaust_underside",
+        "catalytic_components",
+        "engine_bay_detail"
+      ],
+      "alt": "Gầm xe, bộ xử lý khí thải và chi tiết khoang động cơ.",
+      "caption": "Ảnh tư liệu minh họa các cụm thường gặp trên hệ thống xả; không phải sơ đồ định vị của một mẫu xe cụ thể."
+    },
+    "thiet-ke-che-tao-bau-giam-thanh-o-to": {
+      "cover": "exhaust_welding",
+      "tiles": [
+        "exhaust_welding",
+        "exhaust_underside",
+        "engine_workshop"
+      ],
+      "alt": "Gia công kim loại, gầm xe và khu vực xưởng kỹ thuật.",
+      "caption": "Ảnh tư liệu minh họa gia công kim loại và hệ thống xả; không ghi nhận một quy trình chế tạo hoặc nghiệm thu cụ thể."
+    },
+    "kiem-dinh-khi-thai-o-to-2027-he-thong-xa": {
+      "cover": "catalytic_components",
+      "tiles": [
+        "catalytic_components",
+        "exhaust_underside",
+        "engine_workshop"
+      ],
+      "alt": "Bộ phận xử lý khí thải, đường ống dưới gầm và kỹ thuật viên trong xưởng.",
+      "caption": "Ảnh tư liệu minh họa hệ thống xử lý khí thải; không phải ảnh xe đã kiểm định hoặc kết quả đo."
     }
   }
 }
