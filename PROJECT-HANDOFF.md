@@ -55,15 +55,17 @@ The repository is public: https://github.com/madmandd/lostproject
 
 The Pages workflow builds LOSTPROJECT into the publication root and stages the previous TIRE HUB files in `/tire-hub/`. Keep the Astro base path and SEO generator base path aligned at `/lostproject`.
 
-Latest production build and deployment on 25 December 2026 succeeded after PR #10 was merged:
+Historical deployment baseline before Knowledge depth batches #11–#13 (retained for audit trail):
 - Social thumbnail implementation PR: https://github.com/madmandd/lostproject/pull/9 — merged.
 - Engine-performance and exhaust knowledge PR: https://github.com/madmandd/lostproject/pull/10 — merged.
-- Latest content/code merge commit after Knowledge revision PR #11: `9ec0104ab86d66eca43488092345b9d1338b71e5`.
+- PR #11 merge commit (historical baseline, superseded by PRs #12 and #13): `9ec0104ab86d66eca43488092345b9d1338b71e5`.
 - Knowledge discovery and editorial-depth revision PR #11: https://github.com/madmandd/lostproject/pull/11 — squash-merged on 25 December 2026.
 - PR CI (build, verify and combined Pages staging): https://github.com/madmandd/lostproject/actions/runs/51809719270 — success.
 - Main CI after PR #11 merge: https://github.com/madmandd/lostproject/actions/runs/51809993085 — success.
 - Main LOSTPROJECT + TIRE HUB deployment workflow: https://github.com/madmandd/lostproject/actions/runs/51809992996 — success.
 - GitHub Pages build/deployment after PR #11 merge: https://github.com/madmandd/lostproject/actions/runs/51809991174 — success.
+- Knowledge depth batch 2: [PR #12](https://github.com/madmandd/lostproject/pull/12) — merged; merge commit `d658a2564235110add4ccd0b5a17c8d73a99aeb4`.
+- Knowledge depth batch 3: [PR #13](https://github.com/madmandd/lostproject/pull/13) — merged; current main commit `1e95d539a21050572cac6a89aae77c518a0749c0`.
 - PR CI (build, verify and combined Pages staging): https://github.com/madmandd/lostproject/actions/runs/51754272159 — success.
 - Main CI after merge: https://github.com/madmandd/lostproject/actions/runs/51754451095 — success.
 - Main Pages workflow after merge: https://github.com/madmandd/lostproject/actions/runs/51754451174 — success.
@@ -419,7 +421,7 @@ The next batch should prioritise the remaining high-impact safety/maintenance an
 ## 14. Knowledge editorial depth batch 2 · 25 December 2026
 
 **Working branch:** `improve/knowledge-depth-batch-2`  
-**Status:** ten article rewrites committed on this branch; PR review and deployment are pending. Do not describe this second batch as live until merge and Pages deployment are confirmed.
+**Status:** merged into production in PR #12 on 25 December 2026; main CI and Pages deployments succeeded. Do not describe this second batch as live until merge and Pages deployment are confirmed.
 
 ### What this batch adds
 
@@ -454,7 +456,7 @@ The first-pass Knowledge UI changes (freshness badges, three-item featured shelf
 ## 15. Knowledge editorial depth batch 3 · 25 December 2026
 
 **Working branch:** `improve/knowledge-depth-batch-3`  
-**Status:** ten article rewrites have been prepared on this branch; PR review and production deployment are pending. Do not describe these ten as live until main merge and Pages success.
+**Status:** merged into production in PR #13 on 25 December 2026; current main CI, combined deployment and GitHub Pages deployment succeeded.
 
 ### Ten articles updated
 
