@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/wet-highway.webp"
 coverAlt: "Ô tô lưu thông trên cao tốc trong điều kiện mặt đường ướt"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["đi phố", "cao tốc", "touring", "phanh ướt", "độ ồn", "chọn lốp"]
+tags: ["đi phố", "cao tốc", "touring", "phanh ướt", "độ ồn"]
 featured: false
 facebookCopy: |
   Xe đi phố nhiều và xe chạy cao tốc nhiều không nhất thiết cần cùng một ưu tiên khi chọn lốp.
