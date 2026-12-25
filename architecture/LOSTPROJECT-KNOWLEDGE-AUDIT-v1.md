@@ -125,3 +125,55 @@ Substantive revisions use updatedAt without changing pubDate. Cosmetic correctio
 ### Remaining scope
 
 This batch revises ten of the 46 currently published articles. The other 36 articles are not being certified as fully depth-audited by this revision. The next pass should prioritise high-impact maintenance/safety/diagnostic topics, then product comparisons and general reference articles. Duplicate search intent, tag synonyms and shallow sections should be consolidated rather than expanded mechanically.
+
+---
+
+## Knowledge editorial depth batch 2 · 25 December 2026
+
+**Working branch:** `improve/knowledge-depth-batch-2`  
+**Status:** prepared for PR review; this batch is not yet part of production in this audit snapshot.
+
+The first Knowledge revision (PR #11) addressed the interface and rewrote ten high-impact articles. This second batch extends technical depth across another ten posts. On merge, the cumulative substantive rewrite count will be 20 of 46 published articles; the remaining 26 will still require staged review. Do not treat a word-count increase as proof of editorial quality.
+
+### Ten articles in batch 2
+
+| Article slug | Main depth improvements |
+|---|---|
+| `chon-dau-dong-co-khong-chi-nhin-5w30` | SAE J300 vs API/ACEA vs OEM approvals; what each system does and does not define; product verification; top-up and severe-service limits. |
+| `dau-phanh-hut-am-va-thoi-diem-thay` | DOT 5 silicone vs DOT 5.1 non-silicone; dry/wet equilibrium reflux boiling points; low-temperature viscosity; ABS/ESC relevance; tester limitations and correct OEM scope. |
+| `nuoc-lam-mat-khong-chon-theo-mau` | Coolant inhibitor families; ASTM D3306-21 vs OEM approval; concentrate vs premix; dilution/water quality; falling-level differential diagnosis and hot-system safety. |
+| `tpms-sau-khi-thay-lop` | Direct vs indirect architectures; reset/initialization vs sensor-ID relearn vs wheel-location relearn; fault clues; post-fitment acceptance sequence. |
+| `hydroplaning-vi-sao-xe-truot-nuoc` | Water-wedge mechanism; speed, water depth, tread, pressure, pavement and vehicle variables; no universal safe-speed formula; recovery and prevention. |
+| `thay-hai-lop-moi-lap-o-truc-sau` | Why new tyres are generally rear-fitted on same-size applications; wet-stability/oversteer mechanism; AWD, staggered and OEM exceptions. |
+| `standard-load-vs-xl-extra-load` | Load Index versus load capacity; SL/XL; load-pressure relationship; vehicle payload limits; no generic pressure/load conversion. |
+| `ky-hieu-oe-homologation-lop-xe` | BMW ★, Mercedes MO, Audi AO, Porsche N and other OE marks; difference between OE development and statutory type approval; exact product-code verification. |
+| `lop-directional-va-asymmetric-lap-dung-chieu` | ROTATION versus INSIDE/OUTSIDE; directional, asymmetric and combined patterns; rotation/remount restrictions. |
+| `sau-khi-sap-o-ga-can-kiem-tra-gi` | Sidewall bulge and structural rejection; wheel/rim damage, runout, balancing/Road Force, suspension/steering and alignment in a safe diagnostic order. |
+
+### Source and scope corrections
+
+- Brake-fluid minima are attributed specifically to FMVSS 116 in the United States. The tabulated DOT 3/4/5 dry and wet boiling minima are not presented as DOT 5.1 values or Vietnamese law.
+- Coolant standard citation updated to ASTM D3306-21, the version listed by ASTM as Active. The text explicitly separates an ASTM performance specification from vehicle-maker approval.
+- Coolant examples now include BASF GLYSANTIN technical sheets that identify distinct OAT, hybrid and Si-OAT inhibitor packages, plus an exact Toyota 2022 Camry manual as an illustration only. None is presented as a universal coolant specification.
+- USTMA/TIA/Michelin tyre-replacement guidance and US/NHTSA material are labelled as source-jurisdiction guidance, not Vietnamese law.
+- Existing slugs, covers and unique in-body figures are retained. No new articles or generic numeric fitment values were introduced.
+
+### Batch 2 editorial QA
+
+All ten revised posts currently have:
+- 3–5 tags each;
+- at least three claim-scoped source entries;
+- an existing unique in-body documentary figure;
+- an explicit scope/limitation statement;
+- a substantive `updatedAt` value without changing the original `pubDate`;
+- no featured flag changes.
+
+The content scan records approximately 765–1,192 words per article, but word count is descriptive only. The acceptance basis is the mechanism, variables, measurement/verification, interpretation, decision boundary and scope in Editorial Standard v2.0.
+
+### Cumulative audit scope
+
+- Published inventory: 46 articles.
+- First production rewrite batch: 10 articles, merged in PR #11.
+- Second rewrite batch: 10 articles, pending PR/release in this branch.
+- Cumulative after batch 2 merges: 20/46 substantially rewritten.
+- Remaining: 26 published articles still require article-specific depth review. Prioritise safety, maintenance, diagnosis and vehicle compatibility before low-impact product overview pieces.

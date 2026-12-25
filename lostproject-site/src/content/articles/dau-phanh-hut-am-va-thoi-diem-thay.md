@@ -1,77 +1,75 @@
 ---
 title: "DOT 3, DOT 4, DOT 5 và DOT 5.1: khác nhau ở đâu?"
 slug: "dau-phanh-hut-am-va-thoi-diem-thay"
-description: "Điểm sôi không phải yếu tố duy nhất. Phân biệt DOT 5 silicone với DOT 5.1 non-silicone, hiểu DOT 4 LV và cách chọn đúng dầu cho ABS/ESC."
+description: "Phân biệt nền hóa học, điểm sôi khô/ướt và độ nhớt của dầu phanh; hiểu vì sao DOT 5 khác DOT 5.1, và cách đánh giá dầu theo yêu cầu ABS/ESC của xe."
 category: maintenance
 topicGroup: brake-fluid
 status: published
 pubDate: 2026-12-23
-updatedAt: 2026-12-25
+updatedAt: "2026-12-25T22:22:00+07:00"
 coverImage: "assets/images/knowledge/photography/brake-disc.webp"
 coverAlt: "Đĩa phanh và cùm phanh trong cụm bánh xe"
 author: "LostProject Editorial"
-readingTime: "8 phút đọc"
-tags: ["dầu phanh", "DOT", "ABS", "ESC", "hệ thống phanh"]
+readingTime: "12 phút đọc"
+tags: ["dầu phanh", "DOT", "ABS/ESC", "độ nhớt", "bảo dưỡng phanh"]
 featured: false
 facebookCopy: |
   DOT 5 và DOT 5.1 không phải cùng một loại dầu.
 
-  DOT 5 là silicone-based. DOT 5.1 là non-silicone-based. Nhìn nhầm con số có thể dẫn tới chọn sai loại dầu cho hệ thống phanh.
+  DOT 5 là silicone-based. DOT 5.1 là non-silicone-based. Ngoài điểm sôi, hệ thống ABS/ESC còn có thể yêu cầu độ nhớt thấp ở nhiệt độ thấp.
 
-  Cũng đừng nghĩ DOT cao hơn luôn phù hợp hơn: một số hệ thống ABS/ESC cần dầu có độ nhớt thấp ở nhiệt độ thấp, ví dụ DOT 4 LV / ISO Class 6.
-
-  Đọc đúng tiêu chuẩn của xe trước khi mua hoặc thay dầu phanh.
+  Đọc đúng thông số nhà sản xuất xe và hiểu cách đo tình trạng dầu trước khi thay; đừng chọn chỉ vì số DOT cao hơn.
 
   #LostProject #BrakeFluid #HeThongPhanh
 sources:
-  - title: "49 CFR § 571.116 – Motor vehicle brake fluids"
-    url: "https://ecfr.io/Title-49/Section-571.116"
-    supports: "Tiêu chuẩn Hoa Kỳ quy định yêu cầu hiệu năng, điểm sôi, độ nhớt, ghi nhãn và phân biệt DOT 5 silicone base với DOT 5.1 non-silicone base."
+  - title: "49 CFR § 571.116 – Standard No. 116; Motor vehicle brake fluids"
+    url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.116"
+    supports: "Tiêu chuẩn Hoa Kỳ quy định yêu cầu hiệu năng/điểm sôi/độ nhớt cho DOT 3, DOT 4 và DOT 5; phần ghi nhãn phân biệt DOT 5 SILICONE BASE và DOT 5.1 NON-SILICONE BASE. Không suy rộng các mức tối thiểu trong bảng DOT 3/4/5 sang DOT 5.1."
   - title: "ATE – DOT 5.1 is glycol-based and must not be mixed with DOT 5 silicone"
     url: "https://www.ate-brakes.com/news/2020-06-04-bremsfluessigkeit/"
-    supports: "ATE/Continental xác nhận Super DOT 5.1 là dầu gốc glycol ether và không được trộn với dầu phanh DOT 5 gốc silicone."
+    supports: "ATE/Continental xác nhận DOT 5.1 là dầu gốc glycol ether và không được trộn với DOT 5 gốc silicone."
   - title: "Brembo – Brake fluid for cars"
     url: "https://www.brembo.com/en/solutions/for-your-car/brake-fluid-car"
-    supports: "Hệ thống phanh được thiết kế cho loại dầu cụ thể; cần theo chất lỏng OEM chỉ định và không tự xem các loại DOT là thay thế phổ quát."
+    supports: "Hệ thống phanh được thiết kế cho loại chất lỏng cụ thể; phải tuân thủ yêu cầu OEM thay vì coi các loại DOT là thay thế phổ quát."
   - title: "ATE – Brake fluids"
     url: "https://www.ate-brakes.com/brakefluid"
-    supports: "Các dòng dầu DOT 3, DOT 4 và DOT 5.1 theo ứng dụng; sản phẩm độ nhớt thấp dành cho một số hệ thống ESC/ABS/ASR."
-  - title: "ATE – Hydraulic Components Catalogue 2023, Brake fluid properties"
+    supports: "Các dòng DOT 3/4/5.1 theo ứng dụng; sản phẩm low-viscosity cho một số hệ thống ESC/ABS/ASR."
+  - title: "ATE – Hydraulic Components Catalogue 2023"
     url: "https://www.ate-brakes.com/media/4901/catalogue-ate-hydraulic-components-bremshydraulik-2023.pdf"
-    supports: "Thông số minh họa theo từng sản phẩm ATE: điểm sôi khô/ướt, độ nhớt ở -40°C và khuyến nghị chu kỳ của riêng sản phẩm; phải ưu tiên yêu cầu xe."
+    supports: "Dữ liệu cụ thể theo sản phẩm về điểm sôi khô/ướt, độ nhớt ở -40°C và khuyến nghị chu kỳ của từng dòng ATE; không được suy rộng thành giá trị chung."
 ---
 
 ## DOT là phân cấp hiệu năng, không phải thang nâng cấp tùy ý
 
-Dầu phanh thủy lực phải truyền áp suất ổn định, chịu nhiệt, bảo vệ chi tiết kim loại và tương thích với vật liệu làm kín trong hệ thống. Chỉ nhìn chữ DOT hoặc một con số điểm sôi quảng cáo là chưa đủ để chọn.
+Dầu phanh truyền áp suất từ bàn đạp tới cơ cấu phanh. Nó phải duy trì trạng thái lỏng trong điều kiện nhiệt, có độ nhớt phù hợp với mạch thủy lực và tương thích với vật liệu làm kín. Chọn sai dầu có thể ảnh hưởng đến phản ứng của ABS/ESC, độ kín và khả năng hoạt động của hệ thống.
+
+Chỉ nhìn chữ DOT hoặc con số điểm sôi quảng cáo là chưa đủ. Cần xem **nền hóa học, điểm sôi khô/ướt, độ nhớt theo nhiệt độ và yêu cầu của nhà sản xuất xe**.
 
 <figure class="article-photo-collage">
   <img src="/lostproject/assets/images/knowledge/editorial/dau-phanh-hut-am-va-thoi-diem-thay.webp" alt="Đĩa phanh, cùm phanh và không gian kỹ thuật trong xưởng." width="1600" height="900" loading="lazy" />
   <figcaption>Ảnh minh họa cụm phanh; không mô tả chai dầu hoặc quy trình xả gió của một xe cụ thể. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-cars-brake-rotor-and-caliper-vS2shmNei2E" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-cars-red-brake-caliper-and-wheel-WLezGb9oazg" target="_blank" rel="noopener noreferrer">JIWON KANG</a> · <a href="https://unsplash.com/photos/mechanic-repairing-car-in-workshop-e-szzgHNNCs" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
 </figure>
 
+## 1. DOT 5 khác DOT 5.1 ở nền hóa học
 
-Hai chỉ số cần hiểu:
-
-- **Điểm sôi khô (dry boiling point):** điểm sôi của dầu mới theo phép thử tiêu chuẩn.
-- **Điểm sôi ướt (wet boiling point):** điểm sôi sau điều kiện thử có bổ sung độ ẩm theo tiêu chuẩn. Đây là chỉ số quan trọng vì nhiều dầu phanh gốc glycol hấp thụ nước theo thời gian.
-
-Khi dầu có điểm sôi thấp hơn bị nung nóng mạnh, hơi có thể hình thành trong hệ thống. Hơi dễ nén hơn chất lỏng, có thể làm hành trình bàn đạp dài hoặc cảm giác phanh thay đổi. Đây là một cơ chế gây suy giảm phanh khi nhiệt cao, không phải lời giải thích cho mọi trường hợp bàn đạp mềm.
-
-## DOT 5 và DOT 5.1 là hai thứ khác nhau
-
-| Nhãn dầu | Nền hóa học/đặc điểm | Điều cần nhớ |
+| Cấp thường gặp | Nền chất lỏng | Ý nghĩa thực tế |
 |---|---|---|
-| DOT 3 | Dầu phanh gốc glycol/không silicone | Chỉ dùng nếu xe cho phép |
-| DOT 4 | Gốc glycol/không silicone | Có nhiều phiên bản, kể cả loại độ nhớt thấp |
-| DOT 5 | Silicone-based | Không phải bản cao cấp hơn của DOT 4; không trộn tùy tiện với dầu glycol |
-| DOT 5.1 | Non-silicone-based, thường thuộc nhóm glycol/borate ester | Không phải DOT 5; vẫn phải đáp ứng yêu cầu hệ thống |
+| DOT 3 | Gốc glycol | Chỉ dùng khi hệ thống cho phép |
+| DOT 4 | Gốc glycol/borate ester theo công thức sản phẩm | Có nhiều phiên bản, kể cả dầu low-viscosity |
+| DOT 5 | Gốc silicone | Không phải phiên bản cao hơn của DOT 4; không trộn tùy tiện với dầu glycol |
+| DOT 5.1 | Non-silicone, gốc glycol | Tên gần giống DOT 5 nhưng hóa học khác |
 
-Tiêu chuẩn FMVSS 116 của Hoa Kỳ yêu cầu trên nhãn phân biệt “DOT 5 SILICONE BASE” và “DOT 5.1 NON-SILICONE BASE”. Đây là khác biệt quan trọng nhất cần nhớ khi đọc chai dầu. Không dùng dầu DOT 5 silicone để thay thế tùy ý dầu DOT 3/4/5.1, và không trộn hai nền dầu này.
+FMVSS 116 của Hoa Kỳ yêu cầu nhãn phân biệt rõ “DOT 5 SILICONE BASE” và “DOT 5.1 NON-SILICONE BASE”. Đây không phải khác biệt cách đặt tên nhỏ: tính tương thích với vật liệu, quy trình bảo dưỡng và chất lỏng còn lại trong hệ thống đều phải được xét.
 
-## Điểm sôi cao hơn chưa đủ để kết luận phù hợp
+Không đổ DOT 5 silicone vào một hệ thống thiết kế cho glycol chỉ vì nghĩ điểm sôi cao hơn. Tương tự, đừng thay bằng DOT 5.1 nếu tài liệu xe không cho phép.
 
-FMVSS 116 đặt các mức tối thiểu cho DOT 3, DOT 4 và DOT 5 trong phép thử của tiêu chuẩn Hoa Kỳ:
+## 2. Điểm sôi khô và điểm sôi ướt nói lên điều gì?
+
+**Dry boiling point** là điểm sôi của dầu mới theo phép thử tiêu chuẩn. **Wet boiling point** là điểm sôi sau khi dầu trải qua điều kiện hấp thụ ẩm quy định trong thử nghiệm.
+
+Dầu glycol có tính hút ẩm. Theo thời gian, nước có thể đi vào hệ thống qua vật liệu ống, gioăng, bình chứa hoặc quá trình bảo dưỡng. Khi nhiệt độ dầu tăng cao, khả năng hình thành hơi trong mạch phanh tăng lên. Chất khí nén được nhiều hơn chất lỏng, vì vậy bàn đạp có thể dài và cảm giác phanh suy giảm.
+
+Trong FMVSS 116, các giá trị tối thiểu tham chiếu đối với DOT 3, DOT 4 và DOT 5 của Hoa Kỳ lần lượt là:
 
 | Cấp trong FMVSS 116 | Điểm sôi khô tối thiểu | Điểm sôi ướt tối thiểu |
 |---|---:|---:|
@@ -79,28 +77,42 @@ FMVSS 116 đặt các mức tối thiểu cho DOT 3, DOT 4 và DOT 5 trong phép
 | DOT 4 | 230°C | 155°C |
 | DOT 5 silicone | 260°C | 180°C |
 
-Không dùng bảng này để suy ra mọi chai DOT 5.1 có cùng điểm sôi hoặc để so sánh mọi sản phẩm. DOT 5.1 có tiêu chuẩn/nhãn và dữ liệu sản phẩm riêng; hãy đọc datasheet cụ thể.
+Các con số này là yêu cầu tối thiểu của tiêu chuẩn Hoa Kỳ đối với cấp nêu trong bảng, không phải bảng so sánh tất cả dầu DOT 5.1 đang bán. Sản phẩm thương mại có thể công bố giá trị cao hơn, nhưng phải so đúng datasheet, phương pháp thử và ứng dụng.
 
-## Vì sao có DOT 4 LV hoặc ISO Class 6?
+## 3. Vì sao ABS/ESC có thể cần dầu độ nhớt thấp?
 
-Một số hệ thống ABS/ESC/ASR cần dầu có độ nhớt thấp ở nhiệt độ thấp để đáp ứng tốc độ phản ứng thủy lực theo thiết kế. ATE có dòng SL.6 là DOT 4, ISO Class 6, và dòng SUPER DOT 5.1 với giới hạn độ nhớt thấp; datasheet công bố thông số riêng của từng sản phẩm.
+Ở một số hệ thống ABS/ESC, van điện từ và đường dẫn thủy lực phải phản ứng trong điều kiện lạnh. Độ nhớt quá cao ở nhiệt độ thấp có thể làm thay đổi đáp ứng của hệ thống. Vì thế, ngoài cấp DOT, nhà sản xuất xe có thể yêu cầu DOT 4 LV hoặc tiêu chuẩn low-viscosity như ISO Class 6.
 
-Điều đó cho thấy “DOT 4” không phải lúc nào cũng mô tả hết đặc tính mà hệ thống cần. Nếu nhà sản xuất xe yêu cầu DOT 4 LV hoặc ISO Class 6, không tự thay bằng một DOT 4 thông thường chỉ vì cùng số DOT.
+Điều đó không có nghĩa mọi xe ABS đều cần DOT 4 LV. Cũng không có nghĩa một chai DOT 5.1 tự động phù hợp hơn DOT 4. Hãy đọc chỉ định của xe và thông số độ nhớt ở điều kiện tiêu chuẩn được yêu cầu.
 
-## Chọn và thay thế như thế nào?
+Ví dụ, ATE có các dòng DOT 4 và DOT 5.1 với đặc tính độ nhớt khác nhau. Đó là dữ liệu của sản phẩm cụ thể; không thể suy rộng rằng mọi dầu cùng nhãn DOT có thông số giống hệt.
 
-1. Tra sổ tay hoặc tài liệu sửa chữa của đúng xe, năm sản xuất và hệ thống phanh.
-2. Xác nhận cấp DOT, tiêu chuẩn độ nhớt/ISO và yêu cầu riêng nếu có.
-3. Mua chai còn niêm phong, nhãn rõ ràng, đúng tiêu chuẩn và đúng ứng dụng. Dầu đã mở nắp có thể hấp thụ ẩm trong quá trình bảo quản; không đổ lại dầu thừa vào chai mới.
-4. Tuân thủ lịch thay của nhà sản xuất xe. Không lấy một chu kỳ của hãng dầu hoặc một xe khác làm mốc chung.
-5. Xả/thay dầu và kích hoạt quy trình ABS/ESC nếu tài liệu sửa chữa yêu cầu. Việc này cần dụng cụ, quy trình và người có chuyên môn.
+## 4. Kiểm tra tình trạng dầu: đừng đoán bằng màu
 
-## Khi nào cần dừng xe và kiểm tra?
+Dầu sẫm màu có thể là dấu hiệu cần kiểm tra, nhưng màu không phải phép đo điểm sôi. Một số dụng cụ đo cầm tay ước tính độ ẩm hoặc thay đổi tính chất điện của dầu; kết quả của chúng không tự động tương đương với phép đo điểm sôi tiêu chuẩn.
 
-Bàn đạp phanh mềm bất thường, hành trình dài, đèn cảnh báo phanh/ABS, vết rò rỉ hoặc khả năng phanh giảm là lý do cần dừng ở nơi an toàn và kiểm tra. Không mặc định thay dầu sẽ chữa được lỗi: có thể có khí trong đường dầu, rò rỉ, hư hỏng xy-lanh, ống mềm, cùm phanh hoặc các vấn đề cơ khí.
+Khi đọc phiếu kiểm tra, cần hỏi:
+- Thiết bị đo độ ẩm, độ dẫn hay ước lượng điểm sôi?
+- Thiết bị có hỗ trợ đúng loại dầu đang dùng không?
+- Giá trị hiển thị là đo trực tiếp hay tính quy đổi?
+- Phương pháp có giới hạn sai số và điều kiện thử nào?
 
-Đo điểm sôi/độ ẩm có thể hỗ trợ đánh giá tình trạng dầu, nhưng cần biết thiết bị đang đo gì và phương pháp có phù hợp với loại dầu không. Bút đo độ dẫn điện ước lượng không tương đương phép đo trực tiếp điểm sôi trong mọi trường hợp. Màu dầu bằng mắt cũng không đủ để xác nhận chất lượng.
+Nếu nhà sản xuất xe quy định thay theo thời gian, phải tuân thủ lịch đó. Đừng đợi đến khi thiết bị báo “hỏng” mới thay, và cũng không lấy một chu kỳ quảng cáo của hãng dầu áp cho mọi mẫu xe.
 
-**Kết luận:** Hãy phân biệt DOT 5 silicone với DOT 5.1 non-silicone, đọc yêu cầu DOT/độ nhớt của xe và chỉ dùng đúng loại được chỉ định. Số DOT cao hơn không tự động đồng nghĩa tương thích hơn hoặc an toàn hơn cho mọi hệ thống.
+## 5. Quy trình chọn và thay dầu phanh
 
-*Giới hạn: các ngưỡng trong bảng là mức tối thiểu của FMVSS 116 tại Hoa Kỳ, không phải quy định pháp lý Việt Nam hay bảng so sánh toàn bộ sản phẩm. Thông số, chu kỳ và quy trình xả gió phải theo tài liệu của đúng xe.*
+1. Tra tài liệu sửa chữa đúng VIN/năm/model để xác nhận DOT, tiêu chuẩn độ nhớt và loại dầu được phép.
+2. Kiểm tra chai dầu còn niêm phong, đúng nhãn, đúng lô và còn hạn sử dụng.
+3. Không dùng dầu thừa từ chai đã mở lâu hoặc không biết cách bảo quản.
+4. Thay và xả gió theo quy trình OEM; một số xe cần thiết bị chẩn đoán để điều khiển bơm/van ABS.
+5. Kiểm tra rò rỉ, mức dầu và cảm giác bàn đạp sau khi hoàn tất; không bàn giao khi hệ thống còn khí hoặc cảnh báo.
+
+Dầu phanh không phải hạng mục nên tự thao tác nếu không có dụng cụ, quy trình và kiến thức về hệ thống thủy lực. Tràn dầu lên sơn xe cũng có thể gây hư hại bề mặt.
+
+## Khi nào cần dừng xe?
+
+Bàn đạp mềm bất thường, hành trình dài, đèn cảnh báo phanh/ABS, rò rỉ hoặc hiệu quả phanh giảm là dấu hiệu cần dừng ở nơi an toàn và kiểm tra. Không mặc định thay dầu sẽ chữa được lỗi: nguyên nhân có thể là khí trong đường dầu, rò rỉ, xy-lanh chính, ống mềm, cùm phanh hoặc hỏng hóc cơ khí.
+
+**Kết luận:** Phân biệt DOT 5 silicone với DOT 5.1 non-silicone, đọc điểm sôi khô/ướt và độ nhớt, sau đó chọn đúng theo tài liệu OEM. Số DOT lớn hơn không tự động đồng nghĩa tương thích hơn hoặc tốt hơn cho mọi hệ thống.
+
+*Giới hạn: các ngưỡng trong bảng là yêu cầu tối thiểu FMVSS 116 tại Hoa Kỳ, không phải quy định pháp lý Việt Nam hay bảng so sánh mọi sản phẩm. Thông số, chu kỳ và quy trình xả gió phải theo tài liệu của đúng xe.*
