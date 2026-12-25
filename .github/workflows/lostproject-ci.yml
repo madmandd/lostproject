@@ -55,6 +55,11 @@ jobs:
           download_image "https://images.unsplash.com/photo-1764869427606-529d29e9c9a3" "lostproject-site/public/assets/images/knowledge/photography/exhaust-underside.webp"
           download_image "https://images.unsplash.com/photo-1759419281419-b04552b2691a" "lostproject-site/public/assets/images/knowledge/photography/catalytic-components.webp"
           download_image "https://images.unsplash.com/photo-1549286216-6560eb63b329" "lostproject-site/public/assets/images/knowledge/photography/exhaust-welding.webp"
+          download_image "https://images.unsplash.com/photo-1793315639075-8850a28c4969" "lostproject-site/public/assets/images/autocare/autocare-wash-safe-cover.webp" 1600
+          download_image "https://images.unsplash.com/photo-1683647115932-b33455fe6a3e" "lostproject-site/public/assets/images/knowledge/photography/wash-pre-rinse.webp" 1600
+          download_image "https://images.unsplash.com/photo-1694678505383-676d78ea3b96" "lostproject-site/public/assets/images/knowledge/photography/wash-contact.webp" 1600
+          download_image "https://images.unsplash.com/photo-1781890381002-8cdb499b406a" "lostproject-site/public/assets/images/knowledge/photography/wash-rinse.webp" 1600
+
 
       - name: Generate editorial collages and social thumbnails
         run: python lostproject-site/scripts/build-knowledge-photo-collages.py
