@@ -1,7 +1,7 @@
 # LOSTPROJECT — Image Asset Register v1.1
 
-Status: source pages and license terms reviewed; acquisition of seven additional article photographs automated by GitHub Actions  
-Review date: 2026-12-25  
+Status: 46 unique article collages and 46 social previews generated; 35 registered photo assets; new source acquisition uses explicit download commands in GitHub Actions  
+Review date: 2026-12-26  
 License: [Unsplash License](https://unsplash.com/license)
 
 ## Licensing and editorial rules
@@ -32,7 +32,7 @@ The image sync workflow is limited to changes in this manifest and its own workf
 
 ## Knowledge article photography · 25 December 2026
 
-- 41 published articles each use one unique, three-frame documentary photo collage in the article body.
+- 46 published articles each use one unique, three-frame documentary photo collage in the article body.
 - Each article cover uses a real, topic-relevant photograph from the locally stored photo library. A cover photograph may be shared by related articles; the in-body collage remains unique per article.
 - The collage generator creates 1600 × 900 WebP files from three separate licensed photographs. It uses editorial crops only; it does not generate synthetic diagrams, UI mockups, labels or product renders.
 - Sources are stored locally under `lostproject-site/public/assets/images/knowledge/photography/` and existing shared photo folders. Every article caption links to the selected photographers' original Unsplash source pages.
@@ -58,9 +58,9 @@ See `architecture/LOSTPROJECT-IMAGE-SOURCES.json` for exact source URLs, photogr
 
 - [x] Verify the source pages, photographer credits and license notices.
 - [x] Avoid using the interior image featuring a recognizable vehicle marque.
-- [ ] Download all selected files and verify WebP MIME type.
-- [ ] Review actual local crops for trademarks and identifiable people.
-- [ ] Replace all runtime external image URLs with local assets.
+- [x] Download selected published-article files and verify WebP MIME type through the asset-sync workflow.
+- [ ] Review any newly selected Autocare crops for trademarks and identifiable people before publication.
+- [x] Published article imagery uses local assets; no runtime external image hotlinks.
 
 
 ## Editorial photo-collage library · 25 December 2026
@@ -80,3 +80,10 @@ Photographic originals are stored in `lostproject-site/public/assets/images/know
 - Verification checks each published article's local JPEG, 1200 × 630 dimensions via Open Graph metadata, absolute HTTPS URL, image alt text, MIME type and Twitter/X large-image metadata.
 - Facebook may cache previews by URL. After changing a previously shared thumbnail, refresh the article URL with [Meta Sharing Debugger](https://developers.facebook.com/tools/debug/).
 
+
+
+## Autocare article image additions — operating note · 26 December 2026
+
+Do not assume adding a JSON source record alone downloads a new image. The current `.github/workflows/lostproject-assets-sync.yml` lists approved source URLs and local output paths as explicit shell commands. When preparing a new Autocare article, update all three linked records: `LOSTPROJECT-IMAGE-SOURCES.json` (photographer, source page, license/description and local path), `LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json` (one cover key and three distinct tile keys for the stable article slug), and the workflow's approved download commands. Then run the image workflow, verify WebP MIME/size and review crops. The collage generator and verifier must pass before the article can be published.
+
+The live Knowledge verifier expects one local unique collage per article, not multiple inline `<img>` elements. Place the three relevant photographs in the generated 1600×900 collage; do not paste remote image URLs into article Markdown.
