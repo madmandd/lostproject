@@ -82,13 +82,13 @@ def article_frontmatter(slug: str) -> dict[str, str]:
     matches = []
     for path in ARTICLE_ROOT.glob("*.md"):
         raw = path.read_text(encoding="utf-8")
-        block = re.match(r"^---\\s*\\n([\\s\\S]*?)\\n---(?:\\r?\\n|$)", raw)
+        block = re.match(r"^---\s*\n([\s\S]*?)\n---(?:\r?\n|$)", raw)
         if not block:
             continue
         frontmatter = block.group(1)
 
         def scalar(key: str) -> str:
-            match = re.search(rf"^{re.escape(key)}:\\s*(.*?)\\s*$", frontmatter, re.MULTILINE)
+            match = re.search(rf"^{re.escape(key)}:\s*(.*?)\s*$", frontmatter, re.MULTILINE)
             if not match:
                 return ""
             value = match.group(1).strip()
@@ -170,13 +170,14 @@ def build_social_thumbnail(slug: str, article: dict[str, str], collage_path: Pat
     # Keep the photography visible while creating a stable text-safe region.
     shade = Image.new("RGBA", SOCIAL_CANVAS, (5, 8, 12, 68))
     background = Image.alpha_composite(background.convert("RGBA"), shade)
-    gradient = Image.new("RGBA", SOCIAL_CANVAS, (0, 0, 0, 0))
-    gradient_pixels = gradient.load()
+    # A one-pixel horizontal alpha ramp is resized vertically for a fast,
+    # deterministic text-safe gradient without a Python per-pixel loop.
+    gradient_row = Image.new("RGBA", (SOCIAL_CANVAS[0], 1), (0, 0, 0, 0))
+    gradient_pixels = gradient_row.load()
     for x in range(SOCIAL_CANVAS[0]):
         strength = 226 if x <= 420 else int(226 * max(0.16, 1 - ((x - 420) / 780) ** 1.28))
-        for y in range(SOCIAL_CANVAS[1]):
-            vertical = int(18 + 34 * (y / SOCIAL_CANVAS[1]))
-            gradient_pixels[x, y] = (4, 7, 11, min(242, strength + vertical))
+        gradient_pixels[x, 0] = (4, 7, 11, min(242, strength + 30))
+    gradient = gradient_row.resize(SOCIAL_CANVAS)
     background = Image.alpha_composite(background, gradient)
 
     draw = ImageDraw.Draw(background)
