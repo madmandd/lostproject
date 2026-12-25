@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
 coverAlt: "Cận cảnh lốp và bánh xe ô tô"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"
-tags: ["run-flat", "lốp thường", "TPMS", "thủng lốp", "an toàn", "chọn lốp"]
+tags: ["run-flat", "lốp thường", "TPMS", "thủng lốp", "an toàn"]
 featured: false
 facebookCopy: |
   Run-flat có ưu điểm lớn: khi mất áp suất, một số mẫu vẫn có thể chạy giới hạn để tới nơi sửa chữa.
