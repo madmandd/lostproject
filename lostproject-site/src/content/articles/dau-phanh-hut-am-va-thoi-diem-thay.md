@@ -22,9 +22,9 @@ facebookCopy: |
 
   #LostProject #BrakeFluid #HeThongPhanh
 sources:
-  - title: "49 CFR § 571.116 – Motor vehicle brake fluids"
-    url: "https://ecfr.io/Title-49/Section-571.116"
-    supports: "Tiêu chuẩn Hoa Kỳ quy định hiệu năng, điểm sôi, độ nhớt, tương thích/ghi nhãn và phân biệt DOT 5 silicone với DOT 5.1 non-silicone."
+  - title: "49 CFR § 571.116 – Standard No. 116; Motor vehicle brake fluids"
+    url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.116"
+    supports: "Tiêu chuẩn Hoa Kỳ quy định yêu cầu hiệu năng/điểm sôi/độ nhớt cho DOT 3, DOT 4 và DOT 5; phần ghi nhãn phân biệt DOT 5 SILICONE BASE và DOT 5.1 NON-SILICONE BASE. Không suy rộng các mức tối thiểu trong bảng DOT 3/4/5 sang DOT 5.1."
   - title: "ATE – DOT 5.1 is glycol-based and must not be mixed with DOT 5 silicone"
     url: "https://www.ate-brakes.com/news/2020-06-04-bremsfluessigkeit/"
     supports: "ATE/Continental xác nhận DOT 5.1 là dầu gốc glycol ether và không được trộn với DOT 5 gốc silicone."
