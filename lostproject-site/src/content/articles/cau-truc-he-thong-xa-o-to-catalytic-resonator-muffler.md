@@ -6,7 +6,7 @@ category: maintenance
 topicGroup: exhaust
 status: published
 pubDate: 2026-12-25
-updatedAt: 2026-12-25
+updatedAt: "2026-12-25T22:22:00+07:00"
 coverImage: "assets/images/knowledge/photography/exhaust-underside.webp"
 coverAlt: "Mặt dưới ô tô với đường ống xả chạy dọc gầm xe"
 author: "LostProject Editorial"
