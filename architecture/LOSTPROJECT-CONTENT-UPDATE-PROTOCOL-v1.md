@@ -2,7 +2,7 @@
 
 This is the operating procedure for adding and updating site content through ChatGPT and GitHub.
 
-Before drafting, apply `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`. Its evidence, relevance and safety rules are publication requirements, not optional style advice. Use `architecture/LOSTPROJECT-100-TOPIC-ROADMAP-v1.md` to select a non-duplicate topic and `architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md` to understand the current article set. The roadmap is a backlog; do not create/publish articles in bulk without research.
+Before drafting, apply `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`. Its evidence, relevance and safety rules are publication requirements, not optional style advice. Use `architecture/LOSTPROJECT-100-TOPIC-ROADMAP-v1.md` to select a non-duplicate topic and `architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md` to understand the current article set. For every Autocare article, also read `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md`. The roadmap is a backlog; do not create/publish articles in bulk without research.
 
 ## 1. Article publishing workflow
 
@@ -99,7 +99,7 @@ For an ordinary article request, ChatGPT should normally:
 
 ## 3. In-body figure and image rules
 
-- A cover does not count as an in-body illustration. Every published article must contain at least one `<figure class="article-inline-figure">` within its Markdown body.
+- A cover does not count as an in-body illustration. Every published article must contain at least one `<figure class="article-photo-collage">` within its Markdown body.
 - The body image must add explanatory value to the nearby section: a real subject photograph for inspection/workshop context, or an original diagram for structure, comparison, fitment, measurement or process.
 - Do not reuse a body-image asset across articles. Do not use the cover image again inside the article.
 - Every figure must include a concise descriptive `alt` and a visible `<figcaption>`. Captions must distinguish an explanatory schematic from a real photograph.
@@ -107,3 +107,18 @@ For an ordinary article request, ChatGPT should normally:
 - Keep an image-source record containing its photographer/creator, source page, license and local asset path. Store downloaded image files locally; do not hotlink from an external CDN.
 - Build verification rejects a published article with no body figure, an external image URL, a missing local asset, repeated body images, absent alt/caption or fewer than three scoped sources.
 
+
+
+## 8. Mandatory Autocare research and image protocol
+
+Before proposing, researching or drafting an Autocare article, read `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md`. It governs research depth, material and chemical compatibility, source hierarchy, photo selection/licensing, the current hardcoded asset-download workflow, and preservation of generated Knowledge features.
+
+**Implementation contract verified against the current source code (26 December 2026):**
+- The live Markdown body uses one `<figure class="article-photo-collage">` with exactly one `<img>`, descriptive alt text and a figcaption. The verifier requires exactly one inline image and the unique local collage URL.
+- The body collage URL must be `/lostproject/assets/images/knowledge/editorial/{slug}.webp`; the cover is a local WebP under `assets/images/`, not the same body collage.
+- The generator expects a photo-map entry for the stable article slug with a cover key and three distinct tile photo keys. New photo sources must exist in the source manifest, be downloaded by the explicit asset-sync workflow commands, and be locally available before generation.
+- A published article requires at least three HTTPS source records, each with a title and claim-specific `supports` value. The verifier checks their presence and URL shape; the editor must separately verify that links are live and evidence actually supports the claims.
+- The generator creates the unique local social JPEG. The article template consumes existing metadata; ordinary article publication should not require editing shared templates.
+- Keep tags at five maximum, use a valid category/topic group, preserve first `pubDate`, set `updatedAt` only for substantive revision and keep the global featured count at three or fewer.
+
+Do not change the image figure structure, article detail template, Knowledge browser, search metadata, base path or SEO helpers just to accommodate an ordinary new article. Any requested architecture change must be scoped and tested separately.
