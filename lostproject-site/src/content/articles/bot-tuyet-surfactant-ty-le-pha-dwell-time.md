@@ -10,7 +10,7 @@ coverImage: "assets/images/autocare/autocare-snow-foam-cover.webp"
 coverAlt: "Bọt làm sạch phủ trên thân xe trong quá trình rửa ngoại thất"
 author: "LostProject Editorial"
 readingTime: "14–17 phút đọc"
-tags: ["bọt tuyết ô tô", "snow foam", "surfactant", "foam cannon", "panel impact ratio", "pha loãng", "pre-wash"]
+tags: ["bọt tuyết ô tô", "snow foam", "surfactant", "foam cannon", "pha loãng"]
 featured: false
 sources:
   - title: "American Cleaning Institute — The Chemistry of Cleaning"
