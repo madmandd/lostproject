@@ -9,6 +9,12 @@ interface Props {
   description?: string;
   canonical?: string;
   image?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  imageType?: string;
+  socialTitle?: string;
+  socialDescription?: string;
   type?: 'website' | 'article';
   knowledgeCategory?: string;
   knowledgeTopicGroup?: string;
@@ -19,6 +25,12 @@ const {
   description = 'Lốp xe, chăm sóc xe, bảo dưỡng nhanh và những dự án thực tế xoay quanh đam mê ô tô.',
   canonical,
   image,
+  imageAlt,
+  imageWidth,
+  imageHeight,
+  imageType,
+  socialTitle,
+  socialDescription,
   type = 'website',
   knowledgeCategory,
   knowledgeTopicGroup,
@@ -27,6 +39,11 @@ const {
 const base = import.meta.env.BASE_URL;
 const defaultImage = `${base}assets/brand/lostproject-wordmark.svg`;
 const resolvedImage = image ?? defaultImage;
+const resolvedImageUrl = resolvedImage.startsWith('http')
+  ? resolvedImage
+  : new URL(resolvedImage, Astro.site ?? 'https://madmandd.github.io').toString();
+const resolvedSocialTitle = socialTitle ?? title;
+const resolvedSocialDescription = socialDescription ?? description;
 ---
 <!doctype html>
 <html lang="vi">
@@ -41,12 +58,22 @@ const resolvedImage = image ?? defaultImage;
     {knowledgeTags.length > 0 && <meta name="lp-tags" content={knowledgeTags.join('|')} />}
     {knowledgeTags.length > 0 && <meta name="keywords" content={knowledgeTags.join(', ')} />}
     <meta property="og:type" content={type} />
-    <meta property="og:site_name" content="LostProject" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content="LOSTPROJECT" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:title" content={resolvedSocialTitle} />
+    <meta property="og:description" content={resolvedSocialDescription} />
     {canonical && <meta property="og:url" content={canonical} />}
-    <meta property="og:image" content={resolvedImage.startsWith('http') ? resolvedImage : new URL(resolvedImage, Astro.site ?? 'https://madmandd.github.io').toString()} />
+    <meta property="og:image" content={resolvedImageUrl} />
+    <meta property="og:image:secure_url" content={resolvedImageUrl} />
+    {imageType && <meta property="og:image:type" content={imageType} />}
+    {imageWidth && <meta property="og:image:width" content={imageWidth} />}
+    {imageHeight && <meta property="og:image:height" content={imageHeight} />}
+    <meta property="og:image:alt" content={imageAlt ?? resolvedSocialDescription} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={resolvedSocialTitle} />
+    <meta name="twitter:description" content={resolvedSocialDescription} />
+    <meta name="twitter:image" content={resolvedImageUrl} />
+    <meta name="twitter:image:alt" content={imageAlt ?? resolvedSocialDescription} />
     <link rel="icon" type="image/svg+xml" href={`${base}assets/brand/lostproject-favicon.svg`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
