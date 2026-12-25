@@ -1,3 +1,5 @@
+> **Operational correction — 26 December 2026, batch 7 in progress:** Production main baseline is 3f4f30d890d82d2094124d336bcd74dc486d4dc1 after PR #17. PRs #15–#17 are merged; batch 6 is verified deployed. Production Knowledge has 46 published articles (38 Tires, 8 Maintenance, 0 Autocare, 0 Projects); 39/46 articles have passed substantive depth rewrites, with 7 tyre comparison articles remaining in the legacy backlog. Batch 7 adds the first Autocare article, rua-xe-dung-quy-trinh-tranh-xuoc-son, on the in-progress branch; it is not live until PR, CI, merge, image sync and Pages deployment succeed. Autocare expansion runs alongside the remaining tyre backlog, not instead of it. Every article requires a unique cover image, one unique three-photo in-body collage and its own social preview. No image may be reused between articles; cover and body photographs must also be distinct. See the Autocare research protocol and photo-source/map manifests.
+
 # LOSTPROJECT — Project Handoff / Source of Truth
 
 **Snapshot:** 26 December 2026  
