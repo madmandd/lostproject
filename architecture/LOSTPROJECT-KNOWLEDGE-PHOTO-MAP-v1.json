@@ -248,6 +248,34 @@
       "page": "https://unsplash.com/photos/black-car-being-washed-with-water-c9QxkSh-L0g",
       "description": "Xe màu đen được xịt nước rửa sạch bọt",
       "alt": "Nước đang được xịt lên thân xe màu đen để rửa trôi bọt"
+    },
+    "water_spot_cover": {
+      "path": "autocare/autocare-water-spot-cover.webp",
+      "photographer": "noir.",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-black-car-with-rain-drops-on-it-G0m1CCHb0_c",
+      "description": "Cận cảnh giọt mưa trên thân xe màu đen",
+      "alt": "Những giọt mưa trên bề mặt sơn xe màu đen"
+    },
+    "water_spot_surface_drops": {
+      "path": "knowledge/photography/water-spot-surface-drops.webp",
+      "photographer": "Pix Tresa",
+      "page": "https://unsplash.com/photos/a-close-up-of-water-droplets-on-a-surface-VpzqM8V5ids",
+      "description": "Cận cảnh các giọt nước trên bề mặt đã đánh bóng",
+      "alt": "Giọt nước đọng trên một bề mặt sơn bóng"
+    },
+    "water_spot_car_rain": {
+      "path": "knowledge/photography/water-spot-car-rain.webp",
+      "photographer": "Obi",
+      "page": "https://unsplash.com/photos/a-hyundai-car-front-close-up-on-a-rainy-day-_PlvaZqYn6Q",
+      "description": "Phần đầu xe trong một ngày mưa",
+      "alt": "Phần đầu ô tô dưới trời mưa"
+    },
+    "water_spot_drying_microfiber": {
+      "path": "knowledge/photography/water-spot-drying-microfiber.webp",
+      "photographer": "GoGoNano",
+      "page": "https://unsplash.com/photos/a-microfiber-cloth-rests-on-a-shiny-blue-car-qy20XW0tSlw",
+      "description": "Khăn microfiber trên bề mặt sơn xe bóng",
+      "alt": "Khăn microfiber đặt trên bề mặt sơn xe bóng"
     }
   },
   "articles": {
@@ -730,6 +758,16 @@
       ],
       "alt": "Thiết bị tạo bọt, lớp dung dịch trên thân xe và bước xả rửa trong quá trình pre-wash.",
       "caption": "Ảnh tư liệu minh họa thiết bị và các trạng thái khi dùng snow foam; không phải quy trình thử nghiệm, xe khách hàng hay ca dịch vụ của LOSTPROJECT."
+    },
+    "water-spot-can-khoang-vs-clearcoat-etching": {
+      "cover": "water_spot_cover",
+      "tiles": [
+        "water_spot_surface_drops",
+        "water_spot_car_rain",
+        "water_spot_drying_microfiber"
+      ],
+      "alt": "Bề mặt sơn xe khi có nước đọng, khu vực sơn bóng sau khi chăm sóc và thao tác lau bề mặt bằng khăn microfiber.",
+      "caption": "Ảnh tư liệu minh họa bề mặt sơn, nước đọng và thao tác chăm sóc; không phải ảnh chẩn đoán một ca hư hỏng hoặc kết quả sửa chữa của LOSTPROJECT."
     }
   }
 }
