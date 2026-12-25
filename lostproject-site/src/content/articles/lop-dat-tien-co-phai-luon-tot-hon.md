@@ -12,7 +12,7 @@ coverAlt: "Cận cảnh lốp và bánh xe ô tô"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["chọn lốp", "so sánh lốp", "giá trị sử dụng", "phanh ướt"]
-featured: true
+featured: false
 facebookCopy: |
   Lốp đắt hơn có đáng tiền hơn không?
 
