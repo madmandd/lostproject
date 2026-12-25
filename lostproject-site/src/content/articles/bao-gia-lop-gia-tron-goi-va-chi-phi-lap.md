@@ -78,7 +78,7 @@ Với van cao su dạng snap-in, hướng dẫn USTMA khuyến nghị thay mới
 
 ### 3. Lắp lốp và làm kín mép lốp
 
-Dùng chất bôi trơn lắp lốp phù hợp, không dùng sản phẩm không được phê duyệt có thể ảnh hưởng cao su hoặc gây trượt mép lốp. Tuân thủ dấu chiều quay đối với directional và dấu mặt ngoài/mặt trong đối với asymmetric.
+Dùng chất bôi trơn lắp lốp chuyên dụng được nhà sản xuất lốp/thiết bị chấp nhận. Không dùng chất bôi trơn gốc silicone, dầu mỏ hoặc dung môi; USTMA cảnh báo các chất này có thể làm lốp trượt trên mâm, ảnh hưởng cao su và tạo hỗn hợp hơi dễ cháy nổ. Không dùng chất dễ cháy để hỗ trợ ép mép lốp. Tuân thủ dấu chiều quay đối với directional và dấu mặt ngoài/mặt trong đối với asymmetric.
 
 Khi ép mép lốp vào vị trí, quan sát vạch định vị quanh hai bên hông để kiểm tra bead seating đồng đều. Với lốp xe du lịch và light truck, USTMA cảnh báo không vượt 40 psi khi cố gắng làm mép lốp vào vị trí; nếu mép chưa ngồi đúng tại ngưỡng này, phải xả áp hoàn toàn, kiểm tra lại vị trí, bôi trơn đúng và thực hiện lại theo quy trình an toàn của nhà sản xuất lốp/thiết bị. Không đứng, cúi hoặc đưa người qua cụm lốp khi bơm; sử dụng thiết bị giữ an toàn theo yêu cầu công việc.
 
