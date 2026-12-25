@@ -24,7 +24,12 @@ const activeGroups = info.groups.map((group) => ({
   ...group,
   count: posts.filter((post) => post.data.topicGroup === group.id).length,
 })).filter((group) => group.count > 0);
-const tags = [...new Set(posts.flatMap((post) => post.data.tags))].sort((a, b) => a.localeCompare(b, 'vi'));
+const tagCounts = new Map<string, number>();
+posts.forEach((post) => post.data.tags.forEach((tag) => tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1)));
+const tags = [...tagCounts.entries()]
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'vi'))
+  .slice(0, 8)
+  .map(([tag]) => tag);
 const getArticleCardMeta = (post) => {
   const freshness = getKnowledgeFreshness(post.data.pubDate, post.data.updatedAt);
   return {
@@ -61,7 +66,7 @@ const base = import.meta.env.BASE_URL;
         </div>
       </div>
       <details class="knowledge-filter-group knowledge-tag-filter">
-        <summary><span>TAGS / NHÃN NỘI DUNG</span><small>{tags.length} nhãn · mở khi cần lọc sâu</small></summary>
+        <summary><span>TAGS / NHÃN NỘI DUNG</span><small>{tags.length} nhãn phổ biến · tag khác vẫn tìm bằng từ khóa</small></summary>
         <div class="knowledge-filter-chips">
           {tags.map((tag) => <button type="button" class="filter-chip" data-tag-filter={tag} aria-pressed="false">{tag}</button>)}
         </div>
