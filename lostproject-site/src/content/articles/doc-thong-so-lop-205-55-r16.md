@@ -7,8 +7,8 @@ topicGroup: specifications
 status: published
 pubDate: 2026-12-24
 updatedAt: "2026-12-25T22:22:00+07:00"
-coverImage: "assets/images/tires/tire-sidewall.webp"
-coverAlt: "Thông số kích thước và chỉ số lốp được dập nổi trên hông"
+coverImage: "assets/images/knowledge/photography/sidewall-size.webp"
+coverAlt: "Thông số kích thước được dập nổi trên hông lốp"
 author: "LostProject Editorial"
 readingTime: "10 phút đọc"
 tags: ["205/55 R16", "kích thước lốp", "Load Index", "Speed Symbol", "fitment"]
@@ -39,8 +39,8 @@ sources:
 Mã **205/55 R16** gồm bốn phần chính. Nó cho biết lốp thuộc nhóm kích thước nào và lắp trên đường kính mâm nào, nhưng chưa đủ để quyết định có phù hợp với xe hay không. Còn phải xem service description, phiên bản tải, tốc độ, công nghệ cấu trúc và các lựa chọn được nhà sản xuất xe cho phép.
 
 <figure class="article-photo-collage">
-  <img src="/lostproject/assets/images/knowledge/editorial/doc-thong-so-lop-205-55-r16.webp" alt="Thông số trên hông lốp và bánh xe ô tô." width="1600" height="900" loading="lazy" />
-  <figcaption>Ảnh tư liệu minh họa vị trí ký hiệu trên hông lốp; không đại diện cho thông số được phê duyệt của một mẫu xe cụ thể. Ảnh: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-information-ebuE2Rhk3Gw" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
+  <img src="/lostproject/assets/images/knowledge/editorial/doc-thong-so-lop-205-55-r16.webp" alt="Hông lốp với ký hiệu kích thước và chi tiết bánh xe." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh thực tế về thông số trên hông lốp; phải đối chiếu thông số của lốp đang lắp. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-information-ebuE2Rhk3Gw" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk" target="_blank" rel="noopener noreferrer">Zac Nielson</a> / Unsplash.</figcaption>
 </figure>
 
 ## Tách từng ký hiệu
