@@ -6,6 +6,7 @@ category: maintenance
 topicGroup: performance
 status: published
 pubDate: 2026-12-25
+updatedAt: "2026-12-25T22:22:00+07:00"
 coverImage: "assets/images/knowledge/photography/engine-bay-detail.webp"
 coverAlt: "Khoang động cơ ô tô mở, nhìn thấy các chi tiết cơ khí và đường ống"
 author: "LostProject Editorial"
