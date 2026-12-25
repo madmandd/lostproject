@@ -5,7 +5,7 @@
 **Production branch:** `main`  
 **Primary site:** https://madmandd.github.io/lostproject/  
 **Knowledge hub:** https://madmandd.github.io/lostproject/knowledge/  
-**Latest verified production code + social assets baseline:** `ed9eb6924cf680eff784027d43a205ddd4b47e99`
+**Latest verified production code + social assets baseline:** `9ec0104ab86d66eca43488092345b9d1338b71e5`
 
 > Read this file at the start of a new ChatGPT conversation before discussing or changing the project. This is the compact project memory. The implementation and source files remain authoritative where details differ.
 
@@ -55,7 +55,12 @@ The Pages workflow builds LOSTPROJECT into the publication root and stages the p
 Latest production build and deployment on 25 December 2026 succeeded after PR #10 was merged:
 - Social thumbnail implementation PR: https://github.com/madmandd/lostproject/pull/9 — merged.
 - Engine-performance and exhaust knowledge PR: https://github.com/madmandd/lostproject/pull/10 — merged.
-- Latest content/code merge commit: `ee531a6b09ebc4fbb015a4f85867c0dd01538014`.
+- Latest content/code merge commit after Knowledge revision PR #11: `9ec0104ab86d66eca43488092345b9d1338b71e5`.
+- Knowledge discovery and editorial-depth revision PR #11: https://github.com/madmandd/lostproject/pull/11 — squash-merged on 25 December 2026.
+- PR CI (build, verify and combined Pages staging): https://github.com/madmandd/lostproject/actions/runs/51809719270 — success.
+- Main CI after PR #11 merge: https://github.com/madmandd/lostproject/actions/runs/51809993085 — success.
+- Main LOSTPROJECT + TIRE HUB deployment workflow: https://github.com/madmandd/lostproject/actions/runs/51809992996 — success.
+- GitHub Pages build/deployment after PR #11 merge: https://github.com/madmandd/lostproject/actions/runs/51809991174 — success.
 - PR CI (build, verify and combined Pages staging): https://github.com/madmandd/lostproject/actions/runs/51754272159 — success.
 - Main CI after merge: https://github.com/madmandd/lostproject/actions/runs/51754451095 — success.
 - Main Pages workflow after merge: https://github.com/madmandd/lostproject/actions/runs/51754451174 — success.
@@ -64,7 +69,7 @@ Latest production build and deployment on 25 December 2026 succeeded after PR #1
 - Latest GitHub Pages deployment after local image assets were committed: https://github.com/madmandd/lostproject/actions/runs/51754530030 — success.
 - Prior social-preview implementation commit and its 41-article baseline are retained in the Git history; the current release extends that pipeline to 46 published articles.
 
-Every current published article now has a dedicated 1200×630 JPEG social preview under `lostproject-site/public/assets/images/social/{slug}.jpg`. The images are generated from each article's unique documentary photo collage, with the LOSTPROJECT wordmark, category label, article title, short description, restrained signal-red accents and an illustrative-photo disclaimer. All 41 JPEGs are stored in the repository; example: `assets/images/social/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.jpg`.
+Every current published article now has a dedicated 1200×630 JPEG social preview under `lostproject-site/public/assets/images/social/{slug}.jpg`. The images are generated from each article's unique documentary photo collage, with the LOSTPROJECT wordmark, category label, article title, short description, restrained signal-red accents and an illustrative-photo disclaimer. All 46 JPEGs are stored in the repository; example: `assets/images/social/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.jpg`.
 
 Article detail pages use the dedicated JPEG as `og:image` / `twitter:image`, with an absolute HTTPS URL, `image/jpeg`, 1200×630 dimensions and alt text. The visible page cover and in-body collage are unchanged. CI verifies the asset and metadata for every published article. If a previously shared URL has an old cached preview, refresh it once in [Meta Sharing Debugger](https://developers.facebook.com/tools/debug/).
 
@@ -360,22 +365,23 @@ Paste the following at the start of a new chat, then give the specific task:
 
 ## 13. Knowledge editorial and discovery revision · 25 December 2026
 
-**Working branch:** `improve/knowledge-editorial-discovery`  
-**Status at this handoff snapshot:** implementation committed on the working branch; pull request/build verification and production deployment are not yet recorded. Do not describe these changes as live until the PR is merged and the corresponding Pages run succeeds.
+**Pull request:** https://github.com/madmandd/lostproject/pull/11 — merged.  
+**Merge commit / verified production code baseline:** `9ec0104ab86d66eca43488092345b9d1338b71e5`.  
+**Deployment status:** complete. PR CI, main CI, the combined LOSTPROJECT + TIRE HUB deployment workflow and GitHub Pages deployment all completed successfully.
 
 ### What this revision changes
 
-- Knowledge article cards now distinguish three states: `MỚI`, `ĐÃ CẬP NHẬT` and `BÀI NỀN`. The first publication date and substantive revision date are displayed separately. The freshness windows use the Vietnam editorial timezone.
-- A separate **Nội dung nổi bật** shelf surfaces a maximum of three curated articles. The selected references in this revision are tyre pressure, tyre condition/replacement, and muffler engineering. Featured is editorial curation, not an age label or an SEO flag.
-- Tags no longer render as repeated chips on each card. Archive, category, detail and site-search tag groups are collapsed by default. The visible tag-filter suggestions are capped to the 12 most common tags in the Knowledge library, eight in category archives and 12 on site-wide search. Every original tag remains in the frontmatter and full-text index.
-- Published articles in this revision were normalized to no more than five focused tags. The build verifier now rejects more than five tags, duplicate/accent-only duplicate tags, and more than three featured articles.
-- The reusable article card includes topic, freshness state, dates and concise summary; related article cards now use the same metadata instead of defaulting to a false status.
+- Knowledge article cards distinguish three states: `MỚI`, `ĐÃ CẬP NHẬT` and `BÀI NỀN`. First publication and substantive revision dates are displayed separately; date windows and formatting use the Vietnam editorial timezone.
+- A separate **Nội dung nổi bật** shelf surfaces a maximum of three curated articles. The selected references are tyre pressure, tyre condition/replacement and muffler engineering. Featured is editorial curation, not an age label or SEO flag.
+- Tags no longer render as repeated chips on each card. Archive, category, detail and site-search tag groups are collapsed by default. Visible tag-filter suggestions are capped at 12 in the Knowledge library, eight in category archives and 12 in site-wide search. All original tags remain in frontmatter and the full-text index.
+- Published articles were normalized to no more than five focused tags. The build verifier rejects more than five tags, accent-only duplicates and more than three featured articles.
+- The reusable article card shows topic, freshness state, dates and concise summary; related article cards use the same metadata rather than defaulting to a misleading status.
 
 ### Ten articles substantively rewritten
 
 The following articles were rebuilt around mechanism, variables, verification, interpretation, decision boundaries and claim-scoped references. Stable slugs were preserved:
 
-- `do-cong-suat-o-to-whp-bhp-dyno` — engine/chassis dyno, inertia/load-control, WHP/BHP, correction factor, graph interpretation and repeatability.
+- `do-cong-suat-o-to-whp-bhp-dyno` — engine/chassis dyno, inertia/load-control, WHP/BHP, correction-factor limits, graph interpretation and repeatability.
 - `remap-ecu-stage-1-quy-trinh-do-kiem` — baseline eligibility, target/actual datalogging, fuel/lambda/knock/temperature/transmission context and before/after validation.
 - `cau-truc-he-thong-xa-o-to-catalytic-resonator-muffler` — component roles, after-treatment architecture, sensor functions, resonator/muffler and diagnostic matrix.
 - `thiet-ke-che-tao-bau-giam-thanh-o-to` — reactive/absorptive acoustics, TL vs IL vs pressure drop vs pass-by noise, design inputs, materials, fabrication QA and bench/vehicle validation.
@@ -390,20 +396,18 @@ The other 36 published articles have not been certified as fully depth-audited b
 
 ### Editorial standard and audit records
 
-- `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md` now includes Editorial Standard v2.0: article classes, seven-part technical depth test, evidence mapping, tag discipline, update/featured semantics and reviewer checklist.
-- `architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md` records the confirmed UI/content issues, the ten substantive rewrites, the three-featured selection, the 3–5 tag target and the remaining 36-article audit scope.
+- `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md` now includes Editorial Standard v2.0: article classes, seven-part technical-depth test, evidence mapping, tag discipline, update/featured semantics and reviewer checklist.
+- `architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md` records the confirmed UI/content issues, ten substantive rewrites, the three-featured selection, the 3–5 tag target and the remaining 36-article audit scope.
 - `lostproject-site/src/data/knowledge-status.ts` is the shared helper for freshness labels and Vietnam-local dates.
-- `lostproject-site/scripts/verify-build.mjs` now checks the freshness/featured UI, five-tag cap and three-featured cap in addition to existing route, content, images, social metadata and search-index checks.
+- `lostproject-site/scripts/verify-build.mjs` checks the freshness/featured UI, five-tag cap and three-featured cap alongside the existing route, content, image, social metadata and search-index checks.
 
-### Current deployment baseline and required next actions
+### Verified CI and deployment runs
 
-The production baseline remains main SHA `8e95d66d77efaba897bd53ccaa8c38fc39a28b2d` until this revision is merged. The working branch was last checked at `8b838cd2d5c1e3c73b66bfc6b997b8d107dbcd62`.
+- PR CI: https://github.com/madmandd/lostproject/actions/runs/51809719270 — success.
+- Main CI: https://github.com/madmandd/lostproject/actions/runs/51809993085 — success.
+- Combined LOSTPROJECT + TIRE HUB deployment: https://github.com/madmandd/lostproject/actions/runs/51809992996 — success.
+- GitHub Pages deployment: https://github.com/madmandd/lostproject/actions/runs/51809991174 — success.
 
-Before release:
-1. Open a PR to main and inspect the latest branch diff.
-2. Require the existing LOSTPROJECT CI build, verify and combined Pages staging workflow to pass.
-3. Merge only after the verification is green.
-4. Confirm the Pages deployment for the merge commit has succeeded.
-5. Update this handoff with the merge commit and actual successful deployment run.
+### Next editorial priority
 
-The next editorial batch should prioritise the remaining high-impact safety/maintenance and diagnostic topics, then product comparisons. Avoid mechanical expansion by word count; write only where the decision, mechanism, evidence or interpretation is currently missing.
+The next batch should prioritise the remaining high-impact safety/maintenance and diagnostic topics, then product comparisons. Avoid mechanical expansion by word count; write only where the decision, mechanism, evidence or interpretation is currently missing.
