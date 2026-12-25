@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp"
 coverAlt: "Kỹ thuật viên thao tác với lốp ô tô trong xưởng"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["self-sealing", "ContiSeal", "Michelin Selfseal", "bộ vá", "thủng lốp", "sửa lốp"]
+tags: ["self-sealing", "ContiSeal", "Michelin Selfseal", "bộ vá", "thủng lốp"]
 featured: false
 facebookCopy: |
   Lốp tự làm kín và bộ keo vá khẩn cấp đều giúp giảm phiền toái khi cán đinh, nhưng không cùng một cơ chế.
