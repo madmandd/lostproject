@@ -1,6 +1,6 @@
 # LOSTPROJECT — Knowledge audit and rewrite log
 
-> **Current status correction — 26 December 2026:** PR #12 (batch 2) and PR #13 (batch 3) were merged into `main` on 25 December 2026. Current production contains 46 published articles: 38 Tires and 8 Maintenance; Autocare and Projects remain at zero. Batches 1–3 account for 30/46 substantive rewrites; 16 articles remain for staged depth audit. Current main head: `1e95d539a21050572cac6a89aae77c518a0749c0`. Current-head CI, combined Pages deployment and GitHub Pages deployment passed. This correction supersedes any historic sentence in this audit that describes batch 2 or batch 3 as pending.
+> **Current status correction — 26 December 2026:** PR #12 (batch 2) and PR #13 (batch 3) were merged into `main` on 25 December 2026. Current production contains 46 published articles: 38 Tires and 8 Maintenance; Autocare and Projects remain at zero. Batches 1–3 account for 30/46 substantive rewrites; 16 articles remain for staged depth audit. Latest verified application-code baseline before documentation-only PR #14: `1e95d539a21050572cac6a89aae77c518a0749c0`. PR #14 merged as docs-only commit `af713f7ec68e03bc3f32d776f20cf8da7ede5c8a`; it did not change site code or assets. CI, combined deployment and Pages succeeded on the application-code baseline; the Pages build/deployment after PR #14 also succeeded (run 51821851872). This correction supersedes any historic sentence in this audit that describes batch 2 or batch 3 as pending.
 
 
 Version 1.0 · 23 December 2026
