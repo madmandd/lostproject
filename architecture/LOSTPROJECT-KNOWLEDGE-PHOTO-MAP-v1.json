@@ -1,0 +1,558 @@
+{
+  "version": 2,
+  "license": "Unsplash License",
+  "licenseUrl": "https://unsplash.com/license",
+  "editorialTreatment": "Three real photographs, professionally cropped into a clean documentary collage; no generated diagrams, mock UI, labels or synthetic product renders.",
+  "photos": {
+    "tread_macro": {
+      "path": "tires/tires-tread.webp",
+      "photographer": "Marvin Sagisi",
+      "page": "https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs",
+      "description": "Cận cảnh gai lốp ô tô"
+    },
+    "tire_stack": {
+      "path": "tires/tires-stack.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI",
+      "description": "Lốp xe xếp trong khu vực dịch vụ"
+    },
+    "worn_tire": {
+      "path": "tires/worn-tire.webp",
+      "photographer": "Da-shika",
+      "page": "https://unsplash.com/photos/close-up-of-a-worn-car-tire-and-rim-f8ewEmPh60Y",
+      "description": "Lốp xe đã mòn và mâm"
+    },
+    "tread_depth": {
+      "path": "tires/tread-depth-gauge.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk",
+      "description": "Đo độ sâu gai lốp bằng dụng cụ chuyên dụng"
+    },
+    "tpms_screen": {
+      "path": "tires/tire-pressure-monitoring.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/smartphone-displaying-car-tire-pressure-monitoring-system-DPNfzltNOeQ",
+      "description": "Màn hình giám sát áp suất lốp"
+    },
+    "puncture_repair": {
+      "path": "knowledge/body/kiem-tra-sua-lop-thung.webp",
+      "photographer": "Frankie Cordoba",
+      "page": "https://unsplash.com/photos/mechanic-fixing-a-car-tire-inside-a-garage-Pw31nry006Y",
+      "description": "Kỹ thuật viên kiểm tra và sửa lốp trong xưởng"
+    },
+    "tire_mounting": {
+      "path": "knowledge/body/kiem-tra-lop-moi-tai-xuong.webp",
+      "photographer": "Xalo Mustafa",
+      "page": "https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE",
+      "description": "Kỹ thuật viên lắp lốp lên mâm"
+    },
+    "oil_dipstick": {
+      "path": "knowledge/body/kiem-tra-dau-dong-co-que-tham.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/car-oil-dipstick-with-white-cloth-wqvimijWut0",
+      "description": "Kiểm tra que thăm dầu động cơ"
+    },
+    "coolant_reservoir": {
+      "path": "knowledge/body/binh-nuoc-lam-mat.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/coolant-reservoir-with-yellow-cap-j_O3lq1mbJY",
+      "description": "Bình chứa nước làm mát trong khoang động cơ"
+    },
+    "engine_workshop": {
+      "path": "maintenance/maintenance-workshop.webp",
+      "photographer": "Xalo Mustafa",
+      "page": "https://unsplash.com/photos/mechanic-repairing-car-in-workshop-e-szzgHNNCs",
+      "description": "Thợ máy làm việc trong xưởng sửa chữa ô tô"
+    },
+    "engine_bay": {
+      "path": "maintenance/maintenance-oil-change.webp",
+      "photographer": "Dextar Studio",
+      "page": "https://unsplash.com/photos/mechanic-pouring-oil-into-car-engine-gW34cv-Ojjs",
+      "description": "Thao tác bảo dưỡng trong khoang động cơ"
+    },
+    "wheel_balancing": {
+      "path": "knowledge/photography/wheel-balancing.webp",
+      "photographer": "Xalo Mustafa",
+      "page": "https://unsplash.com/photos/tires-and-balancing-machine-in-workshop--ApM9rASMbA",
+      "description": "Lốp xe cạnh máy cân bằng trong xưởng"
+    },
+    "wet_highway": {
+      "path": "knowledge/photography/wet-highway.webp",
+      "photographer": "Duc Van",
+      "page": "https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM",
+      "description": "Xe lưu thông trên cao tốc ướt mưa"
+    },
+    "wet_tire": {
+      "path": "knowledge/photography/wet-tire.webp",
+      "photographer": "Shane Rounce",
+      "page": "https://unsplash.com/photos/vehicle-tire-on-pavement-with-water-mgt2BlBgprI",
+      "description": "Lốp xe trên nền đường ướt"
+    },
+    "wheel_closeup": {
+      "path": "knowledge/photography/wheel-closeup.webp",
+      "photographer": "Zac Nielson",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk",
+      "description": "Cận cảnh lốp và bánh xe ô tô"
+    },
+    "wet_road_car": {
+      "path": "knowledge/photography/wet-road-car.webp",
+      "photographer": "Nils Limp",
+      "page": "https://unsplash.com/photos/a-car-on-a-wet-road-t0w0jFumGtI",
+      "description": "Ô tô trên mặt đường ướt"
+    },
+    "wheel_detail": {
+      "path": "knowledge/photography/wheel-detail.webp",
+      "photographer": "Nils Limp",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw",
+      "description": "Chi tiết mâm và bánh xe"
+    },
+    "brake_disc": {
+      "path": "knowledge/photography/brake-disc.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/close-up-of-a-cars-brake-rotor-and-caliper-vS2shmNei2E",
+      "description": "Đĩa phanh và cùm phanh"
+    },
+    "brake_caliper": {
+      "path": "knowledge/photography/brake-caliper.webp",
+      "photographer": "JIWON KANG",
+      "page": "https://unsplash.com/photos/close-up-of-a-cars-red-brake-caliper-and-wheel-WLezGb9oazg",
+      "description": "Chi tiết cùm phanh và bánh xe"
+    },
+    "rainy_road": {
+      "path": "knowledge/photography/rainy-road.webp",
+      "photographer": "MIROV",
+      "page": "https://unsplash.com/photos/car-driving-on-wet-road-at-dusk-K6WUskDUpLg",
+      "description": "Ô tô chạy trên đường ướt lúc trời mưa"
+    },
+    "sidewall_size": {
+      "path": "knowledge/photography/sidewall-size.webp",
+      "photographer": "Komorebi Photo",
+      "page": "https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8",
+      "description": "Thông số kích thước trên hông lốp"
+    },
+    "sidewall_numbers": {
+      "path": "knowledge/photography/sidewall-numbers.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/close-up-of-a-car-tire-with-size-information-ebuE2Rhk3Gw",
+      "description": "Ký hiệu thông số trên thành lốp"
+    },
+    "rotation_arrow": {
+      "path": "knowledge/photography/rotation-arrow.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/car-tire-with-rotation-arrow-DscZ46KS484",
+      "description": "Mũi tên ROTATION dập nổi trên hông lốp"
+    }
+  },
+  "articles": {
+    "ap-suat-lop-khong-lay-theo-hong-lop": {
+      "cover": "tpms_screen",
+      "tiles": [
+        "tpms_screen",
+        "tread_depth",
+        "sidewall_size"
+      ],
+      "alt": "Màn hình TPMS, dụng cụ đo gai và thông số trên hông lốp.",
+      "caption": "Ảnh tư liệu về thiết bị và thao tác kiểm tra lốp; áp suất chuẩn vẫn phải tra tem của đúng xe."
+    },
+    "bao-gia-lop-gia-tron-goi-va-chi-phi-lap": {
+      "cover": "tire_stack",
+      "tiles": [
+        "tire_stack",
+        "tire_mounting",
+        "wheel_balancing"
+      ],
+      "alt": "Lốp mới, thao tác lắp lốp và máy cân bằng trong xưởng.",
+      "caption": "Ảnh tư liệu minh họa các hạng mục dịch vụ; không phải bảng giá của một cửa hàng cụ thể."
+    },
+    "bridgestone-turanza-6-vs-potenza-sport": {
+      "cover": "brake_caliper",
+      "tiles": [
+        "brake_caliper",
+        "wet_highway",
+        "wheel_detail"
+      ],
+      "alt": "Chi tiết bánh xe hiệu năng cao và điều kiện đường ướt.",
+      "caption": "Ảnh tư liệu về lốp và điều kiện vận hành; không phải ảnh chụp hai model đang so sánh."
+    },
+    "bridgestone-turanza-6-vs-t005a": {
+      "cover": "wheel_closeup",
+      "tiles": [
+        "wheel_closeup",
+        "tread_macro",
+        "brake_disc"
+      ],
+      "alt": "Cận cảnh lốp, mặt gai và cụm phanh xe.",
+      "caption": "Ảnh tư liệu ngành lốp; không khẳng định đây là đúng phiên bản Turanza hoặc T005A."
+    },
+    "can-bang-dong-va-can-chinh-goc-dat-banh": {
+      "cover": "wheel_balancing",
+      "tiles": [
+        "wheel_balancing",
+        "tire_mounting",
+        "wheel_detail"
+      ],
+      "alt": "Máy cân bằng, thao tác lắp lốp và chi tiết mâm xe.",
+      "caption": "Ảnh tư liệu khu vực dịch vụ bánh xe; alignment cần được đo bằng máy căn chỉnh chuyên dụng."
+    },
+    "chon-dau-dong-co-khong-chi-nhin-5w30": {
+      "cover": "oil_dipstick",
+      "tiles": [
+        "oil_dipstick",
+        "engine_workshop",
+        "engine_bay"
+      ],
+      "alt": "Kiểm tra que thăm dầu và công việc trong khoang động cơ.",
+      "caption": "Ảnh minh họa thao tác kiểm tra dầu; không đại diện cho động cơ hoặc tiêu chuẩn dầu cụ thể."
+    },
+    "chon-lop-theo-di-pho-hay-cao-toc": {
+      "cover": "wet_highway",
+      "tiles": [
+        "wet_highway",
+        "wet_road_car",
+        "tread_macro"
+      ],
+      "alt": "Đường ướt, xe lưu thông và cận cảnh mặt gai lốp.",
+      "caption": "Ảnh tư liệu điều kiện đường; lựa chọn lốp vẫn phải căn cứ size và thông số xe."
+    },
+    "cong-nghe-foam-giam-on-lop-xe": {
+      "cover": "tread_macro",
+      "tiles": [
+        "tread_macro",
+        "wheel_closeup",
+        "tire_stack"
+      ],
+      "alt": "Cận cảnh mặt gai, bánh xe và lốp trong khu vực dịch vụ.",
+      "caption": "Ảnh chỉ minh họa lốp bên ngoài; lớp foam tiêu âm nằm bên trong và không thể nhận diện qua các ảnh này."
+    },
+    "continental-sportcontact-7-vs-michelin-pilot-sport-5": {
+      "cover": "brake_disc",
+      "tiles": [
+        "brake_disc",
+        "brake_caliper",
+        "wet_highway"
+      ],
+      "alt": "Cụm phanh, bánh xe và điều kiện vận hành đường ướt.",
+      "caption": "Ảnh tư liệu về xe hiệu năng cao; không phải ảnh chụp hoặc kết quả đo của hai model."
+    },
+    "continental-uc7-vs-hankook-ventus-prime4": {
+      "cover": "tread_macro",
+      "tiles": [
+        "tread_macro",
+        "wheel_detail",
+        "wet_highway"
+      ],
+      "alt": "Mặt gai lốp du lịch, bánh xe và mặt đường ướt.",
+      "caption": "Ảnh minh họa nhóm lốp touring; không phải ảnh chụp đúng phiên bản UC7 hoặc Ventus Prime4."
+    },
+    "dao-lop-dinh-ky-khi-nao-va-the-nao": {
+      "cover": "rotation_arrow",
+      "tiles": [
+        "rotation_arrow",
+        "tire_mounting",
+        "tread_depth"
+      ],
+      "alt": "Ký hiệu chiều quay, thao tác lắp lốp và dụng cụ đo gai.",
+      "caption": "Ảnh tư liệu về ký hiệu và thao tác lốp; sơ đồ đảo đúng phải theo cấu hình xe."
+    },
+    "dau-phanh-hut-am-va-thoi-diem-thay": {
+      "cover": "brake_disc",
+      "tiles": [
+        "brake_disc",
+        "brake_caliper",
+        "engine_workshop"
+      ],
+      "alt": "Đĩa phanh, cùm phanh và không gian kỹ thuật trong xưởng.",
+      "caption": "Ảnh minh họa cụm phanh; không mô tả chai dầu hoặc quy trình xả gió của một xe cụ thể."
+    },
+    "do-bam-duong-uot-vs-luc-can-lan": {
+      "cover": "wet_tire",
+      "tiles": [
+        "wet_tire",
+        "wet_highway",
+        "wet_road_car"
+      ],
+      "alt": "Lốp trên mặt đường ướt và xe lưu thông khi trời mưa.",
+      "caption": "Ảnh minh họa điều kiện ướt; không phải ảnh đo độ bám hoặc lực cản lăn."
+    },
+    "doc-bai-test-lop-doc-lap-va-quang-cao-hang": {
+      "cover": "tread_depth",
+      "tiles": [
+        "tread_depth",
+        "wheel_balancing",
+        "wet_highway"
+      ],
+      "alt": "Đo độ sâu gai, máy cân bằng và mặt đường ướt.",
+      "caption": "Ảnh bối cảnh kiểm tra lốp; không phải dữ liệu hay kết quả của một bài test cụ thể."
+    },
+    "doc-thong-so-lop-205-55-r16": {
+      "cover": "sidewall_size",
+      "tiles": [
+        "sidewall_size",
+        "sidewall_numbers",
+        "wheel_closeup"
+      ],
+      "alt": "Hông lốp với ký hiệu kích thước và chi tiết bánh xe.",
+      "caption": "Ảnh thực tế về thông số trên hông lốp; phải đối chiếu thông số của lốp đang lắp."
+    },
+    "dung-chon-lop-chi-vi-thuong-hieu": {
+      "cover": "wheel_detail",
+      "tiles": [
+        "wheel_detail",
+        "tire_stack",
+        "tread_macro"
+      ],
+      "alt": "Chi tiết bánh xe, lốp trong xưởng và mặt gai.",
+      "caption": "Ảnh minh họa sản phẩm lốp; quyết định phải dựa trên mã sản phẩm và thông số phù hợp."
+    },
+    "goodyear-efficientgrip-performance-2-vs-primacy-5": {
+      "cover": "wet_highway",
+      "tiles": [
+        "wet_highway",
+        "tread_macro",
+        "wheel_detail"
+      ],
+      "alt": "Đường ướt, mặt gai lốp và bánh xe du lịch.",
+      "caption": "Ảnh tư liệu lốp và đường ướt; không phải ảnh chụp hai mẫu lốp đang so sánh."
+    },
+    "hankook-ventus-prime4-vs-s1-evo3": {
+      "cover": "wheel_detail",
+      "tiles": [
+        "wheel_detail",
+        "brake_caliper",
+        "wet_highway"
+      ],
+      "alt": "Bánh xe và cụm phanh trong điều kiện vận hành đường trường.",
+      "caption": "Ảnh tư liệu bánh xe; không xác nhận cấu hình hoặc hiệu năng của từng phiên bản."
+    },
+    "hydroplaning-vi-sao-xe-truot-nuoc": {
+      "cover": "wet_tire",
+      "tiles": [
+        "wet_tire",
+        "wet_highway",
+        "wet_road_car"
+      ],
+      "alt": "Lốp và mặt đường có nước, cùng xe lưu thông trong mưa.",
+      "caption": "Ảnh minh họa đường ướt; không phải mô phỏng hoặc kết quả thử nghiệm aquaplaning."
+    },
+    "kiem-tra-lop-moi-truoc-khi-lap": {
+      "cover": "tire_mounting",
+      "tiles": [
+        "tire_mounting",
+        "tread_depth",
+        "sidewall_size"
+      ],
+      "alt": "Thao tác lắp lốp mới, đo gai và đọc thông số hông lốp.",
+      "caption": "Ảnh tư liệu về quy trình chuẩn bị lốp mới; vẫn phải kiểm tra trực tiếp từng lốp."
+    },
+    "ky-hieu-oe-homologation-lop-xe": {
+      "cover": "sidewall_size",
+      "tiles": [
+        "sidewall_size",
+        "sidewall_numbers",
+        "wheel_detail"
+      ],
+      "alt": "Ký hiệu và thông số trên hông lốp, kèm chi tiết bánh xe.",
+      "caption": "Ảnh minh họa vị trí thông tin trên hông lốp; không xác nhận dấu OE cho một xe cụ thể."
+    },
+    "lo-self-sealing-vs-bo-va-khan-cap": {
+      "cover": "puncture_repair",
+      "tiles": [
+        "puncture_repair",
+        "tread_macro",
+        "tire_mounting"
+      ],
+      "alt": "Kỹ thuật viên xử lý lốp, mặt gai và thao tác tháo lắp.",
+      "caption": "Ảnh bối cảnh sửa chữa; khả năng sửa phụ thuộc vị trí và hư hại bên trong lốp."
+    },
+    "lop-cao-cap-vs-tam-trung-chi-phi-moi-km": {
+      "cover": "tire_stack",
+      "tiles": [
+        "tire_stack",
+        "tread_depth",
+        "wet_highway"
+      ],
+      "alt": "Lốp mới, dụng cụ đo gai và điều kiện sử dụng trên đường.",
+      "caption": "Ảnh tư liệu lốp và kiểm tra; chi phí mỗi kilomet phải tính từ dữ liệu sử dụng."
+    },
+    "lop-dat-tien-co-phai-luon-tot-hon": {
+      "cover": "wheel_closeup",
+      "tiles": [
+        "wheel_closeup",
+        "wet_highway",
+        "tread_macro"
+      ],
+      "alt": "Bánh xe, mặt gai và điều kiện đường ướt.",
+      "caption": "Ảnh minh họa lốp và điều kiện vận hành; không thể suy ra hiệu năng từ giá hoặc hình thức."
+    },
+    "lop-directional-va-asymmetric-lap-dung-chieu": {
+      "cover": "rotation_arrow",
+      "tiles": [
+        "rotation_arrow",
+        "tread_macro",
+        "wet_tire"
+      ],
+      "alt": "Mũi tên ROTATION trên hông lốp, mặt gai và lốp trong điều kiện ướt.",
+      "caption": "Ảnh minh họa dấu chiều quay; cần kiểm tra thêm dấu INSIDE/OUTSIDE trên lốp thực tế."
+    },
+    "lop-mon-khi-nao-nen-thay": {
+      "cover": "worn_tire",
+      "tiles": [
+        "worn_tire",
+        "tread_depth",
+        "wet_tire"
+      ],
+      "alt": "Tình trạng mặt lốp, dụng cụ đo gai và mặt đường ướt.",
+      "caption": "Ảnh tư liệu kiểm tra tình trạng lốp; không thay thế việc đo và quan sát trực tiếp."
+    },
+    "lop-suv-ht-vs-at": {
+      "cover": "tire_stack",
+      "tiles": [
+        "tire_stack",
+        "tread_macro",
+        "wet_road_car"
+      ],
+      "alt": "Lốp, mặt gai và điều kiện vận hành xe trên đường.",
+      "caption": "Ảnh tư liệu lốp xe; không đại diện cho một model H/T hoặc A/T cụ thể."
+    },
+    "michelin-primacy-5-vs-bridgestone-turanza-6": {
+      "cover": "wet_highway",
+      "tiles": [
+        "wet_highway",
+        "wheel_detail",
+        "tread_macro"
+      ],
+      "alt": "Đường ướt, bánh xe du lịch và cận cảnh mặt gai.",
+      "caption": "Ảnh minh họa nhóm lốp touring; không phải ảnh chụp Primacy 5 hoặc Turanza 6."
+    },
+    "michelin-primacy-5-vs-continental-ultracontact-uc7": {
+      "cover": "wheel_closeup",
+      "tiles": [
+        "wheel_closeup",
+        "tread_macro",
+        "wet_highway"
+      ],
+      "alt": "Cận cảnh lốp, mặt gai và đường ướt.",
+      "caption": "Ảnh tư liệu lốp touring; không phải ảnh chụp đúng model Primacy 5 hoặc UC7."
+    },
+    "michelin-primacy-5-vs-pilot-sport-5": {
+      "cover": "brake_caliper",
+      "tiles": [
+        "brake_caliper",
+        "wheel_detail",
+        "wet_highway"
+      ],
+      "alt": "Chi tiết bánh xe hiệu năng cao và đường ướt.",
+      "caption": "Ảnh minh họa nhóm lốp touring và thể thao; không phải ảnh của hai sản phẩm đang so sánh."
+    },
+    "michelin-primacy-5-vs-primacy-4-plus": {
+      "cover": "tread_macro",
+      "tiles": [
+        "tread_macro",
+        "wheel_closeup",
+        "tire_stack"
+      ],
+      "alt": "Cận cảnh lốp và mặt gai xe du lịch.",
+      "caption": "Ảnh tư liệu ngành lốp; cần đối chiếu đúng mã sản phẩm và kích thước trước khi kết luận."
+    },
+    "nhan-do-on-lop-eu-vs-do-on-trong-cabin": {
+      "cover": "tread_macro",
+      "tiles": [
+        "tread_macro",
+        "wet_road_car",
+        "wheel_closeup"
+      ],
+      "alt": "Mặt gai, xe trên đường và chi tiết bánh xe.",
+      "caption": "Ảnh minh họa lốp và hành trình; không phải phép đo tiếng ồn ngoài xe hoặc trong cabin."
+    },
+    "nuoc-lam-mat-khong-chon-theo-mau": {
+      "cover": "coolant_reservoir",
+      "tiles": [
+        "coolant_reservoir",
+        "engine_workshop",
+        "oil_dipstick"
+      ],
+      "alt": "Bình nước làm mát và khoang động cơ trong xưởng.",
+      "caption": "Ảnh thực tế về bình chứa và khoang máy; màu dung dịch không cho biết tiêu chuẩn tương thích."
+    },
+    "runflat-vs-lop-thuong": {
+      "cover": "wheel_closeup",
+      "tiles": [
+        "wheel_closeup",
+        "tread_macro",
+        "rotation_arrow"
+      ],
+      "alt": "Lốp, bánh xe và ký hiệu trên hông lốp.",
+      "caption": "Ảnh minh họa lốp và bánh xe; không thể xác định run-flat chỉ bằng hình dáng bên ngoài."
+    },
+    "sau-khi-sap-o-ga-can-kiem-tra-gi": {
+      "cover": "worn_tire",
+      "tiles": [
+        "worn_tire",
+        "brake_disc",
+        "tire_mounting"
+      ],
+      "alt": "Tình trạng lốp, cụm bánh và thao tác kiểm tra trong xưởng.",
+      "caption": "Ảnh tư liệu về các bộ phận có thể cần kiểm tra sau va chạm; không phải ảnh chẩn đoán xe cụ thể."
+    },
+    "so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4": {
+      "cover": "tire_stack",
+      "tiles": [
+        "tire_stack",
+        "wheel_detail",
+        "tread_macro"
+      ],
+      "alt": "Lốp, bánh xe và mặt gai của xe du lịch.",
+      "caption": "Ảnh minh họa phân khúc touring; không phải bộ ảnh của bốn model được so sánh."
+    },
+    "standard-load-vs-xl-extra-load": {
+      "cover": "sidewall_size",
+      "tiles": [
+        "sidewall_size",
+        "sidewall_numbers",
+        "wheel_detail"
+      ],
+      "alt": "Hông lốp và thông số kích thước, tải trọng.",
+      "caption": "Ảnh minh họa vị trí thông số trên hông lốp; không cung cấp bảng tải và áp suất của model cụ thể."
+    },
+    "thay-hai-lop-moi-lap-o-truc-sau": {
+      "cover": "tire_mounting",
+      "tiles": [
+        "tire_mounting",
+        "wheel_balancing",
+        "tread_depth"
+      ],
+      "alt": "Thao tác lắp lốp, khu vực cân bằng và dụng cụ đo gai.",
+      "caption": "Ảnh tư liệu về thay lốp và kiểm tra bánh xe; vị trí lắp cặp lốp phải theo hướng dẫn xe."
+    },
+    "tpms-sau-khi-thay-lop": {
+      "cover": "tpms_screen",
+      "tiles": [
+        "tpms_screen",
+        "tread_depth",
+        "tire_mounting"
+      ],
+      "alt": "Hệ thống TPMS, dụng cụ đo gai và thao tác thay lốp.",
+      "caption": "Ảnh minh họa hệ thống giám sát và thay lốp; quy trình khởi tạo phải theo đúng hãng xe."
+    },
+    "utqg-vs-nhan-lop-eu": {
+      "cover": "tread_depth",
+      "tiles": [
+        "tread_depth",
+        "sidewall_size",
+        "wet_highway"
+      ],
+      "alt": "Đo gai lốp, đọc thông số và đường ướt.",
+      "caption": "Ảnh tư liệu hỗ trợ chủ đề đánh giá lốp; không phải phép thử UTQG hoặc nhãn EU."
+    },
+    "va-lop-o-to-dung-quy-trinh": {
+      "cover": "puncture_repair",
+      "tiles": [
+        "puncture_repair",
+        "tire_mounting",
+        "tread_depth"
+      ],
+      "alt": "Thao tác sửa lốp, tháo lắp và đo độ sâu gai.",
+      "caption": "Ảnh thực tế về sửa chữa và kiểm tra; khả năng sửa phải được kết luận sau khi tháo lốp."
+    }
+  }
+}

@@ -55,3 +55,10 @@ See `architecture/LOSTPROJECT-IMAGE-SOURCES.json` for exact source URLs, photogr
 - [ ] Download all selected files and verify WebP MIME type.
 - [ ] Review actual local crops for trademarks and identifiable people.
 - [ ] Replace all runtime external image URLs with local assets.
+
+
+## Editorial photo-collage library · 25 December 2026
+
+The Knowledge section now uses documentary photography licensed under the Unsplash License. Each article has a topic-specific photographic cover and a three-frame editorial collage in its body. Collages are created from three real photographs (one large frame with two supporting frames), not synthetic diagrams, interface mockups or generated product renders. Each article caption links to the photographers' original Unsplash source pages.
+
+Photographic originals are stored in `lostproject-site/public/assets/images/knowledge/photography/`. The reproducible collage map is `architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json`; generation is performed by `lostproject-site/scripts/build-knowledge-photo-collages.py` during the image sync workflow. Source-page, photographer and description metadata remain recorded in `architecture/LOSTPROJECT-IMAGE-SOURCES.json`.

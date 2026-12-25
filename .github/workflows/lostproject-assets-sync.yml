@@ -6,6 +6,8 @@ on:
     paths:
       - 'architecture/LOSTPROJECT-IMAGE-SOURCES.json'
       - '.github/workflows/lostproject-assets-sync.yml'
+      - 'architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json'
+      - 'lostproject-site/scripts/build-knowledge-photo-collages.py'
   workflow_dispatch:
 
 permissions:
@@ -29,7 +31,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p lostproject-site/public/assets/images/{hero,tires,autocare,maintenance,projects,knowledge/body}
+          mkdir -p lostproject-site/public/assets/images/{hero,tires,autocare,maintenance,projects,knowledge/body,knowledge/photography,knowledge/editorial}
           download_image() {
             local source="$1"
             local destination="$2"
@@ -59,6 +61,24 @@ jobs:
           download_image "https://images.unsplash.com/photo-1792792944402-5e94ce198dce" "lostproject-site/public/assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp" 1200
           download_image "https://images.unsplash.com/photo-1795575634776-18a17aaae803" "lostproject-site/public/assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp" 1200
           download_image "https://images.unsplash.com/photo-1795575634160-1306791fc891" "lostproject-site/public/assets/images/knowledge/body/binh-nuoc-lam-mat.webp" 1200
+          download_image "https://images.unsplash.com/photo-1792793182756-de1abcba6d70" "lostproject-site/public/assets/images/knowledge/photography/wheel-balancing.webp" 1600
+          download_image "https://images.unsplash.com/photo-1757840965375-4e6b6103e50f" "lostproject-site/public/assets/images/knowledge/photography/wet-highway.webp" 1600
+          download_image "https://images.unsplash.com/photo-1490776319266-6af1fc7c5785" "lostproject-site/public/assets/images/knowledge/photography/wet-tire.webp" 1600
+          download_image "https://images.unsplash.com/photo-1708805283087-cb22474fb88e" "lostproject-site/public/assets/images/knowledge/photography/wheel-closeup.webp" 1600
+          download_image "https://images.unsplash.com/photo-1664780109226-37a46408da16" "lostproject-site/public/assets/images/knowledge/photography/wet-road-car.webp" 1600
+          download_image "https://images.unsplash.com/photo-1716986923267-da2ae7fd51cc" "lostproject-site/public/assets/images/knowledge/photography/wheel-detail.webp" 1600
+          download_image "https://images.unsplash.com/photo-1760317890314-e964ffd7e6a6" "lostproject-site/public/assets/images/knowledge/photography/brake-disc.webp" 1600
+          download_image "https://images.unsplash.com/photo-1761044292083-69da797c814b" "lostproject-site/public/assets/images/knowledge/photography/brake-caliper.webp" 1600
+          download_image "https://images.unsplash.com/photo-1759129396582-2060450eb51c" "lostproject-site/public/assets/images/knowledge/photography/rainy-road.webp" 1600
+          download_image "https://images.unsplash.com/photo-1767898000286-41f5a92111df" "lostproject-site/public/assets/images/knowledge/photography/sidewall-size.webp" 1600
+          download_image "https://images.unsplash.com/photo-1760836395811-d5dbcdce62aa" "lostproject-site/public/assets/images/knowledge/photography/sidewall-numbers.webp" 1600
+          download_image "https://images.unsplash.com/photo-1795575634508-17cb6f59f37d" "lostproject-site/public/assets/images/knowledge/photography/rotation-arrow.webp" 1600
+
+
+      - name: Build editorial photo collages from licensed photography
+        run: |
+          python3 -m pip install --quiet Pillow
+          python3 lostproject-site/scripts/build-knowledge-photo-collages.py
 
       - name: Commit local optimized images
         shell: bash

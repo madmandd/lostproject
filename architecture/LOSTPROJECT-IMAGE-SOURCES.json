@@ -147,6 +147,114 @@
       "source": "https://images.unsplash.com/photo-1795575634160-1306791fc891",
       "description": "Coolant reservoir inside an automotive engine bay",
       "width": 1200
+    },
+    {
+      "file": "wheel-balancing.webp",
+      "path": "knowledge/photography/wheel-balancing.webp",
+      "photographer": "Xalo Mustafa",
+      "page": "https://unsplash.com/photos/tires-and-balancing-machine-in-workshop--ApM9rASMbA",
+      "source": "https://images.unsplash.com/photo-1792793182756-de1abcba6d70",
+      "description": "Stacked tyres beside a balancing machine in a professional workshop",
+      "width": 1600
+    },
+    {
+      "file": "wet-highway.webp",
+      "path": "knowledge/photography/wet-highway.webp",
+      "photographer": "Duc Van",
+      "page": "https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM",
+      "source": "https://images.unsplash.com/photo-1757840965375-4e6b6103e50f",
+      "description": "Cars travelling on a wet highway in rain",
+      "width": 1600
+    },
+    {
+      "file": "wet-tire.webp",
+      "path": "knowledge/photography/wet-tire.webp",
+      "photographer": "Shane Rounce",
+      "page": "https://unsplash.com/photos/vehicle-tire-on-pavement-with-water-mgt2BlBgprI",
+      "source": "https://images.unsplash.com/photo-1490776319266-6af1fc7c5785",
+      "description": "Vehicle tyre beside wet pavement and water",
+      "width": 1600
+    },
+    {
+      "file": "wheel-closeup.webp",
+      "path": "knowledge/photography/wheel-closeup.webp",
+      "photographer": "Zac Nielson",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk",
+      "source": "https://images.unsplash.com/photo-1708805283087-cb22474fb88e",
+      "description": "Close-up of a car tyre and wheel",
+      "width": 1600
+    },
+    {
+      "file": "wet-road-car.webp",
+      "path": "knowledge/photography/wet-road-car.webp",
+      "photographer": "Nils Limp",
+      "page": "https://unsplash.com/photos/a-car-on-a-wet-road-t0w0jFumGtI",
+      "source": "https://images.unsplash.com/photo-1664780109226-37a46408da16",
+      "description": "Car on a wet road",
+      "width": 1600
+    },
+    {
+      "file": "wheel-detail.webp",
+      "path": "knowledge/photography/wheel-detail.webp",
+      "photographer": "Nils Limp",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw",
+      "source": "https://images.unsplash.com/photo-1716986923267-da2ae7fd51cc",
+      "description": "Close-up of a car wheel and alloy rim",
+      "width": 1600
+    },
+    {
+      "file": "brake-disc.webp",
+      "path": "knowledge/photography/brake-disc.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/close-up-of-a-cars-brake-rotor-and-caliper-vS2shmNei2E",
+      "source": "https://images.unsplash.com/photo-1760317890314-e964ffd7e6a6",
+      "description": "Close-up of a vehicle brake rotor and caliper",
+      "width": 1600
+    },
+    {
+      "file": "brake-caliper.webp",
+      "path": "knowledge/photography/brake-caliper.webp",
+      "photographer": "JIWON KANG",
+      "page": "https://unsplash.com/photos/close-up-of-a-cars-red-brake-caliper-and-wheel-WLezGb9oazg",
+      "source": "https://images.unsplash.com/photo-1761044292083-69da797c814b",
+      "description": "Red brake caliper and car wheel detail",
+      "width": 1600
+    },
+    {
+      "file": "rainy-road.webp",
+      "path": "knowledge/photography/rainy-road.webp",
+      "photographer": "MIROV",
+      "page": "https://unsplash.com/photos/car-driving-on-wet-road-at-dusk-K6WUskDUpLg",
+      "source": "https://images.unsplash.com/photo-1759129396582-2060450eb51c",
+      "description": "Car driving on a wet city road at dusk",
+      "width": 1600
+    },
+    {
+      "file": "sidewall-size.webp",
+      "path": "knowledge/photography/sidewall-size.webp",
+      "photographer": "Komorebi Photo",
+      "page": "https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8",
+      "source": "https://images.unsplash.com/photo-1767898000286-41f5a92111df",
+      "description": "Close-up of tyre sidewall size markings",
+      "width": 1600
+    },
+    {
+      "file": "sidewall-numbers.webp",
+      "path": "knowledge/photography/sidewall-numbers.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/close-up-of-a-car-tire-with-size-information-ebuE2Rhk3Gw",
+      "source": "https://images.unsplash.com/photo-1760836395811-d5dbcdce62aa",
+      "description": "Tyre sidewall and size information",
+      "width": 1600
+    },
+    {
+      "file": "rotation-arrow.webp",
+      "path": "knowledge/photography/rotation-arrow.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/car-tire-with-rotation-arrow-DscZ46KS484",
+      "source": "https://images.unsplash.com/photo-1795575634508-17cb6f59f37d",
+      "description": "ROTATION arrow on a tyre sidewall",
+      "width": 1600
     }
   ]
 }
