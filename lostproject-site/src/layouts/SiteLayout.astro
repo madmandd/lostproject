@@ -157,25 +157,61 @@ const resolvedImage = image ?? defaultImage;
         const tagButtons = [...root.querySelectorAll('[data-tag-filter]')];
         const clear = root.querySelector('[data-knowledge-clear]');
         const pageSize = Math.max(1, Number(root.dataset.pageSize || 9));
-        const params = new URLSearchParams(window.location.search);
+        const defaultCategory = root.dataset.defaultCategory || 'all';
+        const categoryValues = new Set(categoryButtons.map((button) => button.getAttribute('data-category-filter')));
+        const topicValues = new Set(topicButtons.map((button) => button.getAttribute('data-topic-filter')));
+        const canonicalTag = (value) => tagButtons.find((button) =>
+          normalizeSearchText(button.getAttribute('data-tag-filter')) === normalizeSearchText(value)
+        )?.getAttribute('data-tag-filter') || '';
 
-        let activeCategory = root.dataset.defaultCategory || 'all';
+        let activeCategory = defaultCategory;
         let activeTopic = 'all';
         let activeTag = '';
-        let currentPage = Math.max(1, Number(params.get('page') || 1));
+        let currentPage = 1;
+
+        const readUrlState = () => {
+          const params = new URLSearchParams(window.location.search);
+          const requestedCategory = params.get('category') || defaultCategory;
+          const requestedTopic = params.get('topic') || 'all';
+          const requestedTag = params.get('tag') || '';
+          const requestedPage = Number.parseInt(params.get('page') || '1', 10);
+
+          // Category archives are route-scoped. Only the all-Knowledge browser
+          // may restore a category filter from the query string.
+          activeCategory = categoryButtons.length && categoryValues.has(requestedCategory)
+            ? requestedCategory
+            : defaultCategory;
+          activeTopic = topicValues.has(requestedTopic) ? requestedTopic : 'all';
+          activeTag = requestedTag ? canonicalTag(requestedTag) : '';
+          currentPage = Number.isFinite(requestedPage) && requestedPage > 0 ? requestedPage : 1;
+
+          if (input) input.value = params.get('q') || '';
+        };
+
+        const writeUrlState = () => {
+          const url = new URL(window.location.href);
+          const params = url.searchParams;
+
+          ['q', 'category', 'topic', 'tag', 'page'].forEach((key) => params.delete(key));
+
+          const query = input?.value.trim() || '';
+          if (query) params.set('q', query);
+          if (categoryButtons.length && activeCategory !== 'all' && activeCategory !== defaultCategory) {
+            params.set('category', activeCategory);
+          }
+          if (activeTopic !== 'all') params.set('topic', activeTopic);
+          if (activeTag) params.set('tag', activeTag);
+          if (currentPage > 1) params.set('page', String(currentPage));
+
+          // Keep unrelated query parameters and the current history entry intact.
+          window.history.replaceState(window.history.state, '', url.toString());
+        };
 
         const setPressed = (buttons, attribute, current) => buttons.forEach((button) => {
           const active = button.getAttribute(attribute) === current;
           button.setAttribute('aria-pressed', String(active));
           button.classList.toggle('is-active', active);
         });
-
-        const updateUrl = () => {
-          const url = new URL(window.location.href);
-          if (currentPage > 1) url.searchParams.set('page', String(currentPage));
-          else url.searchParams.delete('page');
-          window.history.replaceState({}, '', url);
-        };
 
         const createPageButton = (label, page, options = {}) => {
           const button = document.createElement('button');
@@ -257,7 +293,7 @@ const resolvedImage = image ?? defaultImage;
               : 'Không có bài phù hợp. Hãy thử từ khóa hoặc bộ lọc khác.';
           }
           if (empty) empty.hidden = total !== 0;
-          updateUrl();
+          writeUrlState();
         };
 
         const apply = (resetPage = true) => {
@@ -321,16 +357,22 @@ const resolvedImage = image ?? defaultImage;
         });
         clear?.addEventListener('click', () => {
           if (input) input.value = '';
-          activeCategory = root.dataset.defaultCategory || 'all';
+          activeCategory = defaultCategory;
           activeTopic = 'all';
           activeTag = '';
           apply(true);
         });
 
+        window.addEventListener('popstate', () => {
+          readUrlState();
+          apply(false);
+        });
+
+        readUrlState();
         apply(false);
       };
 
-      const initSearch = () => {
+            const initSearch = () => {
         const page = document.querySelector('[data-search-page]');
         const input = document.querySelector('[data-search-input]');
         const results = document.querySelector('[data-search-results]');
