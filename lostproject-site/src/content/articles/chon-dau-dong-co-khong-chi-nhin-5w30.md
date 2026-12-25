@@ -7,8 +7,8 @@ topicGroup: engine-oil
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
-coverImage: "assets/images/maintenance/maintenance-oil-change.webp"
-coverAlt: "Kỹ thuật viên kiểm tra và thay dầu động cơ"
+coverImage: "assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp"
+coverAlt: "Kiểm tra que thăm dầu động cơ used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["dầu động cơ", "SAE", "API", "ACEA", "tiêu chuẩn OEM"]
@@ -37,9 +37,9 @@ sources:
 
 SAE 5W-30 là cấp độ nhớt theo phân loại SAE J300. Nó không tự cho biết dầu có đạt mọi yêu cầu bảo vệ, xử lý khí thải hoặc phê duyệt của một động cơ cụ thể hay không.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp" alt="Kiểm tra mức dầu là một bước bảo dưỡng cơ bản; thông số dầu phù hợp vẫn phải lấy từ tài liệu của đúng động cơ." width="1200" height="675" loading="lazy" />
-  <figcaption>Ảnh minh họa thao tác kiểm tra que thăm dầu động cơ; không đại diện cho quy trình hay thông số của một mẫu xe cụ thể.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/chon-dau-dong-co-khong-chi-nhin-5w30.webp" alt="Kiểm tra que thăm dầu và công việc trong khoang động cơ." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa thao tác kiểm tra dầu; không đại diện cho động cơ hoặc tiêu chuẩn dầu cụ thể. Ảnh tư liệu: <a href="https://unsplash.com/photos/car-oil-dipstick-with-white-cloth-wqvimijWut0" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/mechanic-repairing-car-in-workshop-e-szzgHNNCs" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/mechanic-pouring-oil-into-car-engine-gW34cv-Ojjs" target="_blank" rel="noopener noreferrer">Dextar Studio</a> / Unsplash.</figcaption>
 </figure>
 
 

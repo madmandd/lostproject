@@ -7,8 +7,8 @@ topicGroup: specifications
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/utqg-vs-nhan-lop-eu.svg"
-coverAlt: "Minh họa bảng chỉ số UTQG và nhãn năng lượng lốp EU đặt cạnh nhau"
+coverImage: "assets/images/tires/tread-depth-gauge.webp"
+coverAlt: "Đo độ sâu gai lốp bằng dụng cụ chuyên dụng used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["UTQG", "nhãn EU", "treadwear", "traction", "wet grip", "rolling resistance"]
@@ -37,9 +37,9 @@ sources:
 
 UTQG (Uniform Tire Quality Grading) là hệ thống đánh giá của Hoa Kỳ gồm ba hạng mục: treadwear, traction và temperature. Nhãn lốp EU có bộ thông tin riêng như rolling resistance, wet grip và external rolling noise.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/utqg-vs-nhan-lop-eu.svg" alt="UTQG và nhãn EU khác nhau về mục đích, chỉ tiêu và cách áp dụng; không nên quy đổi thành một thứ hạng duy nhất." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ nhắc hai hệ thống đánh giá có phạm vi và phương pháp khác nhau.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/utqg-vs-nhan-lop-eu.webp" alt="Đo gai lốp, đọc thông số và đường ướt." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu hỗ trợ chủ đề đánh giá lốp; không phải phép thử UTQG hoặc nhãn EU. Ảnh tư liệu: <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> / Unsplash.</figcaption>
 </figure>
 
 

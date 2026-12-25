@@ -7,8 +7,8 @@ topicGroup: fitment
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/lop-suv-ht-vs-at.svg"
-coverAlt: "Minh họa lốp H/T thiên đường nhựa và A/T thiên đường hỗn hợp địa hình"
+coverImage: "assets/images/tires/tires-stack.webp"
+coverAlt: "Lốp xe xếp trong khu vực dịch vụ used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["SUV", "Highway Terrain", "All Terrain", "H/T", "A/T", "lốp địa hình"]
@@ -37,9 +37,9 @@ sources:
 
 H/T (Highway Terrain) thiên về đường nhựa, đường phố và cao tốc. A/T (All Terrain) hướng tới khả năng sử dụng hỗn hợp giữa đường nhựa và bề mặt như sỏi, đất, đường công trường hoặc địa hình nhẹ.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/lop-suv-ht-vs-at.svg" alt="H/T ưu tiên sử dụng đường nhựa; A/T hướng đến phạm vi hỗn hợp rộng hơn, nhưng mỗi mã lốp có đặc tính riêng." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ đối chiếu lốp thiên đường nhựa và lốp địa hình hỗn hợp.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/lop-suv-ht-vs-at.webp" alt="Lốp, mặt gai và điều kiện vận hành xe trên đường." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu lốp xe; không đại diện cho một model H/T hoặc A/T cụ thể. Ảnh tư liệu: <a href="https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/a-car-on-a-wet-road-t0w0jFumGtI" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
 </figure>
 
 

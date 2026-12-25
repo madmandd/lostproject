@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/goodyear-efficientgrip-performance-2-vs-primacy-5.svg"
-coverAlt: "Minh họa so sánh Goodyear EfficientGrip Performance 2 và Michelin Primacy 5"
+coverImage: "assets/images/knowledge/photography/wet-highway.webp"
+coverAlt: "Xe lưu thông trên cao tốc ướt mưa used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["Goodyear", "EfficientGrip Performance 2", "Michelin Primacy 5", "touring", "so sánh lốp", "độ mòn"]
@@ -37,9 +37,9 @@ sources:
 
 Goodyear EfficientGrip Performance 2 và Michelin Primacy 5 đều nhắm tới người dùng xe du lịch muốn cân bằng giữa an toàn, tiện nghi và chi phí sử dụng. Tyre Reviews tổng hợp bốn bài thử có cả hai sản phẩm; kết quả tổng thể được chia đều, nhưng mỗi mẫu mạnh ở các chỉ tiêu khác nhau.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/goodyear-efficientgrip-performance-2-vs-primacy-5.svg" alt="So sánh hai dòng touring nên dựa trên kết quả thử nghiệm có cùng kích thước và không suy rộng từ tên dòng." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ so sánh hai dòng touring theo tiêu chí, không hàm ý thứ hạng tuyệt đối.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/goodyear-efficientgrip-performance-2-vs-primacy-5.webp" alt="Đường ướt, mặt gai lốp và bánh xe du lịch." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu lốp và đường ướt; không phải ảnh chụp hai mẫu lốp đang so sánh. Ảnh tư liệu: <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
 </figure>
 
 

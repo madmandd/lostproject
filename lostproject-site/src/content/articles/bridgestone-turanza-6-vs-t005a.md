@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/bridgestone-turanza-6-vs-t005a.svg"
-coverAlt: "Minh họa hai thế hệ Bridgestone Turanza T005A và Turanza 6"
+coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
+coverAlt: "Cận cảnh lốp và bánh xe ô tô used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["Bridgestone", "Turanza 6", "T005A", "so sánh thế hệ", "touring", "ENLITEN"]
@@ -37,9 +37,9 @@ sources:
 
 Turanza 6 là thế hệ tiếp theo của Turanza T005A trong nhóm premium touring. Bridgestone cho biết hãng thay đổi hợp chất, hình dạng lốp và thiết kế gai, đồng thời áp dụng công nghệ ENLITEN để hướng tới cân bằng giữa tiện nghi, độ bám ướt và hiệu quả lăn.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/bridgestone-turanza-6-vs-t005a.svg" alt="So sánh thế hệ lốp cần dựa trên đúng kích thước, bài thử và thị trường phân phối." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ nhắc người đọc đối chiếu đúng kích thước và phiên bản trước khi so sánh.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/bridgestone-turanza-6-vs-t005a.webp" alt="Cận cảnh lốp, mặt gai và cụm phanh xe." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu ngành lốp; không khẳng định đây là đúng phiên bản Turanza hoặc T005A. Ảnh tư liệu: <a href="https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk" target="_blank" rel="noopener noreferrer">Zac Nielson</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/close-up-of-a-cars-brake-rotor-and-caliper-vS2shmNei2E" target="_blank" rel="noopener noreferrer">Erik Mclean</a> / Unsplash.</figcaption>
 </figure>
 
 

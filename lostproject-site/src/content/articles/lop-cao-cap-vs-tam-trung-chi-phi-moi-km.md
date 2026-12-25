@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.svg"
-coverAlt: "Minh họa so sánh giá mua lốp với quãng đường sử dụng và chi phí mỗi kilomet"
+coverImage: "assets/images/tires/tires-stack.webp"
+coverAlt: "Lốp xe xếp trong khu vực dịch vụ used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["lốp cao cấp", "lốp tầm trung", "chi phí mỗi km", "tuổi thọ lốp", "rolling resistance", "giá trị sử dụng"]
@@ -37,9 +37,9 @@ sources:
 
 Một bộ lốp cao cấp có giá đầu vào cao hơn nhưng có thể đạt tuổi thọ tốt hơn trong một số phép thử. Một mẫu tầm trung rẻ hơn nhưng có thể mòn nhanh hơn, hoặc có lực cản lăn khác. Muốn so sánh, cần dùng tổng chi phí sở hữu chứ không chỉ giá một chiếc.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.svg" alt="Chi phí mỗi kilomet phải dựa trên giá mua, quãng đường sử dụng thực tế và điều kiện vận hành, không chỉ lời quảng cáo tuổi thọ." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ minh họa cách tách giá mua, tuổi thọ sử dụng và chi phí quy đổi.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.webp" alt="Lốp mới, dụng cụ đo gai và điều kiện sử dụng trên đường." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu lốp và kiểm tra; chi phí mỗi kilomet phải tính từ dữ liệu sử dụng. Ảnh tư liệu: <a href="https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> / Unsplash.</figcaption>
 </figure>
 
 

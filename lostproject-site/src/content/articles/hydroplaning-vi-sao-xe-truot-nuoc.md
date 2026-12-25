@@ -7,8 +7,8 @@ topicGroup: performance
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/hydroplaning-vi-sao-xe-truot-nuoc.svg"
-coverAlt: "Rãnh gai lốp ô tô có nhiệm vụ thoát nước trên mặt đường ướt"
+coverImage: "assets/images/knowledge/photography/wet-tire.webp"
+coverAlt: "Lốp xe trên nền đường ướt used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
 tags: ["hydroplaning", "aquaplaning", "đường mưa", "thoát nước", "độ sâu gai", "an toàn lốp"]
@@ -39,9 +39,9 @@ sources:
 
 Hydroplaning, còn gọi là aquaplaning hoặc trượt nước, xảy ra khi lốp không kịp đẩy lượng nước trên mặt đường ra khỏi vùng tiếp xúc. Một lớp nước hình thành giữa cao su và mặt đường, làm giảm hoặc mất tiếp xúc cơ học cần thiết để truyền lực.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/hydroplaning-vi-sao-xe-truot-nuoc.svg" alt="Aquaplaning xảy ra khi lốp không thoát được lớp nước đủ nhanh để duy trì tiếp xúc ổn định với mặt đường." width="1200" height="675" loading="lazy" />
-  <figcaption>Mặt cắt khái niệm về lớp nước, gai lốp và bề mặt đường trong hiện tượng trượt nước.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/hydroplaning-vi-sao-xe-truot-nuoc.webp" alt="Lốp và mặt đường có nước, cùng xe lưu thông trong mưa." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa đường ướt; không phải mô phỏng hoặc kết quả thử nghiệm aquaplaning. Ảnh tư liệu: <a href="https://unsplash.com/photos/vehicle-tire-on-pavement-with-water-mgt2BlBgprI" target="_blank" rel="noopener noreferrer">Shane Rounce</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> · <a href="https://unsplash.com/photos/a-car-on-a-wet-road-t0w0jFumGtI" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
 </figure>
 
 

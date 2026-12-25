@@ -7,8 +7,8 @@ topicGroup: performance
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/nhan-do-on-lop-eu-vs-do-on-trong-cabin.svg"
-coverAlt: "Minh họa micro đo tiếng ồn bên ngoài lốp và sóng âm trong cabin xe"
+coverImage: "assets/images/tires/tires-tread.webp"
+coverAlt: "Cận cảnh gai lốp ô tô used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
 tags: ["độ ồn lốp", "nhãn EU", "external noise", "cavity noise", "tiện nghi"]
@@ -37,9 +37,9 @@ sources:
 
 Nhãn EU ghi mức external rolling noise: tiếng ồn lốp phát ra bên ngoài khi xe chạy qua vị trí micro đo. Mức này được biểu thị bằng dB(A) và phân loại theo quy định.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/nhan-do-on-lop-eu-vs-do-on-trong-cabin.svg" alt="Nhãn tiếng ồn ngoài xe theo quy trình tiêu chuẩn không trực tiếp mô tả toàn bộ âm thanh người ngồi trong cabin cảm nhận." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ phân biệt phép đo tiếng ồn bên ngoài và tiếng ồn truyền vào cabin.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/nhan-do-on-lop-eu-vs-do-on-trong-cabin.webp" alt="Mặt gai, xe trên đường và chi tiết bánh xe." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa lốp và hành trình; không phải phép đo tiếng ồn ngoài xe hoặc trong cabin. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/a-car-on-a-wet-road-t0w0jFumGtI" target="_blank" rel="noopener noreferrer">Nils Limp</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk" target="_blank" rel="noopener noreferrer">Zac Nielson</a> / Unsplash.</figcaption>
 </figure>
 
 

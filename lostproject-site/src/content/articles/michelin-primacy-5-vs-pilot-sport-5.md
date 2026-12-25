@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/michelin-primacy-5-vs-pilot-sport-5.svg"
-coverAlt: "Các dòng lốp Michelin được đặt cạnh nhau để so sánh"
+coverImage: "assets/images/knowledge/photography/brake-caliper.webp"
+coverAlt: "Chi tiết cùm phanh và bánh xe used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"
 tags: ["Michelin Primacy 5", "Michelin Pilot Sport 5", "touring", "UHP", "cảm giác lái", "so sánh lốp"]
@@ -42,9 +42,9 @@ sources:
 
 Michelin Primacy 5 thuộc nhóm touring, ưu tiên trải nghiệm sử dụng hằng ngày, sự thoải mái và tuổi thọ. Michelin Pilot Sport 5 thuộc nhóm lốp thể thao đường phố, ưu tiên phản hồi lái, độ chính xác và khả năng truyền lực khi tăng tốc, phanh hoặc vào cua.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/michelin-primacy-5-vs-pilot-sport-5.svg" alt="Primacy và Pilot Sport phục vụ hai ưu tiên khác nhau; chọn đúng còn phụ thuộc xe, cỡ lốp và cách lái." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ phân biệt định hướng touring và hiệu năng thể thao.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/michelin-primacy-5-vs-pilot-sport-5.webp" alt="Chi tiết bánh xe hiệu năng cao và đường ướt." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa nhóm lốp touring và thể thao; không phải ảnh của hai sản phẩm đang so sánh. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-cars-red-brake-caliper-and-wheel-WLezGb9oazg" target="_blank" rel="noopener noreferrer">JIWON KANG</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> / Unsplash.</figcaption>
 </figure>
 
 

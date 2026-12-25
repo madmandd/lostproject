@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.svg"
-coverAlt: "Minh họa bảng báo giá lốp và các công đoạn lắp đặt cân bằng"
+coverImage: "assets/images/tires/tires-stack.webp"
+coverAlt: "Lốp xe xếp trong khu vực dịch vụ used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["báo giá lốp", "giá trọn gói", "lắp đặt", "cân bằng động", "TPMS", "mua lốp"]
@@ -37,9 +37,9 @@ sources:
 
 Hai báo giá chỉ có thể so trực tiếp khi cùng tên dòng, kích thước, chỉ số tải, chỉ số tốc độ, phiên bản OE nếu có và tình trạng hàng. Một báo giá chỉ ghi “Michelin 225/45 R18” chưa đủ để xác định hai bên đang bán cùng mã.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.svg" alt="Một báo giá minh bạch cần tách giá lốp khỏi công lắp, van, cân bằng và các dịch vụ phát sinh." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ các thành phần tạo nên chi phí lắp lốp trọn gói.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.webp" alt="Lốp mới, thao tác lắp lốp và máy cân bằng trong xưởng." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu minh họa các hạng mục dịch vụ; không phải bảng giá của một cửa hàng cụ thể. Ảnh tư liệu: <a href="https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/tires-and-balancing-machine-in-workshop--ApM9rASMbA" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
 </figure>
 
 

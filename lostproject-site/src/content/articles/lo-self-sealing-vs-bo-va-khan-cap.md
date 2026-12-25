@@ -7,8 +7,8 @@ topicGroup: condition
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/lo-self-sealing-vs-bo-va-khan-cap.svg"
-coverAlt: "Minh họa lớp sealant bên trong lốp tự làm kín và bộ vá khẩn cấp"
+coverImage: "assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp"
+coverAlt: "Kỹ thuật viên kiểm tra và sửa lốp trong xưởng used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["self-sealing", "ContiSeal", "Michelin Selfseal", "bộ vá", "thủng lốp", "sửa lốp"]
@@ -35,9 +35,9 @@ sources:
 
 Lốp self-sealing được tích hợp lớp vật liệu làm kín ở bên trong lốp. Khi vật nhọn xuyên vào vùng gai trong phạm vi thiết kế, vật liệu có thể bám quanh vật nhọn hoặc bịt đường rò khí.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/lo-self-sealing-vs-bo-va-khan-cap.svg" alt="Self-sealing và bộ vá khẩn cấp là hai giải pháp khác nhau; không thay thế việc kiểm tra bên trong lốp sau sự cố." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ đối chiếu cơ chế tự làm kín của lốp và giải pháp bơm/vá tạm thời.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/lo-self-sealing-vs-bo-va-khan-cap.webp" alt="Kỹ thuật viên xử lý lốp, mặt gai và thao tác tháo lắp." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh bối cảnh sửa chữa; khả năng sửa phụ thuộc vị trí và hư hại bên trong lốp. Ảnh tư liệu: <a href="https://unsplash.com/photos/mechanic-fixing-a-car-tire-inside-a-garage-Pw31nry006Y" target="_blank" rel="noopener noreferrer">Frankie Cordoba</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
 </figure>
 
 

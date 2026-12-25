@@ -118,7 +118,7 @@ const toSearchText = (body) => body
         {knowledgeCategoryStats.map((item) => <a href={`${base}knowledge/${item.key}/`}><span>{item.number}</span><div><strong>{item.label}</strong><small>{item.count} bài viết</small></div><b>↗</b></a>)}
       </div>
 
-      <section class="knowledge-browser content-panel" data-knowledge-browser data-default-category="all">
+      <section class="knowledge-browser content-panel" data-knowledge-browser data-default-category="all" data-page-size="9">
         <div class="knowledge-browser-head">
           <div><p class="eyebrow">FIND / FILTER / READ</p><h2>Tìm đúng nội dung</h2><p>Từ khóa có thể kết hợp với danh mục, nhóm chủ đề và tag. Tìm kiếm không phân biệt dấu tiếng Việt.</p></div>
           <span class="knowledge-total">{publishedArticles.length} BÀI ĐÃ XUẤT BẢN</span>
@@ -167,6 +167,7 @@ const toSearchText = (body) => body
             href={`/bai-viet/${post.data.slug}/`}
           />)}
         </div>
+        <nav class="knowledge-pagination" data-knowledge-pagination aria-label="Phân trang bài viết" hidden></nav>
         <div class="knowledge-no-results" data-knowledge-empty hidden><strong>Chưa có bài viết phù hợp.</strong><span>Hãy thử từ khóa khác hoặc bỏ bớt một bộ lọc.</span></div>
       </section>
     </section>}

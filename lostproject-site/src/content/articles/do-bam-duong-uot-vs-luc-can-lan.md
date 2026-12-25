@@ -7,8 +7,8 @@ topicGroup: performance
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/do-bam-duong-uot-vs-luc-can-lan.svg"
-coverAlt: "Minh họa đối chiếu độ bám đường ướt và lực cản lăn của lốp"
+coverImage: "assets/images/knowledge/photography/wet-tire.webp"
+coverAlt: "Lốp xe trên nền đường ướt used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["độ bám ướt", "lực cản lăn", "nhãn EU", "hiệu quả nhiên liệu", "an toàn"]
@@ -37,9 +37,9 @@ sources:
 
 Độ bám đường ướt (wet grip) phản ánh khả năng lốp tạo lực phanh trên mặt đường ướt trong phép thử tiêu chuẩn. Lực cản lăn (rolling resistance) thể hiện năng lượng bị tiêu hao khi lốp biến dạng và lăn trên mặt đường.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/do-bam-duong-uot-vs-luc-can-lan.svg" alt="Độ bám trên đường ướt và lực cản lăn là hai nhóm tiêu chí khác nhau, cần đánh giá cùng nhau." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ hai mục tiêu hiệu năng cần cân bằng khi phát triển và lựa chọn lốp.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/do-bam-duong-uot-vs-luc-can-lan.webp" alt="Lốp trên mặt đường ướt và xe lưu thông khi trời mưa." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa điều kiện ướt; không phải ảnh đo độ bám hoặc lực cản lăn. Ảnh tư liệu: <a href="https://unsplash.com/photos/vehicle-tire-on-pavement-with-water-mgt2BlBgprI" target="_blank" rel="noopener noreferrer">Shane Rounce</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> · <a href="https://unsplash.com/photos/a-car-on-a-wet-road-t0w0jFumGtI" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
 </figure>
 
 

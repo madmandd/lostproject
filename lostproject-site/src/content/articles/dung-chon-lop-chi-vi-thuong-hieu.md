@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
-coverImage: "assets/images/tires/tires-tread.webp"
-coverAlt: "Cận cảnh hoa lốp và các rãnh gai"
+coverImage: "assets/images/knowledge/photography/wheel-detail.webp"
+coverAlt: "Chi tiết mâm và bánh xe used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["chọn lốp", "mã sản phẩm", "thông số lốp", "homologation"]
@@ -37,9 +37,9 @@ sources:
 
 Một thương hiệu lốp thường có nhiều dòng được thiết kế cho các mục tiêu khác nhau: đi êm, đường trường, thể thao, SUV, giảm lực cản lăn hoặc xe điện. Tên hãng cho biết nhà sản xuất; nó không cho biết đầy đủ đặc tính của chiếc lốp cụ thể.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/dung-chon-lop-chi-vi-thuong-hieu.svg" alt="Tên thương hiệu chỉ là điểm bắt đầu; mã sản phẩm, kích thước, chỉ số tải và tốc độ mới giúp xác nhận đúng ứng dụng." width="1200" height="675" loading="lazy" />
-  <figcaption>Minh họa các thông tin kỹ thuật cần đọc bên cạnh tên thương hiệu.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/dung-chon-lop-chi-vi-thuong-hieu.webp" alt="Chi tiết bánh xe, lốp trong xưởng và mặt gai." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa sản phẩm lốp; quyết định phải dựa trên mã sản phẩm và thông số phù hợp. Ảnh tư liệu: <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> · <a href="https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> / Unsplash.</figcaption>
 </figure>
 
 

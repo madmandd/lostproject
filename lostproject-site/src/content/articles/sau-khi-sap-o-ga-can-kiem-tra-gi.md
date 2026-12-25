@@ -7,8 +7,8 @@ topicGroup: condition
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/cover-sau-khi-sap-o-ga.svg"
-coverAlt: "Sơ đồ các hạng mục cần kiểm tra sau khi bánh xe va chạm ổ gà"
+coverImage: "assets/images/tires/worn-tire.webp"
+coverAlt: "Lốp xe đã mòn và mâm used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["ổ gà", "phồng hông lốp", "mâm xe", "rung vô lăng", "căn chỉnh"]
@@ -35,9 +35,9 @@ sources:
 
 Một cú va mạnh vào ổ gà có thể ảnh hưởng đến lốp, mâm và các chi tiết treo/lái. Việc xe vẫn chạy được không chứng minh bánh xe không bị hư hại. Sau va chạm, hãy ưu tiên dấu hiệu mất an toàn, sau đó mới xác định cần kiểm tra cân bằng, căn chỉnh hay hệ thống treo.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/sau-khi-sap-o-ga-can-kiem-tra-gi.svg" alt="Sơ đồ kiểm tra lốp, mâm, hệ thống treo và góc đặt bánh sau khi sập ổ gà" width="1200" height="675" loading="lazy" />
-  <figcaption>Một cú va đập có thể tác động tới nhiều cụm chi tiết; kiểm tra cần đi từ dấu hiệu an toàn tới đo kiểm kỹ thuật.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/sau-khi-sap-o-ga-can-kiem-tra-gi.webp" alt="Tình trạng lốp, cụm bánh và thao tác kiểm tra trong xưởng." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu về các bộ phận có thể cần kiểm tra sau va chạm; không phải ảnh chẩn đoán xe cụ thể. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-worn-car-tire-and-rim-f8ewEmPh60Y" target="_blank" rel="noopener noreferrer">Da-shika</a> · <a href="https://unsplash.com/photos/close-up-of-a-cars-brake-rotor-and-caliper-vS2shmNei2E" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
 </figure>
 
 ## Kiểm tra an toàn trước khi tiếp tục hành trình

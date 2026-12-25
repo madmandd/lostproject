@@ -37,7 +37,7 @@ const base = import.meta.env.BASE_URL;
     <div class="knowledge-category-nav" data-reveal>
       {knowledgeCategoryKeys.map((key) => <a class:list={{ active: key === category }} href={`${base}knowledge/${key}/`}>{knowledgeCategories[key].label}</a>)}
     </div>
-    <section class="knowledge-browser content-panel" data-knowledge-browser data-default-category={category}>
+    <section class="knowledge-browser content-panel" data-knowledge-browser data-default-category={category} data-page-size="9">
       <div class="knowledge-browser-head">
         <div><p class="eyebrow">KNOWLEDGE LIBRARY / FILTERS</p><h2>Tra cứu theo nhu cầu</h2><p>Gõ từ khóa, chọn nhóm nội dung hoặc nhãn cụ thể. Có thể kết hợp nhiều điều kiện.</p></div>
         <a class="text-arrow" href={`${base}search/?category=${category}`}>TÌM TOÀN BỘ WEBSITE <b>↗</b></a>
@@ -79,6 +79,7 @@ const base = import.meta.env.BASE_URL;
           href={`/bai-viet/${post.data.slug}/`}
         />)}
       </div> : <section class="empty-content"><p class="eyebrow">NO PUBLISHED ARTICLES</p><h2>Nội dung đang được biên tập.</h2><p>Danh mục này sẽ tự hiển thị khi có bài viết được đánh dấu published.</p></section>}
+      <nav class="knowledge-pagination" data-knowledge-pagination aria-label="Phân trang bài viết" hidden></nav>
       <div class="knowledge-no-results" data-knowledge-empty hidden><strong>Không tìm thấy bài phù hợp.</strong><span>Thử bỏ một bộ lọc hoặc dùng từ khóa khác.</span></div>
     </section>
   </div>

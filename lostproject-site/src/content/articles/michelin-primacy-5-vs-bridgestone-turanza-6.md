@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/michelin-primacy-5-vs-bridgestone-turanza-6.svg"
-coverAlt: "Các mẫu lốp ô tô touring được đặt cạnh nhau để đối chiếu"
+coverImage: "assets/images/knowledge/photography/wet-highway.webp"
+coverAlt: "Xe lưu thông trên cao tốc ướt mưa used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["Michelin Primacy 5", "Bridgestone Turanza 6", "so sánh lốp", "touring", "đường ướt", "độ bền"]
@@ -40,9 +40,9 @@ sources:
 
 Michelin Primacy 5 và Bridgestone Turanza 6 đều hướng đến xe du lịch sử dụng hằng ngày. Người mua thường đặt hai mẫu này cạnh nhau vì đều quan tâm đến sự thoải mái, độ an toàn khi đi mưa và chi phí sử dụng lâu dài.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/michelin-primacy-5-vs-bridgestone-turanza-6.svg" alt="Kết quả thử nghiệm chung giúp so sánh xu hướng, nhưng không thay thế việc xác nhận đúng kích thước bán tại thị trường." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ so sánh hai dòng touring với nhắc nhở về điều kiện thử nghiệm.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/michelin-primacy-5-vs-bridgestone-turanza-6.webp" alt="Đường ướt, bánh xe du lịch và cận cảnh mặt gai." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa nhóm lốp touring; không phải ảnh chụp Primacy 5 hoặc Turanza 6. Ảnh tư liệu: <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> / Unsplash.</figcaption>
 </figure>
 
 

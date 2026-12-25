@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/cover-kiem-tra-lop-moi.svg"
-coverAlt: "Sơ đồ checklist kiểm tra lốp mới trước khi lắp lên xe"
+coverImage: "assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp"
+coverAlt: "Kỹ thuật viên lắp lốp lên mâm used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["mua lốp", "kiểm tra lốp mới", "DOT", "chỉ số tải", "lắp lốp"]
@@ -38,9 +38,9 @@ sources:
 
 Đừng đợi đến khi lốp đã lên mâm mới bắt đầu kiểm tra. Trước khi lắp, bạn có thể đối chiếu từng chiếc với tem thông số trên xe, mã sản phẩm trên báo giá và tình trạng thực tế. Đây là thời điểm dễ phát hiện nhầm kích thước, thiếu chỉ số, sai phiên bản hoặc hư hỏng nhìn thấy được.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp" alt="Kỹ thuật viên chuẩn bị lắp lốp mới lên mâm tại xưởng" width="1200" height="675" loading="lazy" />
-  <figcaption>Ảnh minh họa thao tác lắp lốp. Nên kiểm tra mã và tình trạng từng chiếc trước khi bắt đầu công việc.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/kiem-tra-lop-moi-truoc-khi-lap.webp" alt="Thao tác lắp lốp mới, đo gai và đọc thông số hông lốp." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu về quy trình chuẩn bị lốp mới; vẫn phải kiểm tra trực tiếp từng lốp. Ảnh tư liệu: <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> / Unsplash.</figcaption>
 </figure>
 
 ## Checklist 8 điểm trước khi lắp

@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/doc-bai-test-lop-doc-lap-va-quang-cao-hang.svg"
-coverAlt: "Minh họa thiết bị thử lốp và bảng dữ liệu phanh đường ướt đường khô"
+coverImage: "assets/images/tires/tread-depth-gauge.webp"
+coverAlt: "Đo độ sâu gai lốp bằng dụng cụ chuyên dụng used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["bài test lốp", "thử nghiệm độc lập", "dữ liệu nhà sản xuất", "ADAC", "so sánh lốp"]
@@ -37,9 +37,9 @@ sources:
 
 Một bài test lốp chỉ mô tả kết quả của các mẫu được thử trong bộ điều kiện cụ thể. Cỡ lốp, xe thử, nhiệt độ, mặt đường, tải trọng và phương pháp đo đều ảnh hưởng kết quả.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/doc-bai-test-lop-doc-lap-va-quang-cao-hang.svg" alt="Một kết quả thử nghiệm chỉ có ý nghĩa khi đọc cùng kích thước, xe thử, điều kiện và phương pháp đo." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ các yếu tố cần kiểm tra trước khi diễn giải bảng xếp hạng lốp.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/doc-bai-test-lop-doc-lap-va-quang-cao-hang.webp" alt="Đo độ sâu gai, máy cân bằng và mặt đường ướt." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh bối cảnh kiểm tra lốp; không phải dữ liệu hay kết quả của một bài test cụ thể. Ảnh tư liệu: <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/tires-and-balancing-machine-in-workshop--ApM9rASMbA" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> / Unsplash.</figcaption>
 </figure>
 
 

@@ -7,8 +7,8 @@ topicGroup: tire-maintenance
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/dao-lop-dinh-ky-khi-nao-va-the-nao.svg"
-coverAlt: "Bộ lốp ô tô được xếp trong khu vực kiểm tra và bảo dưỡng"
+coverImage: "assets/images/knowledge/photography/rotation-arrow.webp"
+coverAlt: "Mũi tên ROTATION dập nổi trên hông lốp used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["đảo lốp", "bảo dưỡng lốp", "mòn không đều", "FWD", "RWD", "AWD", "lốp directional"]
@@ -39,9 +39,9 @@ sources:
 
 Đảo lốp là việc chuyển vị trí bánh theo một sơ đồ phù hợp nhằm phân bố lại tốc độ mòn giữa các lốp. Trên xe dẫn động cầu trước, lốp trước thường chịu đồng thời lực lái, phanh và truyền động nên có thể mòn nhanh hơn. Xe dẫn động cầu sau hoặc AWD có quy luật tải và mòn khác.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/dao-lop-dinh-ky-khi-nao-va-the-nao.svg" alt="Việc đảo lốp phụ thuộc sơ đồ dẫn động, thiết kế gai, kích thước trước/sau và chỉ dẫn của nhà sản xuất xe." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ ba bước: kiểm tra cấu hình, đối chiếu sơ đồ đảo lốp và xác nhận áp suất sau khi đổi vị trí.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/dao-lop-dinh-ky-khi-nao-va-the-nao.webp" alt="Ký hiệu chiều quay, thao tác lắp lốp và dụng cụ đo gai." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu về ký hiệu và thao tác lốp; sơ đồ đảo đúng phải theo cấu hình xe. Ảnh tư liệu: <a href="https://unsplash.com/photos/car-tire-with-rotation-arrow-DscZ46KS484" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> / Unsplash.</figcaption>
 </figure>
 
 

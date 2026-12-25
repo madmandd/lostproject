@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/chon-lop-theo-di-pho-hay-cao-toc.svg"
-coverAlt: "Minh họa chiếc xe di chuyển trong đô thị và trên cao tốc"
+coverImage: "assets/images/knowledge/photography/wet-highway.webp"
+coverAlt: "Xe lưu thông trên cao tốc ướt mưa used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["đi phố", "cao tốc", "touring", "phanh ướt", "độ ồn", "chọn lốp"]
@@ -37,9 +37,9 @@ sources:
 
 Một xe gia đình đi trong đô thị thường gặp dừng/chạy liên tục, mặt đường không đồng đều, vạch sơn ướt, nắp cống và ổ gà. Xe thường xuyên chạy cao tốc lại có thời gian vận hành liên tục ở tốc độ cao, tải nhiệt và yêu cầu ổn định khác.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/chon-lop-theo-di-pho-hay-cao-toc.svg" alt="Ưu tiên khi chọn lốp thay đổi theo kiểu hành trình, nhưng yêu cầu kích thước và tải trọng của xe vẫn là điều kiện bắt buộc." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ so sánh nhóm tiêu chí thường được cân nhắc khi chạy trong đô thị và đường trường.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/chon-lop-theo-di-pho-hay-cao-toc.webp" alt="Đường ướt, xe lưu thông và cận cảnh mặt gai lốp." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu điều kiện đường; lựa chọn lốp vẫn phải căn cứ size và thông số xe. Ảnh tư liệu: <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> · <a href="https://unsplash.com/photos/a-car-on-a-wet-road-t0w0jFumGtI" target="_blank" rel="noopener noreferrer">Nils Limp</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> / Unsplash.</figcaption>
 </figure>
 
 

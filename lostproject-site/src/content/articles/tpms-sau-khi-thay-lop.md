@@ -7,8 +7,8 @@ topicGroup: pressure
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/cover-tpms-sau-thay-lop.svg"
-coverAlt: "Sơ đồ cảm biến áp suất lốp và quy trình kiểm tra sau khi thay lốp"
+coverImage: "assets/images/tires/tire-pressure-monitoring.webp"
+coverAlt: "Màn hình giám sát áp suất lốp used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
 tags: ["TPMS", "cảm biến áp suất lốp", "reset TPMS", "thay lốp", "áp suất"]
@@ -35,9 +35,9 @@ sources:
 
 Đèn TPMS sáng sau khi thay lốp có thể do áp suất thực tế chưa đúng, hệ thống cần khởi tạo lại, vị trí bánh đã thay đổi hoặc cảm biến gặp lỗi. Không nên xóa cảnh báo ngay trước khi đo áp suất từng bánh, vì thao tác reset không sửa được một chiếc lốp đang thiếu hơi.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/tpms-sau-khi-thay-lop.svg" alt="Sơ đồ kiểm tra áp suất thực tế, cảm biến TPMS và bước học lại hệ thống" width="1200" height="675" loading="lazy" />
-  <figcaption>Thứ tự kiểm tra hợp lý: xác nhận áp suất, xác định loại TPMS và làm đúng quy trình khởi tạo hoặc học lại theo xe.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/tpms-sau-khi-thay-lop.webp" alt="Hệ thống TPMS, dụng cụ đo gai và thao tác thay lốp." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa hệ thống giám sát và thay lốp; quy trình khởi tạo phải theo đúng hãng xe. Ảnh tư liệu: <a href="https://unsplash.com/photos/smartphone-displaying-car-tire-pressure-monitoring-system-DPNfzltNOeQ" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
 </figure>
 
 ## TPMS trực tiếp và gián tiếp khác nhau thế nào?

@@ -7,8 +7,8 @@ topicGroup: brake-fluid
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/dau-phanh-hut-am-va-thoi-diem-thay.svg"
-coverAlt: "Khu vực kỹ thuật trong xưởng bảo dưỡng ô tô"
+coverImage: "assets/images/knowledge/photography/brake-disc.webp"
+coverAlt: "Đĩa phanh và cùm phanh used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["dầu phanh", "DOT", "ABS", "ESC", "hệ thống phanh"]
@@ -45,9 +45,9 @@ sources:
 
 Dầu phanh thủy lực phải truyền áp suất ổn định, chịu nhiệt, bảo vệ chi tiết kim loại và tương thích với vật liệu làm kín trong hệ thống. Chỉ nhìn chữ DOT hoặc một con số điểm sôi quảng cáo là chưa đủ để chọn.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/dau-phanh-hut-am-va-thoi-diem-thay.svg" alt="DOT 5 silicone và DOT 5.1 non-silicone không phải hai cấp dầu có thể tráo đổi tùy ý." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ nhấn mạnh khác biệt nền hóa học giữa DOT 5 silicone và DOT 5.1 non-silicone.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/dau-phanh-hut-am-va-thoi-diem-thay.webp" alt="Đĩa phanh, cùm phanh và không gian kỹ thuật trong xưởng." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa cụm phanh; không mô tả chai dầu hoặc quy trình xả gió của một xe cụ thể. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-cars-brake-rotor-and-caliper-vS2shmNei2E" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-cars-red-brake-caliper-and-wheel-WLezGb9oazg" target="_blank" rel="noopener noreferrer">JIWON KANG</a> · <a href="https://unsplash.com/photos/mechanic-repairing-car-in-workshop-e-szzgHNNCs" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
 </figure>
 
 

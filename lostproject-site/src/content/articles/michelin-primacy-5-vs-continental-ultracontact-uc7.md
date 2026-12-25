@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/michelin-primacy-5-vs-continental-ultracontact-uc7.svg"
-coverAlt: "Hai mẫu lốp touring được đặt cạnh nhau trong bài so sánh"
+coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
+coverAlt: "Cận cảnh lốp và bánh xe ô tô used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"
 tags: ["Michelin Primacy 5", "Continental UC7", "UltraContact UC7", "touring", "so sánh lốp", "độ ồn"]
@@ -42,9 +42,9 @@ sources:
 
 Michelin Primacy 5 và Continental UltraContact UC7 cùng nằm trong nhóm lốp hướng đến xe du lịch sử dụng hằng ngày, nhưng nhà sản xuất mô tả các ưu tiên kỹ thuật khác nhau.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/michelin-primacy-5-vs-continental-ultracontact-uc7.svg" alt="Đối chiếu Primacy 5 và UC7 cần xem tiêu chí an toàn, độ bền và kích thước thử thay vì kết luận từ thương hiệu." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ đặt hai dòng touring cạnh nhau để so tiêu chí sử dụng.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/michelin-primacy-5-vs-continental-ultracontact-uc7.webp" alt="Cận cảnh lốp, mặt gai và đường ướt." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu lốp touring; không phải ảnh chụp đúng model Primacy 5 hoặc UC7. Ảnh tư liệu: <a href="https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk" target="_blank" rel="noopener noreferrer">Zac Nielson</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> / Unsplash.</figcaption>
 </figure>
 
 

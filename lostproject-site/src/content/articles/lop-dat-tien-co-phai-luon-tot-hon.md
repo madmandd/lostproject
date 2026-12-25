@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
-coverImage: "assets/images/tires/tires-stack.webp"
-coverAlt: "Các lốp ô tô xếp cạnh nhau trong khu vực dịch vụ"
+coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
+coverAlt: "Cận cảnh lốp và bánh xe ô tô used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["chọn lốp", "so sánh lốp", "giá trị sử dụng", "phanh ướt"]
@@ -39,9 +39,9 @@ sources:
 
 Giá bán phản ánh nhiều yếu tố: phân khúc, kích thước, nguồn cung, chi phí phân phối và định vị sản phẩm. Nó không tự chứng minh lốp phanh ngắn hơn, bám đường ướt tốt hơn hay bền hơn.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/lop-dat-tien-co-phai-luon-tot-hon.svg" alt="Một mẫu lốp đắt hơn không mặc nhiên phù hợp hơn nếu sai kích thước, chỉ số tải hoặc không đáp ứng ưu tiên sử dụng." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ nhắc các tiêu chí fitment, hiệu năng và chi phí cần đặt cạnh giá bán.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/lop-dat-tien-co-phai-luon-tot-hon.webp" alt="Bánh xe, mặt gai và điều kiện đường ướt." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa lốp và điều kiện vận hành; không thể suy ra hiệu năng từ giá hoặc hình thức. Ảnh tư liệu: <a href="https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk" target="_blank" rel="noopener noreferrer">Zac Nielson</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> / Unsplash.</figcaption>
 </figure>
 
 

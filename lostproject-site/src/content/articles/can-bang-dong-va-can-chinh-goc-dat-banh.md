@@ -7,8 +7,8 @@ topicGroup: tire-maintenance
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/cover-can-bang-va-alignment.svg"
-coverAlt: "Sơ đồ phân biệt cân bằng bánh xe và căn chỉnh góc đặt bánh"
+coverImage: "assets/images/knowledge/photography/wheel-balancing.webp"
+coverAlt: "Lốp xe cạnh máy cân bằng trong xưởng used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
 tags: ["cân bằng động", "căn chỉnh góc đặt bánh", "alignment", "rung vô lăng", "mòn lốp"]
@@ -35,9 +35,9 @@ sources:
 
 Cân bằng động và căn chỉnh góc đặt bánh thường được tư vấn cùng lúc khi thay lốp, nhưng chúng xử lý hai vấn đề khác nhau. Cân bằng tập trung vào phân bố khối lượng của cụm lốp–mâm khi quay; căn chỉnh tập trung vào các góc hình học của bánh xe so với thân xe và mặt đường.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/can-bang-dong-va-can-chinh-goc-dat-banh.svg" alt="Sơ đồ so sánh cân bằng động và căn chỉnh góc đặt bánh xe" width="1200" height="675" loading="lazy" />
-  <figcaption>Cân bằng kiểm soát sự phân bố khối lượng khi bánh quay; alignment kiểm soát hướng và góc tiếp xúc của bánh với mặt đường.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/can-bang-dong-va-can-chinh-goc-dat-banh.webp" alt="Máy cân bằng, thao tác lắp lốp và chi tiết mâm xe." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu khu vực dịch vụ bánh xe; alignment cần được đo bằng máy căn chỉnh chuyên dụng. Ảnh tư liệu: <a href="https://unsplash.com/photos/tires-and-balancing-machine-in-workshop--ApM9rASMbA" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
 </figure>
 
 ## Cân bằng động giải quyết điều gì?

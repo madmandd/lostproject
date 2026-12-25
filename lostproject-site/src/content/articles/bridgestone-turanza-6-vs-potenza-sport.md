@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/bridgestone-turanza-6-vs-potenza-sport.svg"
-coverAlt: "Lốp Bridgestone được đặt cạnh nhau để so sánh mục tiêu sử dụng"
+coverImage: "assets/images/knowledge/photography/brake-caliper.webp"
+coverAlt: "Chi tiết cùm phanh và bánh xe used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["Bridgestone Turanza 6", "Bridgestone Potenza Sport", "touring", "UHP", "lốp thể thao", "so sánh lốp"]
@@ -40,9 +40,9 @@ sources:
 
 Turanza 6 và Potenza Sport có thể cùng xuất hiện trong danh mục Bridgestone nhưng không được phát triển để phục vụ cùng một kiểu người lái.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/bridgestone-turanza-6-vs-potenza-sport.svg" alt="Turanza và Potenza thuộc hai định hướng sản phẩm khác nhau; cần so theo mục tiêu sử dụng, không chỉ theo thương hiệu." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ đối chiếu hai định hướng lốp touring và hiệu năng cao.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/bridgestone-turanza-6-vs-potenza-sport.webp" alt="Chi tiết bánh xe hiệu năng cao và điều kiện đường ướt." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu về lốp và điều kiện vận hành; không phải ảnh chụp hai model đang so sánh. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-cars-red-brake-caliper-and-wheel-WLezGb9oazg" target="_blank" rel="noopener noreferrer">JIWON KANG</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
 </figure>
 
 

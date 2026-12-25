@@ -7,8 +7,8 @@ topicGroup: fitment
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/ky-hieu-oe-homologation-lop-xe.svg"
-coverAlt: "Minh họa các ký hiệu OE trên hông lốp như dấu sao BMW MO AO và N"
+coverImage: "assets/images/knowledge/photography/sidewall-size.webp"
+coverAlt: "Thông số kích thước trên hông lốp used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["OE", "homologation", "BMW star", "MO", "AO", "Porsche N", "chọn lốp"]
@@ -37,9 +37,9 @@ sources:
 
 OE là viết tắt của Original Equipment. Lốp OE/homologated là phiên bản được phát triển hoặc phê duyệt theo yêu cầu cụ thể của một nhà sản xuất xe. Nhà sản xuất lốp và hãng xe có thể cùng làm việc để điều chỉnh lốp theo trọng lượng, hệ thống treo, đặc tính lái và mục tiêu vận hành của một mẫu xe.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/ky-hieu-oe-homologation-lop-xe.svg" alt="Ký hiệu OE là dấu nhận diện phiên bản hoặc yêu cầu ứng dụng của hãng xe; vẫn cần đối chiếu kích thước và mã lốp." width="1200" height="675" loading="lazy" />
-  <figcaption>Minh họa vị trí ký hiệu trên hông lốp và những trường thông tin cần xác nhận.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/ky-hieu-oe-homologation-lop-xe.webp" alt="Ký hiệu và thông số trên hông lốp, kèm chi tiết bánh xe." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa vị trí thông tin trên hông lốp; không xác nhận dấu OE cho một xe cụ thể. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-information-ebuE2Rhk3Gw" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
 </figure>
 
 

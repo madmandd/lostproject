@@ -30,19 +30,15 @@ The GitHub Actions workflow `.github/workflows/lostproject-assets-sync.yml` down
 The image sync workflow is limited to changes in this manifest and its own workflow file so generated image commits do not recursively start another download.
 
 
-## Knowledge article body images
+## Knowledge article photography · 25 December 2026
 
-The Knowledge articles use one context-specific inline illustration or photograph in the body, in addition to a distinct cover image. Original diagrams are stored under `lostproject-site/public/assets/images/knowledge/body/`; article photographs are downloaded as local WebP files by the image-sync workflow.
-
-| Local asset | Visual subject | Photographer / creator |
-|---|---|---|
-| `knowledge/body/kiem-tra-sua-lop-thung.webp` | Technician inspecting and repairing a punctured tyre | Frankie Cordoba |
-| `knowledge/body/kiem-tra-lop-moi-tai-xuong.webp` | Mounting a tyre on a wheel rim | Xalo Mustafa |
-| `knowledge/body/kiem-tra-dau-dong-co-que-tham.webp` | Engine oil dipstick check | Erik Mclean |
-| `knowledge/body/binh-nuoc-lam-mat.webp` | Coolant reservoir in engine bay | Erik Mclean |
-| `knowledge/body/*.svg` | Article-specific technical diagrams drawn for LOSTPROJECT | LOSTPROJECT Editorial |
-
-The photographic assets are illustrative stock images, not records of LOSTPROJECT customer work or evidence of a particular repair. Each article caption states the image's illustrative scope. SVG diagrams are original explanatory artwork and are not presented as product photographs or measured test results.
+- 41 published articles each use one unique, three-frame documentary photo collage in the article body.
+- Each article cover uses a real, topic-relevant photograph from the locally stored photo library. A cover photograph may be shared by related articles; the in-body collage remains unique per article.
+- The collage generator creates 1600 × 900 WebP files from three separate licensed photographs. It uses editorial crops only; it does not generate synthetic diagrams, UI mockups, labels or product renders.
+- Sources are stored locally under `lostproject-site/public/assets/images/knowledge/photography/` and existing shared photo folders. Every article caption links to the selected photographers' original Unsplash source pages.
+- Source author, description, original photo page and local path are registered in `architecture/LOSTPROJECT-IMAGE-SOURCES.json`. The article-to-photo map is `architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json`.
+- Collages are rebuilt by `lostproject-site/scripts/build-knowledge-photo-collages.py` in the asset-sync workflow. Build verification rejects missing source photos, missing cover assets, repeated body collages or absent captions.
+- Stock images are illustrative only; captions do not present them as LOSTPROJECT customer work, exact product samples or independent test evidence.
 
 ## Source records
 

@@ -112,3 +112,19 @@
 .article-body .article-inline-figure img{display:block;width:100%;height:auto;max-height:620px;aspect-ratio:16/9;object-fit:contain;background:#e9edf0;border-radius:4px}
 .article-body .article-inline-figure figcaption{padding:12px 8px 3px;color:#a3acb7;font-size:12px;line-height:1.6;letter-spacing:.01em}
 @media(max-width:780px){.article-body .article-inline-figure{margin:25px 0 30px;padding:7px}.article-body .article-inline-figure figcaption{font-size:11px;padding:9px 5px 2px}}
+
+.knowledge-pagination{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:30px auto 8px}
+.knowledge-pagination[hidden]{display:none!important}
+.knowledge-results-grid [data-knowledge-card][hidden]{display:none!important}
+.knowledge-page-button{min-width:42px;height:42px;padding:0 13px;border:1px solid var(--line);border-radius:4px;background:#11161d;color:#cbd2d9;font:700 12px/1 "Be Vietnam Pro",Arial,sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s,transform .2s}
+.knowledge-page-button:hover:not(:disabled){border-color:var(--red);color:#fff;transform:translateY(-2px)}
+.knowledge-page-button.is-active{border-color:var(--red);background:var(--red);color:#fff;box-shadow:0 6px 18px #e1263526}
+.knowledge-page-button:disabled{opacity:.36;cursor:not-allowed}
+.knowledge-page-ellipsis{padding:0 3px;color:var(--subtle)}
+.knowledge-page-count{margin-left:8px;color:var(--muted);font-size:10px;letter-spacing:.4px;white-space:nowrap}
+.article-body .article-photo-collage{margin:36px 0 44px;padding:8px;background:#0d1218;border:1px solid #2d3741;border-radius:7px;overflow:hidden}
+.article-body .article-photo-collage img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:3px;background:#111}
+.article-body .article-photo-collage figcaption{display:flex;flex-wrap:wrap;gap:6px 12px;padding:12px 9px 5px;color:#aeb8c2;font-size:11px;line-height:1.65}
+.article-body .article-photo-collage figcaption a{color:#e4e8ec;text-decoration:underline;text-decoration-color:#e1263580;text-underline-offset:3px}
+.article-body .article-photo-collage figcaption a:hover{color:#fff;text-decoration-color:#e12635}
+@media(max-width:780px){.knowledge-pagination{gap:5px;margin-top:22px}.knowledge-page-button{height:38px;min-width:36px;padding:0 9px;font-size:11px}.knowledge-page-count{width:100%;text-align:center;margin:5px 0 0}.article-body .article-photo-collage{margin:26px 0 32px;padding:6px}.article-body .article-photo-collage figcaption{font-size:10px;padding:9px 6px 3px}}

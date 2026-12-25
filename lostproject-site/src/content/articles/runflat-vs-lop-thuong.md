@@ -7,8 +7,8 @@ topicGroup: performance
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/runflat-vs-lop-thuong.svg"
-coverAlt: "Mặt cắt lốp Run-flat và lốp thường trong tình huống mất áp suất"
+coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
+coverAlt: "Cận cảnh lốp và bánh xe ô tô used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"
 tags: ["run-flat", "lốp thường", "TPMS", "thủng lốp", "an toàn", "chọn lốp"]
@@ -37,9 +37,9 @@ sources:
 
 Lốp run-flat được thiết kế để hỗ trợ xe tiếp tục di chuyển trong phạm vi giới hạn sau khi áp suất giảm nghiêm trọng. Một thiết kế phổ biến dùng thành lốp gia cường để chịu tải tạm thời khi lốp mất hơi.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/runflat-vs-lop-thuong.svg" alt="Run-flat có cấu trúc và giới hạn vận hành sau mất áp khác lốp thường; cần xác nhận xe có cấu hình phù hợp." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ so sánh cấu trúc lốp run-flat và lốp thông thường ở mức khái niệm.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/runflat-vs-lop-thuong.webp" alt="Lốp, bánh xe và ký hiệu trên hông lốp." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa lốp và bánh xe; không thể xác định run-flat chỉ bằng hình dáng bên ngoài. Ảnh tư liệu: <a href="https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk" target="_blank" rel="noopener noreferrer">Zac Nielson</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/car-tire-with-rotation-arrow-DscZ46KS484" target="_blank" rel="noopener noreferrer">Erik Mclean</a> / Unsplash.</figcaption>
 </figure>
 
 

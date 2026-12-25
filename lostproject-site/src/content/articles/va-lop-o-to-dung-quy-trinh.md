@@ -7,8 +7,8 @@ topicGroup: condition
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/cover-va-lop-o-to.svg"
-coverAlt: "Sơ đồ kỹ thuật giới hạn vùng có thể sửa trên lốp ô tô"
+coverImage: "assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp"
+coverAlt: "Kỹ thuật viên kiểm tra và sửa lốp trong xưởng used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
 tags: ["vá lốp", "thủng lốp", "sửa chữa lốp", "an toàn lốp", "USTMA"]
@@ -35,9 +35,9 @@ sources:
 
 Một chiếc đinh cắm vào lốp không đồng nghĩa chắc chắn phải thay cả lốp, nhưng cũng không thể kết luận “vá được” chỉ bằng cách nhìn đầu đinh từ bên ngoài. Cần xác định vị trí vết thương, kích thước, hướng xuyên và tình trạng lớp lót bên trong sau khi tháo lốp khỏi mâm.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp" alt="Kỹ thuật viên kiểm tra và xử lý lốp ô tô trong xưởng" width="1200" height="675" loading="lazy" />
-  <figcaption>Ảnh minh họa công việc sửa lốp. Khả năng sửa chữa thực tế phải được xác định sau khi tháo lốp và kiểm tra cả mặt trong.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/va-lop-o-to-dung-quy-trinh.webp" alt="Thao tác sửa lốp, tháo lắp và đo độ sâu gai." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh thực tế về sửa chữa và kiểm tra; khả năng sửa phải được kết luận sau khi tháo lốp. Ảnh tư liệu: <a href="https://unsplash.com/photos/mechanic-fixing-a-car-tire-inside-a-garage-Pw31nry006Y" target="_blank" rel="noopener noreferrer">Frankie Cordoba</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> / Unsplash.</figcaption>
 </figure>
 
 ## Vết thủng nào có thể xem xét sửa?

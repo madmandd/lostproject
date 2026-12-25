@@ -7,8 +7,8 @@ topicGroup: specifications
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/standard-load-vs-xl-extra-load.svg"
-coverAlt: "Minh họa đối chiếu lốp Standard Load và Extra Load với biểu tượng tải trọng"
+coverImage: "assets/images/knowledge/photography/sidewall-size.webp"
+coverAlt: "Thông số kích thước trên hông lốp used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["Standard Load", "XL", "Extra Load", "Load Index", "áp suất lốp", "thông số lốp"]
@@ -37,9 +37,9 @@ sources:
 
 SL (Standard Load) là cấu hình tải tiêu chuẩn của một kích thước lốp. XL (Extra Load) là cấu hình được thiết kế để chịu tải cao hơn trong điều kiện áp suất tương ứng. Hai lốp có cùng kích thước danh nghĩa nhưng ký hiệu tải khác nhau không nhất thiết giống nhau về kết cấu hoặc khả năng tải.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/standard-load-vs-xl-extra-load.svg" alt="XL không có nghĩa là cứ bơm áp suất cao hơn tùy ý; khả năng tải phải được đối chiếu theo bảng tải và áp suất tương ứng." width="1200" height="675" loading="lazy" />
-  <figcaption>Minh họa ký hiệu tải và nhắc việc đối chiếu đúng bảng thông số nhà sản xuất.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/standard-load-vs-xl-extra-load.webp" alt="Hông lốp và thông số kích thước, tải trọng." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa vị trí thông số trên hông lốp; không cung cấp bảng tải và áp suất của model cụ thể. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-information-ebuE2Rhk3Gw" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
 </figure>
 
 

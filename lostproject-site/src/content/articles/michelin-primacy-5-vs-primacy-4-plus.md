@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/michelin-primacy-5-vs-primacy-4-plus.svg"
-coverAlt: "Minh họa so sánh hai thế hệ Michelin Primacy 4 Plus và Primacy 5"
+coverImage: "assets/images/tires/tires-tread.webp"
+coverAlt: "Cận cảnh gai lốp ô tô used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["Michelin", "Primacy 5", "Primacy 4+", "thế hệ lốp", "tuổi thọ", "phanh ướt"]
@@ -37,9 +37,9 @@ sources:
 
 Primacy 4+ và Primacy 5 đều thuộc nhóm premium comfort/touring của Michelin. Primacy 5 là thế hệ kế nhiệm, được phát triển để duy trì sự thoải mái nhưng cải thiện thêm về tuổi thọ và khả năng phanh ướt khi lốp mòn theo công bố của hãng.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/michelin-primacy-5-vs-primacy-4-plus.svg" alt="Primacy 5 và Primacy 4+ cần được so theo thay đổi sản phẩm được công bố và dữ liệu cùng cỡ lốp, không mặc định đời mới luôn tốt hơn ở mọi mặt." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ đối chiếu hai thế hệ sản phẩm và nhắc người đọc xác nhận đúng mã lốp.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/michelin-primacy-5-vs-primacy-4-plus.webp" alt="Cận cảnh lốp và mặt gai xe du lịch." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu ngành lốp; cần đối chiếu đúng mã sản phẩm và kích thước trước khi kết luận. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk" target="_blank" rel="noopener noreferrer">Zac Nielson</a> · <a href="https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI" target="_blank" rel="noopener noreferrer">Erik Mclean</a> / Unsplash.</figcaption>
 </figure>
 
 

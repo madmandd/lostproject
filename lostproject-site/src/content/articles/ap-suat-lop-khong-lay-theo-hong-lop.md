@@ -8,7 +8,7 @@ status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tire-pressure-monitoring.webp"
-coverAlt: "Lốp ô tô và hệ thống giám sát áp suất lốp"
+coverAlt: "Màn hình giám sát áp suất lốp used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["áp suất lốp", "PSI", "TPMS", "bảo dưỡng lốp"]
@@ -37,9 +37,9 @@ sources:
 
 Mức áp suất cần dùng thường nằm trên tem Tire and Loading Information ở khu vực cửa người lái hoặc trong sách hướng dẫn. Vị trí và mức áp suất tùy mẫu xe, kích thước bánh và tải trọng.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/ap-suat-lop-khong-lay-theo-hong-lop.svg" alt="Áp suất cần được đối chiếu từ tem thông số trên xe và kiểm tra khi lốp nguội." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ phân biệt vị trí tra áp suất khuyến nghị trên xe với thao tác đo áp suất thực tế.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/ap-suat-lop-khong-lay-theo-hong-lop.webp" alt="Màn hình TPMS, dụng cụ đo gai và thông số trên hông lốp." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu về thiết bị và thao tác kiểm tra lốp; áp suất chuẩn vẫn phải tra tem của đúng xe. Ảnh tư liệu: <a href="https://unsplash.com/photos/smartphone-displaying-car-tire-pressure-monitoring-system-DPNfzltNOeQ" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> / Unsplash.</figcaption>
 </figure>
 
 

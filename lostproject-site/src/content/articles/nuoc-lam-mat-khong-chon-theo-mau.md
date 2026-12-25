@@ -7,8 +7,8 @@ topicGroup: coolant
 status: published
 pubDate: 2026-12-23
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/nuoc-lam-mat-khong-chon-theo-mau.svg"
-coverAlt: "Khu vực kỹ thuật bảo dưỡng hệ thống làm mát ô tô"
+coverImage: "assets/images/knowledge/body/binh-nuoc-lam-mat.webp"
+coverAlt: "Bình chứa nước làm mát trong khoang động cơ used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["nước làm mát", "coolant", "hệ thống làm mát", "quá nhiệt"]
@@ -37,9 +37,9 @@ sources:
 
 Nước làm mát có thể được nhuộm xanh, đỏ, hồng, vàng hoặc màu khác. Màu giúp nhận diện sản phẩm, nhưng không chứng minh công nghệ phụ gia, thành phần hoặc khả năng tương thích với xe.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/binh-nuoc-lam-mat.webp" alt="Nước làm mát cần được chọn theo thông số và phê duyệt của nhà sản xuất; màu sắc không phải tiêu chuẩn tương thích." width="1200" height="675" loading="lazy" />
-  <figcaption>Ảnh minh họa bình nước làm mát trong khoang động cơ; không dùng màu dung dịch để nhận diện tiêu chuẩn hóa học.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/nuoc-lam-mat-khong-chon-theo-mau.webp" alt="Bình nước làm mát và khoang động cơ trong xưởng." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh thực tế về bình chứa và khoang máy; màu dung dịch không cho biết tiêu chuẩn tương thích. Ảnh tư liệu: <a href="https://unsplash.com/photos/coolant-reservoir-with-yellow-cap-j_O3lq1mbJY" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/mechanic-repairing-car-in-workshop-e-szzgHNNCs" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/car-oil-dipstick-with-white-cloth-wqvimijWut0" target="_blank" rel="noopener noreferrer">Erik Mclean</a> / Unsplash.</figcaption>
 </figure>
 
 

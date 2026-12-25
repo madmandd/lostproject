@@ -7,8 +7,8 @@ topicGroup: condition
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/thay-hai-lop-moi-lap-o-truc-sau.svg"
-coverAlt: "Lốp xe đã mòn được kiểm tra trước khi thay thế"
+coverImage: "assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp"
+coverAlt: "Kỹ thuật viên lắp lốp lên mâm used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
 tags: ["thay 2 lốp", "lốp mới", "trục sau", "oversteer", "AWD", "an toàn đường ướt"]
@@ -39,9 +39,9 @@ sources:
 
 Khi chỉ thay hai lốp, phản xạ thường gặp là muốn đặt lốp mới ở phía trước vì xe dẫn động cầu trước có thể mòn lốp trước nhanh hơn. Nhưng khả năng giữ ổn định của cả xe không chỉ phụ thuộc cầu chủ động.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/thay-hai-lop-moi-lap-o-truc-sau.svg" alt="Khi chỉ thay một cặp lốp, khuyến nghị ngành lốp Hoa Kỳ là lắp cặp mới ở trục sau để giữ ổn định trên đường ướt; cần kiểm tra thêm yêu cầu của xe dẫn động AWD/4WD." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ ba bước xác nhận kích thước, đánh giá hệ dẫn động và vị trí lắp cặp lốp mới.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/thay-hai-lop-moi-lap-o-truc-sau.webp" alt="Thao tác lắp lốp, khu vực cân bằng và dụng cụ đo gai." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu về thay lốp và kiểm tra bánh xe; vị trí lắp cặp lốp phải theo hướng dẫn xe. Ảnh tư liệu: <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/tires-and-balancing-machine-in-workshop--ApM9rASMbA" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> / Unsplash.</figcaption>
 </figure>
 
 

@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/hankook-ventus-prime4-vs-s1-evo3.svg"
-coverAlt: "Minh họa đối chiếu lốp touring Ventus Prime4 và lốp hiệu năng Ventus S1 evo3"
+coverImage: "assets/images/knowledge/photography/wheel-detail.webp"
+coverAlt: "Chi tiết mâm và bánh xe used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["Hankook", "Ventus Prime4", "Ventus S1 evo3", "touring", "hiệu năng", "so sánh lốp"]
@@ -37,9 +37,9 @@ sources:
 
 Hankook Ventus Prime4 K135 và Ventus S1 evo3 K127 đều là lốp dành cho xe du lịch, nhưng chúng phục vụ hai nhóm ưu tiên khác nhau.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/hankook-ventus-prime4-vs-s1-evo3.svg" alt="Prime4 thiên về touring, trong khi S1 evo3 thuộc nhóm hiệu năng cao hơn; cần xem đúng cỡ và nhu cầu sử dụng." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ phân biệt định hướng touring và hiệu năng cao của hai dòng lốp.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/hankook-ventus-prime4-vs-s1-evo3.webp" alt="Bánh xe và cụm phanh trong điều kiện vận hành đường trường." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu bánh xe; không xác nhận cấu hình hoặc hiệu năng của từng phiên bản. Ảnh tư liệu: <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> · <a href="https://unsplash.com/photos/close-up-of-a-cars-red-brake-caliper-and-wheel-WLezGb9oazg" target="_blank" rel="noopener noreferrer">JIWON KANG</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> / Unsplash.</figcaption>
 </figure>
 
 

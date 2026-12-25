@@ -7,8 +7,8 @@ topicGroup: performance
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/cong-nghe-foam-giam-on-lop-xe.svg"
-coverAlt: "Mặt cắt lốp có lớp foam tiêu âm bên trong và rãnh gai lốp"
+coverImage: "assets/images/tires/tires-tread.webp"
+coverAlt: "Cận cảnh gai lốp ô tô used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["foam chống ồn", "ContiSilent", "Michelin Acoustic", "độ ồn lốp", "tiện nghi"]
@@ -37,9 +37,9 @@ sources:
 
 Khi xe chạy, lốp biến dạng và các khối gai liên tục tiếp xúc với mặt đường. Rung động được truyền qua lốp, mâm, hệ thống treo và thân xe. Không khí trong khoang lốp cũng có thể cộng hưởng, tạo ra tiếng ồn mà người ngồi trong cabin nghe thấy.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/cong-nghe-foam-giam-on-lop-xe.svg" alt="Foam tiêu âm nằm ở mặt trong lốp, khác với thiết kế gai hoặc hợp chất cao su làm thay đổi âm thanh khi lăn." width="1200" height="675" loading="lazy" />
-  <figcaption>Minh họa mặt cắt đơn giản vị trí lớp foam tiêu âm bên trong lốp.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/cong-nghe-foam-giam-on-lop-xe.webp" alt="Cận cảnh mặt gai, bánh xe và lốp trong khu vực dịch vụ." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh chỉ minh họa lốp bên ngoài; lớp foam tiêu âm nằm bên trong và không thể nhận diện qua các ảnh này. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-tire-on-a-car-G8ZW12rrVWk" target="_blank" rel="noopener noreferrer">Zac Nielson</a> · <a href="https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI" target="_blank" rel="noopener noreferrer">Erik Mclean</a> / Unsplash.</figcaption>
 </figure>
 
 

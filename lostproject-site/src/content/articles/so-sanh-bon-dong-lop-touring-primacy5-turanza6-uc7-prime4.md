@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.svg"
-coverAlt: "Minh họa bốn dòng lốp touring Michelin Bridgestone Continental Hankook"
+coverImage: "assets/images/tires/tires-stack.webp"
+coverAlt: "Lốp xe xếp trong khu vực dịch vụ used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "9 phút đọc"
 tags: ["Michelin", "Bridgestone", "Continental", "Hankook", "touring", "so sánh lốp"]
@@ -40,9 +40,9 @@ sources:
 
 Michelin Primacy 5, Bridgestone Turanza 6, Continental UltraContact UC7 và Hankook Ventus Prime4 đều có thể nằm trong danh sách lốp touring cho xe du lịch. Tuy nhiên, tên phân khúc gần nhau không có nghĩa chúng có cùng cách cân bằng độ êm, độ bám ướt, tuổi thọ, tiếng ồn và hiệu quả lăn.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.svg" alt="Không có bảng xếp hạng chung cho mọi kích thước; bốn dòng touring phải được đặt trong cùng bài thử và cùng bối cảnh sử dụng." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ gom bốn dòng touring để nhấn mạnh việc so sánh theo tiêu chí cụ thể.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.webp" alt="Lốp, bánh xe và mặt gai của xe du lịch." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa phân khúc touring; không phải bộ ảnh của bốn model được so sánh. Ảnh tư liệu: <a href="https://unsplash.com/photos/stack-of-car-tires-with-detailed-tread-eqHZnEjKXVI" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> / Unsplash.</figcaption>
 </figure>
 
 

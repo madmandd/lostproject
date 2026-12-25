@@ -146,25 +146,125 @@ const resolvedImage = image ?? defaultImage;
         const root = document.querySelector('[data-knowledge-browser]');
         if (!root || root.dataset.knowledgeReady) return;
         root.dataset.knowledgeReady = 'true';
+
         const input = root.querySelector('[data-knowledge-query]');
         const cards = [...root.querySelectorAll('[data-knowledge-card]')];
         const status = root.querySelector('[data-knowledge-status]');
         const empty = root.querySelector('[data-knowledge-empty]');
+        const pagination = root.querySelector('[data-knowledge-pagination]');
         const categoryButtons = [...root.querySelectorAll('[data-category-filter]')];
         const topicButtons = [...root.querySelectorAll('[data-topic-filter]')];
         const tagButtons = [...root.querySelectorAll('[data-tag-filter]')];
         const clear = root.querySelector('[data-knowledge-clear]');
+        const pageSize = Math.max(1, Number(root.dataset.pageSize || 9));
+        const params = new URLSearchParams(window.location.search);
+
         let activeCategory = root.dataset.defaultCategory || 'all';
         let activeTopic = 'all';
         let activeTag = '';
+        let currentPage = Math.max(1, Number(params.get('page') || 1));
+
         const setPressed = (buttons, attribute, current) => buttons.forEach((button) => {
           const active = button.getAttribute(attribute) === current;
           button.setAttribute('aria-pressed', String(active));
           button.classList.toggle('is-active', active);
         });
-        const apply = () => {
+
+        const updateUrl = () => {
+          const url = new URL(window.location.href);
+          if (currentPage > 1) url.searchParams.set('page', String(currentPage));
+          else url.searchParams.delete('page');
+          window.history.replaceState({}, '', url);
+        };
+
+        const createPageButton = (label, page, options = {}) => {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'knowledge-page-button';
+          button.textContent = label;
+          button.dataset.knowledgePage = String(page);
+          if (options.active) {
+            button.classList.add('is-active');
+            button.setAttribute('aria-current', 'page');
+          }
+          if (options.disabled) button.disabled = true;
+          if (options.label) button.setAttribute('aria-label', options.label);
+          return button;
+        };
+
+        const renderPagination = (matches) => {
+          const total = matches.length;
+          const pageCount = Math.max(1, Math.ceil(total / pageSize));
+          currentPage = Math.min(Math.max(1, currentPage), pageCount);
+          const startIndex = (currentPage - 1) * pageSize;
+          const pageCards = matches.slice(startIndex, startIndex + pageSize);
+
+          cards.forEach((card) => { card.hidden = true; });
+          pageCards.forEach((card) => { card.hidden = false; });
+
+          if (pagination) {
+            pagination.replaceChildren();
+            pagination.hidden = pageCount <= 1;
+            if (pageCount > 1) {
+              pagination.append(createPageButton('← Trước', currentPage - 1, {
+                disabled: currentPage === 1,
+                label: 'Trang trước',
+              }));
+
+              let first = Math.max(1, currentPage - 2);
+              let last = Math.min(pageCount, first + 4);
+              first = Math.max(1, last - 4);
+
+              if (first > 1) {
+                pagination.append(createPageButton('1', 1, { active: currentPage === 1 }));
+                if (first > 2) {
+                  const dots = document.createElement('span');
+                  dots.className = 'knowledge-page-ellipsis';
+                  dots.textContent = '…';
+                  pagination.append(dots);
+                }
+              }
+
+              for (let page = first; page <= last; page += 1) {
+                pagination.append(createPageButton(String(page), page, { active: page === currentPage }));
+              }
+
+              if (last < pageCount) {
+                if (last < pageCount - 1) {
+                  const dots = document.createElement('span');
+                  dots.className = 'knowledge-page-ellipsis';
+                  dots.textContent = '…';
+                  pagination.append(dots);
+                }
+                pagination.append(createPageButton(String(pageCount), pageCount, { active: currentPage === pageCount }));
+              }
+
+              pagination.append(createPageButton('Sau →', currentPage + 1, {
+                disabled: currentPage === pageCount,
+                label: 'Trang tiếp theo',
+              }));
+
+              const pageLabel = document.createElement('span');
+              pageLabel.className = 'knowledge-page-count';
+              pageLabel.textContent = 'Trang ' + currentPage + '/' + pageCount;
+              pagination.append(pageLabel);
+            }
+          }
+
+          if (status) {
+            status.textContent = total
+              ? 'Hiển thị ' + (startIndex + 1) + '–' + (startIndex + pageCards.length) + ' / ' + total + ' bài viết phù hợp.'
+              : 'Không có bài phù hợp. Hãy thử từ khóa hoặc bộ lọc khác.';
+          }
+          if (empty) empty.hidden = total !== 0;
+          updateUrl();
+        };
+
+        const apply = (resetPage = true) => {
+          if (resetPage) currentPage = 1;
           const tokens = searchTokens(input?.value ?? '');
-          let visible = 0;
+          const matches = [];
+
           cards.forEach((card) => {
             const category = card.dataset.knowledgeCategory || '';
             const topic = card.dataset.knowledgeTopic || '';
@@ -174,12 +274,10 @@ const resolvedImage = image ?? defaultImage;
             const matchesCategory = activeCategory === 'all' || category === activeCategory;
             const matchesTopic = activeTopic === 'all' || topic === activeTopic;
             const matchesTag = !activeTag || tags.some((tag) => normalizeSearchText(tag) === normalizeSearchText(activeTag));
-            const show = matchesQuery && matchesCategory && matchesTopic && matchesTag;
-            card.hidden = !show;
-            if (show) visible += 1;
+            if (matchesQuery && matchesCategory && matchesTopic && matchesTag) matches.push(card);
           });
-          if (status) status.textContent = visible ? `Hiển thị ${visible}/${cards.length} bài viết phù hợp.` : 'Không có bài phù hợp. Hãy thử từ khóa hoặc bộ lọc khác.';
-          if (empty) empty.hidden = visible !== 0;
+
+          renderPagination(matches);
           setPressed(categoryButtons, 'data-category-filter', activeCategory);
           setPressed(topicButtons, 'data-topic-filter', activeTopic);
           tagButtons.forEach((button) => {
@@ -188,34 +286,48 @@ const resolvedImage = image ?? defaultImage;
             button.classList.toggle('is-active', active);
           });
         };
-        input?.addEventListener('input', apply);
+
+        input?.addEventListener('input', () => apply(true));
         categoryButtons.forEach((button) => button.addEventListener('click', () => {
           activeCategory = button.getAttribute('data-category-filter') || 'all';
-          activeTopic = 'all'; activeTag = ''; apply();
+          activeTopic = 'all';
+          activeTag = '';
+          apply(true);
         }));
         topicButtons.forEach((button) => button.addEventListener('click', () => {
           activeTopic = button.getAttribute('data-topic-filter') || 'all';
           if (categoryButtons.length) activeCategory = 'all';
-          activeTag = ''; apply();
+          activeTag = '';
+          apply(true);
         }));
         tagButtons.forEach((button) => button.addEventListener('click', () => {
           const value = button.getAttribute('data-tag-filter') || '';
           activeTag = normalizeSearchText(activeTag) === normalizeSearchText(value) ? '' : value;
-          apply();
+          apply(true);
         }));
         root.addEventListener('click', (event) => {
           const chip = event.target.closest('[data-article-tag]');
           if (!chip || !root.contains(chip)) return;
           const value = chip.getAttribute('data-article-tag') || '';
           activeTag = normalizeSearchText(activeTag) === normalizeSearchText(value) ? '' : value;
-          apply();
+          apply(true);
+        });
+        pagination?.addEventListener('click', (event) => {
+          const button = event.target.closest('[data-knowledge-page]');
+          if (!button || button.disabled) return;
+          currentPage = Number(button.dataset.knowledgePage || 1);
+          apply(false);
+          root.querySelector('.knowledge-results-head')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
         clear?.addEventListener('click', () => {
           if (input) input.value = '';
           activeCategory = root.dataset.defaultCategory || 'all';
-          activeTopic = 'all'; activeTag = ''; apply();
+          activeTopic = 'all';
+          activeTag = '';
+          apply(true);
         });
-        apply();
+
+        apply(false);
       };
 
       const initSearch = () => {

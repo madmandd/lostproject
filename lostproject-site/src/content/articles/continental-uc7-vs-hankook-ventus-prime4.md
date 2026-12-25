@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/continental-uc7-vs-hankook-ventus-prime4.svg"
-coverAlt: "Lốp touring đặt cạnh nhau để kiểm tra và so sánh"
+coverImage: "assets/images/tires/tires-tread.webp"
+coverAlt: "Cận cảnh gai lốp ô tô used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
 tags: ["Continental UC7", "Hankook Ventus Prime4", "lốp touring", "so sánh lốp", "đường ướt", "độ ồn"]
@@ -43,9 +43,9 @@ sources:
 
 Continental UltraContact UC7 và Hankook Ventus Prime4 K135 đều hướng đến xe du lịch sử dụng trên đường nhựa, với sự cân bằng giữa an toàn, kiểm soát và tiện nghi.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/continental-uc7-vs-hankook-ventus-prime4.svg" alt="Tên dòng lốp không thay thế được dữ liệu thử nghiệm cùng kích thước và điều kiện." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ đặt hai dòng touring cạnh nhau để nhấn mạnh việc so sánh đúng điều kiện.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/continental-uc7-vs-hankook-ventus-prime4.webp" alt="Mặt gai lốp du lịch, bánh xe và mặt đường ướt." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa nhóm lốp touring; không phải ảnh chụp đúng phiên bản UC7 hoặc Ventus Prime4. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/a-close-up-of-a-wheel-on-a-car-Po_PybNZqPw" target="_blank" rel="noopener noreferrer">Nils Limp</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> / Unsplash.</figcaption>
 </figure>
 
 

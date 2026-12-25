@@ -7,8 +7,8 @@ topicGroup: selection
 status: published
 pubDate: 2026-12-24
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/continental-sportcontact-7-vs-michelin-pilot-sport-5.svg"
-coverAlt: "Hai mẫu lốp hiệu năng cao được đặt cạnh nhau trong bài so sánh"
+coverImage: "assets/images/knowledge/photography/brake-disc.webp"
+coverAlt: "Đĩa phanh và cùm phanh used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["Continental SportContact 7", "Michelin Pilot Sport 5", "UHP", "lốp thể thao", "phanh khô", "aquaplaning"]
@@ -40,9 +40,9 @@ sources:
 
 Continental SportContact 7 và Michelin Pilot Sport 5 đều là lốp mùa hè hiệu năng cao cho đường công cộng. SportContact 7 nhấn mạnh độ bám, ổn định và phản ứng ở cả đường khô/ướt. Pilot Sport 5 tập trung cảm giác lái thể thao, phản hồi chính xác và tuổi thọ theo định hướng Michelin.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/continental-sportcontact-7-vs-michelin-pilot-sport-5.svg" alt="Hai mẫu UHP cần được đối chiếu theo cỡ lốp, điều kiện thử và ưu tiên lái xe cụ thể." width="1200" height="675" loading="lazy" />
-  <figcaption>Sơ đồ đối chiếu hai lốp hiệu năng cao, không phải bảng xếp hạng sản phẩm.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/continental-sportcontact-7-vs-michelin-pilot-sport-5.webp" alt="Cụm phanh, bánh xe và điều kiện vận hành đường ướt." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu về xe hiệu năng cao; không phải ảnh chụp hoặc kết quả đo của hai model. Ảnh tư liệu: <a href="https://unsplash.com/photos/close-up-of-a-cars-brake-rotor-and-caliper-vS2shmNei2E" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-cars-red-brake-caliper-and-wheel-WLezGb9oazg" target="_blank" rel="noopener noreferrer">JIWON KANG</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> / Unsplash.</figcaption>
 </figure>
 
 

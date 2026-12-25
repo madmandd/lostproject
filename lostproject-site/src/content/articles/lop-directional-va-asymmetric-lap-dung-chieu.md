@@ -7,8 +7,8 @@ topicGroup: fitment
 status: published
 pubDate: 2026-12-25
 updatedAt: 2026-12-25
-coverImage: "assets/images/knowledge/cover-directional-asymmetric.svg"
-coverAlt: "Sơ đồ nhận diện chiều quay và mặt trong ngoài của lốp directional và asymmetric"
+coverImage: "assets/images/knowledge/photography/rotation-arrow.webp"
+coverAlt: "Mũi tên ROTATION dập nổi trên hông lốp used as an editorial photograph for this article"
 author: "LostProject Editorial"
 readingTime: "5–6 phút đọc"
 tags: ["directional", "asymmetric", "chiều quay lốp", "lắp lốp", "rotation"]
@@ -35,9 +35,9 @@ sources:
 
 Lốp directional và asymmetric đều có thiết kế gai không đối xứng theo một nguyên tắc nhất định, nhưng ký hiệu lắp trên hông lốp khác nhau. Lốp directional cần quay đúng chiều mũi tên; lốp asymmetric cần đặt đúng mặt trong và ngoài. Một số mẫu lốp kết hợp cả hai đặc tính nên phải kiểm tra đồng thời hai điều kiện.
 
-<figure class="article-inline-figure">
-  <img src="/lostproject/assets/images/knowledge/body/lop-directional-asymmetric-lap-dung-chieu.svg" alt="Sơ đồ nhận diện mũi tên ROTATION và chữ OUTSIDE trên hông lốp" width="1200" height="675" loading="lazy" />
-  <figcaption>ROTATION chỉ chiều quay khi xe tiến; OUTSIDE chỉ mặt hông phải hướng ra ngoài. Đây là hai yêu cầu lắp khác nhau.</figcaption>
+<figure class="article-photo-collage">
+  <img src="/lostproject/assets/images/knowledge/editorial/lop-directional-va-asymmetric-lap-dung-chieu.webp" alt="Mũi tên ROTATION trên hông lốp, mặt gai và lốp trong điều kiện ướt." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa dấu chiều quay; cần kiểm tra thêm dấu INSIDE/OUTSIDE trên lốp thực tế. Ảnh tư liệu: <a href="https://unsplash.com/photos/car-tire-with-rotation-arrow-DscZ46KS484" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/vehicle-tire-on-pavement-with-water-mgt2BlBgprI" target="_blank" rel="noopener noreferrer">Shane Rounce</a> / Unsplash.</figcaption>
 </figure>
 
 ## Lốp directional: nhìn mũi tên ROTATION

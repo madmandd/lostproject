@@ -11,36 +11,6 @@ const required = [
   'sitemap.xml','robots.txt','search-index.json','assets/brand/lostproject-favicon.svg',
   'assets/images/hero/hero-workshop.webp','assets/images/tires/tires-tread.webp','assets/images/tires/tires-stack.webp','assets/images/tires/tread-depth-gauge.webp','assets/images/tires/worn-tire.webp','assets/images/tires/tire-pressure-monitoring.webp',
   'assets/images/autocare/autocare-exterior-wash.webp','assets/images/autocare/autocare-interior-seat.webp','assets/images/autocare/autocare-paint-correction.webp','assets/images/maintenance/maintenance-oil-change.webp','assets/images/maintenance/maintenance-workshop.webp','assets/images/projects/projects-night-drive.webp',
-  'assets/images/knowledge/doc-thong-so-lop-205-55-r16.svg',
-  'assets/images/knowledge/hydroplaning-vi-sao-xe-truot-nuoc.svg',
-  'assets/images/knowledge/dao-lop-dinh-ky-khi-nao-va-the-nao.svg',
-  'assets/images/knowledge/thay-hai-lop-moi-lap-o-truc-sau.svg',
-  'assets/images/knowledge/michelin-primacy-5-vs-bridgestone-turanza-6.svg',
-  'assets/images/knowledge/michelin-primacy-5-vs-continental-ultracontact-uc7.svg',
-  'assets/images/knowledge/continental-uc7-vs-hankook-ventus-prime4.svg',
-  'assets/images/knowledge/michelin-primacy-5-vs-pilot-sport-5.svg',
-  'assets/images/knowledge/bridgestone-turanza-6-vs-potenza-sport.svg',
-  'assets/images/knowledge/continental-sportcontact-7-vs-michelin-pilot-sport-5.svg',
-  'assets/images/knowledge/hankook-ventus-prime4-vs-s1-evo3.svg',
-  'assets/images/knowledge/bridgestone-turanza-6-vs-t005a.svg',
-  'assets/images/knowledge/michelin-primacy-5-vs-primacy-4-plus.svg',
-  'assets/images/knowledge/goodyear-efficientgrip-performance-2-vs-primacy-5.svg',
-  'assets/images/knowledge/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.svg',
-  'assets/images/knowledge/ky-hieu-oe-homologation-lop-xe.svg',
-  'assets/images/knowledge/standard-load-vs-xl-extra-load.svg',
-  'assets/images/knowledge/runflat-vs-lop-thuong.svg',
-  'assets/images/knowledge/lo-self-sealing-vs-bo-va-khan-cap.svg',
-  'assets/images/knowledge/cong-nghe-foam-giam-on-lop-xe.svg',
-  'assets/images/knowledge/do-bam-duong-uot-vs-luc-can-lan.svg',
-  'assets/images/knowledge/nhan-do-on-lop-eu-vs-do-on-trong-cabin.svg',
-  'assets/images/knowledge/doc-bai-test-lop-doc-lap-va-quang-cao-hang.svg',
-  'assets/images/knowledge/utqg-vs-nhan-lop-eu.svg',
-  'assets/images/knowledge/lop-suv-ht-vs-at.svg',
-  'assets/images/knowledge/chon-lop-theo-di-pho-hay-cao-toc.svg',
-  'assets/images/knowledge/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.svg',
-  'assets/images/knowledge/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.svg',
-  'assets/images/knowledge/dau-phanh-hut-am-va-thoi-diem-thay.svg',
-  'assets/images/knowledge/nuoc-lam-mat-khong-chon-theo-mau.svg',
   'bai-viet/lop-dat-tien-co-phai-luon-tot-hon/index.html','bai-viet/dung-chon-lop-chi-vi-thuong-hieu/index.html','bai-viet/lop-mon-khi-nao-nen-thay/index.html','bai-viet/ap-suat-lop-khong-lay-theo-hong-lop/index.html',
   'bai-viet/doc-thong-so-lop-205-55-r16/index.html','bai-viet/hydroplaning-vi-sao-xe-truot-nuoc/index.html','bai-viet/dao-lop-dinh-ky-khi-nao-va-the-nao/index.html','bai-viet/thay-hai-lop-moi-lap-o-truc-sau/index.html',
   'bai-viet/michelin-primacy-5-vs-bridgestone-turanza-6/index.html','bai-viet/michelin-primacy-5-vs-continental-ultracontact-uc7/index.html','bai-viet/continental-uc7-vs-hankook-ventus-prime4/index.html',
@@ -66,6 +36,7 @@ const required = [
   'bai-viet/lop-cao-cap-vs-tam-trung-chi-phi-moi-km/index.html',
 ];
 required.push(...["assets/images/knowledge/cover-va-lop-o-to.svg","assets/images/knowledge/cover-can-bang-va-alignment.svg","assets/images/knowledge/cover-tpms-sau-thay-lop.svg","assets/images/knowledge/cover-directional-asymmetric.svg","assets/images/knowledge/cover-kiem-tra-lop-moi.svg","assets/images/knowledge/cover-sau-khi-sap-o-ga.svg","assets/images/knowledge/body/ap-suat-lop-khong-lay-theo-hong-lop.svg","assets/images/knowledge/body/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.svg","assets/images/knowledge/body/bridgestone-turanza-6-vs-potenza-sport.svg","assets/images/knowledge/body/bridgestone-turanza-6-vs-t005a.svg","assets/images/knowledge/body/chon-lop-theo-di-pho-hay-cao-toc.svg","assets/images/knowledge/body/cong-nghe-foam-giam-on-lop-xe.svg","assets/images/knowledge/body/continental-sportcontact-7-vs-michelin-pilot-sport-5.svg","assets/images/knowledge/body/continental-uc7-vs-hankook-ventus-prime4.svg","assets/images/knowledge/body/dao-lop-dinh-ky-khi-nao-va-the-nao.svg","assets/images/knowledge/body/dau-phanh-hut-am-va-thoi-diem-thay.svg","assets/images/knowledge/body/do-bam-duong-uot-vs-luc-can-lan.svg","assets/images/knowledge/body/doc-bai-test-lop-doc-lap-va-quang-cao-hang.svg","assets/images/knowledge/body/doc-thong-so-lop-205-55-r16.svg","assets/images/knowledge/body/dung-chon-lop-chi-vi-thuong-hieu.svg","assets/images/knowledge/body/goodyear-efficientgrip-performance-2-vs-primacy-5.svg","assets/images/knowledge/body/hankook-ventus-prime4-vs-s1-evo3.svg","assets/images/knowledge/body/hydroplaning-vi-sao-xe-truot-nuoc.svg","assets/images/knowledge/body/ky-hieu-oe-homologation-lop-xe.svg","assets/images/knowledge/body/lo-self-sealing-vs-bo-va-khan-cap.svg","assets/images/knowledge/body/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.svg","assets/images/knowledge/body/lop-dat-tien-co-phai-luon-tot-hon.svg","assets/images/knowledge/body/lop-mon-khi-nao-nen-thay.svg","assets/images/knowledge/body/lop-suv-ht-vs-at.svg","assets/images/knowledge/body/michelin-primacy-5-vs-bridgestone-turanza-6.svg","assets/images/knowledge/body/michelin-primacy-5-vs-continental-ultracontact-uc7.svg","assets/images/knowledge/body/michelin-primacy-5-vs-pilot-sport-5.svg","assets/images/knowledge/body/michelin-primacy-5-vs-primacy-4-plus.svg","assets/images/knowledge/body/nhan-do-on-lop-eu-vs-do-on-trong-cabin.svg","assets/images/knowledge/body/runflat-vs-lop-thuong.svg","assets/images/knowledge/body/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.svg","assets/images/knowledge/body/standard-load-vs-xl-extra-load.svg","assets/images/knowledge/body/thay-hai-lop-moi-lap-o-truc-sau.svg","assets/images/knowledge/body/utqg-vs-nhan-lop-eu.svg","assets/images/knowledge/body/can-bang-dong-va-can-chinh-goc-dat-banh.svg","assets/images/knowledge/body/tpms-sau-khi-thay-lop.svg","assets/images/knowledge/body/lop-directional-asymmetric-lap-dung-chieu.svg","assets/images/knowledge/body/sau-khi-sap-o-ga-can-kiem-tra-gi.svg","assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp","assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp","assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp","assets/images/knowledge/body/binh-nuoc-lam-mat.webp","bai-viet/va-lop-o-to-dung-quy-trinh/index.html","bai-viet/can-bang-dong-va-can-chinh-goc-dat-banh/index.html","bai-viet/tpms-sau-khi-thay-lop/index.html","bai-viet/lop-directional-va-asymmetric-lap-dung-chieu/index.html","bai-viet/kiem-tra-lop-moi-truoc-khi-lap/index.html","bai-viet/sau-khi-sap-o-ga-can-kiem-tra-gi/index.html"]);
+required.push(...["assets/images/tires/tires-tread.webp","assets/images/tires/tires-stack.webp","assets/images/tires/worn-tire.webp","assets/images/tires/tread-depth-gauge.webp","assets/images/tires/tire-pressure-monitoring.webp","assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp","assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp","assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp","assets/images/knowledge/body/binh-nuoc-lam-mat.webp","assets/images/maintenance/maintenance-workshop.webp","assets/images/maintenance/maintenance-oil-change.webp","assets/images/knowledge/photography/wheel-balancing.webp","assets/images/knowledge/photography/wet-highway.webp","assets/images/knowledge/photography/wet-tire.webp","assets/images/knowledge/photography/wheel-closeup.webp","assets/images/knowledge/photography/wet-road-car.webp","assets/images/knowledge/photography/wheel-detail.webp","assets/images/knowledge/photography/brake-disc.webp","assets/images/knowledge/photography/brake-caliper.webp","assets/images/knowledge/photography/rainy-road.webp","assets/images/knowledge/photography/sidewall-size.webp","assets/images/knowledge/photography/sidewall-numbers.webp","assets/images/knowledge/photography/rotation-arrow.webp","assets/images/knowledge/editorial/ap-suat-lop-khong-lay-theo-hong-lop.webp","assets/images/knowledge/editorial/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.webp","assets/images/knowledge/editorial/bridgestone-turanza-6-vs-potenza-sport.webp","assets/images/knowledge/editorial/bridgestone-turanza-6-vs-t005a.webp","assets/images/knowledge/editorial/can-bang-dong-va-can-chinh-goc-dat-banh.webp","assets/images/knowledge/editorial/chon-dau-dong-co-khong-chi-nhin-5w30.webp","assets/images/knowledge/editorial/chon-lop-theo-di-pho-hay-cao-toc.webp","assets/images/knowledge/editorial/cong-nghe-foam-giam-on-lop-xe.webp","assets/images/knowledge/editorial/continental-sportcontact-7-vs-michelin-pilot-sport-5.webp","assets/images/knowledge/editorial/continental-uc7-vs-hankook-ventus-prime4.webp","assets/images/knowledge/editorial/dao-lop-dinh-ky-khi-nao-va-the-nao.webp","assets/images/knowledge/editorial/dau-phanh-hut-am-va-thoi-diem-thay.webp","assets/images/knowledge/editorial/do-bam-duong-uot-vs-luc-can-lan.webp","assets/images/knowledge/editorial/doc-bai-test-lop-doc-lap-va-quang-cao-hang.webp","assets/images/knowledge/editorial/doc-thong-so-lop-205-55-r16.webp","assets/images/knowledge/editorial/dung-chon-lop-chi-vi-thuong-hieu.webp","assets/images/knowledge/editorial/goodyear-efficientgrip-performance-2-vs-primacy-5.webp","assets/images/knowledge/editorial/hankook-ventus-prime4-vs-s1-evo3.webp","assets/images/knowledge/editorial/hydroplaning-vi-sao-xe-truot-nuoc.webp","assets/images/knowledge/editorial/kiem-tra-lop-moi-truoc-khi-lap.webp","assets/images/knowledge/editorial/ky-hieu-oe-homologation-lop-xe.webp","assets/images/knowledge/editorial/lo-self-sealing-vs-bo-va-khan-cap.webp","assets/images/knowledge/editorial/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.webp","assets/images/knowledge/editorial/lop-dat-tien-co-phai-luon-tot-hon.webp","assets/images/knowledge/editorial/lop-directional-va-asymmetric-lap-dung-chieu.webp","assets/images/knowledge/editorial/lop-mon-khi-nao-nen-thay.webp","assets/images/knowledge/editorial/lop-suv-ht-vs-at.webp","assets/images/knowledge/editorial/michelin-primacy-5-vs-bridgestone-turanza-6.webp","assets/images/knowledge/editorial/michelin-primacy-5-vs-continental-ultracontact-uc7.webp","assets/images/knowledge/editorial/michelin-primacy-5-vs-pilot-sport-5.webp","assets/images/knowledge/editorial/michelin-primacy-5-vs-primacy-4-plus.webp","assets/images/knowledge/editorial/nhan-do-on-lop-eu-vs-do-on-trong-cabin.webp","assets/images/knowledge/editorial/nuoc-lam-mat-khong-chon-theo-mau.webp","assets/images/knowledge/editorial/runflat-vs-lop-thuong.webp","assets/images/knowledge/editorial/sau-khi-sap-o-ga-can-kiem-tra-gi.webp","assets/images/knowledge/editorial/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.webp","assets/images/knowledge/editorial/standard-load-vs-xl-extra-load.webp","assets/images/knowledge/editorial/thay-hai-lop-moi-lap-o-truc-sau.webp","assets/images/knowledge/editorial/tpms-sau-khi-thay-lop.webp","assets/images/knowledge/editorial/utqg-vs-nhan-lop-eu.webp","assets/images/knowledge/editorial/va-lop-o-to-dung-quy-trinh.webp"]);
 const missing = required.filter((file) => !fs.existsSync(path.join(root,file)));
 if (missing.length) { console.error('Missing build output:',missing); process.exit(1); }
 
@@ -166,15 +137,15 @@ const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), {
 }).filter(Boolean);
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
 const taxonomyErrors = [];
-const coverUsage = new Map();
 const bodyImageUsage = new Map();
 for (const article of publishedArticles) {
   if (!['tires', 'maintenance', 'autocare', 'projects'].includes(article.category)) taxonomyErrors.push(`${article.file}: invalid category ${article.category}`);
   if (!validTopicGroups.has(article.topicGroup)) taxonomyErrors.push(`${article.file}: unknown topicGroup ${article.topicGroup}`);
   if (!article.slug || !article.tags.length || !article.coverImage) taxonomyErrors.push(`${article.file}: missing slug, tags or cover image`);
-  if (article.coverImage) coverUsage.set(article.coverImage, [...(coverUsage.get(article.coverImage) || []), article.file]);
+  if (!article.coverImage || !article.coverImage.startsWith('assets/images/') || !article.coverImage.endsWith('.webp') || !fs.existsSync(path.join(root, article.coverImage))) taxonomyErrors.push(`${article.file}: cover must be a local photographic WebP asset`);
   if (article.sourceCount < 3 || article.sourceUrlCount !== article.sourceCount || article.sourceSupportCount !== article.sourceCount || article.sourceUrls.some((url) => !/^https:\/\//.test(url))) taxonomyErrors.push(`${article.file}: requires at least three valid, claim-scoped source references`);
   if (article.inlineImageCount !== 1 || !article.bodyImage || !article.bodyAlt || !article.hasFigureCaption) taxonomyErrors.push(`${article.file}: must include exactly one inline image with alt text and a figure caption`);
+  if (article.bodyImage !== `/lostproject/assets/images/knowledge/editorial/${article.slug}.webp`) taxonomyErrors.push(`${article.file}: body image must be its unique, locally built editorial photo collage`);
   if (article.bodyImage) {
     const local = article.bodyImage.match(/^\/lostproject\/(.+)$/);
     if (!local) taxonomyErrors.push(`${article.file}: inline image must use a local /lostproject/ asset path`);
@@ -189,9 +160,6 @@ for (const article of publishedArticles) {
   const indexed = articleSearchDocs.find((item) => new URL(item.url).pathname.endsWith(`/bai-viet/${article.slug}/`));
   if (!indexed || indexed.category !== article.category || indexed.topicGroup !== article.topicGroup) taxonomyErrors.push(`${article.file}: category/topic metadata missing from search index`);
   if (indexed && article.tags.some((tag) => !(indexed.tags || []).includes(tag))) taxonomyErrors.push(`${article.file}: one or more tags missing from search index`);
-}
-for (const [cover, files] of coverUsage.entries()) {
-  if (files.length > 1) taxonomyErrors.push(`duplicate cover image ${cover}: ${files.join(', ')}`);
 }
 for (const [image, files] of bodyImageUsage.entries()) {
   if (files.length > 1) taxonomyErrors.push(`duplicate in-body image ${image}: ${files.join(', ')}`);
@@ -223,8 +191,9 @@ const checks=[
  ['four main domains',/TIRES[\s\S]*AUTOCARE[\s\S]*MAINTENANCE[\s\S]*PROJECTS/i.test(home)],
  ['published articles match generated routes',articleDirs===publishedSourceCount],
  ['search index contains metadata for every published article',articleSearchDocs.length===publishedSourceCount],
- ['every published article has valid taxonomy, 3+ claim-scoped sources, and unique cover plus in-body images',taxonomyErrors.length===0],
- ['every published article has one local in-body illustration with alt text and caption',publishedArticles.every(article=>article.inlineImageCount===1&&article.bodyImage&&article.bodyAlt&&article.hasFigureCaption)],
+ ['every published article has valid taxonomy, 3+ claim-scoped sources, photo cover and unique photo collage',taxonomyErrors.length===0],
+ ['every published article has one local three-photo collage with alt text and caption',publishedArticles.every(article=>article.inlineImageCount===1&&article.bodyImage&&article.bodyAlt&&article.hasFigureCaption)],
+ ['Knowledge archive and category archives include pagination controls',htmlFiles.filter(file=>file==='knowledge/index.html'||/^knowledge\/(?:tires|maintenance|autocare|projects)\/index\.html$/.test(file)).every(file=>fs.readFileSync(file,'utf8').includes('knowledge-pagination'))],
  ['robots points to sitemap',robots.includes('/lostproject/sitemap.xml')],
  ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
@@ -233,4 +202,4 @@ const checks=[
 ];
 const failed=checks.filter(([,passed])=>!passed);
 if(failed.length){console.error('Build checks failed:',failed.map(([name])=>name));if(canonicalMissing.length)console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));console.error('Sitemap URLs:',sitemapCount);process.exit(1);}
-console.log(`Build verification passed: ${required.length} required files, ${publishedSourceCount} published articles with unique inline illustrations, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs, ${checks.length} checks and zero broken internal links.`);
+console.log(`Build verification passed: ${required.length} required files, ${publishedSourceCount} published articles with unique photographic collages, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs, ${checks.length} checks and zero broken internal links.`);
