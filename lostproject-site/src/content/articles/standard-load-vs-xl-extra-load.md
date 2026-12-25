@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/sidewall-size.webp"
 coverAlt: "Thông số kích thước được dập nổi trên hông lốp"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["Standard Load", "XL", "Extra Load", "Load Index", "áp suất lốp", "thông số lốp"]
+tags: ["Standard Load", "XL", "Extra Load", "Load Index", "áp suất lốp"]
 featured: false
 facebookCopy: |
   Cùng một kích thước lốp nhưng có bản SL và XL. Có nên chọn XL vì nghĩ rằng lốp chịu tải tốt hơn?
