@@ -187,6 +187,9 @@ def build_social_thumbnail(slug: str, article: dict[str, str], collage_path: Pat
     draw.text((104, 54), "LOSTPROJECT", font=wordmark_font, fill=WHITE, stroke_width=0)
     descriptor_font = load_font(13, bold=True)
     draw.text((106, 88), "AUTOMOTIVE CULTURE & KNOWLEDGE", font=descriptor_font, fill=MUTED)
+    note_font = load_font(11, bold=True)
+    note = "ẢNH TƯ LIỆU MINH HỌA"
+    draw.text((SOCIAL_CANVAS[0] - 74 - measure_text(draw, note, note_font), 74), note, font=note_font, fill=(219, 225, 231))
 
     category_font = load_font(15, bold=True)
     category = CATEGORY_LABELS[article["category"]]
