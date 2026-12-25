@@ -25,6 +25,8 @@ export const knowledgeCategories = {
       { id: 'transmission', label: 'Hộp số & truyền động', description: 'ATF, CVT, DCT và lịch bảo dưỡng đúng loại.' },
       { id: 'electrical', label: 'Điện & ắc quy', description: 'Ắc quy, sạc, cảm biến và hệ thống điện.' },
       { id: 'diagnostics', label: 'Chẩn đoán & dấu hiệu lỗi', description: 'Triệu chứng, dữ liệu đo và thứ tự kiểm tra.' },
+      { id: 'performance', label: 'Hiệu năng & nâng cấp động cơ', description: 'Đo công suất, mô-men xoắn, ECU, tăng áp và kiểm chứng nâng cấp.' },
+      { id: 'exhaust', label: 'Hệ thống xả & khí thải', description: 'Cổ góp, bộ xúc tác, cảm biến, bầu cộng hưởng, giảm thanh và kiểm định.' },
     ],
   },
   autocare: {
