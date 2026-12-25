@@ -411,3 +411,38 @@ The other 36 published articles have not been certified as fully depth-audited b
 ### Next editorial priority
 
 The next batch should prioritise the remaining high-impact safety/maintenance and diagnostic topics, then product comparisons. Avoid mechanical expansion by word count; write only where the decision, mechanism, evidence or interpretation is currently missing.
+
+## 14. Knowledge editorial depth batch 2 · 25 December 2026
+
+**Working branch:** `improve/knowledge-depth-batch-2`  
+**Status:** ten article rewrites committed on this branch; PR review and deployment are pending. Do not describe this second batch as live until merge and Pages deployment are confirmed.
+
+### What this batch adds
+
+Ten additional published articles have been substantively rewritten. Existing slugs, cover paths and unique in-body collage paths are preserved. Each article retains the first publication date and sets `updatedAt` for the substantive revision.
+
+- `chon-dau-dong-co-khong-chi-nhin-5w30` — separates SAE J300 viscosity from API/ACEA performance categories and OEM approvals; explains how to verify the correct oil and why viscosity cannot be used to mask faults.
+- `dau-phanh-hut-am-va-thoi-diem-thay` — distinguishes DOT 5 silicone from DOT 5.1 non-silicone, explains dry/wet ERBP and viscosity, and identifies ABS/ESC and brake-fluid tester limitations.
+- `nuoc-lam-mat-khong-chon-theo-mau` — explains inhibitor families, ASTM D3306-21 vs OEM approval, concentrate vs premix, dilution/water quality and leak diagnosis.
+- `tpms-sau-khi-thay-lop` — separates direct/indirect systems and the different actions reset/initialization, sensor-ID relearn and wheel-location relearn.
+- `hydroplaning-vi-sao-xe-truot-nuoc` — explains water-wedge formation and the combined speed, water, tread, pressure and pavement factors; rejects a universal safe-speed formula.
+- `thay-hai-lop-moi-lap-o-truc-sau` — explains rear-axle installation rationale, oversteer and exceptions for AWD, staggered fitments and OEM restrictions.
+- `standard-load-vs-xl-extra-load` — clarifies load index, SL/XL, load-pressure dependency and why XL does not increase vehicle payload.
+- `ky-hieu-oe-homologation-lop-xe` — explains BMW ★, Mercedes MO, Audi AO, Porsche N and other OE marks; separates OE development from statutory type approval.
+- `lop-directional-va-asymmetric-lap-dung-chieu` — separates ROTATION from INSIDE/OUTSIDE and gives the correct logic for directional, asymmetric and combined tyres.
+- `sau-khi-sap-o-ga-can-kiem-tra-gi` — provides a safe post-impact diagnostic sequence covering tyre structure, rim, runout, balance/Road Force, suspension and alignment.
+
+### Evidence corrections in this branch
+
+- FMVSS 116 is identified as a US standard. DOT 3/4/5 dry and wet ERBP minima are distinguished from DOT 5.1 labeling; none is represented as Vietnamese law.
+- The coolant source is updated to ASTM D3306-21 (ASTM lists it as Active), with OEM approval treated separately. BASF product technical sheets distinguish example OAT, hybrid and Si-OAT formulations; a 2022 Toyota Camry manual is clearly identified as an example for that vehicle only.
+- No universal oil, coolant mixture, brake-fluid interval, tyre pressure, wheel-alignment value, tyre load conversion or hydroplaning safe speed is prescribed.
+
+### Cumulative Knowledge audit status
+
+- First production batch: 10 articles, live via PR #11.
+- Second batch: 10 articles, pending review/deployment on this branch.
+- Cumulative after this batch merges: **20 of 46** published articles substantially rewritten.
+- Remaining depth audit: **26 articles**. Do not claim the full 46 have been rewritten. Keep prioritising safety and maintenance decisions over shallow volume growth.
+
+The first-pass Knowledge UI changes (freshness badges, three-item featured shelf, compact/collapsible tag filters and CI tag/featured caps) are already live from PR #11. This branch is a content-depth extension, not a second redesign.
