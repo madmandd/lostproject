@@ -425,7 +425,7 @@ const resolvedSocialDescription = socialDescription ?? description;
           const counts = new Map();
           documents.forEach((item) => (item.tags || []).forEach((tag) => counts.set(tag, (counts.get(tag) || 0) + 1)));
           tagFilters.replaceChildren();
-          [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], 'vi')).slice(0, 24).forEach(([tag, count]) => {
+          [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'vi')).slice(0, 12).forEach(([tag, count]) => {
             const button = document.createElement('button');
             button.type = 'button'; button.className = 'filter-chip';
             button.dataset.searchTag = tag; button.setAttribute('aria-pressed', 'false');
