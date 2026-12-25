@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/wet-highway.webp"
 coverAlt: "Ô tô lưu thông trên cao tốc trong điều kiện mặt đường ướt"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
-tags: ["Michelin Primacy 5", "Bridgestone Turanza 6", "so sánh lốp", "touring", "đường ướt", "độ bền"]
+tags: ["Michelin Primacy 5", "Bridgestone Turanza 6", "touring", "đường ướt", "độ bền"]
 featured: false
 facebookCopy: |
   Michelin Primacy 5 hay Bridgestone Turanza 6?
