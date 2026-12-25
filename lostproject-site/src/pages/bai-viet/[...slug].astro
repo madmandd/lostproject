@@ -98,15 +98,26 @@ const schema = {
     {relatedPosts.length > 0 && <section class="related-articles">
       <div class="section-heading"><div><p class="eyebrow">KEEP EXPLORING</p><h2>Nội dung liên quan</h2></div></div>
       <div class="article-grid">
-        {relatedPosts.map((post) => <ArticleCard
-          category={articleCategoryLabels[post.data.category]}
-          title={post.data.title}
-          summary={post.data.description}
-          date={post.data.pubDate.toLocaleDateString('vi-VN')}
-          image={post.data.coverImage}
-          alt={post.data.coverAlt}
-          href={`/bai-viet/${post.data.slug}/`}
-        />)}
+        {relatedPosts.map((post) => {
+          const relatedFreshness = getKnowledgeFreshness(post.data.pubDate, post.data.updatedAt);
+          return <ArticleCard
+            category={articleCategoryLabels[post.data.category]}
+            categoryKey={post.data.category}
+            topicGroup={post.data.topicGroup}
+            topicGroupLabel={getTopicGroupLabel(post.data.category, post.data.topicGroup)}
+            tags={post.data.tags}
+            title={post.data.title}
+            summary={post.data.description}
+            date={formatKnowledgeDate(post.data.pubDate)}
+            freshnessLabel={relatedFreshness.label}
+            freshnessKind={relatedFreshness.kind}
+            updatedDate={post.data.updatedAt ? formatKnowledgeDate(post.data.updatedAt) : ''}
+            featured={post.data.featured}
+            image={post.data.coverImage}
+            alt={post.data.coverAlt}
+            href={`/bai-viet/${post.data.slug}/`}
+          />;
+        })}
       </div>
     </section>}
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
