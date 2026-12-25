@@ -1,0 +1,319 @@
+# LOSTPROJECT — Project Handoff / Source of Truth
+
+**Snapshot:** 25 December 2026  
+**Repository:** `madmandd/lostproject`  
+**Production branch:** `main`  
+**Primary site:** https://madmandd.github.io/lostproject/  
+**Knowledge hub:** https://madmandd.github.io/lostproject/knowledge/  
+**Current production commit:** `cf7aaaccc83aa7defeeaeeb2fa23d331a6331ca3`
+
+> Read this file at the start of a new ChatGPT conversation before discussing or changing the project. This is the compact project memory. The implementation and source files remain authoritative where details differ.
+
+---
+
+## 1. Project identity — do not confuse the target
+
+LOSTPROJECT is the active project and the only primary brand to work on in this context.
+
+LOSTPROJECT is a Vietnamese automotive culture, knowledge and project platform covering four connected domains:
+
+1. **Tires** — tyre selection, specifications, fitment, safety, maintenance and product comparisons.
+2. **Autocare** — exterior washing, interior care, paint correction, surface protection and detailing.
+3. **Maintenance** — engine oil, filters, fluids, brakes, electrical systems and maintenance/diagnostic topics.
+4. **Projects** — real vehicle projects, experiments and ownership experiences, published only when genuine evidence exists.
+
+Knowledge is the editorial layer connecting these domains. The editorial purpose is to help readers understand a vehicle, verify information and make better purchase, maintenance, safety or service decisions.
+
+Brand positioning:
+- Name: LOSTPROJECT.
+- Descriptor: TIRES / AUTOCARE / MAINTENANCE / PROJECTS.
+- Slogan: “Những điều chưa từng làm. Làm tới nơi tới chốn.”
+- Voice: technically grounded, curious, careful and direct. Do not sound like a generic tyre shop advertisement or a hard-selling agency.
+- Visual identity: dark industrial / automotive editorial, restrained signal red, real automotive photography, clear type hierarchy.
+
+**Do not switch the work to CHĂM CHÚT AUTOCARE.** Do not assume the current task belongs to any other business or repository.
+
+The old TIRE HUB website is retained as a secondary legacy archive under `/tire-hub/`. It is not the main LOSTPROJECT brand or the source of truth for the new Astro site. Do not edit the old root static site when a change is intended for primary LOSTPROJECT pages.
+
+## 2. Repository and deployment
+
+The repository is public: https://github.com/madmandd/lostproject
+
+- Production source branch: `main`.
+- Primary Astro implementation: `lostproject-site/`.
+- Astro version: 7.5.3.
+- Output: static HTML for GitHub Pages.
+- Site origin: `https://madmandd.github.io`.
+- Astro base path: `/lostproject`.
+- Trailing slash: enabled.
+- Deployment workflow: `.github/workflows/pages.yml`.
+- CI workflow: `.github/workflows/lostproject-ci.yml`.
+- Asset-sync workflow: `.github/workflows/lostproject-assets-sync.yml`.
+
+The Pages workflow builds LOSTPROJECT into the publication root and stages the previous TIRE HUB files in `/tire-hub/`. Keep the Astro base path and SEO generator base path aligned at `/lostproject`.
+
+Latest production build and deployment on 25 December 2026 succeeded:
+- LOSTPROJECT CI: https://github.com/madmandd/lostproject/actions/runs/51728710239
+- GitHub Pages deploy workflow: https://github.com/madmandd/lostproject/actions/runs/51728710257
+- Pages deployment job: https://github.com/madmandd/lostproject/actions/runs/51728708145
+
+At this snapshot, all listed pull requests are closed and merged; `main` is the deployed branch. Create a task-specific branch from current `main` for substantial code/content changes, then use a PR and require CI success before merging.
+
+## 3. Current website architecture
+
+### Main public routes
+
+- `/` — brand homepage.
+- `/tires/` — tyre domain landing page.
+- `/tires/brands/` — tyre brand directory.
+- `/tires/brands/{slug}/` — brand detail.
+- `/autocare/` — car-care domain landing page.
+- `/autocare/services/{slug}/` — autocare service detail.
+- `/maintenance/` — maintenance domain landing page.
+- `/maintenance/services/{slug}/` — maintenance service detail.
+- `/projects/` — project/journal page; it deliberately shows an empty state until genuine project material exists.
+- `/knowledge/` — searchable Knowledge library.
+- `/knowledge/{category}/` — category archive.
+- `/bai-viet/{slug}/` — canonical article detail routes; keep existing slugs stable.
+- `/search/` — site-wide full-text search.
+- `/about/`, `/contact/`, `/privacy/`, `/terms/`, `/404.html`.
+
+### Main implementation files
+
+- `lostproject-site/src/pages/index.astro` — homepage.
+- `lostproject-site/src/pages/[section].astro` — section landings, including Knowledge.
+- `lostproject-site/src/pages/knowledge/[category].astro` — category archives.
+- `lostproject-site/src/pages/bai-viet/[...slug].astro` — article detail template.
+- `lostproject-site/src/pages/search/index.astro` — site-wide search.
+- `lostproject-site/src/content/articles/*.md` — article source files.
+- `lostproject-site/src/content.config.ts` — Astro collection schema.
+- `lostproject-site/src/data/knowledge-taxonomy.ts` — controlled categories and topic groups.
+- `lostproject-site/src/data/site.ts` — brand, navigation, section and service copy.
+- `lostproject-site/src/data/brands.json` — brand directory data.
+- `lostproject-site/src/data/services.json` — service data.
+- `lostproject-site/src/components/ArticleCard.astro` — reusable article card and browser search metadata.
+- `lostproject-site/src/layouts/SiteLayout.astro` — global shell, View Transitions, motion, Knowledge browser and search interactions.
+- `lostproject-site/src/styles/global.css` — design system and all responsive styles.
+- `lostproject-site/scripts/generate-seo.mjs` — canonical URLs, sitemap, robots and search index.
+- `lostproject-site/scripts/verify-build.mjs` — route, image, taxonomy, article, sitemap and link validation.
+- `lostproject-site/scripts/build-knowledge-photo-collages.py` — deterministic image collage builder.
+
+## 4. Knowledge: actual current state
+
+This snapshot must be used instead of older article-count references:
+
+- **41 Markdown articles** in the production content collection.
+- **41 published**; no published count should be inferred from the old TIRE HUB pages.
+- **38 tyre articles**.
+- **3 maintenance articles**: engine oil, brake fluid and coolant.
+- **0 published autocare articles** at this snapshot.
+- **0 published projects articles** at this snapshot.
+- Four controlled primary categories: `tires`, `autocare`, `maintenance`, `projects`.
+- 22 topic groups: tires 7, maintenance 7, autocare 5, projects 3.
+- Article statuses are controlled by frontmatter. Only `status: published` appears in public routes, category counts and the generated search index.
+
+### Knowledge landing page
+
+The current implementation already includes:
+- Category directory with counts and dedicated category routes.
+- Search by multiple keywords.
+- Accent/diacritic-insensitive Vietnamese matching.
+- Combined filters for category, topic group and tags.
+- Clickable tag chips on article cards.
+- Client-side pagination: **9 articles per page**.
+- Previous/next controls, numeric pages, ellipses and page count.
+- Result-range status and empty state.
+- Search text includes article title, summary, body text and tags.
+
+### Category archives
+
+Each category archive filters to that category and offers its own topic-group and tag filters plus the same 9-per-page pagination.
+
+### Article detail pages
+
+Each article detail page renders:
+- Breadcrumb and primary category.
+- Title, description/deck, author, publication date and reading time.
+- Category and topic-group taxonomy; clickable tags.
+- Local cover image.
+- Article body.
+- Visible source list where each source explains which claim it supports.
+- Optional social/Facebook copy block.
+- Two related articles from the same category.
+- Article structured data (JSON-LD).
+
+### Full-site search
+
+- Built from `search-index.json`; no database or server runtime.
+- Searches article title, description, tags and extracted body text.
+- Accent-insensitive, multi-token matching.
+- Supports category and tag filters.
+- Uses weighted relevance for title/tag/description.
+- Current result rendering is capped at 30 matches; it is not the same paginated interface as the Knowledge browser.
+
+### Existing article inventory
+
+Tires:
+- `ap-suat-lop-khong-lay-theo-hong-lop`
+- `bao-gia-lop-gia-tron-goi-va-chi-phi-lap`
+- `bridgestone-turanza-6-vs-potenza-sport`
+- `bridgestone-turanza-6-vs-t005a`
+- `can-bang-dong-va-can-chinh-goc-dat-banh`
+- `chon-lop-theo-di-pho-hay-cao-toc`
+- `cong-nghe-foam-giam-on-lop-xe`
+- `continental-sportcontact-7-vs-michelin-pilot-sport-5`
+- `continental-uc7-vs-hankook-ventus-prime4`
+- `dao-lop-dinh-ky-khi-nao-va-the-nao`
+- `do-bam-duong-uot-vs-luc-can-lan`
+- `doc-bai-test-lop-doc-lap-va-quang-cao-hang`
+- `doc-thong-so-lop-205-55-r16`
+- `dung-chon-lop-chi-vi-thuong-hieu`
+- `goodyear-efficientgrip-performance-2-vs-primacy-5`
+- `hankook-ventus-prime4-vs-s1-evo3`
+- `hydroplaning-vi-sao-xe-truot-nuoc`
+- `kiem-tra-lop-moi-truoc-khi-lap`
+- `ky-hieu-oe-homologation-lop-xe`
+- `lo-self-sealing-vs-bo-va-khan-cap`
+- `lop-cao-cap-vs-tam-trung-chi-phi-moi-km`
+- `lop-dat-tien-co-phai-luon-tot-hon`
+- `lop-directional-va-asymmetric-lap-dung-chieu`
+- `lop-mon-khi-nao-nen-thay`
+- `lop-suv-ht-vs-at`
+- `michelin-primacy-5-vs-bridgestone-turanza-6`
+- `michelin-primacy-5-vs-continental-ultracontact-uc7`
+- `michelin-primacy-5-vs-pilot-sport-5`
+- `michelin-primacy-5-vs-primacy-4-plus`
+- `nhan-do-on-lop-eu-vs-do-on-trong-cabin`
+- `runflat-vs-lop-thuong`
+- `sau-khi-sap-o-ga-can-kiem-tra-gi`
+- `so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4`
+- `standard-load-vs-xl-extra-load`
+- `thay-hai-lop-moi-lap-o-truc-sau`
+- `tpms-sau-khi-thay-lop`
+- `utqg-vs-nhan-lop-eu`
+- `va-lop-o-to-dung-quy-trinh`
+
+Maintenance:
+- `chon-dau-dong-co-khong-chi-nhin-5w30`
+- `dau-phanh-hut-am-va-thoi-diem-thay`
+- `nuoc-lam-mat-khong-chon-theo-mau`
+
+The 100-topic roadmap is a backlog and prioritisation plan, **not** a set of 100 published posts. Do not automatically create 59 more articles just to reach 100. Check the current collection and topic intent before proposing new work; merge duplicate intent instead of creating near-duplicates.
+
+## 5. Images and editorial collage pipeline
+
+The Knowledge image work has already moved away from generic mockups and synthetic UI-style illustrations.
+
+- The article map is `architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json`.
+- It defines **41 article entries**, each with a cover photo key and exactly three distinct photographic tiles.
+- The map currently contains 23 source-photo records; the collage builder creates 41 unique, topic-specific 1600×900 WebP collages.
+- Local originals and generated collages live under `lostproject-site/public/assets/images/knowledge/`.
+- General image source metadata lives in `architecture/LOSTPROJECT-IMAGE-SOURCES.json`.
+- The broader image asset register is `architecture/LOSTPROJECT-IMAGE-ASSET-REGISTER-v1.md`.
+- Each article Markdown body contains one unique `<figure class="article-inline-figure">` and the collage is distinct from its cover.
+- Captions link to photographer/source pages and must make clear that stock photos are illustrative only, not LOSTPROJECT customer work, a specific test, or a real job performed by the project.
+- The asset workflow fetches reviewed Unsplash photos locally, checks WebP MIME type and file size, builds collages with Pillow, commits generated assets and runs build/verification.
+- Do not hotlink Unsplash images at runtime. Do not replace real photography with hand-drawn placeholder mockups or synthetic product renders. Use original diagrams only when a diagram genuinely explains something a photograph cannot.
+
+## 6. Editorial and safety policy
+
+Before writing or publishing any technical article, read:
+- `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`
+- `architecture/LOSTPROJECT-CONTENT-UPDATE-PROTOCOL-v1.md`
+- `architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md`
+- `architecture/LOSTPROJECT-100-TOPIC-ROADMAP-v1.md`
+
+Rules:
+- Start with a real reader decision/problem; do not write filler just to grow the article count.
+- Prefer exact vehicle-maker manuals/service data, applicable laws/standards, independent testing bodies and accountable component/fluid manufacturers.
+- Use at least three credible claim-scoped sources for safety/maintenance articles when available; each source must explain which claim it supports.
+- Separate manufacturer claims, independent tests and first-hand experiences.
+- A test applies only to the model, size, year, vehicle and conditions tested.
+- Do not invent specs, torque, maintenance intervals, fitment, prices, stock, warranties, rankings, reviews or workshop results.
+- State uncertainty and scope clearly.
+- Never prescribe one tyre pressure, fluid, lubricant, torque or maintenance interval for every vehicle.
+- Do not tell readers to open hot pressurised cooling systems.
+- For brakes, steering, tyres, suspension, fuel and high-voltage systems, distinguish safe observations from repair work; advise stopping safely and getting qualified inspection when symptoms indicate immediate risk.
+- No fake customer projects, reviews, service results or claims of affiliation/partnership.
+
+Required article frontmatter follows the actual schema in `lostproject-site/src/content.config.ts`:
+`title`, `slug`, `description`, `category`, `topicGroup`, `status`, `pubDate`, `coverImage`, `coverAlt`; optional fields include `updatedAt`, `author`, `readingTime`, `tags`, `featured`, `facebookCopy`, `sources`.
+
+Set `status: draft` until source checks, scope, body figure, alt/caption, local assets and CI have passed. Never change a published slug casually.
+
+## 7. Visual system
+
+- Background: `#080B10`.
+- Surface: `#11161D`; elevated surface: `#191F27`.
+- Main text: `#F1F3F5`; secondary text: `#A3ACB7`.
+- Border: `#343B45`.
+- Signal red accent: `#E12635`.
+- Display typography: Barlow Condensed.
+- Body typography: Be Vietnam Pro with system fallback.
+- Automotive editorial, dark industrial aesthetic. Red is an accent, not a giant background.
+- Use local real car/tyre/workshop photos, consistent crops, meaningful alt text, responsive layouts and reduced-motion support.
+- Avoid generic one-page landing layouts, excessive glass effects, empty hero blocks, irrelevant stock imagery and invented mockup interfaces.
+- Test mobile at 360px+, tablet at 768px+, and desktop widths 1024/1440px.
+
+## 8. Commercial / operational truth
+
+Current data contains:
+- 8 tyre brands in `src/data/brands.json`.
+- 8 service records in `src/data/services.json`: five autocare and three maintenance.
+- All eight services currently have `availabilityStatus: information`.
+- Contact copy states official contact channels are still being completed.
+- Projects page intentionally has an empty state pending authentic projects and photographs.
+
+Therefore the site is an editorial and service-information platform, not a live booking, payment, inventory, CRM or workshop-management system. Do not claim appointments, availability, prices, stock, guarantees or service outcomes unless the source data and real operational process have been verified and updated.
+
+## 9. Run, build and verify
+
+From repository root:
+
+```bash
+cd lostproject-site
+npm install
+npm run dev
+npm run build
+npm run verify
+npm run preview
+```
+
+There is no `npm run check` script in the current package.json. The release gate is `npm run build` followed by `npm run verify`. The verifier checks:
+- required generated routes and local files;
+- image source, alt text, local paths and no runtime Unsplash hotlinks;
+- all published articles' category/topic-group validity;
+- minimum source references and source-to-claim metadata;
+- one local, unique, article-specific collage with alt/caption per article;
+- search index metadata, internal links, canonical URLs, robots and sitemap;
+- Knowledge archive and category pagination controls.
+
+The main GitHub Actions workflow uses Node.js 22 and runs build + verify before Pages deployment. Use Actions result for the commit being assessed; never infer a build passed merely because a branch exists.
+
+## 10. Known documentation mismatches to keep in mind
+
+- `architecture/LOSTPROJECT-CONTENT-MODEL-v1.md` is an older conceptual model and mentions `publishedAt`; the current Astro schema uses `pubDate`. Trust `src/content.config.ts` and actual article frontmatter for implementation.
+- `architecture/LOSTPROJECT-SITEMAP-v1.md` is labelled a proposed baseline. Use the actual current routes and `lostproject-site/src/pages/` as the implementation truth.
+- The earlier snapshot in `architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md` recorded 37 SVG diagrams + 4 photos. That was superseded by the 25 December final-photo pass, where all 41 in-body visuals became unique three-photo documentary collages. See the photo map and asset register for the latest mapping.
+- `docs/MASTER-PROMPT-SEO-MARKETING.md` still has the legacy TIRE HUB label; adapt its useful SEO/marketing methodology to LOSTPROJECT, not the old brand voice.
+- The root repository includes legacy TIRE HUB static files. The primary Astro site is under `lostproject-site/`.
+
+If any document conflicts with the live code, content collection, latest main commit or latest successful build, record the discrepancy and correct the documentation rather than silently following stale instructions.
+
+## 11. Practical priority list for the next work session
+
+Do not assume the Knowledge page needs to be rebuilt from scratch; the category navigation, combined filters, tags, pagination and article collages are already implemented and passed the latest CI/deploy.
+
+A sensible next sequence is:
+1. Inspect the live Knowledge page and mobile layout against this repository snapshot; make only evidence-based UI fixes.
+2. Review the Knowledge browser's URL-state behavior. Pagination writes `page`; category/topic/tag/query state currently lives in client state and may reset after reload. Improve it only if desired, while preserving category-page scope and browser back/forward behavior.
+3. Decide whether the global search page needs result pagination; it currently limits display to 30 matches.
+4. Continue the 100-topic roadmap only where it adds a distinct reader decision and verifiable sources; current published coverage is heavily weighted to tyres.
+5. Add Autocare and Projects editorial content only after strong source/photo evidence is available. Do not backfill empty categories with generic articles or fictional projects.
+6. Confirm official contact/service operations before promoting any enquiry or booking conversion.
+
+## 12. New-chat starting instruction
+
+Paste the following at the start of a new chat, then give the specific task:
+
+> Continue the LOSTPROJECT project in repository `madmandd/lostproject`, branch `main`, primary implementation under `lostproject-site/`. Read `PROJECT-HANDOFF.md` first and use it as the project context. Do not work on CHĂM CHÚT or the legacy TIRE HUB archive unless explicitly asked. Before editing, inspect the relevant current source files and latest GitHub Actions status. Preserve the existing Astro/GitHub Pages base path `/lostproject`, article slugs, editorial evidence rules, local image/attribution pipeline and build verifier. Make the smallest complete change, validate with `npm run build` and `npm run verify`, and report exactly what changed and what was not verified.
