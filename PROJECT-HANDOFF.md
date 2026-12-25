@@ -357,3 +357,53 @@ Do not assume the Knowledge page needs to be rebuilt from scratch; the category 
 Paste the following at the start of a new chat, then give the specific task:
 
 > Continue the LOSTPROJECT project in repository `madmandd/lostproject`, branch `main`, primary implementation under `lostproject-site/`. Read `PROJECT-HANDOFF.md` first and use it as the project context. Do not work on CHĂM CHÚT or the legacy TIRE HUB archive unless explicitly asked. Before editing, inspect the relevant current source files and latest GitHub Actions status. Preserve the existing Astro/GitHub Pages base path `/lostproject`, article slugs, editorial evidence rules, local image/attribution pipeline and build verifier. Make the smallest complete change, validate with `npm run build` and `npm run verify`, and report exactly what changed and what was not verified.
+
+## 13. Knowledge editorial and discovery revision · 25 December 2026
+
+**Working branch:** `improve/knowledge-editorial-discovery`  
+**Status at this handoff snapshot:** implementation committed on the working branch; pull request/build verification and production deployment are not yet recorded. Do not describe these changes as live until the PR is merged and the corresponding Pages run succeeds.
+
+### What this revision changes
+
+- Knowledge article cards now distinguish three states: `MỚI`, `ĐÃ CẬP NHẬT` and `BÀI NỀN`. The first publication date and substantive revision date are displayed separately. The freshness windows use the Vietnam editorial timezone.
+- A separate **Nội dung nổi bật** shelf surfaces a maximum of three curated articles. The selected references in this revision are tyre pressure, tyre condition/replacement, and muffler engineering. Featured is editorial curation, not an age label or an SEO flag.
+- Tags no longer render as repeated chips on each card. Archive, category, detail and site-search tag groups are collapsed by default. The visible tag-filter suggestions are capped to the 12 most common tags in the Knowledge library, eight in category archives and 12 on site-wide search. Every original tag remains in the frontmatter and full-text index.
+- Published articles in this revision were normalized to no more than five focused tags. The build verifier now rejects more than five tags, duplicate/accent-only duplicate tags, and more than three featured articles.
+- The reusable article card includes topic, freshness state, dates and concise summary; related article cards now use the same metadata instead of defaulting to a false status.
+
+### Ten articles substantively rewritten
+
+The following articles were rebuilt around mechanism, variables, verification, interpretation, decision boundaries and claim-scoped references. Stable slugs were preserved:
+
+- `do-cong-suat-o-to-whp-bhp-dyno` — engine/chassis dyno, inertia/load-control, WHP/BHP, correction factor, graph interpretation and repeatability.
+- `remap-ecu-stage-1-quy-trinh-do-kiem` — baseline eligibility, target/actual datalogging, fuel/lambda/knock/temperature/transmission context and before/after validation.
+- `cau-truc-he-thong-xa-o-to-catalytic-resonator-muffler` — component roles, after-treatment architecture, sensor functions, resonator/muffler and diagnostic matrix.
+- `thiet-ke-che-tao-bau-giam-thanh-o-to` — reactive/absorptive acoustics, TL vs IL vs pressure drop vs pass-by noise, design inputs, materials, fabrication QA and bench/vehicle validation.
+- `ap-suat-lop-khong-lay-theo-hong-lop` — placard, axle/load conditions, cold measurement, temperature, TPMS limits and stop conditions.
+- `lop-mon-khi-nao-nen-thay` — multi-point tread measurement, TWI, DOT/TIN, uneven-wear differential checks and structural damage.
+- `va-lop-o-to-dung-quy-trinh` — puncture zone/size/angle, demount inspection, internal damage, repair method and acceptance record.
+- `can-bang-dong-va-can-chinh-goc-dat-banh` — imbalance vs Road Force/RFV vs alignment; toe/camber/caster and symptom-to-test flow.
+- `doc-bai-test-lop-doc-lap-va-quang-cao-hang` — sample acquisition, independence disclosures, reference tyres, repeat runs, methods, instruments and scoring weights.
+- `utqg-vs-nhan-lop-eu` — UTQG scope/test limits vs EU label, with no invalid conversion to kilometres or cross-system letter grades.
+
+The other 36 published articles have not been certified as fully depth-audited by this batch. Continue the audit in priority order; do not imply all 46 are already rewritten.
+
+### Editorial standard and audit records
+
+- `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md` now includes Editorial Standard v2.0: article classes, seven-part technical depth test, evidence mapping, tag discipline, update/featured semantics and reviewer checklist.
+- `architecture/LOSTPROJECT-KNOWLEDGE-AUDIT-v1.md` records the confirmed UI/content issues, the ten substantive rewrites, the three-featured selection, the 3–5 tag target and the remaining 36-article audit scope.
+- `lostproject-site/src/data/knowledge-status.ts` is the shared helper for freshness labels and Vietnam-local dates.
+- `lostproject-site/scripts/verify-build.mjs` now checks the freshness/featured UI, five-tag cap and three-featured cap in addition to existing route, content, images, social metadata and search-index checks.
+
+### Current deployment baseline and required next actions
+
+The production baseline remains main SHA `8e95d66d77efaba897bd53ccaa8c38fc39a28b2d` until this revision is merged. The working branch was last checked at `8b838cd2d5c1e3c73b66bfc6b997b8d107dbcd62`.
+
+Before release:
+1. Open a PR to main and inspect the latest branch diff.
+2. Require the existing LOSTPROJECT CI build, verify and combined Pages staging workflow to pass.
+3. Merge only after the verification is green.
+4. Confirm the Pages deployment for the merge commit has succeeded.
+5. Update this handoff with the merge commit and actual successful deployment run.
+
+The next editorial batch should prioritise the remaining high-impact safety/maintenance and diagnostic topics, then product comparisons. Avoid mechanical expansion by word count; write only where the decision, mechanism, evidence or interpretation is currently missing.
