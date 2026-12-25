@@ -37,6 +37,12 @@ sources:
 
 Hankook Ventus Prime4 K135 và Ventus S1 evo3 K127 đều là lốp dành cho xe du lịch, nhưng chúng phục vụ hai nhóm ưu tiên khác nhau.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/hankook-ventus-prime4-vs-s1-evo3.svg" alt="Prime4 thiên về touring, trong khi S1 evo3 thuộc nhóm hiệu năng cao hơn; cần xem đúng cỡ và nhu cầu sử dụng." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ phân biệt định hướng touring và hiệu năng cao của hai dòng lốp.</figcaption>
+</figure>
+
+
 Prime4 được Hankook mô tả theo hướng điều khiển dễ chịu, thoải mái và cải thiện phanh trên đường ướt. S1 evo3 được định vị thiên về hiệu năng, có đai gia cường aramid và vai lốp ngoài cứng hơn để duy trì hình dạng vùng tiếp xúc khi vào cua.
 
 Vì vậy, không nên xem S1 evo3 đơn giản là “bản tốt hơn” của Prime4. Khác biệt nằm ở mục tiêu thiết kế và cách người lái khai thác chiếc lốp.

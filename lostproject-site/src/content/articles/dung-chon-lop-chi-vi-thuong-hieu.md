@@ -6,7 +6,7 @@ category: tires
 topicGroup: selection
 status: published
 pubDate: 2026-12-23
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tires-tread.webp"
 coverAlt: "Cận cảnh hoa lốp và các rãnh gai"
 author: "LostProject Editorial"
@@ -36,6 +36,12 @@ sources:
 ## Thương hiệu không phải mã sản phẩm
 
 Một thương hiệu lốp thường có nhiều dòng được thiết kế cho các mục tiêu khác nhau: đi êm, đường trường, thể thao, SUV, giảm lực cản lăn hoặc xe điện. Tên hãng cho biết nhà sản xuất; nó không cho biết đầy đủ đặc tính của chiếc lốp cụ thể.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/dung-chon-lop-chi-vi-thuong-hieu.svg" alt="Tên thương hiệu chỉ là điểm bắt đầu; mã sản phẩm, kích thước, chỉ số tải và tốc độ mới giúp xác nhận đúng ứng dụng." width="1200" height="675" loading="lazy" />
+  <figcaption>Minh họa các thông tin kỹ thuật cần đọc bên cạnh tên thương hiệu.</figcaption>
+</figure>
+
 
 Vì vậy, câu hỏi hữu ích không phải “hãng nào tốt nhất?” mà là “mẫu nào, đúng cấu hình nào, phù hợp với xe và cách sử dụng của tôi?”.
 

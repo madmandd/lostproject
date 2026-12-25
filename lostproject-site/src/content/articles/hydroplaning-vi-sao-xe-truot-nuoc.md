@@ -6,7 +6,7 @@ category: tires
 topicGroup: performance
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/hydroplaning-vi-sao-xe-truot-nuoc.svg"
 coverAlt: "Rãnh gai lốp ô tô có nhiệm vụ thoát nước trên mặt đường ướt"
 author: "LostProject Editorial"
@@ -38,6 +38,12 @@ sources:
 ## Hydroplaning là hiện tượng gì?
 
 Hydroplaning, còn gọi là aquaplaning hoặc trượt nước, xảy ra khi lốp không kịp đẩy lượng nước trên mặt đường ra khỏi vùng tiếp xúc. Một lớp nước hình thành giữa cao su và mặt đường, làm giảm hoặc mất tiếp xúc cơ học cần thiết để truyền lực.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/hydroplaning-vi-sao-xe-truot-nuoc.svg" alt="Aquaplaning xảy ra khi lốp không thoát được lớp nước đủ nhanh để duy trì tiếp xúc ổn định với mặt đường." width="1200" height="675" loading="lazy" />
+  <figcaption>Mặt cắt khái niệm về lớp nước, gai lốp và bề mặt đường trong hiện tượng trượt nước.</figcaption>
+</figure>
+
 
 Khi độ bám suy giảm, xe có thể phản hồi chậm với thao tác vô-lăng, phanh hoặc chân ga. Trong tình huống nghiêm trọng, người lái có cảm giác xe nổi hoặc nhẹ bẫng trên mặt nước.
 

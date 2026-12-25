@@ -6,7 +6,7 @@ category: tires
 topicGroup: condition
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/thay-hai-lop-moi-lap-o-truc-sau.svg"
 coverAlt: "Lốp xe đã mòn được kiểm tra trước khi thay thế"
 author: "LostProject Editorial"
@@ -38,6 +38,12 @@ sources:
 ## Vì sao không mặc định lắp lốp mới ở bánh trước?
 
 Khi chỉ thay hai lốp, phản xạ thường gặp là muốn đặt lốp mới ở phía trước vì xe dẫn động cầu trước có thể mòn lốp trước nhanh hơn. Nhưng khả năng giữ ổn định của cả xe không chỉ phụ thuộc cầu chủ động.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/thay-hai-lop-moi-lap-o-truc-sau.svg" alt="Khi chỉ thay một cặp lốp, khuyến nghị ngành lốp Hoa Kỳ là lắp cặp mới ở trục sau để giữ ổn định trên đường ướt; cần kiểm tra thêm yêu cầu của xe dẫn động AWD/4WD." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ ba bước xác nhận kích thước, đánh giá hệ dẫn động và vị trí lắp cặp lốp mới.</figcaption>
+</figure>
+
 
 Trên mặt đường ướt, nếu lốp sau có độ bám thấp hơn đáng kể, đuôi xe có thể mất ổn định khi vào cua hoặc đổi hướng. Hiện tượng oversteer xảy ra khi phần đuôi xe xoay nhiều hơn dự kiến so với góc đánh lái. Người lái phổ thông thường khó kiểm soát tình huống này hơn khi xe đã trượt.
 

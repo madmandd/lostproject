@@ -2,6 +2,28 @@
 
 Version 1.0 · 23 December 2026
 
+## Re-audit snapshot · 25 December 2026
+
+This current snapshot supersedes the historical seven-article baseline below.
+
+- **Published articles:** 41 total — 38 tyre articles and 3 maintenance articles.
+- **New articles in this revision:** 6 — puncture repair limits, wheel balancing vs alignment, TPMS after tyre replacement, directional/asymmetric mounting, new-tyre handover checks, and post-pothole inspection.
+- **In-body visuals:** 41/41 published articles now include exactly one unique local figure in the article body, separate from the cover. Thirty-seven are original article-specific SVG technical diagrams; four are local WebP photographs sourced from Unsplash with photographer and source-page records.
+- **Image source handling:** photographs are downloaded to the repository by the image-sync workflow and are not hotlinked at runtime. Captions identify stock photographs as illustrative, not evidence of LOSTPROJECT customer work.
+- **Publication gate:** the build validator requires at least three claim-scoped references per published article, one local in-body image with non-empty alt text and caption, distinct cover and body paths, no repeated body-image path, and existing built assets.
+- **Audit result:** the initial 35 published articles had no inline body figure. This has been remediated. Existing article slugs were preserved; six new stable slugs are added. The existing taxonomy, search index, archive and related-article generation remain data-driven.
+
+### Newly published articles
+
+| Topic | Slug |
+|---|---|
+| Proper tyre puncture repair | `va-lop-o-to-dung-quy-trinh` |
+| Wheel balancing vs wheel alignment | `can-bang-dong-va-can-chinh-goc-dat-banh` |
+| TPMS after tyre replacement | `tpms-sau-khi-thay-lop` |
+| Directional vs asymmetric mounting | `lop-directional-va-asymmetric-lap-dung-chieu` |
+| New tyre handover checklist | `kiem-tra-lop-moi-truoc-khi-lap` |
+| Checks after hitting a pothole | `sau-khi-sap-o-ga-can-kiem-tra-gi` |
+
 ## Scope
 
 Audited every Markdown article with `status: published` in `lostproject-site/src/content/articles/`. At the start of this revision there were seven articles: four about tyres and three about maintenance. All seven have been rewritten in place, preserving their slugs and URLs.

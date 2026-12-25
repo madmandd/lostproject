@@ -37,6 +37,12 @@ sources:
 
 H/T (Highway Terrain) thiên về đường nhựa, đường phố và cao tốc. A/T (All Terrain) hướng tới khả năng sử dụng hỗn hợp giữa đường nhựa và bề mặt như sỏi, đất, đường công trường hoặc địa hình nhẹ.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/lop-suv-ht-vs-at.svg" alt="H/T ưu tiên sử dụng đường nhựa; A/T hướng đến phạm vi hỗn hợp rộng hơn, nhưng mỗi mã lốp có đặc tính riêng." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ đối chiếu lốp thiên đường nhựa và lốp địa hình hỗn hợp.</figcaption>
+</figure>
+
+
 SUV là kiểu thân xe, không tự quyết định lốp phải dùng. Một chiếc SUV chạy phố và cao tốc gần như toàn thời gian có thể phù hợp với lốp H/T hơn A/T.
 
 ## So sánh nhanh

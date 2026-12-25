@@ -6,7 +6,7 @@ category: tires
 topicGroup: tire-maintenance
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/dao-lop-dinh-ky-khi-nao-va-the-nao.svg"
 coverAlt: "Bộ lốp ô tô được xếp trong khu vực kiểm tra và bảo dưỡng"
 author: "LostProject Editorial"
@@ -38,6 +38,12 @@ sources:
 ## Đảo lốp để làm gì?
 
 Đảo lốp là việc chuyển vị trí bánh theo một sơ đồ phù hợp nhằm phân bố lại tốc độ mòn giữa các lốp. Trên xe dẫn động cầu trước, lốp trước thường chịu đồng thời lực lái, phanh và truyền động nên có thể mòn nhanh hơn. Xe dẫn động cầu sau hoặc AWD có quy luật tải và mòn khác.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/dao-lop-dinh-ky-khi-nao-va-the-nao.svg" alt="Việc đảo lốp phụ thuộc sơ đồ dẫn động, thiết kế gai, kích thước trước/sau và chỉ dẫn của nhà sản xuất xe." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ ba bước: kiểm tra cấu hình, đối chiếu sơ đồ đảo lốp và xác nhận áp suất sau khi đổi vị trí.</figcaption>
+</figure>
+
 
 Đảo đúng thời điểm giúp bộ lốp mòn đồng đều hơn, duy trì cảm giác lái cân bằng và tránh tình trạng hai bánh trên cùng xe chênh lệch độ sâu gai quá lớn.
 

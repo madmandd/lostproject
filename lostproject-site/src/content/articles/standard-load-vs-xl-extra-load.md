@@ -37,6 +37,12 @@ sources:
 
 SL (Standard Load) là cấu hình tải tiêu chuẩn của một kích thước lốp. XL (Extra Load) là cấu hình được thiết kế để chịu tải cao hơn trong điều kiện áp suất tương ứng. Hai lốp có cùng kích thước danh nghĩa nhưng ký hiệu tải khác nhau không nhất thiết giống nhau về kết cấu hoặc khả năng tải.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/standard-load-vs-xl-extra-load.svg" alt="XL không có nghĩa là cứ bơm áp suất cao hơn tùy ý; khả năng tải phải được đối chiếu theo bảng tải và áp suất tương ứng." width="1200" height="675" loading="lazy" />
+  <figcaption>Minh họa ký hiệu tải và nhắc việc đối chiếu đúng bảng thông số nhà sản xuất.</figcaption>
+</figure>
+
+
 XL không phải một cấp chất lượng cao hơn SL. Nó là thông tin kỹ thuật về khả năng tải và áp suất.
 
 ## So sánh nhanh

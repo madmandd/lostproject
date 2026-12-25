@@ -37,6 +37,12 @@ sources:
 
 Nhãn EU ghi mức external rolling noise: tiếng ồn lốp phát ra bên ngoài khi xe chạy qua vị trí micro đo. Mức này được biểu thị bằng dB(A) và phân loại theo quy định.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/nhan-do-on-lop-eu-vs-do-on-trong-cabin.svg" alt="Nhãn tiếng ồn ngoài xe theo quy trình tiêu chuẩn không trực tiếp mô tả toàn bộ âm thanh người ngồi trong cabin cảm nhận." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ phân biệt phép đo tiếng ồn bên ngoài và tiếng ồn truyền vào cabin.</figcaption>
+</figure>
+
+
 Đây là thông tin có ích về tác động tiếng ồn ra môi trường, nhưng không phải một phép đo trực tiếp tiếng ồn trong cabin.
 
 ## Tiếng ồn trong cabin còn những nguồn nào?

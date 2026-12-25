@@ -6,7 +6,7 @@ category: tires
 topicGroup: selection
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/michelin-primacy-5-vs-continental-ultracontact-uc7.svg"
 coverAlt: "Hai mẫu lốp touring được đặt cạnh nhau trong bài so sánh"
 author: "LostProject Editorial"
@@ -41,6 +41,12 @@ sources:
 ## Hai mẫu touring không có nghĩa là hai bản sao
 
 Michelin Primacy 5 và Continental UltraContact UC7 cùng nằm trong nhóm lốp hướng đến xe du lịch sử dụng hằng ngày, nhưng nhà sản xuất mô tả các ưu tiên kỹ thuật khác nhau.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/michelin-primacy-5-vs-continental-ultracontact-uc7.svg" alt="Đối chiếu Primacy 5 và UC7 cần xem tiêu chí an toàn, độ bền và kích thước thử thay vì kết luận từ thương hiệu." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ đặt hai dòng touring cạnh nhau để so tiêu chí sử dụng.</figcaption>
+</figure>
+
 
 Michelin tập trung vào trải nghiệm êm ái, tuổi thọ, an toàn bền bỉ trên đường ướt và khả năng sử dụng trên xe điện. Continental giới thiệu UC7 với bộ công nghệ Confidence+, gồm rãnh thoát nước Aqua Channel Advanced, Noise Breaker 3.0 và hợp chất Diamond Compound.
 

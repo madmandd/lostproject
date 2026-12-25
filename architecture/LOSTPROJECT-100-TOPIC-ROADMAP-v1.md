@@ -4,13 +4,28 @@ Phiên bản 1.0 · 23/12/2026
 
 ## Cách dùng
 
-Đây là bản đồ biên tập và tăng trưởng nội dung, không phải lịch tự động xuất bản 100 bài. Bảy chủ đề đầu là các bài hiện có và được rà soát/viết lại trong đợt audit này. Các chủ đề 08–100 là backlog; mỗi bài phải qua nghiên cứu nguồn, đối chiếu đúng ứng dụng và CI trước khi chuyển sang `published`.
+Đây là bản đồ biên tập và tăng trưởng nội dung, không phải lịch tự động xuất bản 100 bài. Thư viện hiện có 41 bài `published` (38 bài về lốp, 3 bài bảo dưỡng). Bản roadmap vẫn là khung ưu tiên, không phải lịch xuất bản hàng loạt; các chủ đề đã có bài tương ứng được ghi nhận bên dưới. Mỗi bài mới phải qua nghiên cứu nguồn, đối chiếu đúng ứng dụng và CI trước khi chuyển sang `published`.
 
 **Mã ý định:** A = thu hút người có vấn đề/câu hỏi; T = xây niềm tin bằng giải thích và bằng chứng; C = hỗ trợ quyết định mua/sửa/chọn dịch vụ; R = chăm sóc sau mua/sau dịch vụ và quay lại.
 
 **Ưu tiên:** P0 = rủi ro an toàn/chi phí lớn hoặc nhu cầu quyết định cao; P1 = giá trị rõ nhưng ít cấp bách hơn; P2 = chủ đề ngách, chỉ triển khai khi có nguồn và bối cảnh phù hợp.
 
 Không dùng marketing để tạo nỗi sợ giả, tự khen dịch vụ, dựng review, bịa giá hoặc biến bài kiến thức thành quảng cáo. CTA tốt là bước kiểm tra, tài liệu cần xem, câu hỏi cần hỏi xưởng hoặc tiêu chí ra quyết định.
+
+### Trạng thái triển khai tại 25/12/2026
+
+| Mục đã triển khai | Bài viết |
+|---|---|
+| Kiểm tra và chọn lốp mới | `kiem-tra-lop-moi-truoc-khi-lap` |
+| Vá lốp đúng vùng và giới hạn sửa chữa | `va-lop-o-to-dung-quy-trinh` |
+| Cân bằng động và góc đặt bánh | `can-bang-dong-va-can-chinh-goc-dat-banh` |
+| TPMS sau khi thay lốp | `tpms-sau-khi-thay-lop` |
+| Lắp directional và asymmetric | `lop-directional-va-asymmetric-lap-dung-chieu` |
+| Kiểm tra sau va chạm ổ gà | `sau-khi-sap-o-ga-can-kiem-tra-gi` |
+| Thay một/cặp lốp, vị trí lắp cặp mới | `thay-hai-lop-moi-lap-o-truc-sau` |
+| Áp suất, mã kích thước, OE, run-flat, mòn và aquaplaning | Các bài hiện có trong nhóm `tires` |
+
+Tình trạng hình ảnh: 41/41 bài có một ảnh nội dung riêng, khác cover, lưu cục bộ và có alt text/chú thích; gồm sơ đồ kỹ thuật biên tập và ảnh Unsplash đã lưu WebP với tác giả/trang nguồn trong asset register. Bộ xác minh kiểm tra ảnh không lặp, đủ nguồn và đường dẫn ảnh tồn tại trước khi build được chấp nhận.
 
 ## Danh mục 100 chủ đề
 

@@ -6,7 +6,7 @@ category: tires
 topicGroup: selection
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/bridgestone-turanza-6-vs-potenza-sport.svg"
 coverAlt: "Lốp Bridgestone được đặt cạnh nhau để so sánh mục tiêu sử dụng"
 author: "LostProject Editorial"
@@ -39,6 +39,12 @@ sources:
 ## Hai cái tên, hai mục tiêu sản phẩm
 
 Turanza 6 và Potenza Sport có thể cùng xuất hiện trong danh mục Bridgestone nhưng không được phát triển để phục vụ cùng một kiểu người lái.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/bridgestone-turanza-6-vs-potenza-sport.svg" alt="Turanza và Potenza thuộc hai định hướng sản phẩm khác nhau; cần so theo mục tiêu sử dụng, không chỉ theo thương hiệu." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ đối chiếu hai định hướng lốp touring và hiệu năng cao.</figcaption>
+</figure>
+
 
 Turanza là dòng touring. Bridgestone giới thiệu Turanza 6 theo hướng êm ái, giảm tiếng ồn, giảm rung và cải thiện hiệu quả sử dụng. Potenza Sport thuộc nhóm performance summer, dành cho người ưu tiên độ bám và khả năng kiểm soát khi vận hành thể thao.
 

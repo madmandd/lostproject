@@ -65,6 +65,7 @@ const required = [
   'bai-viet/bao-gia-lop-gia-tron-goi-va-chi-phi-lap/index.html',
   'bai-viet/lop-cao-cap-vs-tam-trung-chi-phi-moi-km/index.html',
 ];
+required.push(...["assets/images/knowledge/cover-va-lop-o-to.svg","assets/images/knowledge/cover-can-bang-va-alignment.svg","assets/images/knowledge/cover-tpms-sau-thay-lop.svg","assets/images/knowledge/cover-directional-asymmetric.svg","assets/images/knowledge/cover-kiem-tra-lop-moi.svg","assets/images/knowledge/cover-sau-khi-sap-o-ga.svg","assets/images/knowledge/body/ap-suat-lop-khong-lay-theo-hong-lop.svg","assets/images/knowledge/body/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.svg","assets/images/knowledge/body/bridgestone-turanza-6-vs-potenza-sport.svg","assets/images/knowledge/body/bridgestone-turanza-6-vs-t005a.svg","assets/images/knowledge/body/chon-lop-theo-di-pho-hay-cao-toc.svg","assets/images/knowledge/body/cong-nghe-foam-giam-on-lop-xe.svg","assets/images/knowledge/body/continental-sportcontact-7-vs-michelin-pilot-sport-5.svg","assets/images/knowledge/body/continental-uc7-vs-hankook-ventus-prime4.svg","assets/images/knowledge/body/dao-lop-dinh-ky-khi-nao-va-the-nao.svg","assets/images/knowledge/body/dau-phanh-hut-am-va-thoi-diem-thay.svg","assets/images/knowledge/body/do-bam-duong-uot-vs-luc-can-lan.svg","assets/images/knowledge/body/doc-bai-test-lop-doc-lap-va-quang-cao-hang.svg","assets/images/knowledge/body/doc-thong-so-lop-205-55-r16.svg","assets/images/knowledge/body/dung-chon-lop-chi-vi-thuong-hieu.svg","assets/images/knowledge/body/goodyear-efficientgrip-performance-2-vs-primacy-5.svg","assets/images/knowledge/body/hankook-ventus-prime4-vs-s1-evo3.svg","assets/images/knowledge/body/hydroplaning-vi-sao-xe-truot-nuoc.svg","assets/images/knowledge/body/ky-hieu-oe-homologation-lop-xe.svg","assets/images/knowledge/body/lo-self-sealing-vs-bo-va-khan-cap.svg","assets/images/knowledge/body/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.svg","assets/images/knowledge/body/lop-dat-tien-co-phai-luon-tot-hon.svg","assets/images/knowledge/body/lop-mon-khi-nao-nen-thay.svg","assets/images/knowledge/body/lop-suv-ht-vs-at.svg","assets/images/knowledge/body/michelin-primacy-5-vs-bridgestone-turanza-6.svg","assets/images/knowledge/body/michelin-primacy-5-vs-continental-ultracontact-uc7.svg","assets/images/knowledge/body/michelin-primacy-5-vs-pilot-sport-5.svg","assets/images/knowledge/body/michelin-primacy-5-vs-primacy-4-plus.svg","assets/images/knowledge/body/nhan-do-on-lop-eu-vs-do-on-trong-cabin.svg","assets/images/knowledge/body/runflat-vs-lop-thuong.svg","assets/images/knowledge/body/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.svg","assets/images/knowledge/body/standard-load-vs-xl-extra-load.svg","assets/images/knowledge/body/thay-hai-lop-moi-lap-o-truc-sau.svg","assets/images/knowledge/body/utqg-vs-nhan-lop-eu.svg","assets/images/knowledge/body/can-bang-dong-va-can-chinh-goc-dat-banh.svg","assets/images/knowledge/body/tpms-sau-khi-thay-lop.svg","assets/images/knowledge/body/lop-directional-asymmetric-lap-dung-chieu.svg","assets/images/knowledge/body/sau-khi-sap-o-ga-can-kiem-tra-gi.svg","assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp","assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp","assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp","assets/images/knowledge/body/binh-nuoc-lam-mat.webp","bai-viet/va-lop-o-to-dung-quy-trinh/index.html","bai-viet/can-bang-dong-va-can-chinh-goc-dat-banh/index.html","bai-viet/tpms-sau-khi-thay-lop/index.html","bai-viet/lop-directional-va-asymmetric-lap-dung-chieu/index.html","bai-viet/kiem-tra-lop-moi-truoc-khi-lap/index.html","bai-viet/sau-khi-sap-o-ga-can-kiem-tra-gi/index.html"]);
 const missing = required.filter((file) => !fs.existsSync(path.join(root,file)));
 if (missing.length) { console.error('Missing build output:',missing); process.exit(1); }
 
@@ -145,28 +146,54 @@ const validTopicGroups = new Set([...taxonomySource.matchAll(/id:\s*'([^']+)'/g)
 const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), { withFileTypes: true }).filter((file) => file.isFile() && file.name.endsWith('.md')).map((file) => {
   const raw = fs.readFileSync(path.resolve('src/content/articles', file.name), 'utf8');
   if (!/^status: *published *$/m.test(raw)) return null;
+  const body = raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '');
   const category = raw.match(/^category: *([a-z]+) *$/m)?.[1] ?? '';
   const topicGroup = raw.match(/^topicGroup: *([a-z0-9-]+) *$/m)?.[1] ?? '';
   const slug = raw.match(/^slug: *"([^"]+)" *$/m)?.[1] ?? '';
   const tagLine = raw.match(/^tags: *\[([^\]]*)\] *$/m)?.[1] ?? '';
   const tags = [...tagLine.matchAll(/"([^"]+)"/g)].map((match) => match[1]);
   const coverImage = raw.match(/^coverImage: "([^"]+)" *$/m)?.[1] ?? '';
-  return { file: file.name, category, topicGroup, slug, tags, coverImage };
+  const sourceTitles = [...raw.matchAll(/^\s+- title: *.+$/gm)];
+  const sourceUrls = [...raw.matchAll(/^\s+url: *"([^"]+)" *$/gm)].map((match) => match[1]);
+  const sourceSupports = [...raw.matchAll(/^\s+supports: *.+$/gm)];
+  const inlineImageTags = [...body.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
+  const image = inlineImageTags[0] ?? '';
+  const bodyImage = image.match(/\bsrc="([^"]+)"/i)?.[1] ?? '';
+  const bodyAlt = image.match(/\balt="([^"]*)"/i)?.[1]?.trim() ?? '';
+  const hasFigureCaption = /<figcaption>\s*[^<]+<\/figcaption>/i.test(body);
+  return { file: file.name, category, topicGroup, slug, tags, coverImage, sourceCount: sourceTitles.length, sourceUrlCount: sourceUrls.length, sourceSupportCount: sourceSupports.length, sourceUrls, inlineImageCount: inlineImageTags.length, bodyImage, bodyAlt, hasFigureCaption };
 }).filter(Boolean);
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
 const taxonomyErrors = [];
 const coverUsage = new Map();
+const bodyImageUsage = new Map();
 for (const article of publishedArticles) {
   if (!['tires', 'maintenance', 'autocare', 'projects'].includes(article.category)) taxonomyErrors.push(`${article.file}: invalid category ${article.category}`);
   if (!validTopicGroups.has(article.topicGroup)) taxonomyErrors.push(`${article.file}: unknown topicGroup ${article.topicGroup}`);
   if (!article.slug || !article.tags.length || !article.coverImage) taxonomyErrors.push(`${article.file}: missing slug, tags or cover image`);
   if (article.coverImage) coverUsage.set(article.coverImage, [...(coverUsage.get(article.coverImage) || []), article.file]);
+  if (article.sourceCount < 3 || article.sourceUrlCount !== article.sourceCount || article.sourceSupportCount !== article.sourceCount || article.sourceUrls.some((url) => !/^https:\/\//.test(url))) taxonomyErrors.push(`${article.file}: requires at least three valid, claim-scoped source references`);
+  if (article.inlineImageCount !== 1 || !article.bodyImage || !article.bodyAlt || !article.hasFigureCaption) taxonomyErrors.push(`${article.file}: must include exactly one inline image with alt text and a figure caption`);
+  if (article.bodyImage) {
+    const local = article.bodyImage.match(/^\/lostproject\/(.+)$/);
+    if (!local) taxonomyErrors.push(`${article.file}: inline image must use a local /lostproject/ asset path`);
+    else {
+      const relative = local[1];
+      if (!fs.existsSync(path.join(root, relative))) taxonomyErrors.push(`${article.file}: inline image asset missing ${article.bodyImage}`);
+      if (article.coverImage && article.bodyImage.endsWith(`/${article.coverImage}`)) taxonomyErrors.push(`${article.file}: cover image reused as body illustration`);
+      bodyImageUsage.set(article.bodyImage, [...(bodyImageUsage.get(article.bodyImage) || []), article.file]);
+    }
+  }
+
   const indexed = articleSearchDocs.find((item) => new URL(item.url).pathname.endsWith(`/bai-viet/${article.slug}/`));
   if (!indexed || indexed.category !== article.category || indexed.topicGroup !== article.topicGroup) taxonomyErrors.push(`${article.file}: category/topic metadata missing from search index`);
   if (indexed && article.tags.some((tag) => !(indexed.tags || []).includes(tag))) taxonomyErrors.push(`${article.file}: one or more tags missing from search index`);
 }
 for (const [cover, files] of coverUsage.entries()) {
   if (files.length > 1) taxonomyErrors.push(`duplicate cover image ${cover}: ${files.join(', ')}`);
+}
+for (const [image, files] of bodyImageUsage.entries()) {
+  if (files.length > 1) taxonomyErrors.push(`duplicate in-body image ${image}: ${files.join(', ')}`);
 }
 if (taxonomyErrors.length) {
   console.error('Knowledge taxonomy/search checks failed:', taxonomyErrors);
@@ -195,7 +222,8 @@ const checks=[
  ['four main domains',/TIRES[\s\S]*AUTOCARE[\s\S]*MAINTENANCE[\s\S]*PROJECTS/i.test(home)],
  ['published articles match generated routes',articleDirs===publishedSourceCount],
  ['search index contains metadata for every published article',articleSearchDocs.length===publishedSourceCount],
- ['every published article has valid category, topic group, tags and a unique cover image',taxonomyErrors.length===0],
+ ['every published article has valid taxonomy, 3+ claim-scoped sources, and unique cover plus in-body images',taxonomyErrors.length===0],
+ ['every published article has one local in-body illustration with alt text and caption',publishedArticles.every(article=>article.inlineImageCount===1&&article.bodyImage&&article.bodyAlt&&article.hasFigureCaption)],
  ['robots points to sitemap',robots.includes('/lostproject/sitemap.xml')],
  ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
@@ -204,4 +232,4 @@ const checks=[
 ];
 const failed=checks.filter(([,passed])=>!passed);
 if(failed.length){console.error('Build checks failed:',failed.map(([name])=>name));if(canonicalMissing.length)console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));console.error('Sitemap URLs:',sitemapCount);process.exit(1);}
-console.log(`Build verification passed: ${required.length} required files, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs and ${checks.length} checks and zero broken internal links.`);
+console.log(`Build verification passed: ${required.length} required files, ${publishedSourceCount} published articles with unique inline illustrations, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs, ${checks.length} checks and zero broken internal links.`);

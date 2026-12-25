@@ -6,7 +6,7 @@ category: tires
 topicGroup: specifications
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/doc-thong-so-lop-205-55-r16.svg"
 coverAlt: "Cận cảnh thông số và bề mặt gai lốp ô tô"
 author: "LostProject Editorial"
@@ -38,6 +38,12 @@ sources:
 ## 205/55 R16 là gì?
 
 Một dòng thông số như **205/55 R16** mô tả kích thước danh nghĩa và cấu trúc của lốp. Đọc đúng từng phần giúp bạn loại bỏ các phương án không phù hợp trước khi so sánh thương hiệu hoặc giá bán.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/doc-thong-so-lop-205-55-r16.svg" alt="Dãy ký hiệu trên hông lốp mô tả kích thước và cấu trúc; tải trọng và tốc độ còn nằm ở phần ký hiệu dịch vụ tiếp theo." width="1200" height="675" loading="lazy" />
+  <figcaption>Minh họa vị trí đọc dãy thông số lốp và các phần tử chính trên hông lốp.</figcaption>
+</figure>
+
 
 | Ký hiệu | Ý nghĩa | Cần hiểu đúng |
 |---|---|---|

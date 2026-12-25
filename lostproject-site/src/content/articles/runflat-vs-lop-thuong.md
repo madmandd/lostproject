@@ -37,6 +37,12 @@ sources:
 
 Lốp run-flat được thiết kế để hỗ trợ xe tiếp tục di chuyển trong phạm vi giới hạn sau khi áp suất giảm nghiêm trọng. Một thiết kế phổ biến dùng thành lốp gia cường để chịu tải tạm thời khi lốp mất hơi.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/runflat-vs-lop-thuong.svg" alt="Run-flat có cấu trúc và giới hạn vận hành sau mất áp khác lốp thường; cần xác nhận xe có cấu hình phù hợp." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ so sánh cấu trúc lốp run-flat và lốp thông thường ở mức khái niệm.</figcaption>
+</figure>
+
+
 Lốp thường phụ thuộc nhiều hơn vào áp suất khí bên trong để nâng đỡ tải. Khi bị xì hơi, xe cần dừng ở vị trí an toàn và thay lốp hoặc gọi cứu hộ theo hướng dẫn.
 
 ## So sánh hai lựa chọn

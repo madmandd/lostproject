@@ -6,7 +6,7 @@ category: maintenance
 topicGroup: brake-fluid
 status: published
 pubDate: 2026-12-23
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/dau-phanh-hut-am-va-thoi-diem-thay.svg"
 coverAlt: "Khu vực kỹ thuật trong xưởng bảo dưỡng ô tô"
 author: "LostProject Editorial"
@@ -44,6 +44,12 @@ sources:
 ## DOT là phân cấp hiệu năng, không phải thang nâng cấp tùy ý
 
 Dầu phanh thủy lực phải truyền áp suất ổn định, chịu nhiệt, bảo vệ chi tiết kim loại và tương thích với vật liệu làm kín trong hệ thống. Chỉ nhìn chữ DOT hoặc một con số điểm sôi quảng cáo là chưa đủ để chọn.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/dau-phanh-hut-am-va-thoi-diem-thay.svg" alt="DOT 5 silicone và DOT 5.1 non-silicone không phải hai cấp dầu có thể tráo đổi tùy ý." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ nhấn mạnh khác biệt nền hóa học giữa DOT 5 silicone và DOT 5.1 non-silicone.</figcaption>
+</figure>
+
 
 Hai chỉ số cần hiểu:
 

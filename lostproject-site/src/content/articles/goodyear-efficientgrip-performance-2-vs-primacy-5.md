@@ -37,6 +37,12 @@ sources:
 
 Goodyear EfficientGrip Performance 2 và Michelin Primacy 5 đều nhắm tới người dùng xe du lịch muốn cân bằng giữa an toàn, tiện nghi và chi phí sử dụng. Tyre Reviews tổng hợp bốn bài thử có cả hai sản phẩm; kết quả tổng thể được chia đều, nhưng mỗi mẫu mạnh ở các chỉ tiêu khác nhau.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/goodyear-efficientgrip-performance-2-vs-primacy-5.svg" alt="So sánh hai dòng touring nên dựa trên kết quả thử nghiệm có cùng kích thước và không suy rộng từ tên dòng." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ so sánh hai dòng touring theo tiêu chí, không hàm ý thứ hạng tuyệt đối.</figcaption>
+</figure>
+
+
 Đây là ví dụ điển hình cho việc không nên dùng một điểm tổng hợp để thay cho nhu cầu cụ thể của người mua.
 
 ## Kết quả chung nói gì?

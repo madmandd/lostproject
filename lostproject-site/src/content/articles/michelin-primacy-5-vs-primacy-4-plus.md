@@ -37,6 +37,12 @@ sources:
 
 Primacy 4+ và Primacy 5 đều thuộc nhóm premium comfort/touring của Michelin. Primacy 5 là thế hệ kế nhiệm, được phát triển để duy trì sự thoải mái nhưng cải thiện thêm về tuổi thọ và khả năng phanh ướt khi lốp mòn theo công bố của hãng.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/michelin-primacy-5-vs-primacy-4-plus.svg" alt="Primacy 5 và Primacy 4+ cần được so theo thay đổi sản phẩm được công bố và dữ liệu cùng cỡ lốp, không mặc định đời mới luôn tốt hơn ở mọi mặt." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ đối chiếu hai thế hệ sản phẩm và nhắc người đọc xác nhận đúng mã lốp.</figcaption>
+</figure>
+
+
 Nếu bộ Primacy 4+ đang dùng còn đủ gai, không nứt, không phồng và vận hành bình thường, sự xuất hiện của Primacy 5 không phải lý do để thay sớm.
 
 ## Những cải tiến Michelin công bố

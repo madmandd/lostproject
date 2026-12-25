@@ -6,7 +6,7 @@ category: maintenance
 topicGroup: engine-oil
 status: published
 pubDate: 2026-12-23
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 coverImage: "assets/images/maintenance/maintenance-oil-change.webp"
 coverAlt: "Kỹ thuật viên kiểm tra và thay dầu động cơ"
 author: "LostProject Editorial"
@@ -36,6 +36,12 @@ sources:
 ## 5W-30 chỉ nói một phần
 
 SAE 5W-30 là cấp độ nhớt theo phân loại SAE J300. Nó không tự cho biết dầu có đạt mọi yêu cầu bảo vệ, xử lý khí thải hoặc phê duyệt của một động cơ cụ thể hay không.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp" alt="Kiểm tra mức dầu là một bước bảo dưỡng cơ bản; thông số dầu phù hợp vẫn phải lấy từ tài liệu của đúng động cơ." width="1200" height="675" loading="lazy" />
+  <figcaption>Ảnh minh họa thao tác kiểm tra que thăm dầu động cơ; không đại diện cho quy trình hay thông số của một mẫu xe cụ thể.</figcaption>
+</figure>
+
 
 Hai dầu cùng 5W-30 có thể khác cấp API, ACEA, thành phần phụ gia và phạm vi sử dụng. Vì vậy, không chọn dầu chỉ bằng cách nhìn số 0W-20, 5W-30 hay 5W-40.
 

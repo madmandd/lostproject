@@ -37,6 +37,12 @@ sources:
 
 Một bộ lốp cao cấp có giá đầu vào cao hơn nhưng có thể đạt tuổi thọ tốt hơn trong một số phép thử. Một mẫu tầm trung rẻ hơn nhưng có thể mòn nhanh hơn, hoặc có lực cản lăn khác. Muốn so sánh, cần dùng tổng chi phí sở hữu chứ không chỉ giá một chiếc.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.svg" alt="Chi phí mỗi kilomet phải dựa trên giá mua, quãng đường sử dụng thực tế và điều kiện vận hành, không chỉ lời quảng cáo tuổi thọ." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ minh họa cách tách giá mua, tuổi thọ sử dụng và chi phí quy đổi.</figcaption>
+</figure>
+
+
 Công thức đơn giản:
 
 **Chi phí lốp trên mỗi km = Tổng giá lắp đặt của bộ lốp ÷ Quãng đường sử dụng thực tế**

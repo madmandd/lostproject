@@ -107,3 +107,8 @@
 .article-taxonomy-topic{color:#d4dae1}
 .article-taxonomy-tag{color:#aeb8c3;font-weight:600}
 .article-taxonomy-tag:hover{border-color:var(--red);color:white}
+
+.article-body .article-inline-figure{margin:34px 0 42px;padding:10px;background:#10161d;border:1px solid #333d48;border-radius:8px;overflow:hidden}
+.article-body .article-inline-figure img{display:block;width:100%;height:auto;max-height:620px;aspect-ratio:16/9;object-fit:contain;background:#e9edf0;border-radius:4px}
+.article-body .article-inline-figure figcaption{padding:12px 8px 3px;color:#a3acb7;font-size:12px;line-height:1.6;letter-spacing:.01em}
+@media(max-width:780px){.article-body .article-inline-figure{margin:25px 0 30px;padding:7px}.article-body .article-inline-figure figcaption{font-size:11px;padding:9px 5px 2px}}

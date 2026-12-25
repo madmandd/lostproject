@@ -37,6 +37,12 @@ sources:
 
 OE là viết tắt của Original Equipment. Lốp OE/homologated là phiên bản được phát triển hoặc phê duyệt theo yêu cầu cụ thể của một nhà sản xuất xe. Nhà sản xuất lốp và hãng xe có thể cùng làm việc để điều chỉnh lốp theo trọng lượng, hệ thống treo, đặc tính lái và mục tiêu vận hành của một mẫu xe.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/ky-hieu-oe-homologation-lop-xe.svg" alt="Ký hiệu OE là dấu nhận diện phiên bản hoặc yêu cầu ứng dụng của hãng xe; vẫn cần đối chiếu kích thước và mã lốp." width="1200" height="675" loading="lazy" />
+  <figcaption>Minh họa vị trí ký hiệu trên hông lốp và những trường thông tin cần xác nhận.</figcaption>
+</figure>
+
+
 Một số dấu hiệu được dập trên hông lốp giúp nhận diện phiên bản đó. Chúng không phải thang xếp hạng chung giữa các thương hiệu.
 
 ## Các ký hiệu thường gặp

@@ -6,7 +6,7 @@ category: tires
 topicGroup: pressure
 status: published
 pubDate: 2026-12-23
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tire-pressure-monitoring.webp"
 coverAlt: "Lốp ô tô và hệ thống giám sát áp suất lốp"
 author: "LostProject Editorial"
@@ -36,6 +36,12 @@ sources:
 ## Tìm đúng con số trước khi cầm vòi bơm
 
 Mức áp suất cần dùng thường nằm trên tem Tire and Loading Information ở khu vực cửa người lái hoặc trong sách hướng dẫn. Vị trí và mức áp suất tùy mẫu xe, kích thước bánh và tải trọng.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/ap-suat-lop-khong-lay-theo-hong-lop.svg" alt="Áp suất cần được đối chiếu từ tem thông số trên xe và kiểm tra khi lốp nguội." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ phân biệt vị trí tra áp suất khuyến nghị trên xe với thao tác đo áp suất thực tế.</figcaption>
+</figure>
+
 
 Con số trên hông lốp thường thể hiện giới hạn áp suất tối đa của lốp trong điều kiện được quy định, không phải mặc định là mức bơm hằng ngày cho chiếc xe. Hãy ưu tiên tem xe và sổ tay.
 

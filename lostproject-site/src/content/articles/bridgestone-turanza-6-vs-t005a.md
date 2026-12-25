@@ -37,6 +37,12 @@ sources:
 
 Turanza 6 là thế hệ tiếp theo của Turanza T005A trong nhóm premium touring. Bridgestone cho biết hãng thay đổi hợp chất, hình dạng lốp và thiết kế gai, đồng thời áp dụng công nghệ ENLITEN để hướng tới cân bằng giữa tiện nghi, độ bám ướt và hiệu quả lăn.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/bridgestone-turanza-6-vs-t005a.svg" alt="So sánh thế hệ lốp cần dựa trên đúng kích thước, bài thử và thị trường phân phối." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ nhắc người đọc đối chiếu đúng kích thước và phiên bản trước khi so sánh.</figcaption>
+</figure>
+
+
 Câu hỏi người dùng nên đặt ra không chỉ là “đời mới tốt hơn bao nhiêu phần trăm?” mà là phần cải thiện nào được đo, đo ở kích thước nào và có áp dụng cho mã lốp đang định mua hay không.
 
 ## Các con số hãng công bố

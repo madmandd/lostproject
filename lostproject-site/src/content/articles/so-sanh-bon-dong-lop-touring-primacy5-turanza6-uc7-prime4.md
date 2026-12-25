@@ -40,6 +40,12 @@ sources:
 
 Michelin Primacy 5, Bridgestone Turanza 6, Continental UltraContact UC7 và Hankook Ventus Prime4 đều có thể nằm trong danh sách lốp touring cho xe du lịch. Tuy nhiên, tên phân khúc gần nhau không có nghĩa chúng có cùng cách cân bằng độ êm, độ bám ướt, tuổi thọ, tiếng ồn và hiệu quả lăn.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.svg" alt="Không có bảng xếp hạng chung cho mọi kích thước; bốn dòng touring phải được đặt trong cùng bài thử và cùng bối cảnh sử dụng." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ gom bốn dòng touring để nhấn mạnh việc so sánh theo tiêu chí cụ thể.</figcaption>
+</figure>
+
+
 Cách tư vấn đúng là nhìn mục tiêu của hãng, sau đó tìm dữ liệu độc lập của đúng kích thước và cấu hình.
 
 ## Bảng định hướng bốn dòng

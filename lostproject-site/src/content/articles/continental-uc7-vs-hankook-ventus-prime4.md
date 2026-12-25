@@ -6,7 +6,7 @@ category: tires
 topicGroup: selection
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/continental-uc7-vs-hankook-ventus-prime4.svg"
 coverAlt: "Lốp touring đặt cạnh nhau để kiểm tra và so sánh"
 author: "LostProject Editorial"
@@ -42,6 +42,12 @@ sources:
 ## Cùng nhóm sử dụng, khác thế hệ và khác cách định vị
 
 Continental UltraContact UC7 và Hankook Ventus Prime4 K135 đều hướng đến xe du lịch sử dụng trên đường nhựa, với sự cân bằng giữa an toàn, kiểm soát và tiện nghi.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/continental-uc7-vs-hankook-ventus-prime4.svg" alt="Tên dòng lốp không thay thế được dữ liệu thử nghiệm cùng kích thước và điều kiện." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ đặt hai dòng touring cạnh nhau để nhấn mạnh việc so sánh đúng điều kiện.</figcaption>
+</figure>
+
 
 Continental giới thiệu UC7 với Aqua Channel Advanced để hỗ trợ thoát nước, Noise Breaker 3.0 nhằm xử lý tiếng ồn trong rãnh gai và Diamond Compound để cân bằng độ bám, sự thoải mái và chống mài mòn.
 

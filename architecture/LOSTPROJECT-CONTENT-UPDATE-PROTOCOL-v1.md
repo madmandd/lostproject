@@ -11,8 +11,8 @@ Before drafting, apply `architecture/LOSTPROJECT-EDITORIAL-STANDARDS-v1.md`. Its
 3. Complete all required frontmatter fields.
 4. Set `status: draft` while editing; set `status: published` only after source and content checks.
 5. Choose exactly one primary category: `tires`, `maintenance`, `autocare`, or `projects`. Choose exactly one valid `topicGroup` id from `lostproject-site/src/data/knowledge-taxonomy.ts` within that category.
-6. Use an image stored under `lostproject-site/public/assets/images/`; do not use runtime Unsplash URLs.
-7. Add at least two credible source URLs where available, and explain exactly which claim each source supports. For vehicle-specific requirements, include the vehicle maker's own documentation.
+6. Use a distinct cover image and at least one distinct in-body illustration/photo stored under `lostproject-site/public/assets/images/`; do not use runtime Unsplash URLs. Every body figure needs descriptive alt text and a caption, and its asset must not be reused by another published article.
+7. Add at least three credible source URLs where available, and explain exactly which claim each source supports. Avoid padding the source list with references that do not support a material claim. For vehicle-specific requirements, include the vehicle maker's own documentation.
 8. Create a short-lived content branch from `main` (for example, `content/{slug}`).
 9. Commit the Markdown file to that branch and open a Pull Request targeting `main`.
 10. GitHub Actions builds and validates the site; merge only after the checks pass.
@@ -81,3 +81,14 @@ For an ordinary article request, ChatGPT should normally:
 - Update source / image registers as needed.
 - Avoid editing shared UI components unless the user requests a design change.
 - Check that the build succeeds and that the new route exists before reporting completion.
+
+## 3. In-body figure and image rules
+
+- A cover does not count as an in-body illustration. Every published article must contain at least one `<figure class="article-inline-figure">` within its Markdown body.
+- The body image must add explanatory value to the nearby section: a real subject photograph for inspection/workshop context, or an original diagram for structure, comparison, fitment, measurement or process.
+- Do not reuse a body-image asset across articles. Do not use the cover image again inside the article.
+- Every figure must include a concise descriptive `alt` and a visible `<figcaption>`. Captions must distinguish an explanatory schematic from a real photograph.
+- Stock photographs are illustrative only. Do not imply that they depict LOSTPROJECT work, a customer vehicle, a test result or a specific repair.
+- Keep an image-source record containing its photographer/creator, source page, license and local asset path. Store downloaded image files locally; do not hotlink from an external CDN.
+- Build verification rejects a published article with no body figure, an external image URL, a missing local asset, repeated body images, absent alt/caption or fewer than three scoped sources.
+

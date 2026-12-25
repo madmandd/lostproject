@@ -37,6 +37,12 @@ sources:
 
 Một bài test lốp chỉ mô tả kết quả của các mẫu được thử trong bộ điều kiện cụ thể. Cỡ lốp, xe thử, nhiệt độ, mặt đường, tải trọng và phương pháp đo đều ảnh hưởng kết quả.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/doc-bai-test-lop-doc-lap-va-quang-cao-hang.svg" alt="Một kết quả thử nghiệm chỉ có ý nghĩa khi đọc cùng kích thước, xe thử, điều kiện và phương pháp đo." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ các yếu tố cần kiểm tra trước khi diễn giải bảng xếp hạng lốp.</figcaption>
+</figure>
+
+
 Vì vậy, khi thấy mẫu X đứng thứ nhất, câu hỏi đầu tiên không phải “có nên mua không?” mà là “bài thử này áp dụng được đến đâu với chiếc xe của mình?”.
 
 ## Năm dữ liệu cần kiểm tra

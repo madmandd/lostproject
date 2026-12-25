@@ -6,7 +6,7 @@ category: maintenance
 topicGroup: coolant
 status: published
 pubDate: 2026-12-23
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/nuoc-lam-mat-khong-chon-theo-mau.svg"
 coverAlt: "Khu vực kỹ thuật bảo dưỡng hệ thống làm mát ô tô"
 author: "LostProject Editorial"
@@ -36,6 +36,12 @@ sources:
 ## Màu không phải mã kỹ thuật
 
 Nước làm mát có thể được nhuộm xanh, đỏ, hồng, vàng hoặc màu khác. Màu giúp nhận diện sản phẩm, nhưng không chứng minh công nghệ phụ gia, thành phần hoặc khả năng tương thích với xe.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/binh-nuoc-lam-mat.webp" alt="Nước làm mát cần được chọn theo thông số và phê duyệt của nhà sản xuất; màu sắc không phải tiêu chuẩn tương thích." width="1200" height="675" loading="lazy" />
+  <figcaption>Ảnh minh họa bình nước làm mát trong khoang động cơ; không dùng màu dung dịch để nhận diện tiêu chuẩn hóa học.</figcaption>
+</figure>
+
 
 BASF lưu ý màu coolant không cho biết đầy đủ tính chất hóa học/kỹ thuật. Hai sản phẩm cùng màu có thể khác tiêu chuẩn; hai sản phẩm khác màu cũng không thể bị kết luận là không tương thích chỉ bằng mắt. Căn cứ đúng là tiêu chuẩn hoặc mã phê duyệt nhà sản xuất xe yêu cầu.
 

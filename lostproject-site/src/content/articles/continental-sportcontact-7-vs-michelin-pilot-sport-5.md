@@ -6,7 +6,7 @@ category: tires
 topicGroup: selection
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/continental-sportcontact-7-vs-michelin-pilot-sport-5.svg"
 coverAlt: "Hai mẫu lốp hiệu năng cao được đặt cạnh nhau trong bài so sánh"
 author: "LostProject Editorial"
@@ -39,6 +39,12 @@ sources:
 ## Hai lốp thể thao, nhưng không có nghĩa một mẫu thắng mọi thứ
 
 Continental SportContact 7 và Michelin Pilot Sport 5 đều là lốp mùa hè hiệu năng cao cho đường công cộng. SportContact 7 nhấn mạnh độ bám, ổn định và phản ứng ở cả đường khô/ướt. Pilot Sport 5 tập trung cảm giác lái thể thao, phản hồi chính xác và tuổi thọ theo định hướng Michelin.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/continental-sportcontact-7-vs-michelin-pilot-sport-5.svg" alt="Hai mẫu UHP cần được đối chiếu theo cỡ lốp, điều kiện thử và ưu tiên lái xe cụ thể." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ đối chiếu hai lốp hiệu năng cao, không phải bảng xếp hạng sản phẩm.</figcaption>
+</figure>
+
 
 Điểm quan trọng là hai dòng này không chỉ khác logo. Cấu trúc, hợp chất, kích thước, tải trọng và mục tiêu thiết kế đều ảnh hưởng cách lốp hoạt động.
 

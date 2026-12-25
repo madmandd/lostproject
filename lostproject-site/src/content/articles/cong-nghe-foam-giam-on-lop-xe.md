@@ -37,6 +37,12 @@ sources:
 
 Khi xe chạy, lốp biến dạng và các khối gai liên tục tiếp xúc với mặt đường. Rung động được truyền qua lốp, mâm, hệ thống treo và thân xe. Không khí trong khoang lốp cũng có thể cộng hưởng, tạo ra tiếng ồn mà người ngồi trong cabin nghe thấy.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/cong-nghe-foam-giam-on-lop-xe.svg" alt="Foam tiêu âm nằm ở mặt trong lốp, khác với thiết kế gai hoặc hợp chất cao su làm thay đổi âm thanh khi lăn." width="1200" height="675" loading="lazy" />
+  <figcaption>Minh họa mặt cắt đơn giản vị trí lớp foam tiêu âm bên trong lốp.</figcaption>
+</figure>
+
+
 Vì vậy, giải pháp giảm ồn có thể tác động vào nhiều vị trí khác nhau: hình dạng gai, hợp chất, cấu trúc khối lốp hoặc lớp foam bên trong.
 
 ## Foam tiêu âm xử lý điều gì?

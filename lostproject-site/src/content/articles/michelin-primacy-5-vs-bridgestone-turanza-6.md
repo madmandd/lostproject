@@ -6,7 +6,7 @@ category: tires
 topicGroup: selection
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/michelin-primacy-5-vs-bridgestone-turanza-6.svg"
 coverAlt: "Các mẫu lốp ô tô touring được đặt cạnh nhau để đối chiếu"
 author: "LostProject Editorial"
@@ -39,6 +39,12 @@ sources:
 ## Hai dòng touring, hai cách cân bằng hiệu năng
 
 Michelin Primacy 5 và Bridgestone Turanza 6 đều hướng đến xe du lịch sử dụng hằng ngày. Người mua thường đặt hai mẫu này cạnh nhau vì đều quan tâm đến sự thoải mái, độ an toàn khi đi mưa và chi phí sử dụng lâu dài.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/michelin-primacy-5-vs-bridgestone-turanza-6.svg" alt="Kết quả thử nghiệm chung giúp so sánh xu hướng, nhưng không thay thế việc xác nhận đúng kích thước bán tại thị trường." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ so sánh hai dòng touring với nhắc nhở về điều kiện thử nghiệm.</figcaption>
+</figure>
+
 
 Điểm cần tránh là suy luận từ tên thương hiệu hoặc giá bán. Một dòng touring có thể cân bằng giữa phanh, ồn, độ mòn và lực cản lăn theo cách khác nhau; không mẫu nào mặc nhiên dẫn đầu mọi bài kiểm tra.
 

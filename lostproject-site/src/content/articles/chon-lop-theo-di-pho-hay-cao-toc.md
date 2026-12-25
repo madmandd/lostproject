@@ -37,6 +37,12 @@ sources:
 
 Một xe gia đình đi trong đô thị thường gặp dừng/chạy liên tục, mặt đường không đồng đều, vạch sơn ướt, nắp cống và ổ gà. Xe thường xuyên chạy cao tốc lại có thời gian vận hành liên tục ở tốc độ cao, tải nhiệt và yêu cầu ổn định khác.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/chon-lop-theo-di-pho-hay-cao-toc.svg" alt="Ưu tiên khi chọn lốp thay đổi theo kiểu hành trình, nhưng yêu cầu kích thước và tải trọng của xe vẫn là điều kiện bắt buộc." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ so sánh nhóm tiêu chí thường được cân nhắc khi chạy trong đô thị và đường trường.</figcaption>
+</figure>
+
+
 Không nhất thiết phải mua một dòng lốp chỉ vì tên gọi “city” hay “highway”. Quan trọng là chọn đúng kích thước, tải trọng và đặc tính phù hợp với kiểu vận hành chính.
 
 ## Nếu đi phố nhiều

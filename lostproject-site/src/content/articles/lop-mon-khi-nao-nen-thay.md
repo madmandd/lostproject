@@ -6,7 +6,7 @@ category: tires
 topicGroup: condition
 status: published
 pubDate: 2026-12-23
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 coverImage: "assets/images/tires/worn-tire.webp"
 coverAlt: "Bề mặt gai lốp đã qua sử dụng với các rãnh gai"
 author: "LostProject Editorial"
@@ -36,6 +36,12 @@ sources:
 ## Đừng quyết định chỉ bằng mắt
 
 Một lốp có thể chưa mòn hết gai nhưng đã có vấn đề ở hông, cấu trúc hoặc tuổi vật liệu. Ngược lại, một vết bẩn hoặc vết xước nông không tự động có nghĩa phải thay. Cần phân loại đúng dấu hiệu.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/lop-mon-khi-nao-nen-thay.svg" alt="Dấu vết mòn trên mặt lốp là dữ liệu để kiểm tra áp suất, góc đặt bánh và hệ thống treo, chứ không tự xác nhận duy nhất một nguyên nhân." width="1200" height="675" loading="lazy" />
+  <figcaption>Minh họa ba vùng mòn thường cần phân biệt khi kiểm tra lốp.</figcaption>
+</figure>
+
 
 ## Bốn bước kiểm tra tại chỗ
 

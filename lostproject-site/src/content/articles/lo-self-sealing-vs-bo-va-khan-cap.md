@@ -35,6 +35,12 @@ sources:
 
 Lốp self-sealing được tích hợp lớp vật liệu làm kín ở bên trong lốp. Khi vật nhọn xuyên vào vùng gai trong phạm vi thiết kế, vật liệu có thể bám quanh vật nhọn hoặc bịt đường rò khí.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/lo-self-sealing-vs-bo-va-khan-cap.svg" alt="Self-sealing và bộ vá khẩn cấp là hai giải pháp khác nhau; không thay thế việc kiểm tra bên trong lốp sau sự cố." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ đối chiếu cơ chế tự làm kín của lốp và giải pháp bơm/vá tạm thời.</figcaption>
+</figure>
+
+
 Bộ vá khẩn cấp thường gồm dung dịch bịt kín và máy bơm/thiết bị cấp hơi. Đây là giải pháp mang theo xe hoặc được cung cấp cùng xe trong một số cấu hình, dùng khi cần xử lý tạm thời.
 
 ## So sánh cơ chế

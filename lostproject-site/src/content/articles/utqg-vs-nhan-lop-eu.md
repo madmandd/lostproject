@@ -37,6 +37,12 @@ sources:
 
 UTQG (Uniform Tire Quality Grading) là hệ thống đánh giá của Hoa Kỳ gồm ba hạng mục: treadwear, traction và temperature. Nhãn lốp EU có bộ thông tin riêng như rolling resistance, wet grip và external rolling noise.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/utqg-vs-nhan-lop-eu.svg" alt="UTQG và nhãn EU khác nhau về mục đích, chỉ tiêu và cách áp dụng; không nên quy đổi thành một thứ hạng duy nhất." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ nhắc hai hệ thống đánh giá có phạm vi và phương pháp khác nhau.</figcaption>
+</figure>
+
+
 Hai hệ thống có mục tiêu cung cấp thông tin cho người mua, nhưng không cùng phương pháp hay cùng cách phân loại.
 
 ## Bảng so sánh

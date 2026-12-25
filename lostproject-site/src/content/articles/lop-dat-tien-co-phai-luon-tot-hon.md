@@ -6,7 +6,7 @@ category: tires
 topicGroup: selection
 status: published
 pubDate: 2026-12-23
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 coverImage: "assets/images/tires/tires-stack.webp"
 coverAlt: "Các lốp ô tô xếp cạnh nhau trong khu vực dịch vụ"
 author: "LostProject Editorial"
@@ -38,6 +38,12 @@ sources:
 ## Giá mua không phải kết quả thử nghiệm
 
 Giá bán phản ánh nhiều yếu tố: phân khúc, kích thước, nguồn cung, chi phí phân phối và định vị sản phẩm. Nó không tự chứng minh lốp phanh ngắn hơn, bám đường ướt tốt hơn hay bền hơn.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/lop-dat-tien-co-phai-luon-tot-hon.svg" alt="Một mẫu lốp đắt hơn không mặc nhiên phù hợp hơn nếu sai kích thước, chỉ số tải hoặc không đáp ứng ưu tiên sử dụng." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ nhắc các tiêu chí fitment, hiệu năng và chi phí cần đặt cạnh giá bán.</figcaption>
+</figure>
+
 
 Cũng không nên kết luận một mẫu lốp tốt chỉ vì thuộc thương hiệu nổi tiếng. Trong cùng một hãng, lốp touring, performance, SUV và dòng tiết kiệm năng lượng có thể theo đuổi những mục tiêu khác nhau.
 

@@ -6,7 +6,7 @@ category: tires
 topicGroup: selection
 status: published
 pubDate: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-25
 coverImage: "assets/images/knowledge/michelin-primacy-5-vs-pilot-sport-5.svg"
 coverAlt: "Các dòng lốp Michelin được đặt cạnh nhau để so sánh"
 author: "LostProject Editorial"
@@ -41,6 +41,12 @@ sources:
 ## Đây là so sánh giữa hai mục tiêu sử dụng
 
 Michelin Primacy 5 thuộc nhóm touring, ưu tiên trải nghiệm sử dụng hằng ngày, sự thoải mái và tuổi thọ. Michelin Pilot Sport 5 thuộc nhóm lốp thể thao đường phố, ưu tiên phản hồi lái, độ chính xác và khả năng truyền lực khi tăng tốc, phanh hoặc vào cua.
+
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/michelin-primacy-5-vs-pilot-sport-5.svg" alt="Primacy và Pilot Sport phục vụ hai ưu tiên khác nhau; chọn đúng còn phụ thuộc xe, cỡ lốp và cách lái." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ phân biệt định hướng touring và hiệu năng thể thao.</figcaption>
+</figure>
+
 
 Vì khác mục tiêu thiết kế, không nên hỏi mẫu nào tốt hơn một cách tuyệt đối. Câu hỏi đúng hơn là xe của bạn cần ưu tiên sự thư thái hay cảm giác lái thể thao?
 

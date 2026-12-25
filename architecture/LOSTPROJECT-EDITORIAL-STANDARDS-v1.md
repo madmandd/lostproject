@@ -36,7 +36,7 @@ Prefer the original document over an article that paraphrases it. Do not call a 
 
 - Every material technical claim must be traceable to a listed source.
 - Each source entry must say exactly which claim it supports.
-- Use at least two credible sources for safety-critical or maintenance claims when available; include the vehicle maker's instruction where specifications vary by model.
+- Use at least three credible, claim-scoped sources for safety-critical or maintenance claims when available; include the vehicle maker's instruction where specifications vary by model.
 - Distinguish universal mechanisms from model-specific instructions.
 - Never generalise one model, tyre size, engine, market, test year or operating condition to an entire product family.
 - Do not invent measurements, service intervals, torque values, failure rates, rankings, customer outcomes, prices, stock, warranties or workshop procedures.
@@ -88,3 +88,12 @@ An article may be marked `published` only after:
 - build, route, image and internal-link checks pass.
 
 If a claim cannot be verified, remove it, narrow it, or leave the article as a draft.
+
+## Visual evidence and image integrity
+
+- Every published article requires a distinct cover and at least one relevant in-body figure. The cover is not a substitute for an illustration beside the explanation.
+- Prefer a real, accurately sourced photograph when the subject is a physical component, inspection or workshop operation. Use original diagrams when they explain an invisible mechanism, fitment rule, comparison or diagnostic sequence more clearly than a stock photo.
+- Keep body-image assets unique across published articles and separate from their covers. Provide descriptive alt text and a caption that states what the figure does and does not establish.
+- Record photographer/creator, source page and license for external photographs. Store optimized copies in the repository and never hotlink remote image URLs at runtime.
+- Never present stock photographs as a record of LOSTPROJECT work or present a schematic as measured test data. Label illustrative images accordingly.
+

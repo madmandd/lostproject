@@ -37,6 +37,12 @@ sources:
 
 Độ bám đường ướt (wet grip) phản ánh khả năng lốp tạo lực phanh trên mặt đường ướt trong phép thử tiêu chuẩn. Lực cản lăn (rolling resistance) thể hiện năng lượng bị tiêu hao khi lốp biến dạng và lăn trên mặt đường.
 
+<figure class="article-inline-figure">
+  <img src="/lostproject/assets/images/knowledge/body/do-bam-duong-uot-vs-luc-can-lan.svg" alt="Độ bám trên đường ướt và lực cản lăn là hai nhóm tiêu chí khác nhau, cần đánh giá cùng nhau." width="1200" height="675" loading="lazy" />
+  <figcaption>Sơ đồ hai mục tiêu hiệu năng cần cân bằng khi phát triển và lựa chọn lốp.</figcaption>
+</figure>
+
+
 Lốp cần cân bằng cả hai. Độ bám ướt liên quan trực tiếp tới khả năng dừng xe; lực cản lăn liên quan mức năng lượng cần để duy trì chuyển động, từ đó ảnh hưởng tiêu hao nhiên liệu hoặc tầm hoạt động xe điện.
 
 ## Nhãn EU thể hiện gì?
