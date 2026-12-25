@@ -295,7 +295,7 @@ Three of the 13 articles from the previous backlog have now been substantively r
 ## Knowledge technical depth batch 5 · 26 December 2026
 
 **Working branch:** `content/technical-depth-batch-5`  
-**Status:** [PR #16](https://github.com/madmandd/lostproject/pull/16) is open; CI run [51830274389](https://github.com/madmandd/lostproject/actions/runs/51830274389) is queued for build/verification.
+**Status:** merged and deployed in [PR #16](https://github.com/madmandd/lostproject/pull/16), merge commit `2a9ce5dc6f0bbf4927250ae281c30277bd228a96`. PR CI passed on the latest head in [run 51830324261](https://github.com/madmandd/lostproject/actions/runs/51830324261); post-merge main CI [51831332788](https://github.com/madmandd/lostproject/actions/runs/51831332788), combined deployment [51831332819](https://github.com/madmandd/lostproject/actions/runs/51831332819) and Pages deployment [51831330945](https://github.com/madmandd/lostproject/actions/runs/51831330945) all passed.
 
 | Article slug | Editorial and technical additions |
 |---|---|
@@ -312,3 +312,8 @@ Three of the 13 articles from the previous backlog have now been substantively r
 - Existing public slugs, taxonomy, cover images and unique article collage paths are preserved. No image source/map changes are included in this content-only branch.
 
 If this batch is accepted, cumulative substantive rewrites move from **33/46 to 36/46**; the remaining formal backlog moves from **13 to 10**. Do not count the oil-standard correction in batch 4 as an additional article; it was already rewritten in batch 2.
+
+
+## Batch 5 production verification · 26 December 2026
+
+PR #16 is merged and deployed on main commit `2a9ce5dc6f0bbf4927250ae281c30277bd228a96`. The three article rewrites passed latest-head PR CI (run 51830324261, attempt 2), post-merge LOSTPROJECT CI (51831332788), combined LOSTPROJECT/TIRE HUB deployment (51831332819) and GitHub Pages deployment (51831330945). Cumulative substantive depth rewrites: **36/46**. Formal remaining backlog: **10**. Preserve the source-specific limitations and image rules recorded in the batch 5 section above.
