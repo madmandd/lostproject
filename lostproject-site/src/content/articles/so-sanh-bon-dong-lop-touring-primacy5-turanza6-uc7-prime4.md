@@ -12,7 +12,7 @@ coverAlt: "Các bộ lốp ô tô được xếp trong khu vực dịch vụ"
 author: "LostProject Editorial"
 readingTime: "9 phút đọc"
 tags: ["Michelin", "Bridgestone", "Continental", "Hankook", "touring", "so sánh lốp"]
-featured: true
+featured: false
 facebookCopy: |
   Primacy 5, Turanza 6, Continental UC7 hay Hankook Prime4?
 
