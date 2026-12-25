@@ -6,17 +6,22 @@ Version 1.0 · 23 December 2026
 
 This current snapshot supersedes the historical seven-article baseline below.
 
-- **Published articles:** 41 total — 38 tyre articles and 3 maintenance articles.
-- **New articles in this revision:** 6 — puncture repair limits, wheel balancing vs alignment, TPMS after tyre replacement, directional/asymmetric mounting, new-tyre handover checks, and post-pothole inspection.
-- **In-body visuals (latest state after the 25 December final-photo pass):** 41/41 published articles include exactly one unique, local, article-specific three-photo documentary collage in the article body, separate from the cover. The collages are generated as 1600 × 900 WebP files from three different source photographs per article. The photo map contains 41 valid article entries and 23 source-photo records. The earlier 37-SVG/4-photograph count describes a previous state and is no longer current.
+- **Published articles:** 46 total — 38 tyre articles and 8 maintenance articles.
+- **New articles in this revision:** 11 across the two latest content batches — six tyre-service/inspection guides and five technical guides covering dyno measurement, ECU remapping, exhaust architecture, muffler design, and the 2027 emissions-inspection timeline.
+- **In-body visuals (latest state after the 25 December exhaust/performance pass):** 46/46 published articles include exactly one unique, local, article-specific three-photo documentary collage in the article body, separate from the cover. The collages are generated as 1600 × 900 WebP files from three different source photographs per article. The photo map contains 46 valid article entries and 27 source-photo records; the broader image-source manifest contains 35 local asset records.
 - **Image source handling:** photographs are downloaded to the repository by the image-sync workflow and are not hotlinked at runtime. Captions identify stock photographs as illustrative, not evidence of LOSTPROJECT customer work.
 - **Publication gate:** the build validator requires at least three claim-scoped references per published article, one local in-body image with non-empty alt text and caption, distinct cover and body paths, no repeated body-image path, and existing built assets.
-- **Audit result:** the initial 35 published articles had no inline body figure. This has been remediated. Existing article slugs were preserved; six new stable slugs are added. The existing taxonomy, search index, archive and related-article generation remain data-driven.
+- **Audit result:** the initial 35 published articles had no inline body figure. This has been remediated. Existing article slugs were preserved; the two subsequent batches added eleven stable slugs. The existing taxonomy, search index, archive and related-article generation remain data-driven.
 
 ### Newly published articles
 
 | Topic | Slug |
 |---|---|
+| Dyno, WHP/BHP and reading the power curve | `do-cong-suat-o-to-whp-bhp-dyno` |
+| ECU remapping and Stage 1 validation | `remap-ecu-stage-1-quy-trinh-do-kiem` |
+| Exhaust-system components and functions | `cau-truc-he-thong-xa-o-to-catalytic-resonator-muffler` |
+| Muffler acoustic design and fabrication QA | `thiet-ke-che-tao-bau-giam-thanh-o-to` |
+| 2027 in-use emissions inspection and exhaust checks | `kiem-dinh-khi-thai-o-to-2027-he-thong-xa` |
 | Proper tyre puncture repair | `va-lop-o-to-dung-quy-trinh` |
 | Wheel balancing vs wheel alignment | `can-bang-dong-va-can-chinh-goc-dat-banh` |
 | TPMS after tyre replacement | `tpms-sau-khi-thay-lop` |
@@ -41,6 +46,10 @@ The aim was not to increase article length. It was to separate overlapping searc
 | Chọn dầu động cơ | Earlier version introduced SAE/API/ACEA but did not make the selection sequence actionable enough. | Added the three-layer matching method (SAE, performance category, OEM approval), API gasoline/diesel caveat, top-up guidance and causes that must not be masked by thicker oil. |
 | DOT 3/4/5/5.1 | Earlier version was too generic; it omitted the crucial DOT 5 silicone vs DOT 5.1 non-silicone distinction, DOT 4 LV and measurement limits. | Rebuilt from scratch. Added FMVSS 116 minimum values only for grades it specifies, ATE product-specific low-viscosity data, DOT 5/5.1 distinction, OEM-specificity and test-method caveats. |
 | Chọn nước làm mát | Earlier version said colour is not enough but lacked a practical coolant selection process and leaned on generic intervals. | Added manufacturer approval/specification lookup, premix vs concentrate, compatibility checks, leak diagnosis and hot-system safety. Removed universal change interval claims. |
+
+## Engine performance and exhaust content scope
+
+The five new articles create two topic groups: `performance` and `exhaust`, both under the `maintenance` category. They distinguish measurement of engine output, ECU calibration, exhaust after-treatment and noise silencing. The editorial boundary is to explain diagnosis, design, quality control and road-use compliance; not to provide universal tune values, delete emissions controls, defeat OBD monitoring or claim unsupported power gains. Muffler fabrication is framed around drawing control, material traceability, fitment, leak/rattle checks, acoustic performance and pressure verification, with vehicle-specific dimensions left to validated engineering work.
 
 ## Publication integrity
 
