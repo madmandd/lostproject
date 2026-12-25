@@ -11,7 +11,7 @@ coverImage: "assets/images/tires/tires-stack.webp"
 coverAlt: "Các bộ lốp ô tô được xếp trong khu vực dịch vụ"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["SUV", "Highway Terrain", "All Terrain", "H/T", "A/T", "lốp địa hình"]
+tags: ["SUV", "H/T", "A/T", "Highway Terrain", "All Terrain"]
 featured: false
 facebookCopy: |
   SUV không có nghĩa bắt buộc phải dùng lốp A/T.
