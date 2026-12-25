@@ -2,6 +2,10 @@
 
 LOSTPROJECT là thư viện nội dung và dự án xoay quanh lốp xe, chăm sóc xe, bảo dưỡng và trải nghiệm ô tô. Website sử dụng Astro và được triển khai tĩnh bằng GitHub Pages.
 
+## Điểm bắt đầu cho ChatGPT / người tiếp quản
+
+Đọc [`PROJECT-HANDOFF.md`](PROJECT-HANDOFF.md) trước khi thay đổi mã nguồn hoặc nội dung. Tài liệu này ghi nhận repository/branch chính, kiến trúc, trạng thái Knowledge, pipeline hình ảnh, tiêu chuẩn biên tập, quy trình build và các giới hạn vận hành tại 25/12/2026.
+
 ## Khu vực chính
 
 - **Kiến thức:** https://madmandd.github.io/lostproject/knowledge/
