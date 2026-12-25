@@ -85,7 +85,7 @@ Every Autocare article must have a topic-relevant local photographic cover and t
 - Collage/social generator: `lostproject-site/scripts/build-knowledge-photo-collages.py`.
 - The current download workflow contains explicit download commands. For each new source, update the source manifest, photo map and the workflow's approved download step; do not assume it dynamically downloads every JSON record.
 - Keep original photographs locally as optimized WebP files. Do not hotlink Unsplash or other remote image CDNs at runtime.
-- Add one new photo-map entry keyed by the final stable article slug. Choose one cover key and exactly three distinct tile keys. Make sure the selected photographs exist in the source manifest and are downloaded by the workflow.
+- Add one new photo-map entry keyed by the final stable article slug. Choose one cover key and exactly three distinct tile photo keys. Make sure the selected photographs exist in the source manifest and are downloaded by the workflow.
 - The generator builds the unique 1600×900 WebP body collage at `assets/images/knowledge/editorial/{slug}.webp` and a unique 1200×630 JPEG social preview at `assets/images/social/{slug}.jpg`.
 - The Markdown body must contain exactly one inline `<img>` within the required figure, with a descriptive Vietnamese `alt`, a visible `<figcaption>`, source/photographer links and an explicit illustrative-photo disclaimer.
 - The current verifier requires exactly one inline image, unique collage path, local `/lostproject/assets/images/knowledge/editorial/{slug}.webp` path, local cover, caption/alt, and the unique social JPEG/OG metadata. Do not add a second body `<img>` or change the figure class/path without changing and reviewing the verifier and templates as a separate code task.
