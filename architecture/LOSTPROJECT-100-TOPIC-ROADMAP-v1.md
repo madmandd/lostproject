@@ -4,7 +4,7 @@ Phiên bản 1.0 · 23/12/2026
 
 ## Cách dùng
 
-Đây là bản đồ biên tập và tăng trưởng nội dung, không phải lịch tự động xuất bản 100 bài. Thư viện hiện có 47 bài `published` (38 bài về lốp, 8 bài bảo dưỡng và 1 bài chăm sóc xe). Bản roadmap vẫn là khung ưu tiên, không phải lịch xuất bản hàng loạt; các chủ đề đã có bài tương ứng được ghi nhận bên dưới. Mỗi bài mới phải qua nghiên cứu nguồn, đối chiếu đúng ứng dụng và CI trước khi chuyển sang `published`.
+Đây là bản đồ biên tập và tăng trưởng nội dung, không phải lịch tự động xuất bản 100 bài. Thư viện hiện có 48 bài `published` (38 bài về lốp, 8 bài bảo dưỡng và 2 bài chăm sóc xe). Bản roadmap vẫn là khung ưu tiên, không phải lịch xuất bản hàng loạt; các chủ đề đã có bài tương ứng được ghi nhận bên dưới. Mỗi bài mới phải qua nghiên cứu nguồn, đối chiếu đúng ứng dụng và CI trước khi chuyển sang `published`.
 
 **Mã ý định:** A = thu hút người có vấn đề/câu hỏi; T = xây niềm tin bằng giải thích và bằng chứng; C = hỗ trợ quyết định mua/sửa/chọn dịch vụ; R = chăm sóc sau mua/sau dịch vụ và quay lại.
 
@@ -190,7 +190,7 @@ Các bài dưới đây mở rộng Knowledge sang kỹ thuật chăm sóc xe th
 | Chủ đề | Topic group | Ưu tiên | Ý định | Trạng thái |
 |---|---|:---:|:---:|---|
 | Rửa xe đúng quy trình: giảm nguy cơ xước sơn từ bước đầu tiên | washing | P0 | A/T | Đã xuất bản: `rua-xe-dung-quy-trinh-tranh-xuoc-son` |
-| Bọt tuyết nhiều có làm sạch tốt hơn? Surfactant, pha loãng và dwell time | washing | P1 | T | Backlog |
+| Bọt tuyết nhiều có làm sạch tốt hơn? Surfactant, pha loãng và dwell time | washing | P1 | T | Đã xuất bản: `bot-tuyet-surfactant-ty-le-pha-dwell-time` (bài chuyên sâu bổ sung cho bài rửa xe nền tảng) |
 | Water spot: cặn khoáng trên bề mặt hay clearcoat đã bị etching? | paint | P0 | A | Backlog |
 | Phân chim, xác côn trùng và nhựa cây: xử lý trước khi ăn mòn sơn | washing | P0 | A | Backlog |
 | Đo độ dày sơn: máy đo đang đọc lớp nào và giới hạn trên thép/nhôm/nhựa | paint | P0 | T | Backlog |
