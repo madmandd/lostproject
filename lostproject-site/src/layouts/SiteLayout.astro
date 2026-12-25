@@ -471,9 +471,12 @@ const resolvedSocialDescription = socialDescription ?? description;
             const summary = document.createElement('p'); summary.textContent = item.description || item.text.slice(0, 180);
             card.append(meta, heading, summary);
             if (item.tags?.length) {
+              const disclosure = document.createElement('details'); disclosure.className = 'search-result-tags';
+              const summary = document.createElement('summary'); summary.textContent = item.tags.length + ' nhãn nội dung';
               const chips = document.createElement('div'); chips.className = 'article-tags';
               item.tags.slice(0, 5).forEach((tag) => { const chip = document.createElement('span'); chip.textContent = tag; chips.append(chip); });
-              card.append(chips);
+              disclosure.append(summary, chips);
+              card.append(disclosure);
             }
             results.append(card);
           });
