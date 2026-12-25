@@ -40,9 +40,9 @@ sources:
   - title: "Bridgestone Việt Nam – Turanza 6"
     url: "https://www.bridgestone.com.vn/en/tire/turanza-6"
     supports: "Định hướng touring, ENLITEN và các lợi ích do Bridgestone công bố; không dùng làm kết quả so sánh độc lập."
-  - title: "Tyre Reviews – TÜV SÜD 2024 test scope and results"
+  - title: "Tyre Reviews – TÜV SÜD/DEKRA 2024 test scope and results"
     url: "https://www.tire-reviews.com/Tire-Tests/2024-TUV-and-DEKRA-Test-of-Michelin-Primacy-5-vs-Rivals.htm"
-    supports: "TÜV SÜD ghi Michelin cung cấp Primacy 5, còn lốp đối thủ được mua trên thị trường; báo cáo không tự đưa ra thứ hạng tổng thể."
+    supports: "TÜV SÜD ghi Michelin cung cấp Primacy 5, còn lốp đối thủ được mua trên thị trường; phần wear test DEKRA 2024 là thử nghiệm riêng do Michelin đặt hàng. TÜV SÜD/DEKRA không tự đưa ra thứ hạng tổng thể."
   - title: "Tyre Reviews – DEKRA 2025 Primacy 5 Energy wear test"
     url: "https://www.tire-reviews.com/Tire-Tests/2025-DEKRA-Wear-Test-of-Michelin-Primacy-5-Energy-vs-Rivals.htm"
     supports: "DEKRA nêu thử nghiệm mài mòn cỡ 215/55 R18 trên VW ID.3 do Michelin đặt hàng; đây là wear test, không phải bài thử an toàn toàn diện."
@@ -92,7 +92,7 @@ Xu hướng được tổng hợp:
 - Phanh ướt thay đổi theo bài thử; không có một mẫu luôn dẫn đầu.
 - Cảm giác lái và độ êm có phần chủ quan, phụ thuộc cách chấm và điều kiện thử.
 
-Các chương trình thử không đồng nhất về cỡ lốp, xe, mặt đường, nhiệt độ và trọng số. Một phép thử 205/55 R16 không thể tự động thay thế dữ liệu 225/50 R17. Đặc biệt, một số chương trình wear test liên quan đến Primacy 5 được Michelin đặt hàng hoặc cung cấp mẫu; cần ghi rõ phạm vi đó thay vì gọi mọi kết quả là một bài so sánh độc lập hoàn toàn giống nhau.
+Các chương trình thử không đồng nhất về cỡ lốp, xe, mặt đường, nhiệt độ và trọng số. Một phép thử 205/55 R16 không thể tự động thay thế dữ liệu 225/50 R17. Cần phân biệt: trong bộ dữ liệu 2024, TÜV SÜD ghi Michelin cung cấp Primacy 5 còn lốp đối thủ được mua trên thị trường; phần wear test DEKRA 2024 là thử nghiệm riêng do Michelin đặt hàng. Wear test DEKRA 2025 cũng được Michelin đặt hàng và chỉ đo mài mòn/tuổi thọ dự báo. Những dữ liệu đó có giá trị trong phạm vi phép đo đã công bố, nhưng không nên gộp thành một bài so sánh độc lập toàn diện về an toàn.
 
 ## Định hướng sản phẩm không phải kết quả thử
 
