@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/exhaust-underside.webp"
 coverAlt: "Mặt dưới ô tô với đường ống xả chạy dọc gầm xe"
 author: "LostProject Editorial"
 readingTime: "11 phút đọc"
-tags: ["hệ thống xả", "catalytic converter", "resonator", "muffler", "cảm biến lambda", "ống xả ô tô"]
+tags: ["hệ thống xả", "catalytic converter", "resonator", "muffler", "cảm biến lambda"]
 featured: false
 facebookCopy: |
   Catalytic converter, resonator và muffler không phải ba tên gọi của cùng một món đồ.
