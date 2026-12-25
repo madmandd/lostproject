@@ -94,3 +94,7 @@ The workflow `.github/workflows/lostproject-assets-sync.yml` downloads the selec
 
 ## Scope notes
 This is a design, content and static-site foundation. It does not claim that booking, live inventory, payment, CRM, service availability or workshop operations are active.
+
+## Project continuity
+
+For a consolidated, dated snapshot of the repository, architecture, current article inventory, image pipeline, editorial rules and next-chat instructions, read [`../PROJECT-HANDOFF.md`](../PROJECT-HANDOFF.md) before making changes.
