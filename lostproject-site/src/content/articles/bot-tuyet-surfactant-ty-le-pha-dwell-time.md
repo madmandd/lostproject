@@ -88,7 +88,7 @@ Hai ví dụ này không chứng minh sản phẩm nào tốt hơn. Chúng cho t
 
 **Tỷ lệ pha trong bình (bottle dilution)** mô tả lượng sản phẩm được đổ vào bình chứa và lượng nước dùng để pha. Con số này chỉ mô tả hỗn hợp trong bình, chưa chắc là nồng độ cuối cùng chạm vào sơn.
 
-**Nồng độ sau đầu phun (panel impact / working concentration)** là nồng độ dung dịch thực tế được đưa tới bề mặt sau khi thiết bị hút hóa chất, trộn với nước áp lực và tạo bọt. Tỷ lệ này phụ thuộc cấu hình thiết bị và cách chỉnh, không chỉ phụ thuộc lượng hóa chất được đổ vào bình.
+**Nồng độ sau đầu phun (panel impact / working concentration)** là nồng độ dung dịch được đưa ra khỏi thiết bị sau khi hóa chất được hút và trộn với nước áp lực. Tỷ lệ này phụ thuộc cấu hình thiết bị và cách chỉnh, không chỉ phụ thuộc lượng hóa chất được đổ vào bình. Cần đọc đúng định nghĩa của từng nhà sản xuất: PIR là cách Bilt-Hamber định lượng Auto-Foam trong TDS của họ, không nên mặc định là một chuẩn đo lường chung cho mọi nhãn hàng.
 
 Các yếu tố làm thay đổi kết quả gồm:
 
@@ -103,7 +103,7 @@ Các yếu tố làm thay đổi kết quả gồm:
 | Sản phẩm | Hướng dẫn được công bố | Cách hiểu đúng |
 |---|---|---|
 | Koch-Chemie Gentle Snow Foam | Khoảng 20 ml trong 1 lít nước khi dùng foam sprayer; rửa tay dùng 50 ml trong 10 lít nước | Hai hướng dẫn thuộc hai cách sử dụng của chính sản phẩm này. Không chuyển nguyên tỷ lệ 20 ml/L sang mọi bình foam cannon |
-| Bilt-Hamber Auto-Foam | TDS nêu PIR 1–5%; nhà sản xuất đưa 4% tại panel như ví dụ cho làm sạch gần như không chạm | 4% được nói là nồng độ tại bề mặt sau thiết bị, không phải mặc định 4% trong bình chứa |
+| Bilt-Hamber Auto-Foam | TDS nêu PIR 1–5%; nhà sản xuất đưa 4% tại panel như ví dụ cho làm sạch gần như không chạm | 4% là tỷ lệ sản phẩm trong dung dịch đầu ra theo cách định nghĩa PIR của Bilt-Hamber, không phải mặc định 4% trong bình chứa |
 | Puris D18 Snow Foam | TDS nêu cách pha riêng trong bình foamer, thời gian lưu 3–5 phút trên bề mặt mát và pH nguyên chất trên 12 | Là ví dụ về một công thức snow foam có tính kiềm và cảnh báo an toàn riêng; không lấy cách pha này làm hướng dẫn cho sản phẩm khác |
 
 Cụm từ “1:10” cũng cần đọc kỹ. Tài liệu có thể dùng tỷ lệ sản phẩm:nước, sản phẩm:tổng dung dịch hoặc cách mô tả riêng của thiết bị. Nếu không ghi rõ mẫu số, không tự giả định các cách ghi đó tương đương.
@@ -124,7 +124,7 @@ Không đoán tỷ lệ chỉ dựa trên độ dày bọt. Nếu sản phẩm k
 
 ## 4. pH và thời gian lưu: hai thông số không thể đọc tách khỏi công thức
 
-pH có ích để mô tả tính axit/kiềm của dung dịch trong điều kiện đo, nhưng không phải “điểm an toàn” duy nhất. Tương thích vật liệu còn liên quan đến loại chất hoạt động bề mặt, phụ gia, nồng độ làm việc, nhiệt độ, thời gian tiếp xúc, tình trạng sơn và lớp phủ.
+pH có ích để mô tả tính axit/kiềm của dung dịch trong điều kiện đo, nhưng không phải “điểm an toàn” duy nhất. Cần phân biệt pH của sản phẩm nguyên chất (as supplied) với pH của dung dịch làm việc; không thể suy ra pH sau pha loãng bằng phép chia tỷ lệ đơn giản. Tương thích vật liệu còn liên quan đến loại chất hoạt động bề mặt, phụ gia, nồng độ làm việc, nhiệt độ, thời gian tiếp xúc, tình trạng sơn và lớp phủ.
 
 Hai ví dụ trong tài liệu nhà sản xuất cho thấy sự khác nhau:
 
