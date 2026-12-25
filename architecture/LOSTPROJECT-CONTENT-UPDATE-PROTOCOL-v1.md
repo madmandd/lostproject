@@ -48,6 +48,21 @@ sources:
 
 The example is a template only. Replace the sample URL with a real source; never publish invented references.
 
+
+## 7. Social sharing thumbnail / Open Graph workflow
+
+- Every published article receives a dedicated social preview at `lostproject-site/public/assets/images/social/{slug}.jpg`.
+- The preview is generated automatically from the article's own three-photo documentary collage and its Markdown frontmatter (`title`, `description`, `category`, `slug`). The social image adds a restrained LOSTPROJECT wordmark, category label, title and short deck; it is not the in-body illustration.
+- Output format is JPEG, exactly 1200×630 px, suitable for Facebook, LinkedIn and large-image Twitter/X cards. Keep output below 650 KB.
+- The generator is `lostproject-site/scripts/build-knowledge-photo-collages.py`. Run it from repository root after the photo map and local source photos are ready:
+  `python3 -m pip install Pillow`
+  `python3 lostproject-site/scripts/build-knowledge-photo-collages.py`
+- The script requires a Vietnamese-capable DejaVu Sans font (`fonts-dejavu-core` on Ubuntu). CI and GitHub Pages install this automatically before the Astro build.
+- Article pages use the generated social image for `og:image` and `twitter:image`, with absolute HTTPS URLs, image type, width, height and alt metadata. The visible article cover and in-body collage remain unchanged.
+- The social file path is convention-based from the stable article slug. Do not hotlink social images or add per-article hand-coded image URLs to templates.
+- When adding a new published article, add its three-photo mapping and verify its local photo sources first. The generator uses the published Markdown frontmatter; the build verifier checks that every published article has its own local social JPEG and complete Open Graph/Twitter metadata.
+- After publishing or replacing a social thumbnail, refresh Facebook's cache with [Sharing Debugger](https://developers.facebook.com/tools/debug/). Facebook caches images by URL; changing the file while keeping the same URL may require a scrape refresh. See [Meta's sharing documentation](https://developers.facebook.com/docs/sharing/webmasters/) and [Open Graph image properties](https://ogp.me/).
+
 ## 3. Category behavior
 
 - The category set is intentionally controlled and finite.
