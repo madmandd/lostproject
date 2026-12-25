@@ -5,7 +5,7 @@
 **Production branch:** `main`  
 **Primary site:** https://madmandd.github.io/lostproject/  
 **Knowledge hub:** https://madmandd.github.io/lostproject/knowledge/  
-**Current production commit:** `cf7aaaccc83aa7defeeaeeb2fa23d331a6331ca3`
+**Current production commit:** `ac9343e3b7c6df1b0facacaa83ff8a16dfd28d51`
 
 > Read this file at the start of a new ChatGPT conversation before discussing or changing the project. This is the compact project memory. The implementation and source files remain authoritative where details differ.
 
@@ -52,12 +52,13 @@ The repository is public: https://github.com/madmandd/lostproject
 
 The Pages workflow builds LOSTPROJECT into the publication root and stages the previous TIRE HUB files in `/tire-hub/`. Keep the Astro base path and SEO generator base path aligned at `/lostproject`.
 
-Latest production build and deployment on 25 December 2026 succeeded:
-- LOSTPROJECT CI: https://github.com/madmandd/lostproject/actions/runs/51728710239
-- GitHub Pages deploy workflow: https://github.com/madmandd/lostproject/actions/runs/51728710257
-- Pages deployment job: https://github.com/madmandd/lostproject/actions/runs/51728708145
+Latest production build and deployment on 25 December 2026 succeeded for the current `main` HEAD:
+- Current `main` commit: `ac9343e3b7c6df1b0facacaa83ff8a16dfd28d51` (`Add project handoff entry point to Astro site README`).
+- LOSTPROJECT CI: https://github.com/madmandd/lostproject/actions/runs/51749222944 — success.
+- GitHub Pages deploy workflow: https://github.com/madmandd/lostproject/actions/runs/51749222900 — success.
+- GitHub Pages deployment: https://github.com/madmandd/lostproject/actions/runs/51749221578 — success.
 
-At this snapshot, all listed pull requests are closed and merged; `main` is the deployed branch. Create a task-specific branch from current `main` for substantial code/content changes, then use a PR and require CI success before merging.
+The previously listed successful 05:01 UTC deployment on commit `cf7aaac...` was superseded by the successful 07:41 UTC deployment of `ac9343e...`. At this snapshot, `main` is the deployed branch. Create a task-specific branch from current `main` for substantial code/content changes, then use a PR and require CI success before merging.
 
 ## 3. Current website architecture
 
@@ -302,11 +303,10 @@ If any document conflicts with the live code, content collection, latest main co
 
 ## 11. Practical priority list for the next work session
 
-Do not assume the Knowledge page needs to be rebuilt from scratch; the category navigation, combined filters, tags, pagination and article collages are already implemented and passed the latest CI/deploy.
+Do not assume the Knowledge page needs to be rebuilt from scratch; the category navigation, combined filters, tags, pagination and article collages are already implemented.
 
-A sensible next sequence is:
-1. Inspect the live Knowledge page and mobile layout against this repository snapshot; make only evidence-based UI fixes.
-2. Review the Knowledge browser's URL-state behavior. Pagination writes `page`; category/topic/tag/query state currently lives in client state and may reset after reload. Improve it only if desired, while preserving category-page scope and browser back/forward behavior.
+1. **In progress on branch `fix/knowledge-url-state`:** persist Knowledge query, category, topic group, tag and page state in the URL; restore it on reload and browser navigation; preserve category-route scoping. This is a focused improvement to the current `main` implementation, not a rebuild. Review PR and CI before merging.
+2. Inspect the live Knowledge page and mobile layout against this repository snapshot; make only evidence-based UI fixes.
 3. Decide whether the global search page needs result pagination; it currently limits display to 30 matches.
 4. Continue the 100-topic roadmap only where it adds a distinct reader decision and verifiable sources; current published coverage is heavily weighted to tyres.
 5. Add Autocare and Projects editorial content only after strong source/photo evidence is available. Do not backfill empty categories with generic articles or fictional projects.
