@@ -323,7 +323,7 @@ PR #16 is merged and deployed on main commit `2a9ce5dc6f0bbf4927250ae281c30277bd
 
 **Working branch:** `content/technical-depth-batch-6`  
 **Base production SHA:** `2a9ce5dc6f0bbf4927250ae281c30277bd228a96`  
-**Status:** three article rewrites are committed on the working branch; no PR has been opened and CI has not yet run. These changes are not live and do not change the production count of 36/46.
+**Status:** three article rewrites are committed on the working branch; [PR #17](https://github.com/madmandd/lostproject/pull/17) is open. CI run [51832111544](https://github.com/madmandd/lostproject/actions/runs/51832111544) was queued on head `058426c18bc0b6f57fbaafb5ff6d38b0153f369f`; re-check latest head and run. These changes are not live and do not change the production count of 36/46.
 
 | Article slug | Editorial and technical additions |
 |---|---|
