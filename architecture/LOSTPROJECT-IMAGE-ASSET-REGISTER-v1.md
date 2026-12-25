@@ -1,6 +1,6 @@
 # LOSTPROJECT — Image Asset Register v1.1
 
-Status: 47 unique article collages and 47 social previews generated; 39 registered photo assets; new source acquisition uses explicit download commands in GitHub Actions  
+Status: 48 unique article collages and 48 social previews generated; 43 registered photo assets; new source acquisition uses explicit download commands in GitHub Actions  
 Review date: 2026-12-26  
 License: [Unsplash License](https://unsplash.com/license)
 
@@ -108,3 +108,23 @@ These are four distinct Unsplash source photographs. The cover is not one of the
 - The unique Autocare cover, three source tiles, generated 1600×900 collage and dedicated 1200×630 social thumbnail were committed by image-sync as 609166f5285b9d2572d6c6ef25452aed2cab4faa.
 - PR CI, main CI, image-sync build/verify, combined deployment and final Pages deployment all succeeded.
 - The Autocare article image assignments are registered in the source manifest and photo map. No new photo is reused between the cover and its body collage.
+
+
+## Second Autocare Knowledge article — 26 December 2026
+
+| Local asset | Purpose | Photographer | Source page |
+|---|---|---|---|
+| `autocare/autocare-snow-foam-cover.webp` | Unique cover for the advanced snow-foam chemistry and calibration guide | Clarence Tioh | https://unsplash.com/photos/a-dark-car-being-washed-with-foam-and-water-kQdY2pR-ic8 |
+| `knowledge/photography/snow-foam-cannon.webp` | In-body collage tile: foam-cannon equipment | Anastase Maragos | https://unsplash.com/photos/wall-mounted-hose-reel-and-foam-cannon-stRWZxXGDnE |
+| `knowledge/photography/snow-foam-application.webp` | In-body collage tile: foam application | Willian Cittadin | https://unsplash.com/photos/two-cars-being-washed-with-foam-DtrI63-Z46I |
+| `knowledge/photography/snow-foam-rinse.webp` | In-body collage tile: rinsing foam | RN Studiox Official | https://unsplash.com/photos/black-car-being-washed-with-water-c9QxkSh-L0g |
+
+The four sources are distinct from each other and from all previously registered article imagery. The cover is not reused in the body collage. The photo map, source manifest and explicit download commands in the asset-sync, CI and Pages workflows all reference these exact files.
+
+## Production status after Autocare batch 8 — 26 December 2026
+
+- Published Knowledge inventory: 48 articles — 38 Tires, 8 Maintenance, 2 Autocare.
+- New route: `/bai-viet/bot-tuyet-surfactant-ty-le-pha-dwell-time/`.
+- PR #20 merged as `a9f37f9af59cefd4a5f9a3b80b14186360b64d36`; optimized image assets and generated collage/social files were committed by asset-sync as `27c93f7bbc3cb67b700972cef962d860d0fbed13`.
+- PR CI [51842428132](https://github.com/madmandd/lostproject/actions/runs/51842428132), main CI [51842588179](https://github.com/madmandd/lostproject/actions/runs/51842588179), image-sync build/verify [51842588078](https://github.com/madmandd/lostproject/actions/runs/51842588078), combined LOSTPROJECT/TIRE HUB deployment [51842588066](https://github.com/madmandd/lostproject/actions/runs/51842588066), and final GitHub Pages deployment on the image-backed main SHA [51842685528](https://github.com/madmandd/lostproject/actions/runs/51842685528) all completed successfully.
+- The article has a unique local cover, three-source 1600×900 WebP body collage and dedicated 1200×630 social JPEG. No photo is reused between this article's cover/body set or from the previous article.
