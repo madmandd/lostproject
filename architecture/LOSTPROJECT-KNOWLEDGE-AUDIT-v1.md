@@ -295,7 +295,7 @@ Three of the 13 articles from the previous backlog have now been substantively r
 ## Knowledge technical depth batch 5 · 26 December 2026
 
 **Working branch:** `content/technical-depth-batch-5`  
-**Status:** [PR #16](https://github.com/madmandd/lostproject/pull/16) is open; CI run [51830274389](https://github.com/madmandd/lostproject/actions/runs/51830274389) is queued for build/verification.
+**Status:** merged and deployed in [PR #16](https://github.com/madmandd/lostproject/pull/16), merge commit `2a9ce5dc6f0bbf4927250ae281c30277bd228a96`. PR CI passed on the latest head in [run 51830324261](https://github.com/madmandd/lostproject/actions/runs/51830324261); post-merge main CI [51831332788](https://github.com/madmandd/lostproject/actions/runs/51831332788), combined deployment [51831332819](https://github.com/madmandd/lostproject/actions/runs/51831332819) and Pages deployment [51831330945](https://github.com/madmandd/lostproject/actions/runs/51831330945) all passed.
 
 | Article slug | Editorial and technical additions |
 |---|---|
@@ -312,3 +312,30 @@ Three of the 13 articles from the previous backlog have now been substantively r
 - Existing public slugs, taxonomy, cover images and unique article collage paths are preserved. No image source/map changes are included in this content-only branch.
 
 If this batch is accepted, cumulative substantive rewrites move from **33/46 to 36/46**; the remaining formal backlog moves from **13 to 10**. Do not count the oil-standard correction in batch 4 as an additional article; it was already rewritten in batch 2.
+
+
+## Batch 5 production verification · 26 December 2026
+
+PR #16 is merged and deployed on main commit `2a9ce5dc6f0bbf4927250ae281c30277bd228a96`. The three article rewrites passed latest-head PR CI (run 51830324261, attempt 2), post-merge LOSTPROJECT CI (51831332788), combined LOSTPROJECT/TIRE HUB deployment (51831332819) and GitHub Pages deployment (51831330945). Cumulative substantive depth rewrites: **36/46**. Formal remaining backlog: **10**. Preserve the source-specific limitations and image rules recorded in the batch 5 section above.
+
+
+## Knowledge technical depth batch 6 · 26 December 2026
+
+**Working branch:** `content/technical-depth-batch-6`  
+**Base production SHA:** `2a9ce5dc6f0bbf4927250ae281c30277bd228a96`  
+**Status:** three article rewrites are committed on the working branch; [PR #17](https://github.com/madmandd/lostproject/pull/17) is open. CI run [51832111544](https://github.com/madmandd/lostproject/actions/runs/51832111544) was queued on head `058426c18bc0b6f57fbaafb5ff6d38b0153f369f`; re-check latest head and run. These changes are not live and do not change the production count of 36/46.
+
+| Article slug | Editorial and technical additions |
+|---|---|
+| `goodyear-efficientgrip-performance-2-vs-primacy-5` | Direct ADAC 2026 comparison in 225/50 R17 on Audi A4; tabulated braking, aquaplaning, projected life, abrasion, fuel consumption and external noise; separates ADAC primary results from Tyre Reviews aggregation and manufacturer claims. |
+| `michelin-primacy-5-vs-bridgestone-turanza-6` | Direct ADAC 2026 data for the two tested variants; identifies the different speed symbols (98W vs 98Y); compares nine shared test programmes through Tyre Reviews while disclosing commissioned DEKRA wear-test scope and the non-uniform methods. |
+| `dung-chon-lop-chi-vi-thuong-hieu` | Fitment-first purchase workflow; load index and pressure nuance across P-metric/metric; speed symbol limitations; SL/XL/HL, Run Flat and OE markings; ADAC test-transfer limits separated from legal/OEM fitment approval. |
+
+### Evidence and interpretation controls
+
+- ADAC 2026 direct values are restricted to the tested 225/50 R17 variants and Audi A4 test vehicle; the 98W vs 98Y difference is disclosed in the Primacy 5/Turanza 6 article.
+- Tyre Reviews is used as a secondary cross-test aggregator, not as the original test authority. Its 2024 comparison separates TÜV SÜD measurements (Michelin supplied the Primacy 5; rivals were bought on the market) from a DEKRA wear test commissioned by Michelin. The 2025 DEKRA wear test was also commissioned by Michelin and is not treated as a full safety test.
+- ADAC's test-transfer rules are explicitly not presented as vehicle fitment approval. Vehicle manufacturer placard/manual/CoC remains primary.
+- USTMA and NHTSA sources are US-market guidance; their general technical principles are not presented as Vietnamese legal requirements.
+- Existing public slugs, frontmatter structure, cover assets and unique body-collage paths are preserved. Exactly one existing unique three-photo collage remains per article; no image assets, templates or site code are changed.
+- Branch has 3 article rewrites; if accepted and deployed, cumulative substantive depth rewrites would move from 36/46 to 39/46 and the formal backlog from 10 to 7. Do not count these as production until PR CI, merge and post-merge deployment all pass.
