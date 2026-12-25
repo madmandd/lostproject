@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/wheel-closeup.webp"
 coverAlt: "Cận cảnh lốp và bánh xe ô tô"
 author: "LostProject Editorial"
 readingTime: "7–8 phút đọc"
-tags: ["Michelin Primacy 5", "Continental UC7", "UltraContact UC7", "touring", "so sánh lốp", "độ ồn"]
+tags: ["Michelin Primacy 5", "Continental UC7", "touring", "so sánh lốp", "độ ồn"]
 featured: false
 facebookCopy: |
   Primacy 5 hay UltraContact UC7?
