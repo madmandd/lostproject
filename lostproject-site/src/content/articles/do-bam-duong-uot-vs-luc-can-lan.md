@@ -7,8 +7,8 @@ topicGroup: performance
 status: published
 pubDate: 2026-12-25
 updatedAt: "2026-12-25T22:22:00+07:00"
-coverImage: "assets/images/tires/wet-road-tire.webp"
-coverAlt: "Lốp ô tô tiếp xúc với mặt đường ướt"
+coverImage: "assets/images/knowledge/photography/wet-tire.webp"
+coverAlt: "Lốp ô tô tiếp xúc với mặt đường có nước"
 author: "LostProject Editorial"
 readingTime: "11 phút đọc"
 tags: ["wet grip", "rolling resistance", "nhãn EU", "phanh ướt", "hiệu quả năng lượng"]
@@ -41,8 +41,8 @@ sources:
 Hai chỉ tiêu này liên quan đến cách lốp biến dạng, vật liệu cao su và thiết kế gai, nhưng không phải hai đầu của một chiếc cần gạt. Không thể nói lốp có lực cản lăn thấp chắc chắn phanh ướt kém, cũng không thể nói lốp bám ướt tốt nhất sẽ luôn tiêu thụ nhiên liệu nhiều nhất. Mối quan hệ phụ thuộc thiết kế và phép thử.
 
 <figure class="article-photo-collage">
-  <img src="/lostproject/assets/images/knowledge/editorial/do-bam-duong-uot-vs-luc-can-lan.webp" alt="Lốp ô tô trên đường ướt và bề mặt gai lốp." width="1600" height="900" loading="lazy" />
-  <figcaption>Ảnh minh họa lốp và mặt đường mưa; không phải kết quả phép thử wet grip hay rolling resistance. Ảnh: <a href="https://unsplash.com/photos/vehicle-tire-on-pavement-with-water-mgt2BlBgprI" target="_blank" rel="noopener noreferrer">Shane Rounce</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> / Unsplash.</figcaption>
+  <img src="/lostproject/assets/images/knowledge/editorial/do-bam-duong-uot-vs-luc-can-lan.webp" alt="Lốp trên mặt đường ướt và xe lưu thông khi trời mưa." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh minh họa điều kiện ướt; không phải ảnh đo độ bám hoặc lực cản lăn. Ảnh tư liệu: <a href="https://unsplash.com/photos/vehicle-tire-on-pavement-with-water-mgt2BlBgprI" target="_blank" rel="noopener noreferrer">Shane Rounce</a> · <a href="https://unsplash.com/photos/cars-driving-on-a-wet-highway-in-the-rain-opAbfftsKCM" target="_blank" rel="noopener noreferrer">Duc Van</a> · <a href="https://unsplash.com/photos/a-car-on-a-wet-road-t0w0jFumGtI" target="_blank" rel="noopener noreferrer">Nils Limp</a> / Unsplash.</figcaption>
 </figure>
 
 ## Lực cản lăn xuất hiện từ biến dạng và hồi phục của lốp
