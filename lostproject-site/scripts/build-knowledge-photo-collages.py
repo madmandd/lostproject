@@ -220,7 +220,7 @@ def build_social_thumbnail(slug: str, article: dict[str, str], collage_path: Pat
 
     draw.rounded_rectangle((106, 578, 172, 583), radius=2, fill=RED)
     footer_font = load_font(12, bold=True)
-    draw.text((187, 572), "FIELD NOTES  /  LOSTPROJECT.VN", font=footer_font, fill=(218, 224, 231))
+    draw.text((187, 572), "FIELD NOTES  /  MADMANDD.GITHUB.IO/LOSTPROJECT", font=footer_font, fill=(218, 224, 231))
 
     SOCIAL_OUTPUT.mkdir(parents=True, exist_ok=True)
     output = SOCIAL_OUTPUT / f"{slug}.jpg"
