@@ -58,3 +58,15 @@ See `architecture/LOSTPROJECT-IMAGE-SOURCES.json` for exact source URLs, photogr
 The Knowledge section now uses documentary photography licensed under the Unsplash License. Each article has a topic-specific photographic cover and a three-frame editorial collage in its body. Collages are created from three real photographs (one large frame with two supporting frames), not synthetic diagrams, interface mockups or generated product renders. Each article caption links to the photographers' original Unsplash source pages.
 
 Photographic originals are stored in `lostproject-site/public/assets/images/knowledge/photography/`. The reproducible collage map is `architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json`; generation is performed by `lostproject-site/scripts/build-knowledge-photo-collages.py` during the image sync workflow. Source-page, photographer and description metadata remain recorded in `architecture/LOSTPROJECT-IMAGE-SOURCES.json`.
+
+
+## Social sharing preview library · 25 December 2026
+
+- Each published article receives a dedicated 1200 × 630 JPEG at `lostproject-site/public/assets/images/social/{slug}.jpg`.
+- Social previews are generated from that article's own three-photo documentary collage. They add the LOSTPROJECT wordmark, category label, article title and a short description in the dark industrial visual system with a restrained signal-red accent.
+- A small "ẢNH TƯ LIỆU MINH HỌA" label makes clear that the photography is illustrative, not a customer job, product test or workshop result.
+- These files are separate from the article cover and the body collage. The visible article cover remains unchanged; only Open Graph and Twitter/X preview metadata use the social thumbnail.
+- The generator is `lostproject-site/scripts/build-knowledge-photo-collages.py`. The CI, Pages and image-sync workflows install Pillow and a Vietnamese-capable DejaVu font before generation.
+- Verification checks each published article's local JPEG, 1200 × 630 dimensions via Open Graph metadata, absolute HTTPS URL, image alt text, MIME type and Twitter/X large-image metadata.
+- Facebook may cache previews by URL. After changing a previously shared thumbnail, refresh the article URL with [Meta Sharing Debugger](https://developers.facebook.com/tools/debug/).
+
