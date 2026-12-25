@@ -96,9 +96,11 @@ If a claim cannot be verified, remove it, narrow it, or leave the article as a d
 - Keep body-image assets unique across published articles and separate from their covers. Provide descriptive alt text and a caption that states what the figure does and does not establish.
 - Record photographer/creator, source page and license for external photographs. Store optimized copies in the repository and never hotlink remote image URLs at runtime.
 - Never present stock photographs as a record of LOSTPROJECT work or present a schematic as measured test data. Label illustrative images accordingly.
+
 ---
 
 ## Editorial standard v2.0 — depth, verification and information architecture
+
 Revision 25 December 2026
 
 This revision addresses a recurring failure mode: a technically correct article can still be too shallow to help a reader make a decision. Defining terms and listing generic checks is not sufficient. A published technical article must explain how to distinguish causes, what evidence is required, how to interpret that evidence and where the conclusion stops.
@@ -201,3 +203,87 @@ Before publication, the second reviewer should be able to locate in the draft:
 - 3–5 focused tags and the correct topic group.
 
 The reviewer should remove unsupported certainty, generic filler, duplicated summaries and claims that exceed the evidence. A technically long article can still fail this gate; a shorter article can pass when it answers the question completely and precisely.
+
+---
+
+## Editorial standard v2.1 — dual-audience technical publishing
+
+Revision 26 December 2026
+
+LOSTPROJECT serves two readers at the same time: a vehicle owner who needs to understand a decision, and a technician who needs enough technical structure to inspect, measure, explain and verify work. Do not solve this by making every page longer or by adding jargon. Use two levels of explanation, proportionate to the article class.
+
+### 8. Write for the owner and the technician without mixing their tasks
+
+**Owner-facing layer**
+
+- State the practical answer in plain Vietnamese before the detailed mechanism.
+- Translate each necessary technical term at first use, then use the correct term consistently.
+- Tell the reader what can be checked safely without disassembly: vehicle placard, manual, product label, warning light, visible wear, service record or invoice.
+- Explain what a workshop recommendation means, what evidence should support an extra charge and what information the owner should ask to receive.
+- Make the action clear: continue monitoring, arrange an inspection, approve a defined job or stop using the vehicle/product.
+
+**Technician-facing layer**
+
+When the article concerns maintenance, diagnosis, installation or service quality, include the relevant technical workflow. Do not add a generic workshop checklist to a pure product comparison.
+
+A useful workflow identifies, where applicable:
+- vehicle/product identification and the exact OEM or manufacturer reference;
+- inspection order and safety controls;
+- tools, measurement points, operating conditions and baseline;
+- what data or physical evidence to record;
+- how to interpret the result and which next test separates competing explanations;
+- the acceptance/verification step after adjustment or repair;
+- which settings, limits, torques, fluids or intervals must be retrieved for the exact vehicle rather than generalized.
+
+For fabrication or modification content, replace the service checklist with design inputs, material and fitment constraints, process controls, inspection and validation criteria.
+
+### 9. Separate observation, diagnosis, repair and approval
+
+Do not describe an observation as a confirmed diagnosis. Do not turn an error code, wear pattern, noise or customer perception into an instruction to replace a part without a discriminating check.
+
+Use this logic where multiple explanations exist:
+
+| Stage | Editorial question |
+|---|---|
+| Observation | What exactly was seen, heard, measured or reported? |
+| Hypothesis | Which causes could produce this result? |
+| Discriminating check | What measurement or inspection separates the leading causes? |
+| Finding | What does the result support, and what remains unproven? |
+| Action | Repair, adjust, monitor, stop or refer to OEM-level diagnosis? |
+| Verification | What evidence shows the work has restored the required function? |
+
+When the evidence does not isolate one cause, state that explicitly. Do not make the repair path look more certain than the diagnostic evidence.
+
+### 10. Make technical tables actionable
+
+A table should help a reader decide or help a technician work. Prefer columns such as:
+- condition / evidence / interpretation / next step;
+- item / required specification / where to verify;
+- test / size and vehicle / method / result / limitation;
+- task / included in quote / optional / evidence required.
+
+Do not add numerical tolerances, tool settings, torque values, pressure limits or service intervals unless the exact source and application are named. If they vary by VIN, engine, tire, wheel, sensor or equipment, direct the user to that source rather than inventing a generic number.
+
+### 11. Safety and competence boundary
+
+- Distinguish owner-visible checks from tasks requiring trained staff, lifting equipment, calibrated instruments or controlled workshop conditions.
+- For tires, wheels, brakes, steering, suspension, fuel, pressurized systems and high voltage, do not imply that a lay reader should perform disassembly or repair.
+- A workshop procedure must identify manufacturer warnings and relevant equipment controls. Never replace an OEM procedure with a generic internet checklist.
+- Where a mistake could cause loss of control, fire, explosion, high-pressure injury or damage to an emissions/safety system, state a clear stop condition and escalation path.
+
+### 12. Terminology and readability
+
+- Use the Vietnamese technical term first and add the common English term in parentheses where it improves precision: for example, cân bằng động (dynamic balancing), lực cản lăn (rolling resistance), phê duyệt nhà sản xuất xe (OEM approval).
+- Use abbreviations only after expanding them on first mention. Retain standards codes exactly as published.
+- Explain the physical meaning of percentages and indices. A 10% change in a proprietary score is not automatically a 10% change in decibels, braking distance, fuel use or service life.
+- Separate measured values, manufacturer claims, standards requirements, legal limits and practical judgement in both prose and tables.
+- Use examples to clarify a mechanism, not to imply that one vehicle or one shop result represents the whole fleet.
+
+### 13. Final dual-audience review gate
+
+Before publication, the editor must be able to answer both questions:
+
+1. **Owner:** after reading, can a non-specialist explain the decision, identify what can be checked safely, understand what a shop proposes and recognize when professional inspection is needed?
+2. **Technician:** can a qualified person identify the correct reference, follow a safe inspection/measurement sequence, interpret the result without overclaiming and verify the completed work?
+
+If either reader is underserved, revise the article's structure or scope. Do not compensate for missing evidence with longer prose, and do not force a technician procedure into an article that does not have one.
