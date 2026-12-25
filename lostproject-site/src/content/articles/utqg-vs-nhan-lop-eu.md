@@ -11,7 +11,7 @@ coverImage: "assets/images/tires/tread-depth-gauge.webp"
 coverAlt: "Dụng cụ chuyên dụng đang đo độ sâu gai lốp"
 author: "LostProject Editorial"
 readingTime: "11 phút đọc"
-tags: ["UTQG", "nhãn EU", "treadwear", "traction", "wet grip", "rolling resistance"]
+tags: ["UTQG", "nhãn EU", "treadwear", "wet grip", "rolling resistance"]
 featured: false
 facebookCopy: |
   UTQG 500 A A và nhãn EU A/B/70 dB không phải cùng một hệ thống.
