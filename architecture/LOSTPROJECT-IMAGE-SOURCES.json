@@ -2,7 +2,7 @@
   "version": 1,
   "license": "Unsplash License",
   "licenseUrl": "https://unsplash.com/license",
-  "reviewedAt": "2026-12-25",
+  "reviewedAt": "2026-12-26",
   "assets": [
     {
       "file": "hero-workshop.webp",
@@ -317,6 +317,42 @@
       "page": "https://unsplash.com/photos/person-welding-brown-metal-pipe-m-VhHYQ4yFg",
       "source": "https://images.unsplash.com/photo-1549286216-6560eb63b329",
       "description": "Welder fabricating a metal pipe in a workshop",
+      "width": 1600
+    },
+    {
+      "file": "autocare-wash-safe-cover.webp",
+      "path": "autocare/autocare-wash-safe-cover.webp",
+      "photographer": "Emilijus Stelnionis",
+      "page": "https://unsplash.com/photos/person-washing-car-at-car-wash-gkke-ldQPtg",
+      "source": "https://images.unsplash.com/photo-1793315639075-8850a28c4969",
+      "description": "Person washing a black car with a high-pressure hose",
+      "width": 1600
+    },
+    {
+      "file": "wash-pre-rinse.webp",
+      "path": "knowledge/photography/wash-pre-rinse.webp",
+      "photographer": "Lorenzo Hamers",
+      "page": "https://unsplash.com/photos/a-car-being-washed-with-a-high-pressure-washer-OjToDRA8StA",
+      "source": "https://images.unsplash.com/photo-1683647115932-b33455fe6a3e",
+      "description": "Car being rinsed with a high-pressure washer before contact washing",
+      "width": 1600
+    },
+    {
+      "file": "wash-contact.webp",
+      "path": "knowledge/photography/wash-contact.webp",
+      "photographer": "Nik",
+      "page": "https://unsplash.com/photos/a-man-washing-a-car-with-a-sponge-phP5Qa0CauQ",
+      "source": "https://images.unsplash.com/photo-1694678505383-676d78ea3b96",
+      "description": "Person washing vehicle surfaces with a sponge",
+      "width": 1600
+    },
+    {
+      "file": "wash-rinse.webp",
+      "path": "knowledge/photography/wash-rinse.webp",
+      "photographer": "Sem Ramon",
+      "page": "https://unsplash.com/photos/hand-washing-a-dark-bmw-car-with-soap-suds-tGM8nCQdnq0",
+      "source": "https://images.unsplash.com/photo-1781890381002-8cdb499b406a",
+      "description": "Hand washing a dark BMW E46 with soap suds",
       "width": 1600
     }
   ]
