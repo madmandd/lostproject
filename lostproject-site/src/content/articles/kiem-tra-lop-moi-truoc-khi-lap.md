@@ -7,8 +7,8 @@ topicGroup: condition
 status: published
 pubDate: 2026-12-25
 updatedAt: "2026-12-25T22:22:00+07:00"
-coverImage: "assets/images/tires/new-tire-inspection.webp"
-coverAlt: "Lốp ô tô mới đặt tại khu vực kiểm tra trước khi lắp"
+coverImage: "assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp"
+coverAlt: "Kỹ thuật viên lắp lốp ô tô lên mâm bằng máy chuyên dụng"
 author: "LostProject Editorial"
 readingTime: "10 phút đọc"
 tags: ["kiểm tra lốp mới", "DOT/TIN", "Load Index", "lắp lốp", "nghiệm thu"]
@@ -41,8 +41,8 @@ Lốp chưa chạy trên đường không đồng nghĩa tự động đạt yê
 Việc kiểm tra nên thực hiện trước khi đưa lốp lên máy ra vào, để người mua và xưởng xác nhận tình trạng ngay khi nhận hàng.
 
 <figure class="article-photo-collage">
-  <img src="/lostproject/assets/images/knowledge/editorial/kiem-tra-lop-moi-truoc-khi-lap.webp" alt="Lốp ô tô mới và dụng cụ kiểm tra tình trạng bánh xe." width="1600" height="900" loading="lazy" />
-  <figcaption>Ảnh tư liệu minh họa việc tiếp nhận và kiểm tra lốp; không phải hình ảnh hàng hóa của một nhà bán cụ thể. Ảnh: <a href="https://unsplash.com/photos/new-car-tire-standing-in-a-workshop-8s0m0wQW6cA" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
+  <img src="/lostproject/assets/images/knowledge/editorial/kiem-tra-lop-moi-truoc-khi-lap.webp" alt="Thao tác lắp lốp mới, đo gai và đọc thông số hông lốp." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh tư liệu về quy trình chuẩn bị lốp mới; vẫn phải kiểm tra trực tiếp từng lốp. Ảnh tư liệu: <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-with-size-markings-rKpCsu0aFk8" target="_blank" rel="noopener noreferrer">Komorebi Photo</a> / Unsplash.</figcaption>
 </figure>
 
 ## 8 điểm kiểm tra khi nhận lốp
