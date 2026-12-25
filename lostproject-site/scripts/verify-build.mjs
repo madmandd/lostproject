@@ -132,7 +132,7 @@ const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), {
   const image = inlineImageTags[0] ?? '';
   const bodyImage = image.match(/\bsrc="([^"]+)"/i)?.[1] ?? '';
   const bodyAlt = image.match(/\balt="([^"]*)"/i)?.[1]?.trim() ?? '';
-  const hasFigureCaption = /<figcaption>\s*[^<]+<\/figcaption>/i.test(body);
+  const hasFigureCaption = /<figcaption>[\s\S]*?\S[\s\S]*?<\/figcaption>/i.test(body);
   return { file: file.name, category, topicGroup, slug, tags, coverImage, sourceCount: sourceTitles.length, sourceUrlCount: sourceUrls.length, sourceSupportCount: sourceSupports.length, sourceUrls, inlineImageCount: inlineImageTags.length, bodyImage, bodyAlt, hasFigureCaption };
 }).filter(Boolean);
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
