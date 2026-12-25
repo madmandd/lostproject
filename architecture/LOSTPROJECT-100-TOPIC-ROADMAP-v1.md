@@ -4,7 +4,7 @@ Phiên bản 1.0 · 23/12/2026
 
 ## Cách dùng
 
-Đây là bản đồ biên tập và tăng trưởng nội dung, không phải lịch tự động xuất bản 100 bài. Thư viện hiện có 41 bài `published` (38 bài về lốp, 3 bài bảo dưỡng). Bản roadmap vẫn là khung ưu tiên, không phải lịch xuất bản hàng loạt; các chủ đề đã có bài tương ứng được ghi nhận bên dưới. Mỗi bài mới phải qua nghiên cứu nguồn, đối chiếu đúng ứng dụng và CI trước khi chuyển sang `published`.
+Đây là bản đồ biên tập và tăng trưởng nội dung, không phải lịch tự động xuất bản 100 bài. Thư viện hiện có 46 bài `published` (38 bài về lốp, 8 bài bảo dưỡng). Bản roadmap vẫn là khung ưu tiên, không phải lịch xuất bản hàng loạt; các chủ đề đã có bài tương ứng được ghi nhận bên dưới. Mỗi bài mới phải qua nghiên cứu nguồn, đối chiếu đúng ứng dụng và CI trước khi chuyển sang `published`.
 
 **Mã ý định:** A = thu hút người có vấn đề/câu hỏi; T = xây niềm tin bằng giải thích và bằng chứng; C = hỗ trợ quyết định mua/sửa/chọn dịch vụ; R = chăm sóc sau mua/sau dịch vụ và quay lại.
 
@@ -13,6 +13,8 @@ Phiên bản 1.0 · 23/12/2026
 Không dùng marketing để tạo nỗi sợ giả, tự khen dịch vụ, dựng review, bịa giá hoặc biến bài kiến thức thành quảng cáo. CTA tốt là bước kiểm tra, tài liệu cần xem, câu hỏi cần hỏi xưởng hoặc tiêu chí ra quyết định.
 
 ### Trạng thái triển khai tại 25/12/2026
+
+Cụm bổ sung về hiệu năng động cơ và hệ thống xả được phát triển ngoài 100 chủ đề ban đầu do phát hiện khoảng trống nội dung kỹ thuật. Năm bài đã xuất bản được ghi nhận ở mục bổ sung sau danh mục, không thay đổi thứ tự hoặc số hiệu của roadmap gốc.
 
 | Mục đã triển khai | Bài viết |
 |---|---|
@@ -168,6 +170,18 @@ Tình trạng hình ảnh: 41/41 bài có một ảnh nội dung riêng, khác c
 | 98 | Xe rung khi nổ cầm chừng: phân biệt chân máy, misfire và lọt khí | P0 | A |
 | 99 | Xe lâu ngày không chạy: lốp, ắc quy, phanh và nhiên liệu cần kiểm tra gì | P1 | R |
 | 100 | Đèn cảnh báo nào cần dừng xe ngay và đèn nào cần đặt lịch kiểm tra | P0 | A |
+
+### Cụm bổ sung: hiệu năng động cơ và hệ thống xả (ngoài roadmap 1–100)
+
+| Mã bổ sung | Chủ đề | Nhóm | Vai trò |
+|---:|---|---|---|
+| 101 | Đo công suất ô tô: WHP, BHP và cách đọc biểu đồ dyno | performance | T |
+| 102 | Remap ECU và Stage 1: kiểm tra trước khi tăng công suất | performance | T |
+| 103 | Cấu trúc hệ thống xả: catalytic, resonator và muffler | exhaust | T |
+| 104 | Thiết kế bầu giảm thanh: âm học, áp suất ngược và chất lượng gia công | exhaust | T |
+| 105 | Kiểm định khí thải 2027: kiểm tra hệ thống xả | exhaust | A |
+
+Các chủ đề này tập trung vào phép đo, quy trình xác minh, chất lượng thiết kế và yêu cầu phát thải. Không dùng số công suất chung cho mọi động cơ; không khuyến khích tháo hoặc vô hiệu hóa catalyst, DPF, SCR, cảm biến lambda, OBD hay chức năng bảo vệ.
 
 ## Quy tắc triển khai theo đợt
 
