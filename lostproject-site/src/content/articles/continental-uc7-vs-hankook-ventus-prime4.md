@@ -11,7 +11,7 @@ coverImage: "assets/images/tires/tires-tread.webp"
 coverAlt: "Cận cảnh các rãnh và khối gai trên mặt lốp ô tô"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["Continental UC7", "Hankook Ventus Prime4", "lốp touring", "so sánh lốp", "đường ướt", "độ ồn"]
+tags: ["Continental UC7", "Hankook Ventus Prime4", "touring", "đường ướt", "độ ồn"]
 featured: false
 facebookCopy: |
   Continental UC7 hay Hankook Ventus Prime4?
