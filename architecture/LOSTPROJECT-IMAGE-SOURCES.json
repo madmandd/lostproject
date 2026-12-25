@@ -291,6 +291,33 @@
       "source": "https://images.unsplash.com/photo-1760317890359-4e6bb111e501",
       "description": "Disassembled front suspension, wheel hub and brake assembly",
       "width": 1600
+    },
+    {
+      "file": "exhaust-underside.webp",
+      "path": "knowledge/photography/exhaust-underside.webp",
+      "photographer": "Wesley Tingey",
+      "page": "https://unsplash.com/photos/underside-view-of-a-car-engine-and-exhaust-system-2fTXCO4Cz1A",
+      "source": "https://images.unsplash.com/photo-1764869427606-529d29e9c9a3",
+      "description": "Underside of a car with visible exhaust system",
+      "width": 1600
+    },
+    {
+      "file": "catalytic-components.webp",
+      "path": "knowledge/photography/catalytic-components.webp",
+      "photographer": "engin akyurt",
+      "page": "https://unsplash.com/photos/assortment-of-catalytic-converters-and-exhaust-system-parts-REXWw_IW0wo",
+      "source": "https://images.unsplash.com/photo-1759419281419-b04552b2691a",
+      "description": "Assortment of catalytic converters and exhaust system components",
+      "width": 1600
+    },
+    {
+      "file": "exhaust-welding.webp",
+      "path": "knowledge/photography/exhaust-welding.webp",
+      "photographer": "Nazarii Yurkov",
+      "page": "https://unsplash.com/photos/person-welding-brown-metal-pipe-m-VhHYQ4yFg",
+      "source": "https://images.unsplash.com/photo-1549286216-6560eb63b329",
+      "description": "Welder fabricating a metal pipe in a workshop",
+      "width": 1600
     }
   ]
 }
