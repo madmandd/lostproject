@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp"
 coverAlt: "Kỹ thuật viên lắp lốp ô tô lên mâm bằng máy chuyên dụng"
 author: "LostProject Editorial"
 readingTime: "6 phút đọc"
-tags: ["thay 2 lốp", "lốp mới", "trục sau", "oversteer", "AWD", "an toàn đường ướt"]
+tags: ["thay 2 lốp", "lốp mới", "trục sau", "oversteer", "AWD"]
 featured: false
 facebookCopy: |
   Chỉ thay hai lốp mới, nên lắp phía trước hay phía sau?

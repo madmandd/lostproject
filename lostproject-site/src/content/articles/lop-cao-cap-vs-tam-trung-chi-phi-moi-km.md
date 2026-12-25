@@ -11,7 +11,7 @@ coverImage: "assets/images/tires/tires-stack.webp"
 coverAlt: "Các bộ lốp ô tô được xếp trong khu vực dịch vụ"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
-tags: ["lốp cao cấp", "lốp tầm trung", "chi phí mỗi km", "tuổi thọ lốp", "rolling resistance", "giá trị sử dụng"]
+tags: ["lốp cao cấp", "lốp tầm trung", "chi phí mỗi km", "tuổi thọ lốp", "rolling resistance"]
 featured: false
 facebookCopy: |
   Lốp cao cấp chưa chắc luôn rẻ hơn trên mỗi kilomet, và lốp rẻ chưa chắc tiết kiệm.

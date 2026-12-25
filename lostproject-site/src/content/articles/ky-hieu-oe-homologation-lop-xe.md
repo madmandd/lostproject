@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/sidewall-size.webp"
 coverAlt: "Thông số kích thước được dập nổi trên hông lốp"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["OE", "homologation", "BMW star", "MO", "AO", "Porsche N", "chọn lốp"]
+tags: ["OE homologation", "BMW star", "Mercedes MO", "Audi AO", "Porsche N"]
 featured: false
 facebookCopy: |
   Dấu sao trên lốp BMW, MO của Mercedes hay AO của Audi không phải ký hiệu trang trí.

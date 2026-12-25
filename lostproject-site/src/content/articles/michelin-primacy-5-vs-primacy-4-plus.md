@@ -11,7 +11,7 @@ coverImage: "assets/images/tires/tires-tread.webp"
 coverAlt: "Cận cảnh các rãnh và khối gai trên mặt lốp ô tô"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["Michelin", "Primacy 5", "Primacy 4+", "thế hệ lốp", "tuổi thọ", "phanh ướt"]
+tags: ["Michelin", "Primacy 5", "Primacy 4+", "thế hệ lốp", "tuổi thọ"]
 featured: false
 facebookCopy: |
   Primacy 5 có đáng nâng cấp từ Primacy 4+?

@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/wheel-detail.webp"
 coverAlt: "Chi tiết mâm hợp kim và lốp xe"
 author: "LostProject Editorial"
 readingTime: "7 phút đọc"
-tags: ["Hankook", "Ventus Prime4", "Ventus S1 evo3", "touring", "hiệu năng", "so sánh lốp"]
+tags: ["Hankook Ventus Prime4", "Hankook Ventus S1 evo3", "touring", "hiệu năng", "so sánh lốp"]
 featured: false
 facebookCopy: |
   Cùng là Hankook Ventus, nhưng Prime4 và S1 evo3 không cùng mục tiêu.

@@ -10,7 +10,7 @@ coverImage: "assets/images/knowledge/photography/catalytic-components.webp"
 coverAlt: "Các bộ phận kim loại thuộc hệ thống xử lý khí thải ô tô"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
-tags: ["kiểm định khí thải", "QCVN 85:2025", "đăng kiểm ô tô", "catalytic converter", "DPF", "hệ thống xả"]
+tags: ["kiểm định khí thải", "QCVN 85:2025", "đăng kiểm ô tô", "catalytic converter", "DPF"]
 featured: false
 facebookCopy: |
   Từ 01/01/2027, xe sản xuất 2017–2021 lưu thông tại Hà Nội và TP.HCM áp dụng mức khí thải 4 theo lộ trình hiện hành.

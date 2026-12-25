@@ -4,7 +4,8 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import SectionIntro from '../../components/SectionIntro.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { articleCategoryLabels } from '../../data/site';
-import { knowledgeCategories, knowledgeCategoryKeys } from '../../data/knowledge-taxonomy';
+import { knowledgeCategories, knowledgeCategoryKeys, getTopicGroupLabel } from '../../data/knowledge-taxonomy';
+import { formatKnowledgeDate, getKnowledgeFreshness } from '../../data/knowledge-status';
 
 export async function getStaticPaths() {
   return knowledgeCategoryKeys.map((category) => ({ params: { category } }));
@@ -23,12 +24,20 @@ const activeGroups = info.groups.map((group) => ({
   ...group,
   count: posts.filter((post) => post.data.topicGroup === group.id).length,
 })).filter((group) => group.count > 0);
-const tags = [...new Set(posts.flatMap((post) => post.data.tags))].sort((a, b) => a.localeCompare(b, 'vi'));
-const categoryCounts = knowledgeCategoryKeys.map((key) => ({
-  key,
-  label: knowledgeCategories[key].label,
-  count: key === category ? posts.length : 0,
-}));
+const tagCounts = new Map<string, number>();
+posts.forEach((post) => post.data.tags.forEach((tag) => tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1)));
+const tags = [...tagCounts.entries()]
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'vi'))
+  .slice(0, 8)
+  .map(([tag]) => tag);
+const getArticleCardMeta = (post) => {
+  const freshness = getKnowledgeFreshness(post.data.pubDate, post.data.updatedAt);
+  return {
+    freshnessLabel: freshness.label,
+    freshnessKind: freshness.kind,
+    updatedDate: post.data.updatedAt ? formatKnowledgeDate(post.data.updatedAt) : '',
+  };
+};
 const base = import.meta.env.BASE_URL;
 ---
 <SiteLayout title={`${info.title} | Knowledge | LostProject`} description={info.description}>
@@ -56,12 +65,12 @@ const base = import.meta.env.BASE_URL;
           {activeGroups.map((group) => <button type="button" class="filter-chip" data-topic-filter={group.id} aria-pressed="false">{group.label} <span>{group.count}</span></button>)}
         </div>
       </div>
-      <div class="knowledge-filter-group">
-        <p>TAGS / NHÃN NỘI DUNG</p>
+      <details class="knowledge-filter-group knowledge-tag-filter">
+        <summary><span>TAGS / NHÃN NỘI DUNG</span><small>{tags.length} nhãn phổ biến · tag khác vẫn tìm bằng từ khóa</small></summary>
         <div class="knowledge-filter-chips">
           {tags.map((tag) => <button type="button" class="filter-chip" data-tag-filter={tag} aria-pressed="false">{tag}</button>)}
         </div>
-      </div>
+      </details>
       <div class="knowledge-results-head"><p data-knowledge-status aria-live="polite">{posts.length} bài trong danh mục.</p></div>
       {posts.length > 0 ? <div class="article-grid knowledge-results-grid">
         {posts.map((post) => <ArticleCard
@@ -69,11 +78,13 @@ const base = import.meta.env.BASE_URL;
           categoryKey={post.data.category}
           topicGroup={post.data.topicGroup}
           tags={post.data.tags}
-          showTags
+          topicGroupLabel={getTopicGroupLabel(post.data.category, post.data.topicGroup)}
           title={post.data.title}
           summary={post.data.description}
           searchText={toSearchText(post.body)}
-          date={post.data.pubDate.toLocaleDateString('vi-VN')}
+          date={formatKnowledgeDate(post.data.pubDate)}
+          {...getArticleCardMeta(post)}
+          featured={post.data.featured}
           image={post.data.coverImage}
           alt={post.data.coverAlt}
           href={`/bai-viet/${post.data.slug}/`}

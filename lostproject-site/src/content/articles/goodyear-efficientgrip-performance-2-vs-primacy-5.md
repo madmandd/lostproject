@@ -11,8 +11,8 @@ coverImage: "assets/images/knowledge/photography/wet-highway.webp"
 coverAlt: "Ô tô lưu thông trên cao tốc trong điều kiện mặt đường ướt"
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
-tags: ["Goodyear", "EfficientGrip Performance 2", "Michelin Primacy 5", "touring", "so sánh lốp", "độ mòn"]
-featured: true
+tags: ["Goodyear EfficientGrip Performance 2", "Michelin Primacy 5", "touring", "so sánh lốp", "độ mòn"]
+featured: false
 facebookCopy: |
   Goodyear EfficientGrip Performance 2 hay Michelin Primacy 5?
 

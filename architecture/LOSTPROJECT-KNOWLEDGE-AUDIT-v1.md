@@ -70,3 +70,58 @@ This is editorial guidance, not vehicle-specific service information. Before pub
 - `LOSTPROJECT-EDITORIAL-STANDARDS-v1.md` — source hierarchy, claim discipline, value test and safety rules.
 - `LOSTPROJECT-100-TOPIC-ROADMAP-v1.md` — the 100-topic knowledge and marketing roadmap.
 - `LOSTPROJECT-CONTENT-UPDATE-PROTOCOL-v1.md` — publication workflow and article frontmatter.
+---
+
+## Knowledge discovery and editorial-depth revision · 25 December 2026
+
+This is a focused quality and information-architecture pass requested after review of the published Knowledge experience. It does **not** claim that all 46 articles have been rewritten. The current batch revises ten articles with high reader impact or a clear technical-depth problem; the remaining inventory still requires staged review under Editorial Standard v2.0.
+
+### Issues confirmed in the existing experience
+
+- Article cards exposed multiple tag chips, while the archive and search pages displayed long tag-filter lists inline. Tags competed visually with the article title and summary.
+- The article schema already had a featured boolean, but the library did not surface a distinct featured section.
+- The card date did not distinguish first publication from a substantive revision.
+- A sample audit found many articles with only 450–700 words and few analytical sections. Several technically important articles defined the concept but did not explain the measurement method, competing causes, data interpretation or acceptance criteria.
+- A list of generic checks was sometimes presented in place of a diagnostic method. This did not reliably help readers decide what to measure, what a result means or when a conclusion is not justified.
+
+### Information architecture and UI changes
+
+- Added explicit article freshness states: **Mới**, **Đã cập nhật**, and **Bài nền**. First publication and substantive update dates are shown separately where timestamp evidence exists.
+- Added a separate editorial **Nội dung nổi bật** shelf, limited to three curated articles rather than applying the featured state broadly.
+- Featured selection for this revision:
+  - Bơm lốp bao nhiêu PSI? — basic pressure safety reference.
+  - Lốp mòn, lão hóa hay hư hỏng — basic tyre condition and replacement reference.
+  - Thiết kế bầu giảm thanh ô tô — deeper engineering reference.
+- Rebuilt article cards around title, topic group, summary, freshness and publication dates; tags are no longer repeated across each card.
+- Archive, article-detail and site-search tag groups are progressive disclosures and remain collapsed until a reader chooses to inspect/filter tags.
+- Search indexing continues to use all article tags; hiding tag chips does not remove tag-search functionality.
+- Added a dedicated knowledge-status helper so freshness labels use stable date logic and Vietnam-local display.
+
+### Ten article rewrites in this revision
+
+| Article slug | Main depth improvements |
+|---|---|
+| `do-cong-suat-o-to-whp-bhp-dyno` | Engine dyno vs chassis dyno; inertia vs load-control; WHP/BHP terminology; correction-factor boundaries; graph reading; repeatability and test metadata. |
+| `remap-ecu-stage-1-quy-trinh-do-kiem` | Vehicle/ECU baseline; mechanical eligibility; target vs actual logging; fuel, lambda, knock, temperature and transmission context; before/after validation. |
+| `cau-truc-he-thong-xa-o-to-catalytic-resonator-muffler` | Functional component map; catalyst/DOC/DPF/SCR and sensor roles; resonator vs muffler; symptom-to-test diagnostic matrix. |
+| `thiet-ke-che-tao-bau-giam-thanh-o-to` | Reactive/absorptive principles; TL vs IL vs pressure drop vs pass-by noise; design inputs; simulation; traceable materials; fabrication QA; bench and vehicle validation. |
+| `ap-suat-lop-khong-lay-theo-hong-lop` | Correct placard interpretation; front/rear/load conditions; cold pressure; measurement sequence; weather effects; TPMS limitations; stop conditions. |
+| `lop-mon-khi-nao-nen-thay` | Multi-point tread measurement; TWI; DOT/TIN; uneven-wear interpretation matrix; structural damage and repair boundaries. |
+| `va-lop-o-to-dung-quy-trinh` | Repair zone and size scope; penetration angle; demount inspection; liner/internal damage; stem-plus-patch principle; rejection criteria and repair record. |
+| `can-bang-dong-va-can-chinh-goc-dat-banh` | Separates imbalance, Road Force/RFV and alignment; toe/camber/caster; diagnostic matrix; pre-check and measurement sequence. |
+| `doc-bai-test-lop-doc-lap-va-quang-cao-hang` | Sample acquisition; anonymisation; reference tyres; repeat runs; test instrumentation; scoring weights; applicability by size and specification. |
+| `utqg-vs-nhan-lop-eu` | Accurate scope and meaning of UTQG; treadwear/traction/temperature test limits; EU rolling resistance/wet grip/external noise; no invalid letter or mileage conversion. |
+
+Existing public slugs and article routes were preserved. No new article count was added solely to satisfy a roadmap number. Source lists were expanded and tied to the claims in each article. Technical sources from NHTSA, the European Commission, SAE, ADAC, TCS, Michelin, Continental, Hunter, Bosch, Garrett and other accountable technical organisations are used within their stated jurisdiction or product scope.
+
+### New publication and tagging controls
+
+Editorial Standard v2.0 is now the governing review checklist. It requires the article class, reader decision, mechanism, important variables, verification method, interpretation, decision boundary and explicit uncertainty to be present where relevant.
+
+Taxonomy rules now set a normal target of **3–5 focused tags per article**. Tags must not duplicate category/topic labels, add translation pairs or act as keyword stuffing. The tag system remains available to search, but the UI keeps it secondary to the content itself.
+
+Substantive revisions use updatedAt without changing pubDate. Cosmetic corrections do not qualify as a content update. featured is reserved for a short, explicitly curated selection.
+
+### Remaining scope
+
+This batch revises ten of the 46 currently published articles. The other 36 articles are not being certified as fully depth-audited by this revision. The next pass should prioritise high-impact maintenance/safety/diagnostic topics, then product comparisons and general reference articles. Duplicate search intent, tag synonyms and shallow sections should be consolidated rather than expanded mechanically.
