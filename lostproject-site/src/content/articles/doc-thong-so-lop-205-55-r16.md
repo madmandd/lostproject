@@ -11,7 +11,7 @@ coverImage: "assets/images/knowledge/photography/sidewall-size.webp"
 coverAlt: "Thông số kích thước được dập nổi trên hông lốp"
 author: "LostProject Editorial"
 readingTime: "6–7 phút đọc"
-tags: ["thông số lốp", "205/55 R16", "kích thước lốp", "chỉ số tải", "chỉ số tốc độ", "chọn lốp"]
+tags: ["thông số lốp", "205/55 R16", "kích thước lốp", "chỉ số tải", "chỉ số tốc độ"]
 featured: false
 facebookCopy: |
   205/55 R16 không phải là một dãy số ngẫu nhiên.
