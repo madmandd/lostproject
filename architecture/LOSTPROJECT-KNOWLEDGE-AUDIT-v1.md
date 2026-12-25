@@ -242,7 +242,7 @@ Autocare has five controlled topic groups in `lostproject-site/src/data/knowledg
 ## Technical depth batch 4 · 26 December 2026
 
 **Working branch:** `content/technical-depth-batch-4`  
-**Status:** editorial changes committed to the working branch; PR and deployment status must be checked before calling this batch published in production.
+**Status:** merged into production in [PR #15](https://github.com/madmandd/lostproject/pull/15); CI/build/verify passed in [run 51829580398](https://github.com/madmandd/lostproject/actions/runs/51829580398), and main CI, combined deployment and GitHub Pages passed on merge commit `1e28bda82eb0649869a4f34fa7d0ad16915d3037`.
 
 ### Four substantive article updates
 
@@ -253,7 +253,7 @@ Autocare has five controlled topic groups in `lostproject-site/src/data/knowledg
 | `michelin-primacy-5-vs-primacy-4-plus` | Added a separate evidence matrix for wet braking, mileage and rolling resistance, naming the commissioning party, test organisation, date, tyre size, vehicle/method and the limits of each result. Clearly labels TÜV SÜD/DEKRA testing as commissioned by Michelin, not as a fully uncommissioned independent comparison. Added a practical workshop inspection sequence and owner decision guide. |
 | `chon-dau-dong-co-khong-chi-nhin-5w30` | Current standards correction: API SQ and ILSAC GF-7A/GF-7B, the 0W-16-only scope of GF-7B and the 1 October 2026 obsolescence note for GF-6A/GF-6B in the API guide. Expanded the exact-vehicle/OEM lookup and service-record workflow. The article had already been rewritten in batch 2; this is a standards update, not a fifth article counted against the original 16-item backlog. |
 
-The first three articles above were on the 16-article outstanding list. Subject to PR/CI review, the formal backlog therefore moves from 16 to **13 articles**; the cumulative count of substantially rewritten articles moves from 30/46 to **33/46**. This is an editorial accounting update, not a claim that the remaining 33 have all been re-certified against every current source.
+The first three articles above were on the original 16-article outstanding list. After PR #15 merged, the formal backlog moved from 16 to **13 articles**, and the cumulative count of substantially rewritten articles moved from 30/46 to **33/46**. This is an editorial accounting update, not a claim that the remaining 33 have all been re-certified against every current source.
 
 ### Editorial Standard v2.1
 
@@ -278,20 +278,37 @@ Added a dual-audience publishing gate:
 - Build, verifier and PR checks remain the release gate. Do not describe these edits as live until the PR is merged and the required production workflows have passed.
 
 
-### Remaining article-by-article depth backlog after batch 4
+### Remaining article-by-article depth backlog after batch 5
 
-The following 13 articles remain from the original 16-item list (subject to successful PR acceptance):
+Three of the 13 articles from the previous backlog have now been substantively revised on the working branch `content/technical-depth-batch-5`. Subject to PR acceptance, **10 articles remain**:
 1. `bridgestone-turanza-6-vs-potenza-sport`
-2. `chon-lop-theo-di-pho-hay-cao-toc`
-3. `cong-nghe-foam-giam-on-lop-xe`
-4. `continental-sportcontact-7-vs-michelin-pilot-sport-5`
-5. `continental-uc7-vs-hankook-ventus-prime4`
-6. `dao-lop-dinh-ky-khi-nao-va-the-nao`
-7. `dung-chon-lop-chi-vi-thuong-hieu`
-8. `goodyear-efficientgrip-performance-2-vs-primacy-5`
-9. `hankook-ventus-prime4-vs-s1-evo3`
-10. `michelin-primacy-5-vs-bridgestone-turanza-6`
-11. `michelin-primacy-5-vs-continental-ultracontact-uc7`
-12. `michelin-primacy-5-vs-pilot-sport-5`
-13. `so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4`
+2. `continental-sportcontact-7-vs-michelin-pilot-sport-5`
+3. `continental-uc7-vs-hankook-ventus-prime4`
+4. `dung-chon-lop-chi-vi-thuong-hieu`
+5. `goodyear-efficientgrip-performance-2-vs-primacy-5`
+6. `hankook-ventus-prime4-vs-s1-evo3`
+7. `michelin-primacy-5-vs-bridgestone-turanza-6`
+8. `michelin-primacy-5-vs-continental-ultracontact-uc7`
+9. `michelin-primacy-5-vs-pilot-sport-5`
+10. `so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4`
 
+## Knowledge technical depth batch 5 · 26 December 2026
+
+**Working branch:** `content/technical-depth-batch-5`  
+**Status:** [PR #16](https://github.com/madmandd/lostproject/pull/16) is open; CI run [51830274389](https://github.com/madmandd/lostproject/actions/runs/51830274389) is queued for build/verification.
+
+| Article slug | Editorial and technical additions |
+|---|---|
+| `dao-lop-dinh-ky-khi-nao-va-the-nao` | Rotation schedule hierarchy; FWD/RWD/AWD patterns; directional vs asymmetric; staggered/AWD limits; tread-depth measurement; wear interpretation matrix; safe workshop workflow and handover record. Distinguishes manufacturer reference mileages from a universal Vietnam service interval. |
+| `chon-lop-theo-di-pho-hay-cao-toc` | Fitment-first filtering; city/highway use profiles; wet/dry grip, handling, external noise, rolling resistance and load/speed requirements; EU label limitations; ADAC 2025 test-weighting example in 225/40 R18; decision matrix for owner and retailer. |
+| `cong-nghe-foam-giam-on-lop-xe` | Cavity resonance mechanism; foam vs tread-pattern noise treatment; distinction between cabin noise and EU external-noise label; manufacturer dB claim scope; controlled NVH comparison method; product identification and brand-specific puncture-repair limits. Includes a bounded 2026 SAE E-SUV study example, not generalized to all vehicles. |
+
+### Evidence and interpretation controls
+
+- Rotation guidance uses the current Michelin guide (updated 12 November 2026), Continental guidance (updated 20 August 2026), NHTSA and USTMA. Intervals are clearly marked as source-market references; vehicle-specific OEM instructions take precedence.
+- ADAC's 2025 225/40 R18 weighting is an example of how one independent test structures evaluation, not a universal consumer weighting or a result transferable to other sizes.
+- EU rolling-noise labels are identified as external pass-by noise, not cabin cavity noise.
+- Continental's ContiSilent repair instructions and Michelin's acoustic-tyre repair guidance differ; each is scoped to its own product. No cross-brand repair rule is inferred.
+- Existing public slugs, taxonomy, cover images and unique article collage paths are preserved. No image source/map changes are included in this content-only branch.
+
+If this batch is accepted, cumulative substantive rewrites move from **33/46 to 36/46**; the remaining formal backlog moves from **13 to 10**. Do not count the oil-standard correction in batch 4 as an additional article; it was already rewritten in batch 2.
