@@ -446,3 +446,41 @@ Ten additional published articles have been substantively rewritten. Existing sl
 - Remaining depth audit: **26 articles**. Do not claim the full 46 have been rewritten. Keep prioritising safety and maintenance decisions over shallow volume growth.
 
 The first-pass Knowledge UI changes (freshness badges, three-item featured shelf, compact/collapsible tag filters and CI tag/featured caps) are already live from PR #11. This branch is a content-depth extension, not a second redesign.
+
+## 15. Knowledge editorial depth batch 3 · 25 December 2026
+
+**Working branch:** `improve/knowledge-depth-batch-3`  
+**Status:** ten article rewrites have been prepared on this branch; PR review and production deployment are pending. Do not describe these ten as live until main merge and Pages success.
+
+### Ten articles updated
+
+- `doc-thong-so-lop-205-55-r16` — size code, aspect ratio, radial structure, LI/SI, fitment verification.
+- `kiem-tra-lop-moi-truoc-khi-lap` — pre-install receiving checklist, TIN, bead, storage, post-fit acceptance.
+- `runflat-vs-lop-thuong` — support mechanism, TPMS/OEM requirements, model-specific run-flat limits and repair eligibility.
+- `lo-self-sealing-vs-bo-va-khan-cap` — integrated sealant vs run-flat vs emergency repair kit, product-specific limits and inspection.
+- `do-bam-duong-uot-vs-luc-can-lan` — wet grip vs rolling resistance, EU label scope and engineering trade-offs.
+- `kiem-dinh-khi-thai-o-to-2027-he-thong-xa` — exact cohort/location/date for the 2027 schedule, in-use QCVN vs Euro type approval, diagnostic preparation.
+- `lop-suv-ht-vs-at` — H/T vs A/T use positioning, tread-design trade-offs, 3PMSF and actual product-fitment checks.
+- `lop-cao-cap-vs-tam-trung-chi-phi-moi-km` — cost/km formula based on the installed set and actual service distance, with no invented Vietnamese market prices or life guarantees.
+- `lop-dat-tien-co-phai-luon-tot-hon` — price vs evidence and value decision, independent test interpretation, use profile and warranty.
+- `nhan-do-on-lop-eu-vs-do-on-trong-cabin` — external label noise vs cabin noise/cavity resonance and controlled comparison.
+
+The existing public slugs are unchanged. The original cover image, descriptive alt text and unique in-body documentary collage from the main baseline have been restored after editorial revision. Every rewrite retains its first `pubDate`, has a substantive `updatedAt`, and remains within the five-tag/three-featured publication limits.
+
+### Evidence boundaries
+
+- The 2027 schedule is attributed to the Ministry of Construction and Decision 43/2025/QĐ-TTg; 01/01/2027 Level 4 applies to vehicles manufactured 2017–2021 in Hanoi and HCMC under the published schedule.
+- QCVN 85:2025/BNNMT is an in-use vehicle emissions rule, not an Euro type-approval label for new vehicles.
+- Run-flat/self-sealing distances and puncture sizes are examples from named products only, not universal thresholds.
+- H/T and A/T are common product positioning, not one statutory tyre grading scale.
+- ADAC wear projections are not a guaranteed real-world mileage.
+- EU external rolling noise is not cabin noise and is not translated into a cabin dB claim.
+
+### Audit totals after this batch merges
+
+- 46 published articles in the library.
+- 20 substantive rewrites live from PRs #11 and #12.
+- 10 additional rewrites pending in batch 3.
+- 16 articles remain for later review. Do not state that all 46 are fully rewritten.
+
+Next: inspect PR diff, require all CI checks, merge only after success, confirm main CI, combined LOSTPROJECT/TIRE HUB deployment and GitHub Pages deployment, then update this handoff with exact merge SHA and run IDs.
