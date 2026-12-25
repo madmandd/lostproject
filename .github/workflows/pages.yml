@@ -61,6 +61,10 @@ jobs:
           download_image "https://images.unsplash.com/photo-1782235869333-096a75594e57" "lostproject-site/public/assets/images/knowledge/photography/snow-foam-cannon.webp" 1600
           download_image "https://images.unsplash.com/photo-1761312834165-c27d037b3a6b" "lostproject-site/public/assets/images/knowledge/photography/snow-foam-application.webp" 1600
           download_image "https://images.unsplash.com/photo-1795165308681-373caf3c3640" "lostproject-site/public/assets/images/knowledge/photography/snow-foam-rinse.webp" 1600
+          download_image "https://images.unsplash.com/photo-1700393879502-37abcce5c500" "lostproject-site/public/assets/images/autocare/autocare-water-spot-cover.webp" 1600
+          download_image "https://images.unsplash.com/photo-1734557280462-26eb09e1f6ea" "lostproject-site/public/assets/images/knowledge/photography/water-spot-surface-drops.webp" 1600
+          download_image "https://images.unsplash.com/photo-1749250821771-06ca01d12619" "lostproject-site/public/assets/images/knowledge/photography/water-spot-car-rain.webp" 1600
+          download_image "https://images.unsplash.com/photo-1761934658038-d0e6792378b1" "lostproject-site/public/assets/images/knowledge/photography/water-spot-drying-microfiber.webp" 1600
 
 
       - name: Generate editorial collages and social thumbnails
