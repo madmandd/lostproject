@@ -1,3 +1,5 @@
+> **Operational correction — 26 December 2026, batch 7 in progress:** Production main is 3f4f30d890d82d2094124d336bcd74dc486d4dc1 after PR #17. Production has 46 published articles: 38 Tires, 8 Maintenance, 0 Autocare, 0 Projects. Substantive depth rewrites stand at 39/46; seven tyre comparisons remain. Batch 7 adds the first Autocare article, rua-xe-dung-quy-trinh-tranh-xuoc-son, with a dedicated local cover, unique three-photo body collage and generated social preview. This work remains pending PR/CI/merge/deployment until verified. Future articles must use image assets unique to that article, including a cover distinct from its body collage and a dedicated social thumbnail.
+
 # LOSTPROJECT — Knowledge audit and rewrite log
 
 > **Current status correction — 26 December 2026:** PR #12 (batch 2) and PR #13 (batch 3) were merged into `main` on 25 December 2026. Current production contains 46 published articles: 38 Tires and 8 Maintenance; Autocare and Projects remain at zero. Batches 1–3 account for 30/46 substantive rewrites; 16 articles remain for staged depth audit. Latest verified application-code baseline before documentation-only PR #14: `1e95d539a21050572cac6a89aae77c518a0749c0`. PR #14 merged as docs-only commit `af713f7ec68e03bc3f32d776f20cf8da7ede5c8a`; it did not change site code or assets. CI, combined deployment and Pages succeeded on the application-code baseline; the Pages build/deployment after PR #14 also succeeded (run 51821851872). This correction supersedes any historic sentence in this audit that describes batch 2 or batch 3 as pending.
@@ -323,7 +325,7 @@ PR #16 is merged and deployed on main commit `2a9ce5dc6f0bbf4927250ae281c30277bd
 
 **Working branch:** `content/technical-depth-batch-6`  
 **Base production SHA:** `2a9ce5dc6f0bbf4927250ae281c30277bd228a96`  
-**Status:** three article rewrites are committed on the working branch; [PR #17](https://github.com/madmandd/lostproject/pull/17) is open. CI run [51832111544](https://github.com/madmandd/lostproject/actions/runs/51832111544) was queued on head `058426c18bc0b6f57fbaafb5ff6d38b0153f369f`; re-check latest head and run. These changes are not live and do not change the production count of 36/46.
+**Status:** merged and deployed in [PR #17](https://github.com/madmandd/lostproject/pull/17), merge commit `3f4f30d890d82d2094124d336bcd74dc486d4dc1`. PR CI [51832148241], post-merge LOSTPROJECT CI [51832298808], combined deployment [51832298869] and GitHub Pages [51832297235] all passed. Production depth rewrites: **39/46**; formal remaining backlog: **7**.
 
 | Article slug | Editorial and technical additions |
 |---|---|
@@ -339,3 +341,8 @@ PR #16 is merged and deployed on main commit `2a9ce5dc6f0bbf4927250ae281c30277bd
 - USTMA and NHTSA sources are US-market guidance; their general technical principles are not presented as Vietnamese legal requirements.
 - Existing public slugs, frontmatter structure, cover assets and unique body-collage paths are preserved. Exactly one existing unique three-photo collage remains per article; no image assets, templates or site code are changed.
 - Branch has 3 article rewrites; if accepted and deployed, cumulative substantive depth rewrites would move from 36/46 to 39/46 and the formal backlog from 10 to 7. Do not count these as production until PR CI, merge and post-merge deployment all pass.
+
+
+## Batch 6 production verification · 26 December 2026
+
+PR #17 is merged and deployed on main commit `3f4f30d890d82d2094124d336bcd74dc486d4dc1`. Latest-head PR CI (run 51832148241), post-merge LOSTPROJECT CI (51832298808), combined LOSTPROJECT/TIRE HUB deployment (51832298869) and GitHub Pages deployment (51832297235) all passed. Cumulative substantive depth rewrites: **39/46**. Formal remaining backlog: **7**.
