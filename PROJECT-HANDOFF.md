@@ -532,7 +532,7 @@ Key safety rule for workshop content: exact torque, pressure, fill quantity, ser
 - PR #15 CI/build/verify passed: [run 51829580398](https://github.com/madmandd/lostproject/actions/runs/51829580398).
 - Post-merge main verification passed: [LOSTPROJECT CI 51829902998](https://github.com/madmandd/lostproject/actions/runs/51829902998), [combined LOSTPROJECT/TIRE HUB deployment 51829902955](https://github.com/madmandd/lostproject/actions/runs/51829902955), and [GitHub Pages deployment 51829901538](https://github.com/madmandd/lostproject/actions/runs/51829901538).
 - Production main SHA: `1e28bda82eb0649869a4f34fa7d0ad16915d3037`.
-- Batch 5 branch `content/technical-depth-batch-5` contains three article updates: rotation, city/highway tyre selection and acoustic foam. PR is not yet open at this handoff revision; verify branch/PR/workflow state before continuing.
+- Batch 5 branch `content/technical-depth-batch-5` contains three article updates: rotation, city/highway tyre selection and acoustic foam. [PR #16](https://github.com/madmandd/lostproject/pull/16) is open; CI run [51830274389](https://github.com/madmandd/lostproject/actions/runs/51830274389) was queued at the latest check. Re-check the PR head and current workflow run before continuing.
 - If batch 5 passes review and merges, cumulative substantive rewrites should be 36/46 and the 16-item backlog should have 10 remaining. Do not describe batch 5 as live until deployment passes.
 
 Use source-specific limits: Michelin, Continental and NHTSA rotation-mileage examples are not a universal Vietnam interval; AWD mismatch limits are vehicle-specific; EU external noise label is not cabin noise; acoustic-foam puncture repair is manufacturer/model-specific.
