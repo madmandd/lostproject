@@ -71,6 +71,7 @@ This is editorial guidance, not vehicle-specific service information. Before pub
 ## Related project documents
 
 - `LOSTPROJECT-EDITORIAL-STANDARDS-v1.md` — source hierarchy, claim discipline, value test and safety rules.
+- `LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md` — mandatory Autocare research-depth, evidence, image and publishing workflow.
 - `LOSTPROJECT-100-TOPIC-ROADMAP-v1.md` — the 100-topic knowledge and marketing roadmap.
 - `LOSTPROJECT-CONTENT-UPDATE-PROTOCOL-v1.md` — publication workflow and article frontmatter.
 ---
@@ -136,7 +137,7 @@ This batch revises ten of the 46 currently published articles. The other 36 arti
 **Working branch:** `improve/knowledge-depth-batch-2`  
 **Status:** merged into production in PR #12; main CI and both Pages deployment workflows completed successfully.
 
-The first Knowledge revision (PR #11) addressed the interface and rewrote ten high-impact articles. This second batch extends technical depth across another ten posts. On merge, the cumulative substantive rewrite count will be 20 of 46 published articles; the remaining 26 will still require staged review. Do not treat a word-count increase as proof of editorial quality.
+The first Knowledge revision (PR #11) addressed the interface and rewrote ten high-impact articles. This second batch extended technical depth across another ten posts. At the time this batch was prepared, the cumulative count after its merge was 20 of 46 published articles, with 26 still requiring staged review. PR #12 and PR #13 subsequently raised the current cumulative total to 30/46. Do not treat a word-count increase as proof of editorial quality.
 
 ### Ten articles in batch 2
 
@@ -229,3 +230,8 @@ Each post is expected to pass:
 - Remaining depth audit: 16 articles.
 
 Do not claim that all 46 articles have been fully rewritten. Continue with claim-by-claim review rather than adding words solely to increase article length.
+
+
+## Autocare workstream start condition · 26 December 2026
+
+Autocare has five controlled topic groups in `lostproject-site/src/data/knowledge-taxonomy.ts` (`washing`, `interior`, `paint`, `protection`, `wheels`) but zero published Knowledge articles at this snapshot. Do not infer that service records or Autocare landing-page copy count as Knowledge articles. Before selecting a new topic, inspect the live article collection and use `architecture/LOSTPROJECT-AUTOCARE-RESEARCH-PROTOCOL-v1.md`. Every Autocare draft must meet Editorial Standard v2.0, pass the duplicate-intent check, include at least three credible claim-scoped source records where available, and follow the current local three-photo collage/social-preview pipeline. The research backlog in that protocol is a set of candidates, not a committed publication schedule.
