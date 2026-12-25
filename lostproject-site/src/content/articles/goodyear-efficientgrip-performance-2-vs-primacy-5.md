@@ -12,7 +12,7 @@ coverAlt: "Ô tô lưu thông trên cao tốc trong điều kiện mặt đườ
 author: "LostProject Editorial"
 readingTime: "8 phút đọc"
 tags: ["Goodyear", "EfficientGrip Performance 2", "Michelin Primacy 5", "touring", "so sánh lốp", "độ mòn"]
-featured: true
+featured: false
 facebookCopy: |
   Goodyear EfficientGrip Performance 2 hay Michelin Primacy 5?
 
