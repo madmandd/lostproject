@@ -276,3 +276,22 @@ Added a dual-audience publishing gate:
 - Existing slugs, routes, taxonomy, cover images and unique article collage paths are preserved.
 - No article image or social preview asset was changed; the existing image-sync workflow is therefore not required for this content-only batch.
 - Build, verifier and PR checks remain the release gate. Do not describe these edits as live until the PR is merged and the required production workflows have passed.
+
+
+### Remaining article-by-article depth backlog after batch 4
+
+The following 13 articles remain from the original 16-item list (subject to successful PR acceptance):
+1. `bridgestone-turanza-6-vs-potenza-sport`
+2. `chon-lop-theo-di-pho-hay-cao-toc`
+3. `cong-nghe-foam-giam-on-lop-xe`
+4. `continental-sportcontact-7-vs-michelin-pilot-sport-5`
+5. `continental-uc7-vs-hankook-ventus-prime4`
+6. `dao-lop-dinh-ky-khi-nao-va-the-nao`
+7. `dung-chon-lop-chi-vi-thuong-hieu`
+8. `goodyear-efficientgrip-performance-2-vs-primacy-5`
+9. `hankook-ventus-prime4-vs-s1-evo3`
+10. `michelin-primacy-5-vs-bridgestone-turanza-6`
+11. `michelin-primacy-5-vs-continental-ultracontact-uc7`
+12. `michelin-primacy-5-vs-pilot-sport-5`
+13. `so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4`
+
