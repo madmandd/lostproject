@@ -26,10 +26,10 @@ const base = import.meta.env.BASE_URL;
         </label>
         <button type="button" class="filter-reset" data-search-clear>Xóa bộ lọc</button>
       </div>
-      <div class="knowledge-filter-group search-tags-group">
-        <p>TAGS ĐƯỢC TÌM NHIỀU TRONG THƯ VIỆN</p>
+      <details class="knowledge-filter-group knowledge-tag-filter search-tags-group">
+        <summary><span>TAG / NHÃN TÌM KIẾM</span><small>Mở để lọc theo nhãn nội dung</small></summary>
         <div class="knowledge-filter-chips" data-search-tags></div>
-      </div>
+      </details>
       <p data-search-status class="search-status" aria-live="polite">Nhập từ khóa hoặc chọn danh mục/nhãn để tra cứu.</p>
       <div data-search-results class="search-results" aria-live="polite"></div>
     </section>
