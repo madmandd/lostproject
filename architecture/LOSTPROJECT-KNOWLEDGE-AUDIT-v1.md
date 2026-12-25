@@ -295,7 +295,7 @@ Three of the 13 articles from the previous backlog have now been substantively r
 ## Knowledge technical depth batch 5 · 26 December 2026
 
 **Working branch:** `content/technical-depth-batch-5`  
-**Status:** three article rewrites are committed to this branch; pull request and validation are pending.
+**Status:** [PR #16](https://github.com/madmandd/lostproject/pull/16) is open; CI run [51830274389](https://github.com/madmandd/lostproject/actions/runs/51830274389) is queued for build/verification.
 
 | Article slug | Editorial and technical additions |
 |---|---|
