@@ -125,6 +125,7 @@ const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), {
   const slug = raw.match(/^slug: *"([^"]+)" *$/m)?.[1] ?? '';
   const tagLine = raw.match(/^tags: *\[([^\]]*)\] *$/m)?.[1] ?? '';
   const tags = [...tagLine.matchAll(/"([^"]+)"/g)].map((match) => match[1]);
+  const featured = /^featured: *true *$/m.test(raw);
   const coverImage = raw.match(/^coverImage: "([^"]+)" *$/m)?.[1] ?? '';
   const sourceTitles = [...raw.matchAll(/^\s+- title: *.+$/gm)];
   const sourceUrls = [...raw.matchAll(/^\s+url: *"([^"]+)" *$/gm)].map((match) => match[1]);
@@ -134,10 +135,12 @@ const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), {
   const bodyImage = image.match(/\bsrc="([^"]+)"/i)?.[1] ?? '';
   const bodyAlt = image.match(/\balt="([^"]*)"/i)?.[1]?.trim() ?? '';
   const hasFigureCaption = /<figcaption>[\s\S]*?\S[\s\S]*?<\/figcaption>/i.test(body);
-  return { file: file.name, category, topicGroup, slug, tags, coverImage, sourceCount: sourceTitles.length, sourceUrlCount: sourceUrls.length, sourceSupportCount: sourceSupports.length, sourceUrls, inlineImageCount: inlineImageTags.length, bodyImage, bodyAlt, hasFigureCaption };
+  return { file: file.name, category, topicGroup, slug, tags, featured, coverImage, sourceCount: sourceTitles.length, sourceUrlCount: sourceUrls.length, sourceSupportCount: sourceSupports.length, sourceUrls, inlineImageCount: inlineImageTags.length, bodyImage, bodyAlt, hasFigureCaption };
 }).filter(Boolean);
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
 const taxonomyErrors = [];
+const featuredCount = publishedArticles.filter((article) => article.featured).length;
+if (featuredCount > 3) taxonomyErrors.push(`featured article count must not exceed 3 (found ${featuredCount})`);
 const bodyImageUsage = new Map();
 const socialImageUsage = new Set();
 const socialMetaValue = (html, attribute, name) => {
@@ -149,6 +152,9 @@ for (const article of publishedArticles) {
   if (!['tires', 'maintenance', 'autocare', 'projects'].includes(article.category)) taxonomyErrors.push(`${article.file}: invalid category ${article.category}`);
   if (!validTopicGroups.has(article.topicGroup)) taxonomyErrors.push(`${article.file}: unknown topicGroup ${article.topicGroup}`);
   if (!article.slug || !article.tags.length || !article.coverImage) taxonomyErrors.push(article.file + ': missing slug, tags or cover image');
+  if (article.tags.length > 5) taxonomyErrors.push(article.file + ': no more than five focused tags are allowed');
+  const normalizedTags = article.tags.map((tag) => tag.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().trim());
+  if (new Set(normalizedTags).size !== normalizedTags.length) taxonomyErrors.push(article.file + ': duplicate or accent-only duplicate tags');
   const socialRelative = 'assets/images/social/' + article.slug + '.jpg';
   const socialAbsolute = baseOrigin + basePath + '/' + socialRelative;
   const socialFile = path.join(root, socialRelative);
