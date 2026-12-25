@@ -2,7 +2,7 @@
   "version": 1,
   "license": "Unsplash License",
   "licenseUrl": "https://unsplash.com/license",
-  "reviewedAt": "2026-12-23",
+  "reviewedAt": "2026-12-25",
   "assets": [
     {
       "file": "hero-workshop.webp",
@@ -110,6 +110,42 @@
       "page": "https://unsplash.com/photos/smartphone-displaying-car-tire-pressure-monitoring-system-DPNfzltNOeQ",
       "source": "https://images.unsplash.com/photo-1758411898158-213a318e2442",
       "description": "Smartphone displaying a car tire pressure monitoring system",
+      "width": 1200
+    },
+    {
+      "file": "kiem-tra-sua-lop-thung.webp",
+      "path": "knowledge/body/kiem-tra-sua-lop-thung.webp",
+      "photographer": "Frankie Cordoba",
+      "page": "https://unsplash.com/photos/mechanic-fixing-car-tire-inside-a-garage-Pw31nry006Y",
+      "source": "https://images.unsplash.com/photo-1753496065273-9637a3788b48",
+      "description": "Mechanic inspecting and repairing a car tyre in a workshop",
+      "width": 1200
+    },
+    {
+      "file": "kiem-tra-lop-moi-tai-xuong.webp",
+      "path": "knowledge/body/kiem-tra-lop-moi-tai-xuong.webp",
+      "photographer": "Xalo Mustafa",
+      "page": "https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE",
+      "source": "https://images.unsplash.com/photo-1792792944402-5e94ce198dce",
+      "description": "Technician mounting a car tyre onto a wheel rim in a workshop",
+      "width": 1200
+    },
+    {
+      "file": "kiem-tra-dau-dong-co-que-tham.webp",
+      "path": "knowledge/body/kiem-tra-dau-dong-co-que-tham.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/car-oil-dipstick-with-white-cloth-wqvimijWut0",
+      "source": "https://images.unsplash.com/photo-1795575634776-18a17aaae803",
+      "description": "Close-up of an engine oil dipstick and cloth during an oil-level check",
+      "width": 1200
+    },
+    {
+      "file": "binh-nuoc-lam-mat.webp",
+      "path": "knowledge/body/binh-nuoc-lam-mat.webp",
+      "photographer": "Erik Mclean",
+      "page": "https://unsplash.com/photos/coolant-reservoir-with-yellow-cap-j_O3lq1mbJY",
+      "source": "https://images.unsplash.com/photo-1795575634160-1306791fc891",
+      "description": "Coolant reservoir inside an automotive engine bay",
       "width": 1200
     }
   ]

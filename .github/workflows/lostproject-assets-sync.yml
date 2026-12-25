@@ -29,7 +29,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p lostproject-site/public/assets/images/{hero,tires,autocare,maintenance,projects}
+          mkdir -p lostproject-site/public/assets/images/{hero,tires,autocare,maintenance,projects,knowledge/body}
           download_image() {
             local source="$1"
             local destination="$2"
@@ -55,6 +55,10 @@ jobs:
           download_image "https://images.unsplash.com/photo-1760836395760-cd81defecf27" "lostproject-site/public/assets/images/tires/tread-depth-gauge.webp" 1200
           download_image "https://images.unsplash.com/photo-1761659111095-a11e1d2ba294" "lostproject-site/public/assets/images/tires/worn-tire.webp" 1200
           download_image "https://images.unsplash.com/photo-1758411898158-213a318e2442" "lostproject-site/public/assets/images/tires/tire-pressure-monitoring.webp" 1200
+          download_image "https://images.unsplash.com/photo-1753496065273-9637a3788b48" "lostproject-site/public/assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp" 1200
+          download_image "https://images.unsplash.com/photo-1792792944402-5e94ce198dce" "lostproject-site/public/assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp" 1200
+          download_image "https://images.unsplash.com/photo-1795575634776-18a17aaae803" "lostproject-site/public/assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp" 1200
+          download_image "https://images.unsplash.com/photo-1795575634160-1306791fc891" "lostproject-site/public/assets/images/knowledge/body/binh-nuoc-lam-mat.webp" 1200
 
       - name: Commit local optimized images
         shell: bash
