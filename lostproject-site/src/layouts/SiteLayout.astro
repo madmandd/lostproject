@@ -188,7 +188,7 @@ const resolvedImage = image ?? defaultImage;
           if (input) input.value = params.get('q') || '';
         };
 
-        const writeUrlState = () => {
+        const writeUrlState = (historyMode = 'replace') => {
           const url = new URL(window.location.href);
           const params = url.searchParams;
 
@@ -204,7 +204,7 @@ const resolvedImage = image ?? defaultImage;
           if (currentPage > 1) params.set('page', String(currentPage));
 
           // Keep unrelated query parameters and the current history entry intact.
-          window.history.replaceState(window.history.state, '', url.toString());
+          window.history[historyMode + 'State'](window.history.state, '', url.toString());
         };
 
         const setPressed = (buttons, attribute, current) => buttons.forEach((button) => {
@@ -228,7 +228,7 @@ const resolvedImage = image ?? defaultImage;
           return button;
         };
 
-        const renderPagination = (matches) => {
+        const renderPagination = (matches, historyMode = 'replace') => {
           const total = matches.length;
           const pageCount = Math.max(1, Math.ceil(total / pageSize));
           currentPage = Math.min(Math.max(1, currentPage), pageCount);
@@ -293,10 +293,10 @@ const resolvedImage = image ?? defaultImage;
               : 'Không có bài phù hợp. Hãy thử từ khóa hoặc bộ lọc khác.';
           }
           if (empty) empty.hidden = total !== 0;
-          writeUrlState();
+          writeUrlState(historyMode);
         };
 
-        const apply = (resetPage = true) => {
+        const apply = (resetPage = true, historyMode = 'replace') => {
           if (resetPage) currentPage = 1;
           const tokens = searchTokens(input?.value ?? '');
           const matches = [];
@@ -313,7 +313,7 @@ const resolvedImage = image ?? defaultImage;
             if (matchesQuery && matchesCategory && matchesTopic && matchesTag) matches.push(card);
           });
 
-          renderPagination(matches);
+          renderPagination(matches, historyMode);
           setPressed(categoryButtons, 'data-category-filter', activeCategory);
           setPressed(topicButtons, 'data-topic-filter', activeTopic);
           tagButtons.forEach((button) => {
@@ -323,36 +323,36 @@ const resolvedImage = image ?? defaultImage;
           });
         };
 
-        input?.addEventListener('input', () => apply(true));
+        input?.addEventListener('input', () => apply(true, 'replace'));
         categoryButtons.forEach((button) => button.addEventListener('click', () => {
           activeCategory = button.getAttribute('data-category-filter') || 'all';
           activeTopic = 'all';
           activeTag = '';
-          apply(true);
+          apply(true, 'push');
         }));
         topicButtons.forEach((button) => button.addEventListener('click', () => {
           activeTopic = button.getAttribute('data-topic-filter') || 'all';
           if (categoryButtons.length) activeCategory = 'all';
           activeTag = '';
-          apply(true);
+          apply(true, 'push');
         }));
         tagButtons.forEach((button) => button.addEventListener('click', () => {
           const value = button.getAttribute('data-tag-filter') || '';
           activeTag = normalizeSearchText(activeTag) === normalizeSearchText(value) ? '' : value;
-          apply(true);
+          apply(true, 'push');
         }));
         root.addEventListener('click', (event) => {
           const chip = event.target.closest('[data-article-tag]');
           if (!chip || !root.contains(chip)) return;
           const value = chip.getAttribute('data-article-tag') || '';
           activeTag = normalizeSearchText(activeTag) === normalizeSearchText(value) ? '' : value;
-          apply(true);
+          apply(true, 'push');
         });
         pagination?.addEventListener('click', (event) => {
           const button = event.target.closest('[data-knowledge-page]');
           if (!button || button.disabled) return;
           currentPage = Number(button.dataset.knowledgePage || 1);
-          apply(false);
+          apply(false, 'push');
           root.querySelector('.knowledge-results-head')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
         clear?.addEventListener('click', () => {
@@ -360,16 +360,20 @@ const resolvedImage = image ?? defaultImage;
           activeCategory = defaultCategory;
           activeTopic = 'all';
           activeTag = '';
-          apply(true);
+          apply(true, 'push');
         });
 
+        // Each Astro page gets one popstate listener. Abort it before a View Transition
+        // swaps the page so detached Knowledge browsers cannot react to later navigation.
+        const navigationController = new AbortController();
         window.addEventListener('popstate', () => {
           readUrlState();
-          apply(false);
-        });
+          apply(false, 'replace');
+        }, { signal: navigationController.signal });
+        document.addEventListener('astro:before-swap', () => navigationController.abort(), { once: true });
 
         readUrlState();
-        apply(false);
+        apply(false, 'replace');
       };
 
             const initSearch = () => {
