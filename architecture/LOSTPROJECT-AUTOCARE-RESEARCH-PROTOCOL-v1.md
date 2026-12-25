@@ -66,7 +66,7 @@ When sources disagree, explain their scope and date. Do not average unlike measu
 
 ## 4. Image research and insertion — mandatory
 
-Every Autocare article must have a topic-relevant local photographic cover and the repository's required unique, three-photo editorial body collage. Research and select images as part of article preparation; do not leave generic placeholders or ask a later editor to find imagery.
+Every Autocare article must have a topic-relevant local photographic cover and the repository's required unique, three-photo editorial body collage. The cover photograph, all three in-body photographs, and the article-specific social preview must be unique to that article and must not reuse image assets assigned to another article. The cover must be different from all three body photographs. Research and select images as part of article preparation; do not leave generic placeholders or ask a later editor to find imagery.
 
 ### Image selection
 
