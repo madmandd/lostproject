@@ -5,7 +5,7 @@
 **Production branch:** `main`  
 **Primary site:** https://madmandd.github.io/lostproject/  
 **Knowledge hub:** https://madmandd.github.io/lostproject/knowledge/  
-**Current production commit:** `ac9343e3b7c6df1b0facacaa83ff8a16dfd28d51`
+**Latest verified production code baseline:** `5e3aee25f54c68c18fe4bdbad53b96ce4f6e705e`
 
 > Read this file at the start of a new ChatGPT conversation before discussing or changing the project. This is the compact project memory. The implementation and source files remain authoritative where details differ.
 
@@ -52,13 +52,16 @@ The repository is public: https://github.com/madmandd/lostproject
 
 The Pages workflow builds LOSTPROJECT into the publication root and stages the previous TIRE HUB files in `/tire-hub/`. Keep the Astro base path and SEO generator base path aligned at `/lostproject`.
 
-Latest production build and deployment on 25 December 2026 succeeded for the current `main` HEAD:
-- Current `main` commit: `ac9343e3b7c6df1b0facacaa83ff8a16dfd28d51` (`Add project handoff entry point to Astro site README`).
-- LOSTPROJECT CI: https://github.com/madmandd/lostproject/actions/runs/51749222944 — success.
-- GitHub Pages deploy workflow: https://github.com/madmandd/lostproject/actions/runs/51749222900 — success.
-- GitHub Pages deployment: https://github.com/madmandd/lostproject/actions/runs/51749221578 — success.
+Latest production build and deployment on 25 December 2026 succeeded after PR #8 was merged:
+- Latest verified LOSTPROJECT code commit: `5e3aee25f54c68c18fe4bdbad53b96ce4f6e705e` (`Persist Knowledge search and filter state in URL`).
+- LOSTPROJECT CI (build, verify and combined Pages staging): https://github.com/madmandd/lostproject/actions/runs/51750713961 — success.
+- GitHub Pages deploy workflow: https://github.com/madmandd/lostproject/actions/runs/51750713870 — success.
+- GitHub Pages deployment: https://github.com/madmandd/lostproject/actions/runs/51750711497 — success.
+- Change PR: https://github.com/madmandd/lostproject/pull/8 — merged.
 
-The previously listed successful 05:01 UTC deployment on commit `cf7aaac...` was superseded by the successful 07:41 UTC deployment of `ac9343e...`. At this snapshot, `main` is the deployed branch. Create a task-specific branch from current `main` for substantial code/content changes, then use a PR and require CI success before merging.
+The Knowledge browser now persists `q`, `category`, `topic`, `tag` and `page` in the URL. Explicit category/topic/tag/page actions create browser-history entries; keyword typing replaces the current entry; `popstate` restores the selected state. Category archives remain route-scoped. An AbortController removes the old popstate listener before Astro View Transitions swap page content.
+
+At this snapshot, `main` is the deployed branch. Create a task-specific branch from current `main` for substantial code/content changes, then use a PR and require CI success before merging.
 
 ## 3. Current website architecture
 
@@ -303,14 +306,13 @@ If any document conflicts with the live code, content collection, latest main co
 
 ## 11. Practical priority list for the next work session
 
-Do not assume the Knowledge page needs to be rebuilt from scratch; the category navigation, combined filters, tags, pagination and article collages are already implemented.
+Do not assume the Knowledge page needs to be rebuilt from scratch; the category navigation, combined filters, tags, pagination, article collages and shareable URL state are already implemented.
 
-1. **In progress on branch `fix/knowledge-url-state`:** persist Knowledge query, category, topic group, tag and page state in the URL; restore it on reload and browser navigation; preserve category-route scoping. This is a focused improvement to the current `main` implementation, not a rebuild. Review PR and CI before merging.
-2. Inspect the live Knowledge page and mobile layout against this repository snapshot; make only evidence-based UI fixes.
-3. Decide whether the global search page needs result pagination; it currently limits display to 30 matches.
-4. Continue the 100-topic roadmap only where it adds a distinct reader decision and verifiable sources; current published coverage is heavily weighted to tyres.
-5. Add Autocare and Projects editorial content only after strong source/photo evidence is available. Do not backfill empty categories with generic articles or fictional projects.
-6. Confirm official contact/service operations before promoting any enquiry or booking conversion.
+1. Inspect the live Knowledge page and mobile layout against this repository snapshot; make only evidence-based UI fixes.
+2. Decide whether the global search page needs result pagination; it currently limits display to 30 matches.
+3. Continue the 100-topic roadmap only where it adds a distinct reader decision and verifiable sources; current published coverage is heavily weighted to tyres.
+4. Add Autocare and Projects editorial content only after strong source/photo evidence is available. Do not backfill empty categories with generic articles or fictional projects.
+5. Confirm official contact/service operations before promoting any enquiry or booking conversion.
 
 ## 12. New-chat starting instruction
 
