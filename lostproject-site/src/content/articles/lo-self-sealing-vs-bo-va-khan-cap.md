@@ -7,8 +7,8 @@ topicGroup: condition
 status: published
 pubDate: 2026-12-25
 updatedAt: "2026-12-25T22:22:00+07:00"
-coverImage: "assets/images/tires/self-sealing-tire.webp"
-coverAlt: "Lốp ô tô với cấu trúc bên trong và bề mặt gai"
+coverImage: "assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp"
+coverAlt: "Kỹ thuật viên thao tác với lốp ô tô trong xưởng"
 author: "LostProject Editorial"
 readingTime: "11 phút đọc"
 tags: ["self-sealing", "ContiSeal", "Michelin Selfseal", "bộ vá", "thủng lốp"]
@@ -41,8 +41,8 @@ Lốp tự làm kín (self-sealing) thường có một lớp vật liệu nhớ
 Đây là tính năng giới hạn theo loại lốp, vị trí và kích thước vết xuyên. Nó không biến lốp thành “không thể thủng”, không bảo đảm mọi vật nhọn đều được bịt kín và không sửa được hư hỏng cấu trúc ở vai/hông.
 
 <figure class="article-photo-collage">
-  <img src="/lostproject/assets/images/knowledge/editorial/lo-self-sealing-vs-bo-va-khan-cap.webp" alt="Lốp ô tô, dụng cụ kiểm tra và thao tác sửa chữa bánh xe." width="1600" height="900" loading="lazy" />
-  <figcaption>Ảnh minh họa lốp và dụng cụ sửa chữa; không phải hình ảnh lớp sealant bên trong một mẫu self-sealing cụ thể. Ảnh: <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/hand-measuring-tire-tread-depth-with-gauge-zRwJ7FlyRlk" target="_blank" rel="noopener noreferrer">Erik Mclean</a> · <a href="https://unsplash.com/photos/mechanic-fixing-a-car-tire-inside-a-garage-Pw31nry006Y" target="_blank" rel="noopener noreferrer">Frankie Cordoba</a> / Unsplash.</figcaption>
+  <img src="/lostproject/assets/images/knowledge/editorial/lo-self-sealing-vs-bo-va-khan-cap.webp" alt="Kỹ thuật viên xử lý lốp, mặt gai và thao tác tháo lắp." width="1600" height="900" loading="lazy" />
+  <figcaption>Ảnh bối cảnh sửa chữa; khả năng sửa phụ thuộc vị trí và hư hại bên trong lốp. Ảnh tư liệu: <a href="https://unsplash.com/photos/mechanic-fixing-a-car-tire-inside-a-garage-Pw31nry006Y" target="_blank" rel="noopener noreferrer">Frankie Cordoba</a> · <a href="https://unsplash.com/photos/close-up-of-a-car-tire-tread-pattern-HOe10r8DfHs" target="_blank" rel="noopener noreferrer">Marvin Sagisi</a> · <a href="https://unsplash.com/photos/person-mounting-car-tire-in-workshop-45oilnNreRE" target="_blank" rel="noopener noreferrer">Xalo Mustafa</a> / Unsplash.</figcaption>
 </figure>
 
 ## ContiSeal và Michelin Selfseal: con số thuộc về sản phẩm cụ thể
