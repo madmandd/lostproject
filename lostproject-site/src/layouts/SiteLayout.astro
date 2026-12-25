@@ -157,25 +157,61 @@ const resolvedImage = image ?? defaultImage;
         const tagButtons = [...root.querySelectorAll('[data-tag-filter]')];
         const clear = root.querySelector('[data-knowledge-clear]');
         const pageSize = Math.max(1, Number(root.dataset.pageSize || 9));
-        const params = new URLSearchParams(window.location.search);
+        const defaultCategory = root.dataset.defaultCategory || 'all';
+        const categoryValues = new Set(categoryButtons.map((button) => button.getAttribute('data-category-filter')));
+        const topicValues = new Set(topicButtons.map((button) => button.getAttribute('data-topic-filter')));
+        const canonicalTag = (value) => tagButtons.find((button) =>
+          normalizeSearchText(button.getAttribute('data-tag-filter')) === normalizeSearchText(value)
+        )?.getAttribute('data-tag-filter') || '';
 
-        let activeCategory = root.dataset.defaultCategory || 'all';
+        let activeCategory = defaultCategory;
         let activeTopic = 'all';
         let activeTag = '';
-        let currentPage = Math.max(1, Number(params.get('page') || 1));
+        let currentPage = 1;
+
+        const readUrlState = () => {
+          const params = new URLSearchParams(window.location.search);
+          const requestedCategory = params.get('category') || defaultCategory;
+          const requestedTopic = params.get('topic') || 'all';
+          const requestedTag = params.get('tag') || '';
+          const requestedPage = Number.parseInt(params.get('page') || '1', 10);
+
+          // Category archives are route-scoped. Only the all-Knowledge browser
+          // may restore a category filter from the query string.
+          activeCategory = categoryButtons.length && categoryValues.has(requestedCategory)
+            ? requestedCategory
+            : defaultCategory;
+          activeTopic = topicValues.has(requestedTopic) ? requestedTopic : 'all';
+          activeTag = requestedTag ? canonicalTag(requestedTag) : '';
+          currentPage = Number.isFinite(requestedPage) && requestedPage > 0 ? requestedPage : 1;
+
+          if (input) input.value = params.get('q') || '';
+        };
+
+        const writeUrlState = (historyMode = 'replace') => {
+          const url = new URL(window.location.href);
+          const params = url.searchParams;
+
+          ['q', 'category', 'topic', 'tag', 'page'].forEach((key) => params.delete(key));
+
+          const query = input?.value.trim() || '';
+          if (query) params.set('q', query);
+          if (categoryButtons.length && activeCategory !== 'all' && activeCategory !== defaultCategory) {
+            params.set('category', activeCategory);
+          }
+          if (activeTopic !== 'all') params.set('topic', activeTopic);
+          if (activeTag) params.set('tag', activeTag);
+          if (currentPage > 1) params.set('page', String(currentPage));
+
+          // Keep unrelated query parameters and the current history entry intact.
+          window.history[historyMode + 'State'](window.history.state, '', url.toString());
+        };
 
         const setPressed = (buttons, attribute, current) => buttons.forEach((button) => {
           const active = button.getAttribute(attribute) === current;
           button.setAttribute('aria-pressed', String(active));
           button.classList.toggle('is-active', active);
         });
-
-        const updateUrl = () => {
-          const url = new URL(window.location.href);
-          if (currentPage > 1) url.searchParams.set('page', String(currentPage));
-          else url.searchParams.delete('page');
-          window.history.replaceState({}, '', url);
-        };
 
         const createPageButton = (label, page, options = {}) => {
           const button = document.createElement('button');
@@ -192,7 +228,7 @@ const resolvedImage = image ?? defaultImage;
           return button;
         };
 
-        const renderPagination = (matches) => {
+        const renderPagination = (matches, historyMode = 'replace') => {
           const total = matches.length;
           const pageCount = Math.max(1, Math.ceil(total / pageSize));
           currentPage = Math.min(Math.max(1, currentPage), pageCount);
@@ -257,10 +293,10 @@ const resolvedImage = image ?? defaultImage;
               : 'Không có bài phù hợp. Hãy thử từ khóa hoặc bộ lọc khác.';
           }
           if (empty) empty.hidden = total !== 0;
-          updateUrl();
+          writeUrlState(historyMode);
         };
 
-        const apply = (resetPage = true) => {
+        const apply = (resetPage = true, historyMode = 'replace') => {
           if (resetPage) currentPage = 1;
           const tokens = searchTokens(input?.value ?? '');
           const matches = [];
@@ -277,7 +313,7 @@ const resolvedImage = image ?? defaultImage;
             if (matchesQuery && matchesCategory && matchesTopic && matchesTag) matches.push(card);
           });
 
-          renderPagination(matches);
+          renderPagination(matches, historyMode);
           setPressed(categoryButtons, 'data-category-filter', activeCategory);
           setPressed(topicButtons, 'data-topic-filter', activeTopic);
           tagButtons.forEach((button) => {
@@ -287,50 +323,60 @@ const resolvedImage = image ?? defaultImage;
           });
         };
 
-        input?.addEventListener('input', () => apply(true));
+        input?.addEventListener('input', () => apply(true, 'replace'));
         categoryButtons.forEach((button) => button.addEventListener('click', () => {
           activeCategory = button.getAttribute('data-category-filter') || 'all';
           activeTopic = 'all';
           activeTag = '';
-          apply(true);
+          apply(true, 'push');
         }));
         topicButtons.forEach((button) => button.addEventListener('click', () => {
           activeTopic = button.getAttribute('data-topic-filter') || 'all';
           if (categoryButtons.length) activeCategory = 'all';
           activeTag = '';
-          apply(true);
+          apply(true, 'push');
         }));
         tagButtons.forEach((button) => button.addEventListener('click', () => {
           const value = button.getAttribute('data-tag-filter') || '';
           activeTag = normalizeSearchText(activeTag) === normalizeSearchText(value) ? '' : value;
-          apply(true);
+          apply(true, 'push');
         }));
         root.addEventListener('click', (event) => {
           const chip = event.target.closest('[data-article-tag]');
           if (!chip || !root.contains(chip)) return;
           const value = chip.getAttribute('data-article-tag') || '';
           activeTag = normalizeSearchText(activeTag) === normalizeSearchText(value) ? '' : value;
-          apply(true);
+          apply(true, 'push');
         });
         pagination?.addEventListener('click', (event) => {
           const button = event.target.closest('[data-knowledge-page]');
           if (!button || button.disabled) return;
           currentPage = Number(button.dataset.knowledgePage || 1);
-          apply(false);
+          apply(false, 'push');
           root.querySelector('.knowledge-results-head')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
         clear?.addEventListener('click', () => {
           if (input) input.value = '';
-          activeCategory = root.dataset.defaultCategory || 'all';
+          activeCategory = defaultCategory;
           activeTopic = 'all';
           activeTag = '';
-          apply(true);
+          apply(true, 'push');
         });
 
-        apply(false);
+        // Each Astro page gets one popstate listener. Abort it before a View Transition
+        // swaps the page so detached Knowledge browsers cannot react to later navigation.
+        const navigationController = new AbortController();
+        window.addEventListener('popstate', () => {
+          readUrlState();
+          apply(false, 'replace');
+        }, { signal: navigationController.signal });
+        document.addEventListener('astro:before-swap', () => navigationController.abort(), { once: true });
+
+        readUrlState();
+        apply(false, 'replace');
       };
 
-      const initSearch = () => {
+            const initSearch = () => {
         const page = document.querySelector('[data-search-page]');
         const input = document.querySelector('[data-search-input]');
         const results = document.querySelector('[data-search-results]');
