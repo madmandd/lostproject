@@ -77,6 +77,12 @@ Một nguy cơ của thử nghiệm sản phẩm là dùng mẫu đặc biệt �
 
 Một bài review của một người dùng độc lập có thể hữu ích, nhưng không nên gọi là thử nghiệm độc lập có kiểm soát nếu thiếu quy trình, dữ liệu và thông tin mẫu.
 
+### Độc lập không đồng nghĩa không có bất kỳ quan hệ thương mại nào
+
+Cần đọc kỹ cách tổ chức thử quản lý quan hệ với ngành. Ví dụ, ADAC công bố lốp được mua từ các đại lý trong nhiều đợt, sản phẩm được mã hóa trong quá trình thử, nhưng một số bài thử được thực hiện tại cơ sở thử nghiệm của nhà sản xuất lốp. Điều này không tự động làm kết quả mất giá trị; nó cho thấy cần xem đồng thời ai chọn sản phẩm, ai mua mẫu, ai tổ chức bài thử, ai đặt trọng số và cơ chế kiểm soát dữ liệu.
+
+Một bài test đáng tin không phải chỉ vì tên tổ chức nổi tiếng. Tổ chức cần công khai phương pháp, điều kiện, cách xử lý xung đột lợi ích và giới hạn của kết quả. Ngược lại, việc một hãng tài trợ mặt bằng hoặc cung cấp cơ sở thử không đủ để kết luận họ đã can thiệp vào kết quả.
+
 ## 3. Đọc đúng phép đo: mỗi chỉ tiêu đang trả lời câu hỏi khác nhau
 
 | Chỉ tiêu | Phép đo/quan sát thường gặp | Nó không chứng minh được |
