@@ -520,15 +520,36 @@ const resolvedSocialDescription = socialDescription ?? description;
         const widthSelect = root.querySelector('[data-catalog-width]');
         const aspectSelect = root.querySelector('[data-catalog-aspect]');
         const rimSelect = root.querySelector('[data-catalog-rim]');
+        const sizeTypeSelect = root.querySelector('[data-catalog-size-type]');
+        const stockSelect = root.querySelector('[data-catalog-stock]');
         const sortSelect = root.querySelector('[data-catalog-sort]');
         const results = root.querySelector('[data-catalog-results]');
         const status = root.querySelector('[data-catalog-status]');
         const updated = root.querySelector('[data-catalog-updated]');
         const pagination = root.querySelector('[data-catalog-pagination]');
         const emptyState = root.querySelector('[data-catalog-empty]');
+        const comparePanel = root.querySelector('[data-tire-compare]');
+        const compareStatus = root.querySelector('[data-compare-status]');
+        const compareSelected = root.querySelector('[data-compare-selected]');
+        const compareTableWrap = root.querySelector('[data-compare-table-wrap]');
+        const compareNote = root.querySelector('[data-compare-note]');
+        const compareClear = root.querySelector('[data-compare-clear]');
         const pageSize = Math.max(1, Number(root.dataset.pageSize || 12));
+        const maxCompare = 3;
         let catalogProducts = [];
+        let selectedProducts = [];
         let currentPage = 1;
+
+        const sizeTypeLabels = {
+          metric: 'Metric – hệ mét',
+          flotation: 'Flotation – lốp địa hình',
+          'commercial-inch': 'Commercial-inch – lốp tải',
+        };
+        const stockLabels = {
+          in_stock: 'Nguồn ghi nhận còn hàng',
+          out_of_stock: 'Nguồn ghi nhận hết hàng',
+          not_listed: 'Nguồn không nêu tình trạng',
+        };
 
         const setOptions = (select, values, label) => {
           if (!select) return;
@@ -558,7 +579,32 @@ const resolvedSocialDescription = socialDescription ?? description;
           const number = Number(value);
           return Number.isFinite(number) && number > 0
             ? new Intl.NumberFormat('vi-VN').format(number) + ' ₫'
-            : 'Liên hệ nguồn';
+            : 'Nguồn chưa công bố giá';
+        };
+
+        const safeProductUrl = (product) => {
+          try {
+            const parsed = new URL(String(product.product_url || ''));
+            return parsed.protocol === 'https:' && parsed.hostname === 'otota.com'
+              ? parsed.toString()
+              : '';
+          } catch {
+            return '';
+          }
+        };
+
+        const addSourceLink = (parent, product, label, className = '') => {
+          const url = safeProductUrl(product);
+          if (!url) {
+            parent.append(makeNode('span', className, 'Liên kết nguồn chưa khả dụng'));
+            return;
+          }
+          const link = makeNode('a', className, label);
+          link.href = url;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.append(makeNode('span', '', ' ↗'));
+          parent.append(link);
         };
 
         const createProductCard = (product) => {
@@ -574,19 +620,37 @@ const resolvedSocialDescription = socialDescription ?? description;
           if (product.load_index) specs.append(makeNode('span', '', 'Chỉ số tải ' + product.load_index));
           if (product.speed_symbol) specs.append(makeNode('span', '', 'Chỉ số tốc độ ' + product.speed_symbol));
           if (product.rim_diameter_in) specs.append(makeNode('span', '', 'Mâm ' + product.rim_diameter_in + ' inch'));
+          if (product.stock_status) specs.append(makeNode(
+            'span',
+            'tire-product-stock tire-product-stock-' + product.stock_status,
+            stockLabels[product.stock_status] || 'Tình trạng chưa rõ'
+          ));
 
           const price = makeNode('p', 'tire-product-price', formatPrice(product.display_price_vnd));
-          const priceNote = makeNode('p', 'tire-product-price-note', 'Giá tham khảo từ danh mục nguồn · cần xác nhận lại');
+          const priceNote = makeNode(
+            'p',
+            'tire-product-price-note',
+            product.display_price_vnd == null
+              ? 'Giá không được công bố trong danh mục nguồn'
+              : 'Giá tham khảo tại thời điểm đồng bộ · cần xác nhận lại'
+          );
+
+          const compareButton = makeNode(
+            'button',
+            'tire-product-compare',
+            selectedProducts.some((item) => item.product_url === product.product_url)
+              ? 'ĐÃ CHỌN ĐỂ SO SÁNH'
+              : '+ THÊM VÀO SO SÁNH'
+          );
+          compareButton.type = 'button';
+          compareButton.dataset.compareProduct = String(product.product_url || '');
+          const isSelected = selectedProducts.some((item) => item.product_url === product.product_url);
+          compareButton.setAttribute('aria-pressed', String(isSelected));
+          compareButton.disabled = !isSelected && selectedProducts.length >= maxCompare;
+          if (compareButton.disabled) compareButton.title = 'Đã đủ 3 sản phẩm. Xóa một lựa chọn trước khi thêm sản phẩm khác.';
 
           const link = makeNode('a', 'tire-product-link');
-          const sourceUrl = String(product.product_url || '');
-          let safeUrl = '';
-          try {
-            const parsed = new URL(sourceUrl);
-            if (parsed.protocol === 'https:' && parsed.hostname === 'otota.com') safeUrl = parsed.toString();
-          } catch {
-            safeUrl = '';
-          }
+          const safeUrl = safeProductUrl(product);
           if (safeUrl) {
             link.href = safeUrl;
             link.target = '_blank';
@@ -596,8 +660,124 @@ const resolvedSocialDescription = socialDescription ?? description;
             link.append(makeNode('span', '', 'LIÊN KẾT NGUỒN CHƯA KHẢ DỤNG'));
           }
 
-          card.append(top, heading, specs, price, priceNote, link);
+          card.append(top, heading, specs, price, priceNote, compareButton, link);
           return card;
+        };
+
+        const compareValue = (product, field) => {
+          const value = product[field];
+          return value === null || value === undefined || value === '' ? 'Không có dữ liệu' : String(value);
+        };
+
+        const renderComparison = () => {
+          if (!comparePanel) return;
+          comparePanel.hidden = selectedProducts.length === 0;
+          if (compareStatus) {
+            compareStatus.textContent = selectedProducts.length < 2
+              ? 'Đã chọn ' + selectedProducts.length + '/' + maxCompare + ' sản phẩm. Chọn thêm ít nhất 1 sản phẩm để xem bảng đối chiếu.'
+              : 'Đã chọn ' + selectedProducts.length + '/' + maxCompare + ' sản phẩm. Bảng bên dưới chỉ hiển thị dữ liệu có trong danh mục nguồn.';
+          }
+
+          if (compareSelected) {
+            compareSelected.replaceChildren();
+            selectedProducts.forEach((product) => {
+              const item = makeNode('div', 'tire-compare-selected-item');
+              const label = makeNode('span', '', (product.brand || 'Lốp') + ' · ' + (product.size_label || product.product_name));
+              const remove = makeNode('button', 'tire-compare-remove', 'BỎ');
+              remove.type = 'button';
+              remove.dataset.compareRemove = String(product.product_url || '');
+              remove.setAttribute('aria-label', 'Bỏ ' + (product.product_name || 'sản phẩm') + ' khỏi danh sách so sánh');
+              item.append(label, remove);
+              compareSelected.append(item);
+            });
+          }
+
+          if (!compareTableWrap) return;
+          compareTableWrap.replaceChildren();
+          compareTableWrap.hidden = selectedProducts.length < 2;
+          if (selectedProducts.length < 2) {
+            if (compareNote) compareNote.textContent = 'Hãy chọn thêm ít nhất một sản phẩm. Bảng chỉ đối chiếu thông số được OTOTA công bố, không xác nhận lốp tương thích với xe.';
+            return;
+          }
+
+          const reference = selectedProducts[0];
+          const sameSize = reference.size_label && selectedProducts.every((item) => item.size_label === reference.size_label);
+          const sameLoad = reference.load_index && selectedProducts.every((item) => item.load_index === reference.load_index);
+          const sameSpeed = reference.speed_symbol && selectedProducts.every((item) => item.speed_symbol === reference.speed_symbol);
+          if (compareNote) {
+            if (!sameSize) {
+              compareNote.textContent = 'Các lựa chọn đang khác kích thước danh nghĩa. Có thể đọc các thông tin công bố cạnh nhau, nhưng không xem đây là các sản phẩm thay thế trực tiếp hoặc dùng bảng này để xác nhận độ phù hợp với xe.';
+            } else if (!sameLoad || !sameSpeed) {
+              compareNote.textContent = 'Các lựa chọn cùng kích thước danh nghĩa nhưng chỉ số tải hoặc tốc độ khác nhau. Không coi chúng là cấu hình tương đương; cần kiểm tra yêu cầu của nhà sản xuất xe.';
+            } else {
+              compareNote.textContent = 'Các lựa chọn có cùng kích thước danh nghĩa và cùng chỉ số tải/tốc độ được ghi nhận. Bảng không đánh giá độ bám, độ ồn, tuổi thọ hoặc hiệu năng vì danh mục nguồn không cung cấp dữ liệu thử nghiệm tương ứng.';
+            }
+          }
+
+          const table = document.createElement('table');
+          table.className = 'tire-compare-table';
+          const caption = makeNode('caption', 'tire-compare-caption', 'Đối chiếu thông số của ' + selectedProducts.length + ' sản phẩm');
+          table.append(caption);
+
+          const thead = document.createElement('thead');
+          const headerRow = document.createElement('tr');
+          const labelHead = makeNode('th', '', 'Thông số');
+          labelHead.scope = 'col';
+          headerRow.append(labelHead);
+          selectedProducts.forEach((product) => {
+            const cell = document.createElement('th');
+            cell.scope = 'col';
+            cell.append(
+              makeNode('span', 'tire-compare-brand', product.brand || 'Thương hiệu chưa rõ'),
+              makeNode('strong', 'tire-compare-product-name', product.product_name || 'Sản phẩm lốp ô tô')
+            );
+            thead.append;
+            headerRow.append(cell);
+          });
+          thead.append(headerRow);
+          table.append(thead);
+
+          const rows = [
+            ['Kích thước', (p) => compareValue(p, 'size_label')],
+            ['Dạng kích thước', (p) => sizeTypeLabels[p.size_type] || 'Không có dữ liệu'],
+            ['Chiều rộng', (p) => p.section_width_mm ? p.section_width_mm + ' mm' : (p.section_width_in ? p.section_width_in + ' inch' : 'Không có dữ liệu')],
+            ['Đường kính tổng thể', (p) => p.overall_diameter_in ? p.overall_diameter_in + ' inch' : 'Không áp dụng / không có dữ liệu'],
+            ['Tỷ lệ hông', (p) => p.aspect_ratio || 'Không có dữ liệu'],
+            ['Cấu trúc', (p) => p.construction || 'Không có dữ liệu'],
+            ['Đường kính mâm', (p) => p.rim_diameter_in ? p.rim_diameter_in + ' inch' : 'Không có dữ liệu'],
+            ['Chỉ số tải', (p) => p.load_index || 'Không có dữ liệu'],
+            ['Chỉ số tốc độ', (p) => p.speed_symbol || 'Không có dữ liệu'],
+            ['Tiền tố / hậu tố dịch vụ', (p) => [p.service_prefix, p.service_suffix].filter(Boolean).join(' / ') || 'Không có dữ liệu'],
+            ['Giá đang hiển thị', (p) => formatPrice(p.display_price_vnd)],
+            ['Giá niêm yết trước giảm', (p) => p.regular_price_vnd ? formatPrice(p.regular_price_vnd) : 'Không có dữ liệu'],
+            ['Tình trạng nguồn', (p) => stockLabels[p.stock_status] || 'Không có dữ liệu'],
+            ['Mã SKU', (p) => p.sku || 'Không có dữ liệu'],
+          ];
+
+          const tbody = document.createElement('tbody');
+          rows.forEach(([label, getter]) => {
+            const row = document.createElement('tr');
+            const heading = makeNode('th', '', label);
+            heading.scope = 'row';
+            row.append(heading);
+            selectedProducts.forEach((product) => {
+              row.append(makeNode('td', '', getter(product)));
+            });
+            tbody.append(row);
+          });
+
+          const sourceRow = document.createElement('tr');
+          const sourceHeading = makeNode('th', '', 'Nguồn sản phẩm');
+          sourceHeading.scope = 'row';
+          sourceRow.append(sourceHeading);
+          selectedProducts.forEach((product) => {
+            const cell = document.createElement('td');
+            addSourceLink(cell, product, 'Mở OTOTA');
+            sourceRow.append(cell);
+          });
+          tbody.append(sourceRow);
+          table.append(tbody);
+          compareTableWrap.append(table);
         };
 
         const createPageButton = (label, page, options = {}) => {
@@ -616,18 +796,23 @@ const resolvedSocialDescription = socialDescription ?? description;
           const selectedWidth = widthSelect?.value || '';
           const selectedAspect = aspectSelect?.value || '';
           const selectedRim = rimSelect?.value || '';
+          const selectedSizeType = sizeTypeSelect?.value || '';
+          const selectedStock = stockSelect?.value || '';
           const sort = sortSelect?.value || 'source';
 
           const matches = catalogProducts.filter((product) => {
             const haystack = normalizeSearchText([
               product.product_name, product.brand, product.size_label, product.load_index,
-              product.speed_symbol, product.sku,
+              product.speed_symbol, product.sku, product.overall_diameter_in,
+              product.section_width_in, product.service_prefix, product.service_suffix,
             ].filter(Boolean).join(' '));
             return tokens.every((token) => haystack.includes(token))
               && (!selectedBrand || String(product.brand || '') === selectedBrand)
               && (!selectedWidth || String(product.section_width_mm || '') === selectedWidth)
               && (!selectedAspect || String(product.aspect_ratio || '') === selectedAspect)
-              && (!selectedRim || String(product.rim_diameter_in || '') === selectedRim);
+              && (!selectedRim || String(product.rim_diameter_in || '') === selectedRim)
+              && (!selectedSizeType || String(product.size_type || '') === selectedSizeType)
+              && (!selectedStock || String(product.stock_status || '') === selectedStock);
           });
 
           if (sort === 'price-asc') {
@@ -651,6 +836,7 @@ const resolvedSocialDescription = socialDescription ?? description;
               : 'Không tìm thấy sản phẩm phù hợp. Hãy bỏ bớt bộ lọc hoặc thử thông số khác.';
           }
           if (emptyState) emptyState.hidden = catalogProducts.length !== 0;
+          renderComparison();
 
           if (pagination) {
             pagination.replaceChildren();
@@ -676,10 +862,38 @@ const resolvedSocialDescription = socialDescription ?? description;
           }
         };
 
-        [queryInput, brandSelect, widthSelect, aspectSelect, rimSelect, sortSelect].forEach((control) => {
+        [queryInput, brandSelect, widthSelect, aspectSelect, rimSelect, sizeTypeSelect, stockSelect, sortSelect].forEach((control) => {
           if (!control) return;
           const eventName = control === queryInput ? 'input' : 'change';
           control.addEventListener(eventName, () => { currentPage = 1; render(); });
+        });
+
+        results?.addEventListener('click', (event) => {
+          const button = event.target.closest('[data-compare-product]');
+          if (!button || !button.dataset.compareProduct) return;
+          const productUrl = button.dataset.compareProduct;
+          const selectedIndex = selectedProducts.findIndex((item) => item.product_url === productUrl);
+          if (selectedIndex >= 0) {
+            selectedProducts.splice(selectedIndex, 1);
+          } else {
+            if (selectedProducts.length >= maxCompare) return;
+            const product = catalogProducts.find((item) => item.product_url === productUrl);
+            if (!product) return;
+            selectedProducts.push(product);
+          }
+          render();
+        });
+
+        compareSelected?.addEventListener('click', (event) => {
+          const button = event.target.closest('[data-compare-remove]');
+          if (!button) return;
+          selectedProducts = selectedProducts.filter((item) => item.product_url !== button.dataset.compareRemove);
+          render();
+        });
+
+        compareClear?.addEventListener('click', () => {
+          selectedProducts = [];
+          render();
         });
 
         pagination?.addEventListener('click', (event) => {
@@ -703,16 +917,19 @@ const resolvedSocialDescription = socialDescription ?? description;
           })
           .then((catalog) => {
             catalogProducts = Array.isArray(catalog.products) ? catalog.products : [];
+            if (!catalog.complete || Number(catalog.record_count) !== catalogProducts.length) {
+              if (status) status.textContent = 'Nguồn dữ liệu đang chờ xác minh tính đầy đủ; vui lòng thử lại sau.';
+              if (emptyState) emptyState.hidden = false;
+              catalogProducts = [];
+              return;
+            }
             setOptions(brandSelect, catalogProducts.map((item) => item.brand), 'Tất cả thương hiệu');
             setOptions(widthSelect, catalogProducts.map((item) => item.section_width_mm), 'Tất cả');
             setOptions(aspectSelect, catalogProducts.map((item) => item.aspect_ratio), 'Tất cả');
             setOptions(rimSelect, catalogProducts.map((item) => item.rim_diameter_in), 'Tất cả');
             if (updated && catalog.scraped_at) {
               const date = new Date(catalog.scraped_at);
-              updated.textContent = 'Đồng bộ: ' + (Number.isNaN(date.valueOf()) ? catalog.scraped_at : date.toLocaleString('vi-VN'));
-            }
-            if (status && !catalogProducts.length) {
-              status.textContent = 'Nguồn dữ liệu chưa có bản ghi hoàn chỉnh.';
+              updated.textContent = 'Đồng bộ: ' + (Number.isNaN(date.valueOf()) ? catalog.scraped_at : date.toLocaleString('vi-VN')) + ' · ' + catalogProducts.length + ' sản phẩm';
             }
             render();
           })
