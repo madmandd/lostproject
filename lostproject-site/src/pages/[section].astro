@@ -233,6 +233,60 @@ const tirePageSchema = {
         <p class="service-disclaimer">LOSTPROJECT là nguồn thông tin độc lập, không tự nhận là đại diện hoặc đối tác của các thương hiệu được nhắc đến.</p>
       </section>
 
+
+      <section class="tire-catalog-panel content-panel" id="san-pham" data-tire-catalog data-catalog-url={base + 'assets/data/otota-tires.json'} data-page-size="12" data-reveal aria-labelledby="tire-catalog-title">
+        <div class="tire-section-heading">
+          <div>
+            <p class="eyebrow">DANH MỤC SẢN PHẨM / OTOTA</p>
+            <h2 id="tire-catalog-title">Tra cứu lốp theo thông số</h2>
+            <p>Tìm theo tên, thương hiệu, bề rộng, tỷ lệ hông hoặc đường kính mâm. Mỗi sản phẩm dẫn về trang nguồn để kiểm tra thông tin và giá trước khi liên hệ.</p>
+          </div>
+          <span class="tire-catalog-source">DỮ LIỆU THAM KHẢO TỪ OTOTA</span>
+        </div>
+        <div class="tire-catalog-filters">
+          <label class="tire-catalog-search">
+            <span>Tìm sản phẩm</span>
+            <input type="search" data-catalog-query placeholder="Ví dụ: Primacy 5, 205/55 R16, Turanza..." autocomplete="off">
+          </label>
+          <label>
+            <span>Thương hiệu</span>
+            <select data-catalog-brand><option value="">Tất cả thương hiệu</option></select>
+          </label>
+          <label>
+            <span>Bề rộng</span>
+            <select data-catalog-width><option value="">Tất cả</option></select>
+          </label>
+          <label>
+            <span>Tỷ lệ hông</span>
+            <select data-catalog-aspect><option value="">Tất cả</option></select>
+          </label>
+          <label>
+            <span>Đường kính mâm</span>
+            <select data-catalog-rim><option value="">Tất cả</option></select>
+          </label>
+          <label>
+            <span>Sắp xếp</span>
+            <select data-catalog-sort>
+              <option value="source">Theo danh mục nguồn</option>
+              <option value="price-asc">Giá thấp đến cao</option>
+              <option value="price-desc">Giá cao đến thấp</option>
+              <option value="brand">Tên thương hiệu</option>
+            </select>
+          </label>
+        </div>
+        <div class="tire-catalog-results-head">
+          <p data-catalog-status aria-live="polite">Đang tải dữ liệu sản phẩm…</p>
+          <span data-catalog-updated></span>
+        </div>
+        <div class="tire-product-grid" data-catalog-results></div>
+        <nav class="tire-catalog-pagination" data-catalog-pagination aria-label="Phân trang sản phẩm" hidden></nav>
+        <div class="tire-catalog-empty" data-catalog-empty hidden>
+          <strong>Chưa có dữ liệu sản phẩm được đồng bộ.</strong>
+          <span>Danh mục sẽ xuất hiện sau khi nguồn công khai cho phép thu thập và kiểm tra đủ dữ liệu.</span>
+        </div>
+        <p class="tire-catalog-disclaimer">Giá và khả năng cung cấp có thể thay đổi. Đây là dữ liệu tham khảo được ghi nhận từ trang công khai của OTOTA tại thời điểm đồng bộ; hãy mở trang nguồn để xác nhận trước khi giao dịch. LOSTPROJECT không xử lý đơn hàng hoặc nhận thanh toán thay OTOTA.</p>
+      </section>
+
       <section class="tire-content-section" id="chon-lop" data-reveal aria-labelledby="tire-guides-title">
         <div class="tire-section-heading">
           <div>
