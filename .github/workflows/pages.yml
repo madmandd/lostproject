@@ -3,6 +3,16 @@ name: Deploy LOSTPROJECT with TIRE HUB archive
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'scripts/scrape_otota_tires.py'
+      - 'scripts/test_scrape_otota_tires.py'
+      - 'scripts/requirements-otota.txt'
+      - '.github/workflows/otota-catalog-sync.yml'
+      - 'lostproject-site/public/assets/data/otota-tires.json'
+      - 'catalog/otota-tires.csv'
+  workflow_run:
+    workflows: ["Sync OTOTA tire catalog"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -16,6 +26,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
