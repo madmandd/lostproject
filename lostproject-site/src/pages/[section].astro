@@ -201,7 +201,7 @@ const tirePageSchema = {
         <a href="#cau-hoi-thuong-gap">Câu hỏi thường gặp <span>04</span></a>
       </nav>
 
-      <section class="tire-catalog-panel content-panel" id="san-pham" data-tire-catalog data-catalog-url={base + 'assets/data/otota-tires.json'} data-page-size="12" data-reveal aria-labelledby="tire-catalog-title">
+      <section class="tire-catalog-panel content-panel" id="san-pham" data-tire-catalog data-catalog-url={base + 'assets/data/otota-tires.json'} data-page-size="12" data-brand-metadata={JSON.stringify(brandData.map((item) => ({ name: item.name, country: item.country, slug: item.slug })))} data-reveal aria-labelledby="tire-catalog-title">
         <div class="tire-section-heading">
           <div>
             <p class="eyebrow">DANH MỤC SẢN PHẨM / OTOTA</p>
@@ -210,6 +210,49 @@ const tirePageSchema = {
           </div>
           <span class="tire-catalog-source">DỮ LIỆU THAM KHẢO TỪ OTOTA</span>
         </div>
+        <section class="tire-data-overview" data-catalog-overview aria-labelledby="tire-data-overview-title">
+          <header class="tire-overview-header">
+            <div>
+              <p class="eyebrow">DATA INTELLIGENCE / OTOTA SNAPSHOT</p>
+              <h3 id="tire-data-overview-title">Toàn cảnh danh mục lốp</h3>
+              <p>Phân tích trực tiếp từ sản phẩm và trường dữ liệu nguồn. Số liệu mô tả danh mục được ghi nhận, không phải xếp hạng chất lượng hay đánh giá hiệu năng.</p>
+            </div>
+            <span class="tire-snapshot-badge" data-catalog-snapshot>Đang phân tích dữ liệu…</span>
+          </header>
+          <div class="tire-overview-kpis" data-overview-kpis aria-live="polite"></div>
+          <div class="tire-overview-grid">
+            <section class="tire-overview-brand-area" aria-labelledby="tire-overview-brands-title">
+              <div class="tire-overview-subhead">
+                <div>
+                  <h4 id="tire-overview-brands-title">Cơ cấu theo thương hiệu</h4>
+                  <p>Quy mô danh mục, tình trạng nguồn và trung vị giá theo từng hãng có sản phẩm.</p>
+                </div>
+                <span class="tire-overview-count" data-overview-brand-count>—</span>
+              </div>
+              <div class="tire-brand-insights" data-brand-insights></div>
+            </section>
+            <aside class="tire-overview-side" aria-label="Phân tích kích thước và tình trạng nguồn">
+              <section class="tire-mini-panel">
+                <div class="tire-mini-heading"><h4>Tình trạng nguồn hàng</h4><span>THEO SNAPSHOT</span></div>
+                <div data-overview-stock></div>
+              </section>
+              <section class="tire-mini-panel">
+                <div class="tire-mini-heading"><h4>Phân bố đường kính mâm</h4><span>TOP 5</span></div>
+                <div data-overview-rims></div>
+              </section>
+              <section class="tire-mini-panel">
+                <div class="tire-mini-heading"><h4>Cỡ lốp xuất hiện nhiều</h4><span>TOP 6</span></div>
+                <div class="tire-common-sizes" data-overview-sizes></div>
+              </section>
+              <section class="tire-mini-panel">
+                <div class="tire-mini-heading"><h4>Nhóm định dạng kích thước</h4><span>PHÂN LOẠI</span></div>
+                <div class="tire-size-type-breakdown" data-overview-types></div>
+              </section>
+            </aside>
+          </div>
+          <footer class="tire-overview-foot" data-overview-note>Đang đọc thời điểm đồng bộ và độ đầy đủ của nguồn…</footer>
+        </section>
+
         <div class="tire-catalog-filters">
           <label class="tire-catalog-search">
             <span>Tìm tên, mã hoặc cỡ lốp</span>
@@ -315,8 +358,9 @@ const tirePageSchema = {
           <a class="text-arrow" href={base + 'tires/brands/'}>XEM TẤT CẢ THƯƠNG HIỆU <b>↗</b></a>
         </div>
         <div class="tire-brand-grid">
-          {brandData.map((item, index) => <a class="tire-brand-card" href={base + 'tires/brands/' + item.slug + '/'}>
+          {brandData.map((item, index) => <a class="tire-brand-card" data-brand-name={item.name} href={base + 'tires/brands/' + item.slug + '/'}>
             <span class="tire-brand-index">0{index + 1} / {item.country}</span>
+            <span class="tire-brand-coverage" data-brand-coverage>ĐANG ĐỐI CHIẾU DỮ LIỆU</span>
             <strong>{item.name}</strong>
             <p>{item.summary}</p>
             <span class="tire-brand-link">HỒ SƠ THƯƠNG HIỆU <b>↗</b></span>
