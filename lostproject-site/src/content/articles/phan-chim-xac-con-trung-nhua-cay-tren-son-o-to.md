@@ -25,9 +25,7 @@ sources:
   - title: "General Motors — 2024 Chevrolet Silverado EV Owner's Manual, Vehicle Care / Finish Care"
     url: "https://www.gm-trucks.com/wp-content/uploads/2023/09/24_CHEV_Silverado_EV_OM_en_US_U_16702912A_2023FEB27.pdf#page=381"
     supports: "Manual của Chevrolet Silverado EV 2024 liệt kê tree sap, bird droppings, road oil/tar và chất bẩn môi trường có thể làm hỏng lớp hoàn thiện nếu lưu lại; yêu cầu rửa sớm và chỉ dùng cleaner không mài mòn có đánh dấu an toàn cho sơn. Cảnh báo compounding/machine polishing mạnh có thể gây hại; phạm vi áp dụng là mẫu xe và thị trường trong manual."
-  - title: "PPG Refinish — Product Information / Low VOC Matte and Semi-Gloss Clearcoat System, EB-551"
-    url: "https://dam-cdn.ppg.com/adaptivemedia/rendition?id=bb5b4651ef29ed8801bb0fbade23cac04878e525"
-    supports: "Tài liệu hệ sơn matte/low-gloss PPG cho thấy bề mặt matte là một hệ hoàn thiện riêng, cần kiểm soát đúng vật liệu và cách chăm sóc. Dùng để phân biệt giới hạn của matte finish với basecoat/clearcoat bóng; không phải quy trình sửa chữa vết bẩn trên mọi xe."
+
 ---
 ## Một vết bẩn nhỏ có thể để lại dấu lâu hơn thời gian nó nằm trên xe
 
