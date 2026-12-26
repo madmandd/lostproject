@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source": "OTOTA",
+  "source_url": "https://otota.com/danh-muc-san-pham/san-pham/lop-o-to/",
+  "scraped_at": null,
+  "currency": "VND",
+  "record_count": 0,
+  "expected_count": null,
+  "per_page_detected": null,
+  "pages_fetched": 0,
+  "complete": false,
+  "price_notice": "Giá chưa được đồng bộ. Khi có dữ liệu, giá được ghi nhận từ danh sách công khai tại thời điểm thu thập và cần xác minh lại tại OTOTA.",
+  "image_notice": "Ảnh sản phẩm chỉ được liên kết từ nguồn OTOTA sau khi được xác minh; không tải hoặc tái phân phối ảnh.",
+  "page_audit": [],
+  "products": []
+}
