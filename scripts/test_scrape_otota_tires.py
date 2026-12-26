@@ -49,6 +49,56 @@ class ScraperParserTests(unittest.TestCase):
         self.assertEqual(result["load_index"], "088")
         self.assertEqual(result["speed_symbol"], "R")
 
+    def test_flotation_tire_size_uses_inch_dimensions(self):
+        result = parse_size_and_indices("Lốp Kumho 30×9.5 R15 104S 06PR VN AT52")
+        self.assertEqual(result["size_label"], "30×9.5 R15")
+        self.assertEqual(result["size_type"], "flotation")
+        self.assertEqual(result["overall_diameter_in"], "30")
+        self.assertEqual(result["section_width_in"], "9.5")
+        self.assertEqual(result["rim_diameter_in"], "15")
+        self.assertIsNone(result["section_width_mm"])
+        self.assertEqual(result["load_index"], "104")
+        self.assertEqual(result["speed_symbol"], "S")
+
+    def test_commercial_inch_width_without_aspect_ratio(self):
+        result = parse_size_and_indices("Lốp Kumho 5.00 R12LT 88/86P VN KC55")
+        self.assertEqual(result["size_label"], "5.00 R12LT")
+        self.assertEqual(result["size_type"], "commercial-inch")
+        self.assertEqual(result["section_width_in"], "5.00")
+        self.assertEqual(result["rim_diameter_in"], "12")
+        self.assertEqual(result["service_suffix"], "LT")
+        self.assertEqual(result["load_index"], "88/86")
+        self.assertEqual(result["speed_symbol"], "P")
+
+    def test_lt_and_p_metric_prefixes_and_brand_extraction(self):
+        markup = """
+        <p class="woocommerce-result-count">Showing 1–2 of 2 results</p>
+        <ul class="products">
+          <li class="product type-product instock">
+            <a href="/san-pham/lop-kumho-lt205-r16-112-110r-vn-at51/">
+              <h2 class="woocommerce-loop-product__title">Lốp Kumho LT205 R16 112/110R VN AT51</h2>
+            </a>
+            <span class="price">2.000.000 ₫</span>
+          </li>
+          <li class="product type-product instock">
+            <a href="/san-pham/lop-bridgestone-p235-75r15-108s-dueler-d689/">
+              <h2 class="woocommerce-loop-product__title">Lốp Bridgestone P235/75R15 108S IN Dueler D689</h2>
+            </a>
+            <span class="price">2.100.000 ₫</span>
+          </li>
+        </ul>
+        """
+        products, expected = parse_archive(
+            markup, "https://otota.com/danh-muc-san-pham/san-pham/lop-o-to/"
+        )
+        self.assertEqual(expected, 2)
+        self.assertEqual(products[0]["brand"], "Kumho")
+        self.assertEqual(products[0]["size_label"], "LT205 R16")
+        self.assertEqual(products[0]["service_prefix"], "LT")
+        self.assertEqual(products[1]["brand"], "Bridgestone")
+        self.assertEqual(products[1]["size_label"], "P235/75 R15")
+        self.assertEqual(products[1]["service_prefix"], "P")
+
     def test_vnd_amount_parser(self):
         self.assertEqual(parse_vnd_amount("Giá 1.698.000 ₫"), 1_698_000)
         self.assertEqual(parse_vnd_amount("1.700.000 ₫ 1.698.000 ₫"), 1_698_000)
