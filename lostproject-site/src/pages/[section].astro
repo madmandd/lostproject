@@ -245,15 +245,15 @@ const tirePageSchema = {
         </div>
         <div class="tire-catalog-filters">
           <label class="tire-catalog-search">
-            <span>Tìm sản phẩm</span>
-            <input type="search" data-catalog-query placeholder="Ví dụ: Primacy 5, 205/55 R16, Turanza..." autocomplete="off">
+            <span>Tìm tên, mã hoặc cỡ lốp</span>
+            <input type="search" data-catalog-query placeholder="Ví dụ: Primacy 5, 205/55 R16, 30×9.5 R15..." autocomplete="off">
           </label>
           <label>
             <span>Thương hiệu</span>
             <select data-catalog-brand><option value="">Tất cả thương hiệu</option></select>
           </label>
           <label>
-            <span>Bề rộng</span>
+            <span>Bề rộng (mm)</span>
             <select data-catalog-width><option value="">Tất cả</option></select>
           </label>
           <label>
@@ -263,6 +263,24 @@ const tirePageSchema = {
           <label>
             <span>Đường kính mâm</span>
             <select data-catalog-rim><option value="">Tất cả</option></select>
+          </label>
+          <label>
+            <span>Dạng kích thước</span>
+            <select data-catalog-size-type>
+              <option value="">Tất cả dạng</option>
+              <option value="metric">Metric – hệ mét</option>
+              <option value="flotation">Flotation – địa hình</option>
+              <option value="commercial-inch">Commercial-inch – lốp tải</option>
+            </select>
+          </label>
+          <label>
+            <span>Tình trạng nguồn</span>
+            <select data-catalog-stock>
+              <option value="">Tất cả tình trạng</option>
+              <option value="in_stock">Đang được ghi nhận còn hàng</option>
+              <option value="out_of_stock">Đang được ghi nhận hết hàng</option>
+              <option value="not_listed">Nguồn không nêu tình trạng</option>
+            </select>
           </label>
           <label>
             <span>Sắp xếp</span>
@@ -279,6 +297,19 @@ const tirePageSchema = {
           <span data-catalog-updated></span>
         </div>
         <div class="tire-product-grid" data-catalog-results></div>
+        <section class="tire-catalog-compare" data-tire-compare hidden aria-labelledby="tire-compare-title">
+          <div class="tire-catalog-compare-heading">
+            <div>
+              <p class="eyebrow">ĐỐI CHIẾU THÔNG SỐ CÔNG KHAI</p>
+              <h3 id="tire-compare-title">So sánh sản phẩm đã chọn</h3>
+              <p data-compare-status aria-live="polite">Chọn tối đa 3 sản phẩm để đặt thông số cạnh nhau.</p>
+            </div>
+            <button type="button" class="tire-compare-clear" data-compare-clear>XOÁ LỰA CHỌN</button>
+          </div>
+          <div class="tire-compare-selected" data-compare-selected></div>
+          <div class="tire-compare-table-wrap" data-compare-table-wrap hidden tabindex="0" aria-label="Bảng đối chiếu thông số lốp đã chọn"></div>
+          <p class="tire-compare-disclaimer" data-compare-note>Chỉ đối chiếu dữ liệu được OTOTA công bố. Bảng này không xác nhận lốp tương thích với xe hoặc thay thế khuyến nghị của nhà sản xuất.</p>
+        </section>
         <nav class="tire-catalog-pagination" data-catalog-pagination aria-label="Phân trang sản phẩm" hidden></nav>
         <div class="tire-catalog-empty" data-catalog-empty hidden>
           <strong>Chưa có dữ liệu sản phẩm được đồng bộ.</strong>
