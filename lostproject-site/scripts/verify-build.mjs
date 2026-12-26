@@ -8,7 +8,7 @@ const required = [
   'autocare/services/detail-wash/index.html','autocare/services/interior-care/index.html','autocare/services/paint-correction/index.html','autocare/services/paint-protection/index.html','autocare/services/wheel-and-tire-care/index.html',
   'maintenance/services/engine-oil/index.html','maintenance/services/filters/index.html','maintenance/services/general-inspection/index.html',
   'autocare/index.html','maintenance/index.html','projects/index.html','knowledge/index.html','knowledge/tires/index.html','knowledge/autocare/index.html','knowledge/maintenance/index.html','knowledge/projects/index.html','about/index.html','contact/index.html','search/index.html','privacy/index.html','terms/index.html','404.html',
-  'sitemap.xml','robots.txt','search-index.json','assets/brand/lostproject-favicon.svg',
+  'sitemap.xml','robots.txt','search-index.json','assets/brand/lostproject-favicon.svg','assets/data/otota-tires.json',
   'assets/images/hero/hero-workshop.webp','assets/images/tires/tires-tread.webp','assets/images/tires/tires-stack.webp','assets/images/tires/tread-depth-gauge.webp','assets/images/tires/worn-tire.webp','assets/images/tires/tire-pressure-monitoring.webp',
   'assets/images/autocare/autocare-exterior-wash.webp','assets/images/autocare/autocare-interior-seat.webp','assets/images/autocare/autocare-paint-correction.webp','assets/images/maintenance/maintenance-oil-change.webp','assets/images/maintenance/maintenance-workshop.webp','assets/images/projects/projects-night-drive.webp',
   'bai-viet/lop-dat-tien-co-phai-luon-tot-hon/index.html','bai-viet/dung-chon-lop-chi-vi-thuong-hieu/index.html','bai-viet/lop-mon-khi-nao-nen-thay/index.html','bai-viet/ap-suat-lop-khong-lay-theo-hong-lop/index.html',
@@ -137,6 +137,23 @@ const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), {
   const hasFigureCaption = /<figcaption>[\s\S]*?\S[\s\S]*?<\/figcaption>/i.test(body);
   return { file: file.name, category, topicGroup, slug, tags, featured, coverImage, sourceCount: sourceTitles.length, sourceUrlCount: sourceUrls.length, sourceSupportCount: sourceSupports.length, sourceUrls, inlineImageCount: inlineImageTags.length, bodyImage, bodyAlt, hasFigureCaption };
 }).filter(Boolean);
+const tireCatalog = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/otota-tires.json'), 'utf8'));
+const catalogErrors = [];
+if (!Array.isArray(tireCatalog.products)) catalogErrors.push('OTOTA catalog must contain a products array');
+if (Number(tireCatalog.record_count ?? -1) !== (tireCatalog.products || []).length) catalogErrors.push('OTOTA catalog record_count does not match its products array');
+if (tireCatalog.complete && Number(tireCatalog.expected_count ?? -1) !== (tireCatalog.products || []).length) catalogErrors.push('OTOTA catalog is marked complete but expected_count does not match');
+const catalogUrls = new Set();
+for (const product of (tireCatalog.products || [])) {
+  if (!product.product_name || !product.product_url) catalogErrors.push('OTOTA catalog product is missing its name or source URL');
+  if (product.product_url && !/^https:\/\/otota\.com\/san-pham\//.test(product.product_url)) catalogErrors.push('OTOTA catalog contains a non-OTOTA product URL');
+  if (product.product_url && catalogUrls.has(product.product_url)) catalogErrors.push('OTOTA catalog contains duplicate product URLs');
+  if (product.product_url) catalogUrls.add(product.product_url);
+  if (product.display_price_vnd != null && (!Number.isFinite(Number(product.display_price_vnd)) || Number(product.display_price_vnd) <= 0)) catalogErrors.push('OTOTA catalog contains an invalid displayed price');
+}
+if (catalogErrors.length) {
+  console.error('OTOTA catalog validation failed:', catalogErrors);
+  process.exit(1);
+}
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
 const taxonomyErrors = [];
 const featuredCount = publishedArticles.filter((article) => article.featured).length;
