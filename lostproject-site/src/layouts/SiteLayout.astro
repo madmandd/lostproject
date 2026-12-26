@@ -592,12 +592,12 @@ const resolvedSocialDescription = socialDescription ?? description;
         const brandKey = (brand) => String(brand || 'unknown')
           .toLowerCase()
           .normalize('NFD')
-          .replace(/[\\u0300-\\u036f]/g, '')
+          .replace(/[\u0300-\u036f]/g, '')
           .replace(/[^a-z0-9]+/g, '-')
           .replace(/^-|-$/g, '');
 
         const extractModelName = (product) => {
-          let name = String(product.product_name || '').replace(/^Lốp\\s+/i, '');
+          let name = String(product.product_name || '').replace(/^Lốp\s+/i, '');
           const brand = String(product.brand || '');
           if (brand && name.toLowerCase().startsWith(brand.toLowerCase() + ' ')) {
             name = name.slice(brand.length).trim();
@@ -606,12 +606,12 @@ const resolvedSocialDescription = socialDescription ?? description;
           const loadSpeed = String(product.load_index || '') + String(product.speed_symbol || '');
           if (loadSpeed) name = name.replace(loadSpeed, ' ');
           return name
-            .replace(/\\b\\d{2,3}(?:\\/\\d{2,3})?[A-Z]\\b/gi, ' ')
-            .replace(/\\b\\d{1,2}\\s*PR\\b/gi, ' ')
-            .replace(/\\b(?:IN|VN|JP|TL|XL|RF|RFT|SSR|MO|AO|T0|T1|EV|LT|C)\\b/gi, ' ')
-            .replace(/\\s+/g, ' ')
+            .replace(/\b\d{2,3}(?:\/\d{2,3})?[A-Z]\b/gi, ' ')
+            .replace(/\b\d{1,2}\s*PR\b/gi, ' ')
+            .replace(/\b(?:IN|VN|JP|TL|XL|RF|RFT|SSR|MO|AO|T0|T1|EV|LT|C)\b/gi, ' ')
+            .replace(/\s+/g, ' ')
             .trim()
-            .replace(/^[\\d\\s/.-]+/, '')
+            .replace(/^[\d\s/.-]+/, '')
             .trim();
         };
 
