@@ -120,12 +120,45 @@ def parse_vnd_amount(value: str) -> int | None:
 
 
 def parse_size_and_indices(title: str) -> dict[str, str | None]:
-    size_pattern = re.compile(
-        r"(?<!\d)(?P<width>\d{3})\s*(?:/\s*(?P<aspect>\d{2}))?\s*"
-        r"(?P<construction>ZR|R)\s*(?P<rim>\d{2})(?P<suffix>LT|C)?(?!\d)",
+    """Parse metric, LT/P-metric, flotation and commercial-inch tyre sizes.
+
+    Flotation dimensions (for example 30x9.5 R15) are deliberately not
+    coerced into millimetres/aspect-ratio fields: 30 is overall diameter
+    and 9.5 is section width, both in inches.
+    """
+    metric_pattern = re.compile(
+        r"(?<![A-Z0-9])(?P<prefix>LT|P)?(?P<width>\d{3})"
+        r"(?:\s*/\s*(?P<aspect>\d{2}))?\s*"
+        r"(?P<construction>ZR|R)\s*(?P<rim>\d{2})"
+        r"(?P<suffix>LT|C)?(?!\d)",
         re.IGNORECASE,
     )
-    match = size_pattern.search(title)
+    flotation_pattern = re.compile(
+        r"(?<![A-Z0-9])(?P<diameter>\d{2}(?:\.\d)?)"
+        r"\s*[x×]\s*(?P<section>\d{1,2}(?:\.\d)?)\s*"
+        r"(?P<construction>R)\s*(?P<rim>\d{2})"
+        r"(?P<suffix>LT|C)?(?!\d)",
+        re.IGNORECASE,
+    )
+    inch_width_pattern = re.compile(
+        r"(?<![A-Z0-9])(?P<width>\d\.\d{2})\s*"
+        r"(?P<construction>R)\s*(?P<rim>\d{2})"
+        r"(?P<suffix>LT|C)?(?!\d)",
+        re.IGNORECASE,
+    )
+
+    match = metric_pattern.search(title)
+    size_type = "metric"
+    overall_diameter_in = None
+    section_width_in = None
+
+    if not match:
+        match = flotation_pattern.search(title)
+        size_type = "flotation"
+    if not match:
+        match = inch_width_pattern.search(title)
+        size_type = "commercial-inch"
+
     if not match:
         return {
             "section_width_mm": None,
@@ -136,7 +169,46 @@ def parse_size_and_indices(title: str) -> dict[str, str | None]:
             "load_index": None,
             "speed_symbol": None,
             "size_label": None,
+            "size_type": None,
+            "overall_diameter_in": None,
+            "section_width_in": None,
         }
+
+    if size_type == "metric":
+        prefix = (match.group("prefix") or "").upper()
+        suffix = (match.group("suffix") or "").upper()
+        service_suffix = "LT" if prefix == "LT" else (suffix or None)
+        width = match.group("width")
+        aspect = match.group("aspect")
+        construction = match.group("construction").upper()
+        rim = match.group("rim")
+        size_label = (
+            width
+            + (f"/{aspect}" if aspect else "")
+            + f" {construction}{rim}"
+            + (service_suffix or "")
+        )
+        section_width_mm = width
+        aspect_ratio = aspect
+    elif size_type == "flotation":
+        overall_diameter_in = match.group("diameter")
+        section_width_in = match.group("section")
+        construction = match.group("construction").upper()
+        rim = match.group("rim")
+        suffix = (match.group("suffix") or "").upper()
+        size_label = f"{overall_diameter_in}×{section_width_in} {construction}{rim}{suffix}"
+        service_suffix = suffix or None
+        section_width_mm = None
+        aspect_ratio = None
+    else:
+        section_width_in = match.group("width")
+        construction = match.group("construction").upper()
+        rim = match.group("rim")
+        suffix = (match.group("suffix") or "").upper()
+        size_label = f"{section_width_in} {construction}{rim}{suffix}"
+        service_suffix = suffix or None
+        section_width_mm = None
+        aspect_ratio = None
 
     tail = title[match.end():]
     load_match = re.search(
@@ -145,21 +217,18 @@ def parse_size_and_indices(title: str) -> dict[str, str | None]:
         re.IGNORECASE,
     )
     return {
-        "section_width_mm": match.group("width"),
-        "aspect_ratio": match.group("aspect"),
-        "construction": match.group("construction").upper(),
-        "rim_diameter_in": match.group("rim"),
-        "service_suffix": (match.group("suffix") or "").upper() or None,
+        "section_width_mm": section_width_mm,
+        "aspect_ratio": aspect_ratio,
+        "construction": construction,
+        "rim_diameter_in": rim,
+        "service_suffix": service_suffix,
         "load_index": load_match.group("load") if load_match else None,
         "speed_symbol": load_match.group("speed").upper() if load_match else None,
-        "size_label": (
-            f'{match.group("width")}'
-            + (f'/{match.group("aspect")}' if match.group("aspect") else "")
-            + f' {match.group("construction").upper()}{match.group("rim")}'
-            + ((match.group("suffix") or "").upper())
-        ),
+        "size_label": size_label,
+        "size_type": size_type,
+        "overall_diameter_in": overall_diameter_in,
+        "section_width_in": section_width_in,
     }
-
 
 def text_for(node: Node | None) -> str:
     return node.text if node else ""
@@ -225,8 +294,8 @@ def extract_card(card: Node, page_url: str) -> dict[str, object] | None:
                 image_url = None
         image_alt = image_node.attrs.get("alt") or None
 
-    brand_match = re.search(r"^\s*Lốp\s+(.+?)\s+(?=\d{3}(?:/|\s))", title, re.IGNORECASE)
-    brand = brand_match.group(1).strip() if brand_match else None
+    brand_match = re.match(r"^\s*Lốp\s+(Michelin|Kumho|Bridgestone)\b", title, re.IGNORECASE)
+    brand = brand_match.group(1).title() if brand_match else None
     specs = parse_size_and_indices(title)
     sku = card.attrs.get("data-product_sku") or card.attrs.get("data-sku") or None
     class_text = " ".join(card.attrs.get("class", "").split())
@@ -433,8 +502,9 @@ def write_outputs(catalog: dict[str, object]) -> None:
     )
 
     fields = [
-        "product_name", "brand", "size_label", "section_width_mm", "aspect_ratio",
-        "construction", "rim_diameter_in", "service_suffix", "load_index", "speed_symbol",
+        "product_name", "brand", "size_label", "size_type", "section_width_mm", "section_width_in",
+        "overall_diameter_in", "aspect_ratio", "construction", "rim_diameter_in",
+        "service_suffix", "load_index", "speed_symbol",
         "regular_price_vnd", "sale_price_vnd", "display_price_vnd", "price_text",
         "sku", "stock_status", "product_url", "image_url", "source_page",
     ]
