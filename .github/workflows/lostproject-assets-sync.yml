@@ -2,7 +2,7 @@ name: Download and commit LOSTPROJECT image assets
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'content/**']
     paths:
       - 'architecture/LOSTPROJECT-IMAGE-SOURCES.json'
       - '.github/workflows/lostproject-assets-sync.yml'
@@ -92,6 +92,10 @@ jobs:
           download_image "https://images.unsplash.com/photo-1734557280462-26eb09e1f6ea" "lostproject-site/public/assets/images/knowledge/photography/water-spot-surface-drops.webp" 1600
           download_image "https://images.unsplash.com/photo-1749250821771-06ca01d12619" "lostproject-site/public/assets/images/knowledge/photography/water-spot-car-rain.webp" 1600
           download_image "https://images.unsplash.com/photo-1761934658038-d0e6792378b1" "lostproject-site/public/assets/images/knowledge/photography/water-spot-drying-microfiber.webp" 1600
+          download_image "https://images.unsplash.com/photo-1780558852669-1bd1ae615506" "lostproject-site/public/assets/images/autocare/autocare-organic-contamination-cover.webp" 1600
+          download_image "https://images.unsplash.com/photo-1780274345118-6cf7fe71bbfe" "lostproject-site/public/assets/images/knowledge/photography/organic-sap-resin.webp" 1600
+          download_image "https://images.unsplash.com/photo-1652543541197-a5f836f93c6d" "lostproject-site/public/assets/images/knowledge/photography/organic-insect-on-car.webp" 1600
+          download_image "https://images.unsplash.com/photo-1678383407772-317ee1ba9c5d" "lostproject-site/public/assets/images/knowledge/photography/organic-cleaning-microfiber.webp" 1600
 
 
 
