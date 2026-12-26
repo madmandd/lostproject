@@ -597,27 +597,14 @@ const resolvedSocialDescription = socialDescription ?? description;
           .replace(/^-|-$/g, '');
 
         const extractModelName = (product) => {
-          let name = String(product.product_name || '')
-            .replace(/^Lốp\\s+/i, '')
-            .replace(new RegExp('^' + String(product.brand || '').replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\        const formatPrice = (value) => {
-          const number = Number(value);
-          return Number.isFinite(number) && number > 0
-            ? new Intl.NumberFormat('vi-VN').format(number) + ' ₫'
-            : 'Nguồn chưa công bố giá';
-        };
-') + '\\s+', 'i'), '');
+          let name = String(product.product_name || '').replace(/^Lốp\\s+/i, '');
+          const brand = String(product.brand || '');
+          if (brand && name.toLowerCase().startsWith(brand.toLowerCase() + ' ')) {
+            name = name.slice(brand.length).trim();
+          }
           if (product.size_label) name = name.replace(String(product.size_label), ' ');
           const loadSpeed = String(product.load_index || '') + String(product.speed_symbol || '');
-          if (loadSpeed.trim()) {
-            const escaped = loadSpeed.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\        const formatPrice = (value) => {
-          const number = Number(value);
-          return Number.isFinite(number) && number > 0
-            ? new Intl.NumberFormat('vi-VN').format(number) + ' ₫'
-            : 'Nguồn chưa công bố giá';
-        };
-');
-            name = name.replace(new RegExp('\\\\b' + escaped + '\\\\b', 'i'), ' ');
-          }
+          if (loadSpeed) name = name.replace(loadSpeed, ' ');
           return name
             .replace(/\\b\\d{2,3}(?:\\/\\d{2,3})?[A-Z]\\b/gi, ' ')
             .replace(/\\b\\d{1,2}\\s*PR\\b/gi, ' ')
@@ -859,12 +846,12 @@ const resolvedSocialDescription = socialDescription ?? description;
           const coverageByBrand = new Map(brandRows.map((brand) => [brand.name, brand.count]));
           root.querySelectorAll('[data-brand-name]').forEach((card) => {
             const name = card.dataset.brandName;
-            const count = coverageByBrand.get(name) || 0;
+            const productCount = coverageByBrand.get(name) || 0;
             const badge = card.querySelector('[data-brand-coverage]');
             if (!badge) return;
-            if (count) {
+            if (productCount) {
               badge.classList.add('is-covered');
-              badge.textContent = count + ' SẢN PHẨM TRONG SNAPSHOT';
+              badge.textContent = productCount + ' SẢN PHẨM TRONG SNAPSHOT';
             } else {
               badge.classList.add('is-not-covered');
               badge.textContent = 'CHƯA CÓ SẢN PHẨM TRONG SNAPSHOT';
