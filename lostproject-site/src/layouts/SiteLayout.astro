@@ -509,7 +509,220 @@ const resolvedSocialDescription = socialDescription ?? description;
           })
           .catch(() => { status.textContent = 'Không tải được dữ liệu tìm kiếm. Hãy thử tải lại trang.'; });
       };
-      const boot = () => { initMotion(); initMenu(); initCopy(); initKnowledgeBrowser(); initSearch(); };
+
+      const initTireCatalog = () => {
+        const root = document.querySelector('[data-tire-catalog]');
+        if (!root || root.dataset.catalogReady) return;
+        root.dataset.catalogReady = 'true';
+
+        const queryInput = root.querySelector('[data-catalog-query]');
+        const brandSelect = root.querySelector('[data-catalog-brand]');
+        const widthSelect = root.querySelector('[data-catalog-width]');
+        const aspectSelect = root.querySelector('[data-catalog-aspect]');
+        const rimSelect = root.querySelector('[data-catalog-rim]');
+        const sortSelect = root.querySelector('[data-catalog-sort]');
+        const results = root.querySelector('[data-catalog-results]');
+        const status = root.querySelector('[data-catalog-status]');
+        const updated = root.querySelector('[data-catalog-updated]');
+        const pagination = root.querySelector('[data-catalog-pagination]');
+        const emptyState = root.querySelector('[data-catalog-empty]');
+        const pageSize = Math.max(1, Number(root.dataset.pageSize || 12));
+        let catalogProducts = [];
+        let currentPage = 1;
+
+        const setOptions = (select, values, label) => {
+          if (!select) return;
+          select.replaceChildren();
+          const first = document.createElement('option');
+          first.value = '';
+          first.textContent = label;
+          select.append(first);
+          [...new Set(values.filter(Boolean).map(String))]
+            .sort((a, b) => a.localeCompare(b, 'vi', { numeric: true }))
+            .forEach((value) => {
+              const option = document.createElement('option');
+              option.value = value;
+              option.textContent = value;
+              select.append(option);
+            });
+        };
+
+        const makeNode = (tag, className, value) => {
+          const node = document.createElement(tag);
+          if (className) node.className = className;
+          if (value !== undefined && value !== null) node.textContent = String(value);
+          return node;
+        };
+
+        const formatPrice = (value) => {
+          const number = Number(value);
+          return Number.isFinite(number) && number > 0
+            ? new Intl.NumberFormat('vi-VN').format(number) + ' ₫'
+            : 'Liên hệ nguồn';
+        };
+
+        const createProductCard = (product) => {
+          const card = makeNode('article', 'tire-product-card');
+          const top = makeNode('div', 'tire-product-card-top');
+          top.append(
+            makeNode('span', 'tire-product-brand', product.brand || 'Lốp ô tô'),
+            makeNode('span', 'tire-product-size', product.size_label || 'Thông số đang cập nhật')
+          );
+
+          const heading = makeNode('h3', '', product.product_name || 'Sản phẩm lốp ô tô');
+          const specs = makeNode('div', 'tire-product-specs');
+          if (product.load_index) specs.append(makeNode('span', '', 'Chỉ số tải ' + product.load_index));
+          if (product.speed_symbol) specs.append(makeNode('span', '', 'Chỉ số tốc độ ' + product.speed_symbol));
+          if (product.rim_diameter_in) specs.append(makeNode('span', '', 'Mâm ' + product.rim_diameter_in + ' inch'));
+
+          const price = makeNode('p', 'tire-product-price', formatPrice(product.display_price_vnd));
+          const priceNote = makeNode('p', 'tire-product-price-note', 'Giá tham khảo từ danh mục nguồn · cần xác nhận lại');
+
+          const link = makeNode('a', 'tire-product-link');
+          const sourceUrl = String(product.product_url || '');
+          let safeUrl = '';
+          try {
+            const parsed = new URL(sourceUrl);
+            if (parsed.protocol === 'https:' && parsed.hostname === 'otota.com') safeUrl = parsed.toString();
+          } catch {
+            safeUrl = '';
+          }
+          if (safeUrl) {
+            link.href = safeUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.append(makeNode('span', '', 'XEM SẢN PHẨM TẠI OTOTA'), makeNode('b', '', '↗'));
+          } else {
+            link.append(makeNode('span', '', 'LIÊN KẾT NGUỒN CHƯA KHẢ DỤNG'));
+          }
+
+          card.append(top, heading, specs, price, priceNote, link);
+          return card;
+        };
+
+        const createPageButton = (label, page, options = {}) => {
+          const button = makeNode('button', 'tire-catalog-page', label);
+          button.type = 'button';
+          button.dataset.catalogPage = String(page);
+          if (options.current) button.setAttribute('aria-current', 'page');
+          if (options.disabled) button.disabled = true;
+          if (options.label) button.setAttribute('aria-label', options.label);
+          return button;
+        };
+
+        const render = () => {
+          const tokens = searchTokens(queryInput?.value || '');
+          const selectedBrand = brandSelect?.value || '';
+          const selectedWidth = widthSelect?.value || '';
+          const selectedAspect = aspectSelect?.value || '';
+          const selectedRim = rimSelect?.value || '';
+          const sort = sortSelect?.value || 'source';
+
+          const matches = catalogProducts.filter((product) => {
+            const haystack = normalizeSearchText([
+              product.product_name, product.brand, product.size_label, product.load_index,
+              product.speed_symbol, product.sku,
+            ].filter(Boolean).join(' '));
+            return tokens.every((token) => haystack.includes(token))
+              && (!selectedBrand || String(product.brand || '') === selectedBrand)
+              && (!selectedWidth || String(product.section_width_mm || '') === selectedWidth)
+              && (!selectedAspect || String(product.aspect_ratio || '') === selectedAspect)
+              && (!selectedRim || String(product.rim_diameter_in || '') === selectedRim);
+          });
+
+          if (sort === 'price-asc') {
+            matches.sort((a, b) => (Number(a.display_price_vnd) || Number.MAX_SAFE_INTEGER) - (Number(b.display_price_vnd) || Number.MAX_SAFE_INTEGER));
+          } else if (sort === 'price-desc') {
+            matches.sort((a, b) => (Number(b.display_price_vnd) || 0) - (Number(a.display_price_vnd) || 0));
+          } else if (sort === 'brand') {
+            matches.sort((a, b) => String(a.brand || '').localeCompare(String(b.brand || ''), 'vi'));
+          }
+
+          const pageCount = Math.max(1, Math.ceil(matches.length / pageSize));
+          currentPage = Math.min(Math.max(1, currentPage), pageCount);
+          const start = (currentPage - 1) * pageSize;
+          const visible = matches.slice(start, start + pageSize);
+          results.replaceChildren();
+          visible.forEach((product) => results.append(createProductCard(product)));
+
+          if (status) {
+            status.textContent = matches.length
+              ? 'Hiển thị ' + (start + 1) + '–' + (start + visible.length) + ' / ' + matches.length + ' sản phẩm phù hợp.'
+              : 'Không tìm thấy sản phẩm phù hợp. Hãy bỏ bớt bộ lọc hoặc thử thông số khác.';
+          }
+          if (emptyState) emptyState.hidden = catalogProducts.length !== 0;
+
+          if (pagination) {
+            pagination.replaceChildren();
+            pagination.hidden = matches.length <= pageSize;
+            if (pageCount > 1) {
+              pagination.append(createPageButton('←', currentPage - 1, { disabled: currentPage === 1, label: 'Trang trước' }));
+              let first = Math.max(1, currentPage - 2);
+              let last = Math.min(pageCount, first + 4);
+              first = Math.max(1, last - 4);
+              if (first > 1) {
+                pagination.append(createPageButton('1', 1, { current: currentPage === 1 }));
+                if (first > 2) pagination.append(makeNode('span', 'tire-catalog-page-count', '…'));
+              }
+              for (let page = first; page <= last; page += 1) {
+                pagination.append(createPageButton(String(page), page, { current: page === currentPage }));
+              }
+              if (last < pageCount) {
+                if (last < pageCount - 1) pagination.append(makeNode('span', 'tire-catalog-page-count', '…'));
+                pagination.append(createPageButton(String(pageCount), pageCount, { current: currentPage === pageCount }));
+              }
+              pagination.append(createPageButton('→', currentPage + 1, { disabled: currentPage === pageCount, label: 'Trang tiếp theo' }));
+            }
+          }
+        };
+
+        [queryInput, brandSelect, widthSelect, aspectSelect, rimSelect, sortSelect].forEach((control) => {
+          if (!control) return;
+          const eventName = control === queryInput ? 'input' : 'change';
+          control.addEventListener(eventName, () => { currentPage = 1; render(); });
+        });
+
+        pagination?.addEventListener('click', (event) => {
+          const button = event.target.closest('[data-catalog-page]');
+          if (!button || button.disabled) return;
+          currentPage = Number(button.dataset.catalogPage || 1);
+          render();
+          root.querySelector('.tire-catalog-results-head')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+
+        const catalogUrl = root.getAttribute('data-catalog-url');
+        if (!catalogUrl) {
+          if (status) status.textContent = 'Chưa cấu hình nguồn dữ liệu danh mục.';
+          return;
+        }
+
+        fetch(catalogUrl)
+          .then((response) => {
+            if (!response.ok) throw new Error('Catalog file unavailable');
+            return response.json();
+          })
+          .then((catalog) => {
+            catalogProducts = Array.isArray(catalog.products) ? catalog.products : [];
+            setOptions(brandSelect, catalogProducts.map((item) => item.brand), 'Tất cả thương hiệu');
+            setOptions(widthSelect, catalogProducts.map((item) => item.section_width_mm), 'Tất cả');
+            setOptions(aspectSelect, catalogProducts.map((item) => item.aspect_ratio), 'Tất cả');
+            setOptions(rimSelect, catalogProducts.map((item) => item.rim_diameter_in), 'Tất cả');
+            if (updated && catalog.scraped_at) {
+              const date = new Date(catalog.scraped_at);
+              updated.textContent = 'Đồng bộ: ' + (Number.isNaN(date.valueOf()) ? catalog.scraped_at : date.toLocaleString('vi-VN'));
+            }
+            if (status && !catalogProducts.length) {
+              status.textContent = 'Nguồn dữ liệu chưa có bản ghi hoàn chỉnh.';
+            }
+            render();
+          })
+          .catch(() => {
+            if (status) status.textContent = 'Không tải được danh mục tham khảo. Vui lòng tải lại trang sau.';
+            if (emptyState) emptyState.hidden = false;
+          });
+      };
+
+      const boot = () => { initMotion(); initMenu(); initCopy(); initKnowledgeBrowser(); initSearch(); initTireCatalog(); };
       document.addEventListener('astro:page-load', boot);
       boot();
     </script>
