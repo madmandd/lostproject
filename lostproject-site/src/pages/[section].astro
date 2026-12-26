@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import SiteLayout from '../layouts/SiteLayout.astro';
+import '../styles/tires.css';
 import SectionIntro from '../components/SectionIntro.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
@@ -186,53 +187,19 @@ const tirePageSchema = {
   socialTitle={section === 'tires' ? 'Lốp ô tô: chọn đúng trước khi thay | LOSTPROJECT' : undefined}
   socialDescription={section === 'tires' ? tirePageDescription : undefined}
 >
-  <div class="page-wrap">
+  <div class={section === 'tires' ? 'page-wrap tire-page' : 'page-wrap'}>
     {section === 'tires'
       ? <SectionIntro eyebrow="01 / TIRES" title="Lốp ô tô.<br/><em>Chọn đúng trước khi thay.</em>" description="Tìm hiểu kích thước, chỉ số tải và tốc độ, đặc tính từng dòng lốp và các bước cần kiểm tra trước khi thay. Nội dung được xây dựng theo tài liệu có thể đối chiếu, không chọn sản phẩm chỉ theo logo hoặc lời quảng cáo." image="assets/images/tires/tires-tread.webp" imageAlt="Cận cảnh các rãnh và khối gai trên mặt lốp ô tô" />
       : <SectionIntro {...page} />}
     {section === 'tires' && <>
       <script type="application/ld+json" set:html={JSON.stringify(tirePageSchema)}></script>
 
-      <section class="tire-pathway content-panel" data-reveal aria-labelledby="tire-pathway-title">
-        <div class="tire-pathway-heading">
-          <div>
-            <p class="eyebrow">LỘ TRÌNH CHỌN LỐP</p>
-            <h2 id="tire-pathway-title">Đừng bắt đầu từ logo.<br/><em>Hãy bắt đầu từ chiếc xe.</em></h2>
-          </div>
-          <p>Một chiếc lốp phù hợp phải đúng yêu cầu của xe, đáp ứng điều kiện vận hành và có chi phí sử dụng minh bạch. Đi theo thứ tự dưới đây để tránh chọn nhầm chỉ vì thương hiệu hoặc giá bán.</p>
-        </div>
-        <div class="tire-steps">
-          <article><span>01</span><h3>Xác nhận thông số</h3><p>Đọc tem lốp trên xe và tài liệu hướng dẫn. Kiểm tra kích thước, chỉ số tải, chỉ số tốc độ và cấu hình được nhà sản xuất chấp thuận.</p></article>
-          <article><span>02</span><h3>Xác định nhu cầu</h3><p>Ưu tiên theo cung đường, tần suất chạy mưa, độ êm, tiếng ồn, khả năng kiểm soát và mức chi phí có thể chấp nhận.</p></article>
-          <article><span>03</span><h3>So đúng sản phẩm</h3><p>Đối chiếu đúng tên dòng, kích thước và phiên bản. Chỉ so sánh kết quả thử khi điều kiện và cỡ lốp đủ tương đồng.</p></article>
-          <article><span>04</span><h3>Kiểm tra chi phí lắp</h3><p>Yêu cầu tách rõ giá lốp, tháo lắp, cân bằng, van, TPMS, bảo hành và các khoản phát sinh có căn cứ.</p></article>
-        </div>
-        <div class="tire-pathway-actions">
-          <a class="button button-primary" href={base + 'knowledge/tires/'}>TRA CỨU {tireArticles.length} BÀI VỀ LỐP <span>↗</span></a>
-          <a class="button button-ghost" href={base + 'tires/brands/'}>XEM DANH MỤC THƯƠNG HIỆU <span>↗</span></a>
-        </div>
-      </section>
-
-      <section class="tire-brand-section content-panel" id="thuong-hieu" data-reveal aria-labelledby="tire-brands-title">
-        <div class="tire-section-heading">
-          <div>
-            <p class="eyebrow">TRA CỨU THƯƠNG HIỆU</p>
-            <h2 id="tire-brands-title">Các hãng lốp ô tô</h2>
-            <p>Hồ sơ hãng dẫn tới nguồn thông tin chính thức. Đặc tính và khả năng phù hợp luôn phải được đánh giá theo từng dòng, kích thước và phiên bản lốp cụ thể.</p>
-          </div>
-          <a class="text-arrow" href={base + 'tires/brands/'}>XEM TẤT CẢ THƯƠNG HIỆU <b>↗</b></a>
-        </div>
-        <div class="tire-brand-grid">
-          {brandData.map((item, index) => <a class="tire-brand-card" href={base + 'tires/brands/' + item.slug + '/'}>
-            <span class="tire-brand-index">0{index + 1} / {item.country}</span>
-            <strong>{item.name}</strong>
-            <p>{item.summary}</p>
-            <span class="tire-brand-link">HỒ SƠ THƯƠNG HIỆU <b>↗</b></span>
-          </a>)}
-        </div>
-        <p class="service-disclaimer">LOSTPROJECT là nguồn thông tin độc lập, không tự nhận là đại diện hoặc đối tác của các thương hiệu được nhắc đến.</p>
-      </section>
-
+      <nav class="tire-quick-nav" aria-label="Đi nhanh đến nội dung lốp">
+        <a href="#san-pham" aria-label="Đến danh mục tra cứu lốp">Tra cứu sản phẩm <span>01</span></a>
+        <a href="#thuong-hieu">Thương hiệu <span>02</span></a>
+        <a href="#chon-lop">Hướng dẫn chọn lốp <span>03</span></a>
+        <a href="#cau-hoi-thuong-gap">Câu hỏi thường gặp <span>04</span></a>
+      </nav>
 
       <section class="tire-catalog-panel content-panel" id="san-pham" data-tire-catalog data-catalog-url={base + 'assets/data/otota-tires.json'} data-page-size="12" data-reveal aria-labelledby="tire-catalog-title">
         <div class="tire-section-heading">
@@ -317,6 +284,47 @@ const tirePageSchema = {
         </div>
         <p class="tire-catalog-disclaimer">Giá và khả năng cung cấp có thể thay đổi. Đây là dữ liệu tham khảo được ghi nhận từ trang công khai của OTOTA tại thời điểm đồng bộ; hãy mở trang nguồn để xác nhận trước khi giao dịch. LOSTPROJECT không xử lý đơn hàng hoặc nhận thanh toán thay OTOTA.</p>
       </section>
+
+      <section class="tire-pathway content-panel" data-reveal aria-labelledby="tire-pathway-title">
+        <div class="tire-pathway-heading">
+          <div>
+            <p class="eyebrow">LỘ TRÌNH CHỌN LỐP</p>
+            <h2 id="tire-pathway-title">Đừng bắt đầu từ logo.<br/><em>Hãy bắt đầu từ chiếc xe.</em></h2>
+          </div>
+          <p>Một chiếc lốp phù hợp phải đúng yêu cầu của xe, đáp ứng điều kiện vận hành và có chi phí sử dụng minh bạch. Đi theo thứ tự dưới đây để tránh chọn nhầm chỉ vì thương hiệu hoặc giá bán.</p>
+        </div>
+        <div class="tire-steps">
+          <article><span>01</span><h3>Xác nhận thông số</h3><p>Đọc tem lốp trên xe và tài liệu hướng dẫn. Kiểm tra kích thước, chỉ số tải, chỉ số tốc độ và cấu hình được nhà sản xuất chấp thuận.</p></article>
+          <article><span>02</span><h3>Xác định nhu cầu</h3><p>Ưu tiên theo cung đường, tần suất chạy mưa, độ êm, tiếng ồn, khả năng kiểm soát và mức chi phí có thể chấp nhận.</p></article>
+          <article><span>03</span><h3>So đúng sản phẩm</h3><p>Đối chiếu đúng tên dòng, kích thước và phiên bản. Chỉ so sánh kết quả thử khi điều kiện và cỡ lốp đủ tương đồng.</p></article>
+          <article><span>04</span><h3>Kiểm tra chi phí lắp</h3><p>Yêu cầu tách rõ giá lốp, tháo lắp, cân bằng, van, TPMS, bảo hành và các khoản phát sinh có căn cứ.</p></article>
+        </div>
+        <div class="tire-pathway-actions">
+          <a class="button button-primary" href={base + 'knowledge/tires/'}>TRA CỨU {tireArticles.length} BÀI VỀ LỐP <span>↗</span></a>
+          <a class="button button-ghost" href={base + 'tires/brands/'}>XEM DANH MỤC THƯƠNG HIỆU <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="tire-brand-section content-panel" id="thuong-hieu" data-reveal aria-labelledby="tire-brands-title">
+        <div class="tire-section-heading">
+          <div>
+            <p class="eyebrow">TRA CỨU THƯƠNG HIỆU</p>
+            <h2 id="tire-brands-title">Các hãng lốp ô tô</h2>
+            <p>Hồ sơ hãng dẫn tới nguồn thông tin chính thức. Đặc tính và khả năng phù hợp luôn phải được đánh giá theo từng dòng, kích thước và phiên bản lốp cụ thể.</p>
+          </div>
+          <a class="text-arrow" href={base + 'tires/brands/'}>XEM TẤT CẢ THƯƠNG HIỆU <b>↗</b></a>
+        </div>
+        <div class="tire-brand-grid">
+          {brandData.map((item, index) => <a class="tire-brand-card" href={base + 'tires/brands/' + item.slug + '/'}>
+            <span class="tire-brand-index">0{index + 1} / {item.country}</span>
+            <strong>{item.name}</strong>
+            <p>{item.summary}</p>
+            <span class="tire-brand-link">HỒ SƠ THƯƠNG HIỆU <b>↗</b></span>
+          </a>)}
+        </div>
+        <p class="service-disclaimer">LOSTPROJECT là nguồn thông tin độc lập, không tự nhận là đại diện hoặc đối tác của các thương hiệu được nhắc đến.</p>
+      </section>
+
 
       <section class="tire-content-section" id="chon-lop" data-reveal aria-labelledby="tire-guides-title">
         <div class="tire-section-heading">
