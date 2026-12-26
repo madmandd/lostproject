@@ -223,7 +223,7 @@ def extract_card(card: Node, page_url: str) -> dict[str, object] | None:
                 image_url = None
         image_alt = image_node.attrs.get("alt") or None
 
-    brand_match = re.search(r"^\s*Lốp\s+(.+?)\s+(?=\d{3}\s)", title, re.IGNORECASE)
+    brand_match = re.search(r"^\s*Lốp\s+(.+?)\s+(?=\d{3}(?:/|\s))", title, re.IGNORECASE)
     brand = brand_match.group(1).strip() if brand_match else None
     specs = parse_size_and_indices(title)
     sku = card.attrs.get("data-product_sku") or card.attrs.get("data-sku") or None
