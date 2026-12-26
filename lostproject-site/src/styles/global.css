@@ -201,3 +201,73 @@
   .knowledge-tag-filter>summary{align-items:center;flex-direction:row;gap:8px}
   .knowledge-tag-filter>summary:after{position:absolute;right:2px;top:50%;transform:translateY(-50%)}
 }
+
+
+/* Tire landing page: buyer journey, authority navigation and internal article clusters */
+.tire-pathway{padding:clamp(22px,3vw,38px)}
+.tire-pathway-heading{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);align-items:end;gap:34px;padding-bottom:25px;border-bottom:1px solid var(--line)}
+.tire-pathway-heading h2{margin:0;font:900 clamp(35px,4.3vw,58px)/.98 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase}
+.tire-pathway-heading h2 em{color:var(--red);font-style:normal}
+.tire-pathway-heading>p{max-width:520px;margin:0 0 3px;color:var(--muted);font-size:12px;line-height:1.8}
+.tire-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:25px 0 22px}
+.tire-steps article{min-width:0;padding:5px 20px 8px;border-left:1px solid var(--line)}
+.tire-steps article:first-child{padding-left:0;border-left:0}
+.tire-steps article>span{display:block;margin-bottom:22px;color:var(--red);font:800 27px/.9 "Barlow Condensed",sans-serif}
+.tire-steps h3{margin:0 0 9px;color:#f1f3f5;font:800 20px/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.tire-steps p{margin:0;color:var(--muted);font-size:10px;line-height:1.75}
+.tire-pathway-actions{display:flex;flex-wrap:wrap;gap:10px;padding-top:20px;border-top:1px solid var(--line)}
+.tire-brand-section{padding:clamp(22px,3vw,34px)}
+.tire-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:25px;margin-bottom:20px}
+.tire-section-heading h2{margin:0 0 8px;font:900 clamp(32px,3.7vw,47px)/.98 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase}
+.tire-section-heading>div>p:last-child{max-width:720px;margin:0;color:var(--muted);font-size:11px;line-height:1.7}
+.tire-section-heading .text-arrow{flex:0 0 auto}
+.tire-brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.tire-brand-card{min-height:170px;display:flex;flex-direction:column;align-items:flex-start;padding:17px;background:linear-gradient(145deg,#ffffff08,#ffffff02);border:1px solid var(--line);transition:transform .24s var(--ease),border-color .24s,background .24s}
+.tire-brand-card:hover{transform:translateY(-4px);border-color:#96313a;background:#ffffff0a}
+.tire-brand-index{color:var(--red);font:700 9px "Barlow Condensed",sans-serif;letter-spacing:1.2px}
+.tire-brand-card>strong{margin:15px 0 6px;font:italic 900 25px/1 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase}
+.tire-brand-card>p{margin:0 0 15px;color:var(--muted);font-size:9px;line-height:1.6}
+.tire-brand-link{display:flex;align-items:center;gap:12px;margin-top:auto;color:#e6e9ed;font:700 8px "Be Vietnam Pro",sans-serif;letter-spacing:.6px}
+.tire-brand-link b{color:var(--red);font-size:14px}
+.tire-content-section{margin:46px 0 0}
+.tire-content-section .tire-section-heading{margin-bottom:19px}
+.tire-article-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.tire-content-section .article-card{border:1px solid var(--line);background:linear-gradient(145deg,#ffffff06,#ffffff01);transition:transform .25s var(--ease),border-color .25s}
+.tire-content-section .article-card:hover{transform:translateY(-4px);border-color:#92303a}
+.tire-faq{padding:clamp(22px,3vw,34px)}
+.tire-faq .tire-section-heading{margin-bottom:7px}
+.tire-faq details{padding:17px 0;border-top:1px solid var(--line)}
+.tire-faq summary{position:relative;padding-right:34px;color:#f0f3f6;font-size:12px;font-weight:700;cursor:pointer;list-style:none}
+.tire-faq summary::-webkit-details-marker{display:none}
+.tire-faq summary:after{content:"+";position:absolute;right:4px;top:-4px;color:var(--red);font:700 23px "Barlow Condensed",sans-serif}
+.tire-faq details[open] summary:after{content:"−"}
+.tire-faq details p{max-width:900px;margin:12px 0 0;color:var(--muted);font-size:11px;line-height:1.8}
+.tire-faq details a{color:#f08a94;text-decoration:underline;text-underline-offset:3px}
+.tire-faq details a:hover{color:#fff}
+@media(max-width:1000px){
+  .tire-brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tire-steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+  .tire-steps article:nth-child(3){padding-left:0;border-left:0}
+  .tire-article-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:780px){
+  .tire-pathway-heading{grid-template-columns:1fr;gap:13px}
+  .tire-pathway-heading>p{font-size:11px}
+  .tire-section-heading{align-items:flex-start;flex-direction:column;gap:12px}
+  .tire-section-heading .text-arrow{align-self:flex-start}
+  .tire-brand-grid{gap:7px}
+  .tire-brand-card{min-height:160px;padding:14px}
+  .tire-brand-card>strong{font-size:22px}
+  .tire-content-section{margin-top:35px}
+}
+@media(max-width:520px){
+  .tire-steps{grid-template-columns:1fr;row-gap:0}
+  .tire-steps article,.tire-steps article:first-child,.tire-steps article:nth-child(3){padding:14px 0 16px 15px;border-left:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .tire-steps article:last-child{border-bottom:0}
+  .tire-steps article>span{margin-bottom:10px;font-size:22px}
+  .tire-steps h3{font-size:19px}
+  .tire-brand-grid,.tire-article-grid{grid-template-columns:1fr}
+  .tire-brand-card{min-height:135px}
+  .tire-pathway-actions{align-items:stretch;flex-direction:column}
+  .tire-pathway-actions .button{justify-content:space-between}
+}
