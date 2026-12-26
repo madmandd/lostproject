@@ -18,6 +18,10 @@ on:
       - '.github/workflows/lostproject-ci.yml'
       - '.github/workflows/pages.yml'
       - '.github/workflows/lostproject-assets-sync.yml'
+      - '.github/workflows/otota-catalog-sync.yml'
+      - 'scripts/**'
+      - 'catalog/**'
+      - 'lostproject-site/public/assets/data/otota-tires.json'
 
 permissions:
   contents: read
