@@ -143,17 +143,36 @@ if (!Array.isArray(tireCatalog.products)) catalogErrors.push('OTOTA catalog must
 if (Number(tireCatalog.record_count ?? -1) !== (tireCatalog.products || []).length) catalogErrors.push('OTOTA catalog record_count does not match its products array');
 if (tireCatalog.complete && Number(tireCatalog.expected_count ?? -1) !== (tireCatalog.products || []).length) catalogErrors.push('OTOTA catalog is marked complete but expected_count does not match');
 const catalogUrls = new Set();
+const catalogBrands = new Set(['Michelin', 'Kumho', 'Bridgestone']);
+const catalogSizeTypes = new Set(['metric', 'flotation', 'commercial-inch']);
+const catalogStockStates = new Set(['in_stock', 'out_of_stock', 'not_listed']);
+const catalogSizeTypeCounts = new Map();
 for (const product of (tireCatalog.products || [])) {
   if (!product.product_name || !product.product_url) catalogErrors.push('OTOTA catalog product is missing its name or source URL');
   if (product.product_url && !/^https:\/\/otota\.com\/san-pham\//.test(product.product_url)) catalogErrors.push('OTOTA catalog contains a non-OTOTA product URL');
   if (product.product_url && catalogUrls.has(product.product_url)) catalogErrors.push('OTOTA catalog contains duplicate product URLs');
   if (product.product_url) catalogUrls.add(product.product_url);
+  if (!catalogBrands.has(product.brand)) catalogErrors.push('OTOTA catalog contains an unknown or missing tyre brand');
+  if (!catalogSizeTypes.has(product.size_type) || !product.size_label) catalogErrors.push('OTOTA catalog product has an unknown size type or missing size label');
+  if (catalogSizeTypes.has(product.size_type)) catalogSizeTypeCounts.set(product.size_type, (catalogSizeTypeCounts.get(product.size_type) || 0) + 1);
+  if (product.size_type === 'metric' && (!product.section_width_mm || !product.rim_diameter_in)) catalogErrors.push('Metric tyre is missing its metric width or rim diameter');
+  if (product.size_type === 'flotation' && (!product.overall_diameter_in || !product.section_width_in || !product.rim_diameter_in)) catalogErrors.push('Flotation tyre is missing an inch-based dimension');
+  if (product.size_type === 'commercial-inch' && (!product.section_width_in || !product.rim_diameter_in)) catalogErrors.push('Commercial-inch tyre is missing its width or rim diameter');
+  if (!catalogStockStates.has(product.stock_status)) catalogErrors.push('OTOTA catalog contains an unknown stock state');
   if (product.display_price_vnd != null && (!Number.isFinite(Number(product.display_price_vnd)) || Number(product.display_price_vnd) <= 0)) catalogErrors.push('OTOTA catalog contains an invalid displayed price');
 }
 if (catalogErrors.length) {
   console.error('OTOTA catalog validation failed:', catalogErrors);
   process.exit(1);
 }
+const tireCatalogPage = fs.readFileSync(path.join(root, 'tires/index.html'), 'utf8');
+const tireCatalogUiChecks = [
+  ['size type filter', tireCatalogPage.includes('data-catalog-size-type')],
+  ['stock state filter', tireCatalogPage.includes('data-catalog-stock')],
+  ['multi-product comparison panel', tireCatalogPage.includes('data-tire-compare')],
+  ['comparison add/remove controls', tireCatalogPage.includes('data-compare-product') && tireCatalogPage.includes('data-compare-remove')],
+  ['three-product comparison limit', tireCatalogPage.includes('const maxCompare = 3')],
+];
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
 const taxonomyErrors = [];
 const featuredCount = publishedArticles.filter((article) => article.featured).length;
@@ -261,6 +280,8 @@ const checks=[
  ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
+ ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
+ ['catalog records have validated brand, size-format and stock fields',catalogErrors.length===0&&[...catalogSizeTypeCounts.values()].reduce((sum,count)=>sum+count,0)===(tireCatalog.products||[]).length],
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
 const failed=checks.filter(([,passed])=>!passed);
