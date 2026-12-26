@@ -180,6 +180,8 @@ def extract_price(card: Node) -> tuple[int | None, int | None, int | None, str]:
         regular = parse_vnd_amount(raw)
         if regular == sale:
             regular = None
+    if sale is None and regular is None and display is not None:
+        regular = display
     if sale is None and regular is not None:
         display = regular
     return regular, sale, display, raw
