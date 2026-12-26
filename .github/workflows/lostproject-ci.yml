@@ -7,6 +7,10 @@ on:
       - '.github/workflows/lostproject-ci.yml'
       - '.github/workflows/pages.yml'
       - '.github/workflows/lostproject-assets-sync.yml'
+      - '.github/workflows/otota-catalog-sync.yml'
+      - 'scripts/**'
+      - 'catalog/**'
+      - 'lostproject-site/public/assets/data/otota-tires.json'
   push:
     branches: [main]
     paths:
@@ -34,11 +38,14 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install social thumbnail renderer
+      - name: Install social thumbnail renderer and OTOTA parser dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y fonts-dejavu-core
-          python -m pip install --disable-pip-version-check Pillow
+          python -m pip install --disable-pip-version-check Pillow -r scripts/requirements-otota.txt
+
+      - name: Test the public OTOTA catalog parser
+        run: python -m unittest scripts.test_scrape_otota_tires
 
       - name: Download exhaust reference photography for article builds
         shell: bash
