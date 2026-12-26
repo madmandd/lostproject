@@ -166,12 +166,14 @@ if (catalogErrors.length) {
   process.exit(1);
 }
 const tireCatalogPage = fs.readFileSync(path.join(root, 'tires/index.html'), 'utf8');
+const tireCatalogClient = fs.readFileSync(path.resolve('src/layouts/SiteLayout.astro'), 'utf8');
 const tireCatalogUiChecks = [
   ['size type filter', tireCatalogPage.includes('data-catalog-size-type')],
   ['stock state filter', tireCatalogPage.includes('data-catalog-stock')],
   ['multi-product comparison panel', tireCatalogPage.includes('data-tire-compare')],
-  ['comparison add/remove controls', tireCatalogPage.includes('data-compare-product') && tireCatalogPage.includes('data-compare-remove')],
-  ['three-product comparison limit', tireCatalogPage.includes('const maxCompare = 3')],
+  ['three-product comparison limit', tireCatalogPage.includes('data-max-compare="3"')],
+  ['comparison add/remove controls', tireCatalogClient.includes('data-compare-product') && tireCatalogClient.includes('data-compare-remove')],
+  ['comparison table uses published product dimensions and price fields', tireCatalogClient.includes("compareValue(p, 'size_label')") && tireCatalogClient.includes('display_price_vnd') && tireCatalogClient.includes('load_index') && tireCatalogClient.includes('speed_symbol')],
 ];
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
 const taxonomyErrors = [];
