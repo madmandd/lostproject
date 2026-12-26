@@ -166,6 +166,7 @@ def parse_size_and_indices(title: str) -> dict[str, str | None]:
             "construction": None,
             "rim_diameter_in": None,
             "service_suffix": None,
+            "service_prefix": None,
             "load_index": None,
             "speed_symbol": None,
             "size_label": None,
@@ -177,16 +178,17 @@ def parse_size_and_indices(title: str) -> dict[str, str | None]:
     if size_type == "metric":
         prefix = (match.group("prefix") or "").upper()
         suffix = (match.group("suffix") or "").upper()
-        service_suffix = "LT" if prefix == "LT" else (suffix or None)
+        service_prefix = prefix or None
+        service_suffix = suffix or None
         width = match.group("width")
         aspect = match.group("aspect")
         construction = match.group("construction").upper()
         rim = match.group("rim")
         size_label = (
-            width
+            prefix + width
             + (f"/{aspect}" if aspect else "")
             + f" {construction}{rim}"
-            + (service_suffix or "")
+            + suffix
         )
         section_width_mm = width
         aspect_ratio = aspect
@@ -197,6 +199,7 @@ def parse_size_and_indices(title: str) -> dict[str, str | None]:
         rim = match.group("rim")
         suffix = (match.group("suffix") or "").upper()
         size_label = f"{overall_diameter_in}×{section_width_in} {construction}{rim}{suffix}"
+        service_prefix = None
         service_suffix = suffix or None
         section_width_mm = None
         aspect_ratio = None
@@ -206,6 +209,7 @@ def parse_size_and_indices(title: str) -> dict[str, str | None]:
         rim = match.group("rim")
         suffix = (match.group("suffix") or "").upper()
         size_label = f"{section_width_in} {construction}{rim}{suffix}"
+        service_prefix = None
         service_suffix = suffix or None
         section_width_mm = None
         aspect_ratio = None
@@ -222,6 +226,7 @@ def parse_size_and_indices(title: str) -> dict[str, str | None]:
         "construction": construction,
         "rim_diameter_in": rim,
         "service_suffix": service_suffix,
+        "service_prefix": service_prefix,
         "load_index": load_match.group("load") if load_match else None,
         "speed_symbol": load_match.group("speed").upper() if load_match else None,
         "size_label": size_label,
@@ -504,7 +509,7 @@ def write_outputs(catalog: dict[str, object]) -> None:
     fields = [
         "product_name", "brand", "size_label", "size_type", "section_width_mm", "section_width_in",
         "overall_diameter_in", "aspect_ratio", "construction", "rim_diameter_in",
-        "service_suffix", "load_index", "speed_symbol",
+        "service_suffix", "service_prefix", "load_index", "speed_symbol",
         "regular_price_vnd", "sale_price_vnd", "display_price_vnd", "price_text",
         "sku", "stock_status", "product_url", "image_url", "source_page",
     ]
