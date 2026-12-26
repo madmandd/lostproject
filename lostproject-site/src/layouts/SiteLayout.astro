@@ -844,7 +844,7 @@ const resolvedSocialDescription = socialDescription ?? description;
           }
 
           const coverageByBrand = new Map(brandRows.map((brand) => [brand.name, brand.count]));
-          root.querySelectorAll('[data-brand-name]').forEach((card) => {
+          document.querySelectorAll('.tire-page [data-brand-name]').forEach((card) => {
             const name = card.dataset.brandName;
             const productCount = coverageByBrand.get(name) || 0;
             const badge = card.querySelector('[data-brand-coverage]');
