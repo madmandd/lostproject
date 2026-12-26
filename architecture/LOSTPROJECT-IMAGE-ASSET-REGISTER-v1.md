@@ -148,3 +148,15 @@ The four source images are distinct from one another and from earlier Knowledge 
 - PR #22 merged as `88d17692332977317ed90102002fa690471f5039`; optimized image assets and generated collage/social files were committed by asset-sync as `67f9f49a4681823500811bc94f71ef618923945c`.
 - PR CI [51843472586](https://github.com/madmandd/lostproject/actions/runs/51843472586), main CI [51843619489](https://github.com/madmandd/lostproject/actions/runs/51843619489), image-sync build/verify [51843619458](https://github.com/madmandd/lostproject/actions/runs/51843619458), combined LOSTPROJECT/TIRE HUB deployment [51843619472](https://github.com/madmandd/lostproject/actions/runs/51843619472), and final GitHub Pages deployment on the image-backed main SHA [51843708146](https://github.com/madmandd/lostproject/actions/runs/51843708146) all completed successfully.
 - The new article has one unique local cover, three different source photographs in its 1600×900 WebP body collage and a dedicated 1200×630 social JPEG. All six outputs are present in the main Git tree.
+
+
+## Fourth Autocare Knowledge article — biological contamination on paint (working branch)
+
+| Local asset | Purpose | Photographer | Source page |
+|---|---|---|---|
+| `autocare/autocare-organic-contamination-cover.webp` | Unique cover: careful microfiber wipe on dark blue automotive paint | Luay Barani | https://unsplash.com/photos/a-person-polishing-a-dark-blue-car-with-a-cloth-69clCDJbqrs |
+| `knowledge/photography/organic-sap-resin.webp` | In-body collage tile: pine resin/sap on a branch | Jordan Heinz | https://unsplash.com/photos/sticky-sap-dripping-from-a-freshly-cut-tree-branch-Ava8cKtKgmY |
+| `knowledge/photography/organic-insect-on-car.webp` | In-body collage tile: bee on a car hood | Skyler Ewing | https://unsplash.com/photos/a-close-up-of-a-bee-on-the-hood-of-a-car-EWMM36328uo |
+| `knowledge/photography/organic-cleaning-microfiber.webp` | In-body collage tile: microfiber cleaning context | Tyler | https://unsplash.com/photos/a-man-cleaning-a-green-car-with-a-micro-micro-cloth-3WR9p-pk2Fg |
+
+The four Unsplash source images are unique within this article and distinct from the existing 49 article photo assignments. The cover is separate from the three collage tiles. The photo map and source manifest record their attribution and direct image sources. The generated collage and social JPEG are expected from the asset-sync workflow after the branch push.
