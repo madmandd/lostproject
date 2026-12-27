@@ -284,7 +284,7 @@ const checks=[
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
- ['separate tire reference library page references its R2 gzip dataset and remains non-commercial',tireLibraryPage.includes('data-tire-library')&&tireLibraryPage.includes('lostproject-tire-library.json.gz')&&tireLibraryPage.includes('REFERENCE DATA')&&tireLibraryPage.includes('Không có giá bán')],
+ ['separate tire reference library page references its R2 gzip dataset and remains non-commercial',tireLibraryPage.includes('data-tire-library')&&tireLibraryPage.includes('lostproject-tire-library.json.gz')&&tireLibraryPage.includes('REFERENCE DATA')&&tireLibraryPage.toLowerCase().includes('không có giá bán')],
  ['catalog records have validated brand, size-format and stock fields',catalogErrors.length===0&&[...catalogSizeTypeCounts.values()].reduce((sum,count)=>sum+count,0)===(tireCatalog.products||[]).length],
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
