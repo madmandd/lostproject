@@ -372,3 +372,14 @@
   .tire-compare-clear{align-self:flex-start}
   .tire-compare-selected-item{flex:1 1 100%}
 }
+
+/* Canonical LOSTPROJECT brand lockup */
+.brand-lockup-image {
+  display: block;
+  width: 230px;
+  max-width: 100%;
+  height: auto;
+  flex: 0 0 auto;
+}
+@media (max-width: 780px) { .brand-lockup-image { width: 198px; } }
+@media (max-width: 420px) { .brand-lockup-image { width: 172px; } }

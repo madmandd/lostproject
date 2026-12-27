@@ -6,6 +6,10 @@ LOSTPROJECT là thư viện nội dung và dự án xoay quanh lốp xe, chăm s
 
 Đọc [`PROJECT-HANDOFF.md`](PROJECT-HANDOFF.md) trước khi thay đổi mã nguồn hoặc nội dung. Tài liệu này ghi nhận repository/branch chính, kiến trúc, trạng thái Knowledge, pipeline hình ảnh, tiêu chuẩn biên tập, quy trình build và các giới hạn vận hành tại 25/12/2026.
 
+## Bộ nhận diện thương hiệu
+
+Bộ nhận diện chính thức được quản lý độc lập tại [`brand-kit/`](brand-kit/). Bắt đầu từ [Brand Kit README](brand-kit/README.md) để lấy logo, avatar, cover, social template, token màu và quy chuẩn sử dụng.
+
 ## Khu vực chính
 
 - **Kiến thức:** https://madmandd.github.io/lostproject/knowledge/

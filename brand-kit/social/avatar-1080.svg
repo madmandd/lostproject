@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+<title id="title">LOSTPROJECT avatar 1080 × 1080</title><desc id="desc">Dark square avatar with the LP brand symbol.</desc>
+<defs><pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#FFFFFF" stroke-opacity=".055"/></pattern><radialGradient id="glow"><stop offset="0" stop-color="#263C4D" stop-opacity=".65"/><stop offset="1" stop-color="#080B10" stop-opacity="0"/></radialGradient></defs>
+<rect width="1080" height="1080" fill="#080B10"/><rect width="1080" height="1080" fill="url(#grid)"/><circle cx="540" cy="510" r="470" fill="url(#glow)"/>
+<rect x="200" y="200" width="680" height="680" rx="110" fill="#11161D" stroke="#343B45" stroke-width="8"/>
+<g transform="translate(300 296) scale(2.4)"><path d="M48 48V148H86" fill="none" stroke="#F1F3F5" stroke-width="16" stroke-linecap="square"/><path d="M105 148V48H133C164 48 164 94 133 94H105" fill="none" stroke="#F1F3F5" stroke-width="16" stroke-linecap="square"/><path d="M31 38L53 16H85L63 38Z" fill="#E12635"/><path d="M42 170H158" fill="none" stroke="#E12635" stroke-width="7"/></g>
+<path d="M120 948H960" stroke="#343B45" stroke-width="2"/><path d="M120 948H300" stroke="#E12635" stroke-width="8"/>
+<text x="540" y="1000" text-anchor="middle" fill="#A3ACB7" font-family="Barlow Condensed, Impact, sans-serif" font-size="34" font-weight="800" letter-spacing="8">LOSTPROJECT</text></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 200" role="img" aria-labelledby="title desc">
+<title id="title">LOSTPROJECT primary lockup — dark</title><desc id="desc">LP icon and LOSTPROJECT wordmark for dark backgrounds.</desc>
+<style>@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&amp;family=Be+Vietnam+Pro:wght@600;700&amp;display=swap');</style>
+<g transform="translate(10 10)"><rect width="180" height="180" rx="27" fill="#080B10" stroke="#343B45" stroke-width="4"/>
+<path d="M42 43V132H76" fill="none" stroke="#F1F3F5" stroke-width="14" stroke-linecap="square"/>
+<path d="M94 132V43H119C147 43 147 84 119 84H94" fill="none" stroke="#F1F3F5" stroke-width="14" stroke-linecap="square"/>
+<path d="M27 34L47 14H76L56 34Z" fill="#E12635"/><path d="M36 153H144" stroke="#E12635" stroke-width="6"/></g>
+<text x="222" y="112" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="105" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
+<path d="M224 132H1008" stroke="#343B45" stroke-width="2"/>
+<text x="226" y="163" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3.2">TIRES / AUTOCARE / MAINTENANCE / PROJECTS</text>
+<path d="M224 184H294" stroke="#E12635" stroke-width="5"/>
+</svg>

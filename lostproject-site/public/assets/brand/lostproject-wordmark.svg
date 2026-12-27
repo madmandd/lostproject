@@ -1,10 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="title desc">
-  <title id="title">LostProject wordmark</title>
-  <desc id="desc">LostProject automotive brand wordmark in italic white lettering with a red slash accent.</desc>
-  <g fill="#F1F3F5">
-    <text x="18" y="105" font-family="Arial, Helvetica, sans-serif" font-size="100" font-style="italic" font-weight="900" letter-spacing="-6">LostProject</text>
-  </g>
-  <path d="M520 22h18l-17 28h-18z" fill="#E12635"/>
-  <path d="M20 132h710" stroke="#343B45" stroke-width="2"/>
-  <text x="22" y="156" fill="#A3ACB7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4">TIRES  /  AUTOCARE  /  MAINTENANCE  /  PROJECTS</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 150" role="img" aria-labelledby="title desc">
+<title id="title">LOSTPROJECT wordmark — dark</title><desc id="desc">LOSTPROJECT wordmark with the signature signal-red slash.</desc>
+<style>@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&amp;family=Be+Vietnam+Pro:wght@600;700&amp;display=swap');</style>
+<path d="M16 18H39L22 45H0Z" fill="#E12635"/><text x="28" y="102" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="100" font-weight="900" letter-spacing="-1.8">LOSTPROJECT</text>
+<text x="31" y="137" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2">TIRES / AUTOCARE / MAINTENANCE / PROJECTS</text></svg>

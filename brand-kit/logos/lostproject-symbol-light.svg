@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+<title id="title">LOSTPROJECT LP symbol — light</title><desc id="desc">Geometric LP monogram, night black with signal red slash, on chalk light.</desc>
+<rect x="5" y="5" width="190" height="190" rx="30" fill="#F1F3F5" stroke="#D8DEE5" stroke-width="4"/>
+<path d="M48 48V148H86" fill="none" stroke="#080B10" stroke-width="16" stroke-linecap="square"/>
+<path d="M105 148V48H133C164 48 164 94 133 94H105" fill="none" stroke="#080B10" stroke-width="16" stroke-linecap="square"/>
+<path d="M31 38L53 16H85L63 38Z" fill="#E12635"/><path d="M42 170H158" fill="none" stroke="#E12635" stroke-width="7"/>
+</svg>
