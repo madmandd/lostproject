@@ -1,0 +1,43 @@
+{
+  "brand": {
+    "name": "LOSTPROJECT",
+    "descriptor": "TIRES / AUTOCARE / MAINTENANCE / PROJECTS",
+    "positioning": "Automotive culture, knowledge and real projects",
+    "slogan": "Những điều chưa từng làm. Làm tới nơi tới chốn.",
+    "version": "1.0",
+    "updated": "2026-12-27"
+  },
+  "colors": {
+    "night": "#080B10",
+    "carbon": "#11161D",
+    "graphite": "#191F27",
+    "signalRed": "#E12635",
+    "chalk": "#F1F3F5",
+    "steel": "#A3ACB7",
+    "line": "#343B45",
+    "white": "#FFFFFF",
+    "paper": "#F4F6F8",
+    "mist": "#D8DEE5",
+    "ink": "#121820",
+    "mutedInk": "#56616D",
+    "deepRed": "#B51F2E"
+  },
+  "typography": {
+    "display": {"family": "Barlow Condensed", "weights": [700, 800, 900]},
+    "text": {"family": "Be Vietnam Pro", "weights": [400, 500, 600, 700, 800]},
+    "technical": {"family": "IBM Plex Mono", "weights": [400, 500, 600], "fallback": "ui-monospace, SFMono-Regular, Consolas, monospace"}
+  },
+  "layout": {
+    "containerMax": "1440px",
+    "readingWidth": "720px",
+    "gridColumns": {"desktop": 12, "tablet": 8, "mobile": 4},
+    "spacingPx": [4, 8, 12, 16, 24, 32, 48, 64, 96],
+    "radiusPx": {"control": 4, "card": 8, "panel": 16},
+    "breakpointsPx": {"mobile": 540, "tablet": 780, "desktop": 1200}
+  },
+  "logo": {
+    "clearSpace": "At least 2x monogram stroke width around the symbol",
+    "minimumDigitalPx": {"primaryLockupWidth": 180, "wordmarkWidth": 140, "symbol": 24},
+    "minimumPrintMm": {"primaryLockupWidth": 32, "symbol": 6}
+  }
+}
