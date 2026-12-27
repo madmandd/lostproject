@@ -46,15 +46,13 @@ Its gzip payload uses a compact schema: `product_fields` describes the property 
 
 ## Uploading the compact data file
 
-Download the generated file `lostproject-tire-library-compact.json.gz` from the project handoff artifact, then upload it with an R2 S3-compatible CLI profile that has Object Read & Write access restricted to `lostproject-assets`:
+Download `lostproject-tire-library-compact.json.gz` from the project handoff artifact. From the repository root, run:
 
 ```bash
-aws s3 cp "$HOME/Downloads/lostproject-tire-library-compact.json.gz" \
-  s3://lostproject-assets/assets/data/lostproject-tire-library.json.gz \
-  --endpoint-url "https://<ACCOUNT_ID>.r2.cloudflarestorage.com" \
-  --content-type "application/gzip" \
-  --cache-control "public, max-age=3600"
+bash scripts/upload-tire-library-r2.sh "$HOME/Downloads/lostproject-tire-library-compact.json.gz"
 ```
+
+The helper asks for the R2 Access Key ID and Secret Access Key, uploads only the 32 KB metadata object to `assets/data/lostproject-tire-library.json.gz`, then verifies its remote size and gzip integrity. Use an R2 API token with Object Read & Write scoped to `lostproject-assets`. The image objects are not uploaded again.
 
 Do not put R2 API keys or secrets into this repository. The website only fetches public read-only objects; browser code must never contain S3 credentials.
 
