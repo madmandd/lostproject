@@ -3,7 +3,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import SectionIntro from '../../components/SectionIntro.astro';
 
 const canonical = 'https://madmandd.github.io/lostproject/tires/catalog/';
-const dataUrl = 'https://pub-c6b367d25956410cb059bef089e610a5.r2.dev/assets/data/lostproject-tire-library.json.gz';
+const dataUrl = 'https://pub-c6b367d25956410cb059bef089e610a5.r2.dev/assets/data/lostproject-tire-library-v2.json.gz';
 const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích thước và mã sản phẩm. Dữ liệu giá và tồn kho không được cung cấp; thông số cần đối chiếu trước khi lựa chọn.';
 ---
 <SiteLayout
@@ -45,7 +45,7 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
       </div>
       <aside class="tl-notice" role="note">
         <strong>Giới hạn dữ liệu</strong>
-        <p>Thư viện không có giá bán, số lượng tồn kho hoặc xác nhận hàng sẵn có. Một số thông số được phân tích từ tên thư mục sản phẩm và cần đối chiếu với thành lốp thực tế cùng khuyến nghị của nhà sản xuất xe. Không dùng dữ liệu này để tự kết luận lốp tương thích.</p>
+        <p>Hồ sơ nhập hiện có 0/924 giá bán đã xác minh. Nguồn tham khảo OTOTA độc lập có 767 sản phẩm, trong đó 760 sản phẩm có giá, nhưng chỉ gồm Bridgestone, Kumho và Michelin; feed không có SKU để ghép tự động. Nút tra giá chỉ mở tìm kiếm theo thương hiệu + cỡ lốp; cần đối chiếu model, LI/SI và trang nguồn trước khi dùng giá. Không suy diễn tồn kho hoặc khả năng tương thích.</p>
       </aside>
       <div class="tl-filters" aria-label="Bộ lọc thư viện lốp">
         <label class="tl-search"><span>Tìm sản phẩm</span><input type="search" data-tl-query placeholder="Tên lốp, SKU, kích thước…" autocomplete="off" /></label>
@@ -57,6 +57,7 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
         <label><span>Sắp xếp</span><select data-tl-sort><option value="brand">Thương hiệu A–Z</option><option value="name">Tên A–Z</option><option value="size">Kích thước</option></select></label>
         <button type="button" data-tl-reset>Đặt lại bộ lọc</button>
       </div>
+      <div class="tl-price-coverage" data-tl-price-coverage role="note"></div>
       <div class="tl-results-head"><p data-tl-status aria-live="polite">Đang tải thư viện sản phẩm…</p><span>R2 · WEBP</span></div>
       <div class="tl-grid" data-tl-grid aria-live="polite" aria-busy="true"></div>
       <div class="tl-empty" data-tl-empty hidden><strong>Không tìm thấy sản phẩm phù hợp.</strong><span>Thử bỏ bớt bộ lọc hoặc tìm bằng một phần SKU/kích thước.</span></div>
@@ -108,18 +109,22 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
       if (values.some((v) => String(v) === current)) select.value = current;
     };
 
-    const imgPath = (product, order) => {
-      const parts = ['assets','images','tires','catalog',product.brand_id,product.id,'image-' + String(order).padStart(2,'0') + '.webp'];
-      return data.asset_base_url.replace(/\/+$/, '') + '/' + parts.map(encodeURIComponent).join('/');
+    const imageFor = (product, order) => (product.images || []).find((image) => Number(image.display_order) === Number(order)) || null;
+    const imgPath = (product, imageOrOrder) => {
+      const image = typeof imageOrOrder === 'object' ? imageOrOrder : imageFor(product, imageOrOrder);
+      const target = image?.target_public_path;
+      if (!target || !target.startsWith(data.asset_prefix)) return '';
+      return data.asset_base_url.replace(/\\/+$/, '') + '/' + target.split('/').map(encodeURIComponent).join('/');
     };
 
     const cardFor = (p) => {
       const card = text('article', 'tl-card');
       const media = text('div', 'tl-media');
       const imageCount = Number(p.image_count || 0);
-      if (imageCount > 0) {
+      const primaryImage = imageFor(p, 1);
+      if (imageCount > 0 && primaryImage && imgPath(p, primaryImage)) {
         const img = text('img');
-        img.src = imgPath(p, 1);
+        img.src = imgPath(p, primaryImage);
         img.alt = (p.brand_name || '') + ' ' + (p.tire_size || '') + ' – ảnh tham chiếu';
         img.loading = 'lazy';
         img.decoding = 'async';
@@ -144,7 +149,19 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
       meta.append(text('span','',p.sku ? 'SKU ' + p.sku : 'Chưa có SKU'));
       meta.append(text('span','',fmt(imageCount) + ' ảnh'));
       body.append(meta);
-      body.append(text('p','tl-note','Chưa có dữ liệu giá và tồn kho.'));
+      const sourceFolder = [p.source_parent_brand_folder,p.source_folder_name].filter(Boolean).join('/');
+      body.append(text('p','tl-source-folder',sourceFolder ? 'FOLDER NGUỒN · ' + sourceFolder : 'Chưa có đường dẫn folder nguồn'));
+      body.append(text('p','tl-note','Giá và tồn kho của hồ sơ nhập chưa được xác minh.'));
+      const lookupBrands = new Set(['Bridgestone','Kumho','Michelin']);
+      if (lookupBrands.has(p.brand_name)) {
+        const lookup = text('a','tl-price-lookup','TÌM GIÁ THAM KHẢO TRÊN OTOTA ↗');
+        const lookupQuery = [p.brand_name,p.tire_size].filter(Boolean).join(' ');
+        lookup.href = '/lostproject/tires/?q=' + encodeURIComponent(lookupQuery) + '#san-pham';
+        body.append(lookup);
+        body.append(text('p','tl-price-note','Tìm theo hãng + cỡ lốp. Tự xác nhận model, LI/SI và biến thể trước khi dùng giá nguồn.'));
+      } else {
+        body.append(text('p','tl-price-note','Thương hiệu này chưa có trong snapshot giá OTOTA hiện tại.'));
+      }
       if (p.review_required) body.append(text('p','tl-review-hint','Đối chiếu SKU và thông số với ảnh thực tế trước khi sử dụng dữ liệu.'));
       card.append(media,body);
 
@@ -152,19 +169,24 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
         const details = text('details','tl-gallery');
         details.append(text('summary','', 'Xem bộ ảnh (' + imageCount + ')'));
         const images = text('div','tl-gallery-grid');
-        for (let n = 1; n <= imageCount; n += 1) {
+        for (const imageMeta of (p.images || []).slice().sort((a,b) => a.display_order - b.display_order)) {
+          const imageUrl = imgPath(p,imageMeta);
+          if (!imageUrl) continue;
+          const item = text('div','tl-gallery-cell');
           const a = text('a','tl-gallery-item');
-          a.href = imgPath(p,n);
+          a.href = imageUrl;
           a.target = '_blank';
           a.rel = 'noopener noreferrer';
-          a.setAttribute('aria-label','Mở ảnh ' + n + ' của ' + p.name);
+          a.setAttribute('aria-label','Mở ' + (imageMeta.source_filename || 'ảnh ' + imageMeta.display_order) + ' của ' + p.name);
           const img = text('img');
-          img.src = imgPath(p,n);
-          img.alt = p.name + ' – ảnh ' + n;
+          img.src = imageUrl;
+          img.alt = p.name + ' – ảnh ' + imageMeta.display_order;
           img.loading = 'lazy';
           img.decoding = 'async';
           a.append(img);
-          images.append(a);
+          item.append(a);
+          item.append(text('small','tl-gallery-caption',imageMeta.source_filename || 'Ảnh ' + imageMeta.display_order));
+          images.append(item);
         }
         details.append(images);
         card.append(details);
@@ -175,7 +197,8 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
     const filtered = () => {
       const query = norm(q.value);
       const matches = products.filter((p) => {
-        const blob = norm([p.name,p.sku,p.brand_name,p.tire_size,p.tire_size_raw,p.id,p.load_index,p.speed_symbol].join(' '));
+        const imageSearch = (p.images || []).flatMap((image) => [image.source_filename,image.source_original_relative_path,image.source_optimized_relative_path]);
+        const blob = norm([p.name,p.sku,...(p.sku_codes || []),p.brand_name,p.tire_size,p.tire_size_raw,p.id,p.load_index,p.speed_symbol,p.source_parent_brand_folder,p.source_folder_name,p.source_folder_path,p.designation_text_raw,...imageSearch].join(' '));
         if (query && !blob.includes(query)) return false;
         if (brand.value && p.brand_id !== brand.value) return false;
         if (width.value && String(p.width ?? '') !== width.value) return false;
@@ -224,8 +247,11 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
         return JSON.parse(await new Response(stream).text());
       })
       .then((json) => {
-        if (!Array.isArray(json.product_fields) || !Array.isArray(json.products)) throw new Error('Catalog compact schema không hợp lệ.');
-        products = json.products.map((row) => Object.fromEntries(json.product_fields.map((field,index) => [field,row[index]])));
+        if (Number(json.schema_version) !== 2 || !Array.isArray(json.products)) throw new Error('Catalog schema v2 không hợp lệ.');
+        products = json.products;
+        if (!products.every((p) => p.source_folder_path && Array.isArray(p.images) && Number(p.image_count) === p.images.length)) throw new Error('Thiếu folder nguồn hoặc image mapping trong catalog.');
+        const targetPaths = products.flatMap((p) => p.images.map((image) => image.target_public_path));
+        if (targetPaths.length !== Number(json.summary?.image_count) || new Set(targetPaths).size !== targetPaths.length || targetPaths.some((path) => !path || !path.startsWith(json.asset_prefix))) throw new Error('Asset paths không duy nhất hoặc không khớp image manifest.');
         if (products.length !== Number(json.summary?.product_count)) throw new Error('Số sản phẩm không khớp metadata.');
         const images = products.reduce((sum,p) => sum + Number(p.image_count || 0),0);
         if (images !== Number(json.summary?.image_count)) throw new Error('Số ảnh tham chiếu không khớp metadata.');
@@ -235,6 +261,9 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
         root.querySelector('[data-tl-brands]').textContent = fmt(json.summary.brand_count);
         root.querySelector('[data-tl-images]').textContent = fmt(json.summary.image_count);
         root.querySelector('[data-tl-review]').textContent = fmt(json.summary.review_required_product_count);
+        const priceCoverage = root.querySelector('[data-tl-price-coverage]');
+        const priceSource = (json.price_lookup_sources || []).find((source) => source.name === 'OTOTA public tire catalogue');
+        if (priceCoverage && priceSource) priceCoverage.textContent = 'GIÁ NHẬP ĐÃ XÁC MINH: ' + fmt(json.summary.imported_product_prices_available) + '/' + fmt(json.summary.product_count) + ' hồ sơ. Nguồn tham khảo OTOTA: ' + fmt(priceSource.records_with_published_price) + '/' + fmt(priceSource.catalogue_records) + ' sản phẩm có giá · ' + priceSource.brands_covered.join(', ') + ' · snapshot ' + new Date(priceSource.snapshot_at).toLocaleDateString('vi-VN') + '. Không tự ghép giá vì nguồn không có SKU.';
         setOptions(brand,json.brands.map((b) => b.brand_id),'Tất cả thương hiệu',(id) => json.brands.find((b) => b.brand_id === id)?.name || id);
         setOptions(width,[...new Set(products.map((p) => p.width).filter((v) => v != null))].sort((a,b)=>a-b),'Tất cả');
         setOptions(aspect,[...new Set(products.map((p) => p.aspect_ratio).filter((v) => v != null))].sort((a,b)=>a-b),'Tất cả',(v)=>v+'%');
