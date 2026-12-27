@@ -167,6 +167,7 @@ if (catalogErrors.length) {
 }
 const tireCatalogPage = fs.readFileSync(path.join(root, 'tires/index.html'), 'utf8');
 const tireCatalogClient = fs.readFileSync(path.resolve('src/layouts/SiteLayout.astro'), 'utf8');
+const tireLibrarySource = fs.readFileSync(path.resolve('src/pages/tires/catalog.astro'), 'utf8');
 const tireCatalogUiChecks = [
   ['size type filter', tireCatalogPage.includes('data-catalog-size-type')],
   ['stock state filter', tireCatalogPage.includes('data-catalog-stock')],
@@ -284,7 +285,9 @@ const checks=[
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
- ['separate tire reference library page references its R2 gzip dataset and remains non-commercial',tireLibraryPage.includes('data-tire-library')&&tireLibraryPage.includes('lostproject-tire-library.json.gz')&&tireLibraryPage.includes('REFERENCE DATA')&&tireLibraryPage.toLowerCase().includes('không có giá bán')],
+ ['separate tire reference library page references v2 R2 data and remains non-commercial',tireLibraryPage.includes('data-tire-library')&&tireLibraryPage.includes('lostproject-tire-library-v2.json.gz')&&tireLibraryPage.includes('REFERENCE DATA')&&tireLibraryPage.includes('760 sản phẩm')],
+ ['tire library preserves source folder, original image paths and exact R2 object keys',tireLibrarySource.includes('source_folder_path')&&tireLibrarySource.includes('source_original_relative_path')&&tireLibrarySource.includes('target_public_path')&&tireLibrarySource.includes('schema_version) !== 2')],
+ ['OTOTA price lookup links carry a prefilled query into the existing tyre catalogue',tireLibrarySource.includes('/lostproject/tires/?q=')&&tireCatalogClient.includes('requestedCatalogQuery')],
  ['catalog records have validated brand, size-format and stock fields',catalogErrors.length===0&&[...catalogSizeTypeCounts.values()].reduce((sum,count)=>sum+count,0)===(tireCatalog.products||[]).length],
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
