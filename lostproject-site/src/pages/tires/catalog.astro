@@ -114,7 +114,7 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
       const image = typeof imageOrOrder === 'object' ? imageOrOrder : imageFor(product, imageOrOrder);
       const target = image?.target_public_path;
       if (!target || !target.startsWith(data.asset_prefix)) return '';
-      return data.asset_base_url.replace(/\\/+$/, '') + '/' + target.split('/').map(encodeURIComponent).join('/');
+      return data.asset_base_url.replace(/\/+$/, '') + '/' + target.split('/').map(encodeURIComponent).join('/');
     };
 
     const cardFor = (p) => {
