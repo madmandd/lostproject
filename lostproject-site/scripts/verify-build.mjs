@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const root = path.resolve('dist');
 const required = [
-  'index.html','tires/index.html','tires/brands/index.html',
+  'index.html','tires/index.html','tires/catalog/index.html','tires/brands/index.html',
   'tires/brands/michelin/index.html','tires/brands/bridgestone/index.html','tires/brands/continental/index.html','tires/brands/goodyear/index.html','tires/brands/pirelli/index.html','tires/brands/hankook/index.html','tires/brands/kumho/index.html','tires/brands/yokohama/index.html',
   'autocare/services/detail-wash/index.html','autocare/services/interior-care/index.html','autocare/services/paint-correction/index.html','autocare/services/paint-protection/index.html','autocare/services/wheel-and-tire-care/index.html',
   'maintenance/services/engine-oil/index.html','maintenance/services/filters/index.html','maintenance/services/general-inspection/index.html',
@@ -259,6 +259,7 @@ const cssFiles=fs.existsSync(cssDir)?fs.readdirSync(cssDir).filter(n=>n.endsWith
 const css=cssFiles.map(n=>fs.readFileSync(path.join(cssDir,n),'utf8')).join('\n');
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 const knowledgeLanding=fs.readFileSync(path.join(root,'knowledge/index.html'),'utf8');
+const tireLibraryPage=fs.readFileSync(path.join(root,'tires/catalog/index.html'),'utf8');
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 const sitemapCount=(sitemap.match(/<loc>/g)??[]).length;
 const canonicalMissing=htmlFiles.filter(file=>file.endsWith('404.html')?false:!(/rel="canonical"/.test(fs.readFileSync(file,'utf8'))));
@@ -283,6 +284,7 @@ const checks=[
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
+ ['separate tire reference library page references its R2 gzip dataset and remains non-commercial',tireLibraryPage.includes('data-tire-library')&&tireLibraryPage.includes('lostproject-tire-library.json.gz')&&tireLibraryPage.includes('REFERENCE DATA')&&tireLibraryPage.includes('Không có giá bán')],
  ['catalog records have validated brand, size-format and stock fields',catalogErrors.length===0&&[...catalogSizeTypeCounts.values()].reduce((sum,count)=>sum+count,0)===(tireCatalog.products||[]).length],
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
