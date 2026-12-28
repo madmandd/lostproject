@@ -292,7 +292,7 @@ const tireTechnicalGenerator = fs.readFileSync(path.resolve('scripts/build-tire-
 const tireSocialCardChecks = {
   load: tireTechnicalGenerator.includes('TẢI ĐƠN'),
   speed: tireTechnicalGenerator.includes('CẤP TỐC ĐỘ (SI)'),
-  technology: tireTechnicalGenerator.includes('CÔNG NGHỆ / ĐẶC TRƯNG'),
+  technology: tireTechnicalGenerator.includes('CÔNG NGHỆ THEO HỒ SƠ NHÀ SẢN XUẤT'),
   loadLookup: tireTechnicalGenerator.includes('capacity_for_load_index'),
   speedLookup: tireTechnicalGenerator.includes('speed_for_symbol'),
   highlightField: tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' && profile.tokens.includes('EHL1') && profile.cardHighlights?.length > 0),
