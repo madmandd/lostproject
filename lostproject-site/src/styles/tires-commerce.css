@@ -1544,3 +1544,26 @@
   .tire-page .ts-size-interpretation-grid { grid-template-columns: 1fr; }
   .tire-page .ts-service-interpretation { grid-template-columns: 1fr; }
 }
+
+
+/* Test-evidence layer: manufacturer benchmarks vs independent testing */
+.tire-page .ts-tech-tests { margin-top: 18px; }
+.tire-page .ts-tech-tests>header { margin-bottom: 11px; }
+.tire-page .ts-tech-tests>header>span { color: #8b303b; font-size: 8px; font-weight: 900; letter-spacing: .8px; }
+.tire-page .ts-tech-tests>header h4 { margin: 5px 0; color: #263742; font-size: 14px; }
+.tire-page .ts-tech-tests>header p { margin: 0; color: #65737d; font-size: 9px; line-height: 1.7; }
+.tire-page .ts-tech-tests-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.tire-page .ts-tech-test-card { min-width: 0; padding: 14px 15px; border: 1px solid #d7dfe5; border-radius: 7px; background: #f8fafb; }
+.tire-page .ts-tech-test-card>span { display: inline-flex; padding: 4px 7px; border-radius: 3px; background: #e9eef2; color: #43515b; font-size: 8px; font-weight: 800; }
+.tire-page .ts-tech-test-card h5 { margin: 8px 0 4px; color: #263742; font-size: 11px; line-height: 1.5; }
+.tire-page .ts-tech-test-card .ts-tech-test-context { color: #8b303b; font-weight: 800; }
+.tire-page .ts-tech-test-card>p,
+.tire-page .ts-tech-test-card li { color: #596873; font-size: 9px; line-height: 1.75; }
+.tire-page .ts-tech-test-card>ul { margin: 8px 0; padding-left: 16px; }
+.tire-page .ts-tech-test-card li+li { margin-top: 5px; }
+.tire-page .ts-tech-test-card .ts-tech-test-limits { padding-top: 8px; border-top: 1px solid #e0e6ea; }
+.tire-page .ts-tech-test-card .ts-tech-test-limits strong { color: #263742; }
+.tire-page .ts-tech-test-card>a { display: inline-block; margin-top: 5px; color: #8b303b; font-size: 8px; font-weight: 800; line-height: 1.6; }
+@media (max-width: 680px) {
+  .tire-page .ts-tech-tests-grid { grid-template-columns: 1fr; }
+}
