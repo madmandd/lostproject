@@ -383,6 +383,10 @@ def create_card(
         draw.text((left + 11, cell_y + 42), value, font=value_font, fill=WHITE)
 
     profile = technology_profile(product, reference)
+    verified_sku_facts = (profile or {}).get("verifiedSkus", {}).get(str(product.get("sku") or "").upper(), {})
+    tubeless_confirmed = product.get("tubeless") is True or (
+        product.get("tubeless") is None and verified_sku_facts.get("tubeless") is True
+    )
     technology_label = profile.get("badge") if profile else "CÔNG NGHỆ RIÊNG: CHƯA CÓ NGUỒN XÁC NHẬN"
     draw.text((x, 466), "CÔNG NGHỆ / ĐẶC TRƯNG ĐƯỢC XÁC MINH", font=load_font(8, bold=True), fill=SUBTLE)
     tech_font = load_font(13 if len(technology_label) <= 38 else 10, bold=True)
@@ -393,7 +397,7 @@ def create_card(
         tech_y += tech_font.size + 2
 
     feature_flags = []
-    if product.get("tubeless") is True:
+    if tubeless_confirmed:
         feature_flags.append("TUBELESS")
     if product.get("xl") is True:
         feature_flags.append("XL / EXTRA LOAD")
