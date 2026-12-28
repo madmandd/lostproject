@@ -1127,7 +1127,25 @@
         "Đối chiếu size, LI/SI, XL và áp suất theo nhãn xe; danh mục size thay đổi theo thị trường.",
         "Kiểm tra gai ở nhiều vị trí và tình trạng hông lốp; kết quả CATARC ở 2 mm không phải ngưỡng khuyến nghị khai thác."
       ],
-      "variantScope": "Cổng nhận dạng bắt buộc `SUV+`. Không áp dụng cho Primacy SUV đời cũ, Primacy 3 ST, Primacy 4 SUV Acoustic hoặc Primacy 5."
+      "variantScope": "Cổng nhận dạng bắt buộc `SUV+`. Không áp dụng cho Primacy SUV đời cũ, Primacy 3 ST, Primacy 4 SUV Acoustic hoặc Primacy 5.",
+      "testEvidence": [
+        {
+          "evidenceType": "Thử nghiệm bên thứ ba được nhà sản xuất trích dẫn",
+          "organization": "CATARC — China Automotive Technology and Research Center",
+          "year": 2021,
+          "dimension": "225/65 R17 106H",
+          "vehicle": "Honda CR-V",
+          "setup": "Đo phanh ướt từ 80 xuống 20 km/h; phanh khô từ 100 xuống 0 km/h. Thử mòn trên lốp còn 2 mm gai. CATARC thực hiện theo yêu cầu của Michelin, ngày 11/11/2021.",
+          "findings": [
+            "Phanh ướt khi lốp mới ngắn hơn 3,78 m (13,3%) so với nhóm đối thủ premium mà Michelin dùng làm đối chiếu.",
+            "Phanh ướt khi còn 2 mm gai ngắn hơn 5,26 m (12%) theo cùng phép so sánh.",
+            "Phanh khô ngắn hơn 3,67 m (9,0%) và tuổi thọ ước tính tăng 10% theo thử nghiệm mòn được Michelin công bố."
+          ],
+          "limitations": "Đây là kết quả CATARC được Michelin trích dẫn và thực hiện theo yêu cầu của Michelin. Các kết quả chỉ áp dụng cho 225/65 R17 106H trên Honda CR-V và quy trình nêu trong legal notice; không suy rộng sang mọi size/xe hoặc hiểu 2 mm là ngưỡng khuyến nghị sử dụng.",
+          "sourceLabel": "Michelin Middle East — Primacy SUV+ legal test notes",
+          "sourceUrl": "https://middle-east.michelin.com/en/auto/tyres/michelin-primacy-suv-plus?sku=true"
+        }
+      ]
     },
     {
       "brandId": "kumho",
@@ -2460,6 +2478,23 @@
       "cardHighlights": [
         "ENLITEN · NanoPro-Tech",
         "S-sipes · slit silencers · wet grip"
+      ],
+      "testEvidence": [
+        {
+          "evidenceType": "Thử nghiệm nội bộ nhà sản xuất",
+          "organization": "Bridgestone / Thai Bridgestone Proving Ground",
+          "year": 2025,
+          "dimension": "215/55 R17",
+          "vehicle": "Toyota Camry 2.5G Sport AT 2022",
+          "setup": "Tổng khối lượng xe 1.550 kg; tải ghi nhận 4,59 kN phía trước và 2,99 kN phía sau; áp suất nguội 240 kPa trước/sau; mâm 17×7.0J; thêm người lái và hành khách 60 kg; thời tiết nắng 33°C.",
+          "findings": [
+            "Bridgestone công bố Turanza 6 giảm 8% tiếng ồn và tăng 8% độ êm so với thế hệ trước.",
+            "Hãng công bố wet grip cải thiện 14%; chú thích phép thử gắn với Camry 2022, size 215/55 R17 và điều kiện nêu trên."
+          ],
+          "limitations": "Đây là benchmark do Bridgestone công bố, không phải thử nghiệm độc lập do LOSTPROJECT tiến hành. Kết quả không thể tự động áp cho size, xe, mặt đường, áp suất hoặc tải khác.",
+          "sourceLabel": "Bridgestone Vietnam — TURANZA 6 press release, footnote test conditions",
+          "sourceUrl": "https://www.bridgestone.com.vn/en/about/news/press-release/2025/the-new-bridgestone-turanza-6"
+        }
       ]
     },
     {
@@ -2547,11 +2582,39 @@
           "label": "Kumho Australia — 2015 passenger tyre brochure, Ecsta HS51",
           "url": "https://www.kumho.com.au/images/catalogue/2015-Kumho-Car-Brochure.pdf#page=10",
           "supports": "Xác nhận mẫu gai bất đối xứng và định vị cân bằng handling, braking, comfort/noise; đây là brochure theo thời điểm, không đại diện cho toàn bộ danh mục hiện hành."
+        },
+        {
+          "label": "ADAC — Kumho Ecsta HS51, summer tyre test 2021 (205/55 R16 91V)",
+          "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/205-55-r16/kumho-ecsta-hs51-id-4466/",
+          "supports": "Nguồn kiểm nghiệm độc lập; điểm tổng 2,6, đường ướt 2,2, khô 2,6, aquaplaning dọc 1,5, tiêu hao 1,6 và wear 2,0 cho đúng size thử."
+        },
+        {
+          "label": "ÖAMTC — Kumho Ecsta HS51, summer tyre test 2021",
+          "url": "https://www.oeamtc.at/tests/reifentest/sommerreifentest-2021/kumho-ecsta-hs51-42840708",
+          "supports": "Đối chiếu kết quả của chương trình thử lốp mùa hè 2021; không coi là một thử nghiệm hoàn toàn tách biệt với ADAC."
         }
       ],
       "cardHighlights": [
         "Solid centre rib · 4 main channels",
         "Notched shoulder · asymmetric tread"
+      ],
+      "testEvidence": [
+        {
+          "evidenceType": "Thử nghiệm độc lập ADAC",
+          "organization": "ADAC — Summer Tyre Test 2021",
+          "year": 2021,
+          "dimension": "205/55 R16 91V",
+          "setup": "Bài thử so sánh lốp mùa hè; trọng số công bố: khô 20%, ướt 40%, ồn/comfort 10%, tiêu hao nhiên liệu 10%, mòn 20%. Thang điểm ADAC: điểm thấp hơn là tốt hơn.",
+          "findings": [
+            "Tổng điểm 2,6 (befriedigend / mức đạt yêu cầu).",
+            "Đường ướt: 2,2; aquaplaning dọc 1,5; aquaplaning ngang 2,0; handling 2,1.",
+            "Đường khô: 2,6; ADAC ghi nhận cảm giác lái kém chính xác hơn một số đối thủ và kết quả phanh chỉ ở mức vừa đủ tốt.",
+            "Tiêu hao nhiên liệu: 1,6; độ mòn: 2,0; tiếng ồn/comfort: 2,8."
+          ],
+          "limitations": "Kết quả chỉ thuộc kích thước 205/55 R16 91V và bài thử năm 2021. Không phải xếp hạng hiện tại cho mọi size HS51; điểm ADAC không đại diện cho điều kiện đường, xe và lốp khác.",
+          "sourceLabel": "ADAC — Kumho Ecsta HS51 im Test, 2021 Sommerreifen 205/55 R16",
+          "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/205-55-r16/kumho-ecsta-hs51-id-4466/"
+        }
       ]
     }
   ],
