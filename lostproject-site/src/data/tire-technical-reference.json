@@ -3787,6 +3787,380 @@
         "Directional · high sipe density",
         "ESCOT · variable pitch shoulder"
       ]
+    },
+    {
+      "brandId": "bfgoodrich",
+      "tokens": [
+        "ALL-TERRAIN T/A KO2",
+        "ALL TERRAIN T/A KO2",
+        "KO2"
+      ],
+      "title": "BFGoodrich All-Terrain T/A KO2 · all-terrain",
+      "badge": "BFGOODRICH KO2 · ALL-TERRAIN",
+      "segment": "Lốp all-terrain cho pickup/SUV, có chứng nhận severe-snow 3PMSF",
+      "summary": "KO2 sử dụng CoreGard sidewall, interlocking tread, stone ejectors, serrated shoulder lugs, raised shoulder bars và 3D sipes. Đây là lốp A/T thiên off-road; có marking 3PMSF trên thị trường/size được chứng nhận, nhưng vẫn không thay thế winter tyre chuyên dụng cho mọi điều kiện băng tuyết.",
+      "designIntent": "BFGoodrich phát triển KO2 dựa trên kinh nghiệm đua địa hình Baja, nhằm chống split/bruise ở hông, tăng khả năng chống chip/tear trên đá sỏi, giữ mòn đều và tạo thêm cạnh bám cho mud/snow. Thiết kế này phục vụ pickup/SUV 4x4 sử dụng đa địa hình, không phải highway touring.",
+      "points": [
+        "CoreGard sử dụng rubber sidewall chống split/bruise, tăng độ dày và extended shoulder để deflect vật nhọn khỏi vùng hông.",
+        "Interlocking tread blocks và footprint được tối ưu để phân bố mòn đồng đều; tread compound hướng tới chống chip/tear trên gravel.",
+        "Stone ejectors đẩy sỏi khỏi rãnh, giảm nguy cơ đá khoan sâu vào gai.",
+        "Serrated shoulder lugs và raised shoulder bars hỗ trợ traction trên bùn, đá và đất mềm.",
+        "3D sipes tạo cạnh bám cho điều kiện tuyết; KO2 được BFGoodrich đánh dấu 3PMSF ở danh mục được chứng nhận."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Bảo vệ hông",
+          "title": "CoreGard · split/bruise-resistant sidewall",
+          "mechanism": "Công nghệ kế thừa từ lốp đua Baja T/A KR2: cao su hông dày hơn, shoulder kéo dài và hình học Advanced Deflection Design được mô phỏng để làm vật thể nhô ra lệch khỏi vùng dễ bị snag/split.",
+          "practicalMeaning": "Tăng khả năng chống tổn thương hông trong điều kiện off-road so với cấu trúc trước theo claim của hãng; không làm hông chống thủng tuyệt đối hoặc chịu được mọi va đập/áp suất thấp."
+        },
+        {
+          "system": "Độ bền gai trên sỏi",
+          "title": "Chip-and-tear resistant tread compound",
+          "mechanism": "BFGoodrich mô tả compound gai được phối trộn để giảm chip/tear khi chạy gravel; footprint mới và interlocking tread design hỗ trợ phân bố wear đều hơn.",
+          "practicalMeaning": "Hướng tới gravel durability và mòn đều, nhưng tuổi thọ thực tế vẫn phụ thuộc áp suất, tải, tốc độ, nhiệt và địa hình."
+        },
+        {
+          "system": "Chống stone drilling",
+          "title": "Stone ejectors",
+          "mechanism": "Các gờ/đặc điểm hình học trong rãnh đẩy vật thể nhỏ ra khỏi vùng gai khi lốp biến dạng và quay, làm giảm khả năng đá bị giữ sâu rồi khoan vào nền gai.",
+          "practicalMeaning": "Giảm stone retention, không ngăn được mọi vật sắc xuyên qua gai hoặc hông."
+        },
+        {
+          "system": "Traction bùn/đất",
+          "title": "Serrated shoulder lugs · raised shoulder bars",
+          "mechanism": "Lug có cạnh răng cưa ở vai và các thanh nổi ở shoulder tạo thêm mép cắn vào bùn/đất/đá; shoulder bars có thể giúp giải phóng bùn bị nén giữa khối gai.",
+          "practicalMeaning": "Tăng lực kéo khi vai lốp tham gia tiếp xúc địa hình; không biến KO2 thành mud-terrain chuyên bùn sâu."
+        },
+        {
+          "system": "Traction tuyết",
+          "title": "3D sipes · 3PMSF severe-snow rating",
+          "mechanism": "Sipe 3D tạo các cạnh cắn nhỏ khi gai tiếp xúc tuyết; BFGoodrich công bố KO2 đạt tiêu chí severe-snow traction để mang biểu tượng Three-Peak Mountain Snowflake ở những phiên bản/size được chứng nhận.",
+          "practicalMeaning": "3PMSF không phải cam kết chống băng hoặc thay thế lốp winter trong mọi khí hậu. Luôn xác nhận marking trên đúng SKU/sidewall."
+        }
+      ],
+      "useProfile": [
+        "Pickup/SUV 4x4 chạy hỗn hợp asphalt, gravel, dirt và địa hình vừa đến nặng.",
+        "Người dùng cần A/T có hông bền hơn, shoulder traction và severe-snow marking đúng size."
+      ],
+      "tradeoffsAndLimits": [
+        "KO2 là A/T có void pattern lớn và shoulder traction; thường đánh đổi tiếng ồn/comfort và wet-road refinement so với highway touring cùng size.",
+        "BFGoodrich công bố KO2 có sidewall mạnh hơn 20% và warranty 50.000 mile ở website Mỹ; đây là claim/chính sách theo thị trường và điều kiện warranty, không được áp cho SKU Việt Nam tự động.",
+        "Các tỷ lệ traction/mileage khi so với KO đời trước là benchmark do BFGoodrich công bố theo điều kiện riêng; không phải phép thử độc lập của LOSTPROJECT.",
+        "3PMSF phải xác nhận ở đúng size/SKU. M+S hoặc việc cùng tên KO2 không đủ để suy rộng chứng nhận cho mọi biến thể.",
+        "Load Range, ply rating, LI/SI và kích thước LT thay đổi rất lớn giữa SKU; không lấy một phiên bản LT làm thông số cho cả model."
+      ],
+      "fitmentChecks": [
+        "Kiểm tra LT/metric, Load Range, LI đơn/kép, SI và áp suất theo tải; không suy tải từ đường kính lốp.",
+        "Xác nhận 3PMSF trên sidewall đúng sản phẩm nếu nhu cầu có tuyết; không dựa vào hình quảng cáo của model.",
+        "Sau off-road, kiểm tra sidewall cuts/bruise, đá kẹt, bead và mất áp trước khi chạy highway.",
+        "Khi tăng size, kiểm tra mâm, offset, khoảng hở vòm bánh, spare tyre và hiệu chỉnh đồng hồ tốc độ."
+      ],
+      "variantScope": "Áp dụng cho BFGoodrich All-Terrain T/A KO2; không gộp KO, KO3 hoặc Mud-Terrain T/A. 3PMSF, LT load range, LI/SI, warranty và các marking phải giữ theo từng SKU/thị trường.",
+      "evidenceNote": "Nguồn chính là BFGoodrich/BFGoodrich North America. Sidewall 20% tougher và 50,000-mile warranty là thông tin trang Mỹ; không chuyển thành bảo hành tại Việt Nam. KO2 không phải KO3.",
+      "sources": [
+        {
+          "label": "BFGoodrich — All-Terrain T/A KO2 product page",
+          "url": "https://www.bfgoodrichtires.com/auto/tires/bfgoodrich-all-terrain-t-a-ko2",
+          "supports": "Nguồn sản phẩm hiện hành tại Mỹ cho CoreGard, severe snow 3PMSF, sidewall claim và warranty theo market."
+        },
+        {
+          "label": "BFGoodrich Newsroom — KO2 launch technical features",
+          "url": "https://news.bfgoodrichtires.com/bfgoodrich-tires-introduces-its-toughest-all-terrain-tire/",
+          "supports": "Nguồn hãng cho CoreGard, sidewall rubber/deflection, interlocking tread, stone ejectors, serrated shoulder lugs, raised shoulder bars and 3D sipes."
+        },
+        {
+          "label": "BFGoodrich Newsroom — KO2 tread rubber and severe-snow details",
+          "url": "https://news.bfgoodrichtires.com/bfgoodrich-tires-releases-16-additional-sizes-of-its-toughest-all-terrain-tire-ever/",
+          "supports": "Nguồn hãng cho chip/tear-resistant rubber, footprint, stone ejectors, mud/snow traction and 3PMSF claims."
+        },
+        {
+          "label": "BFGoodrich Vietnam — All-Terrain T/A KO2 local product range",
+          "url": "https://www.bfgoodrich.vn/auto/tyres/bfgoodrich-all-terrain-t-a-ko2",
+          "supports": "Xác nhận model KO2 tại thị trường Việt Nam và ví dụ SKU 285/70R17 116/113S; không thay thế size data cho tất cả SKU."
+        }
+      ],
+      "cardHighlights": [
+        "CoreGard · stone ejectors",
+        "3D sipes · 3PMSF · chip-resistant tread"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ECSTA PA51",
+        "PA51"
+      ],
+      "title": "Kumho Ecsta PA51 · performance all-season",
+      "badge": "ECSTA PA51 · PERFORMANCE A/S",
+      "segment": "Lốp performance all-season cho sedan/coupe thể thao phổ thông",
+      "summary": "PA51 là lốp performance all-season hướng đến handling ổn định, wet traction, comfort và tuổi thọ gai. Mẫu gai bất đối xứng, sipe full-depth, gân giữa cứng, vai ngoài gia cường và pitch thay đổi giúp cân bằng khả năng lái với tiếng ồn. Không phải lốp summer thuần hay winter chuyên dụng.",
+      "designIntent": "Kumho định vị PA51 cho xe hiệu năng cao dùng hằng ngày: footprint rộng để phân bố tải/mòn, central rib và rigid outside shoulder để giữ steering response, các rãnh chu vi/ngang để thoát nước và variable pitch để giảm road harmonics. Mô tả all-season phụ thuộc thị trường và không đồng nghĩa 3PMSF.",
+      "points": [
+        "Asymmetric tread và full-depth sipes tạo cạnh bám, đồng thời chia vùng chức năng trong/ngoài.",
+        "Strong central rib và rigid outer shoulder tăng độ cứng block, hỗ trợ ổn định ở cua gấp.",
+        "Balanced wide footprint hướng tới tiếp xúc đều và tuổi thọ gai dài.",
+        "Variable pitch phân tán xung lực tiếp xúc, giảm road harmonics ở tốc độ cao.",
+        "Circumferential và lateral grooves đưa nước khỏi footprint."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Phân vùng gai",
+          "title": "Asymmetric tread · full-depth sipes",
+          "mechanism": "Mẫu gai bất đối xứng chia vai trong/ngoài theo mục tiêu handling và wet traction; sipe full-depth tạo cạnh bám xuyên suốt chiều sâu gai mới đến khi mòn.",
+          "practicalMeaning": "Không tự suy ra directional. Lắp theo INSIDE/OUTSIDE nếu được ghi trên sidewall; full-depth sipe không có nghĩa wet performance giữ nguyên đến hết giới hạn sử dụng."
+        },
+        {
+          "system": "Steering response",
+          "title": "Strong centre rib · rigid outside shoulder",
+          "mechanism": "Gân giữa liên tục và block vai ngoài cứng làm giảm biến dạng block khi phanh hoặc chịu lực ngang lúc vào cua.",
+          "practicalMeaning": "Hướng đến phản hồi lái rõ hơn so với pattern mềm; không thay thế căn chỉnh bánh, áp suất hoặc giới hạn tải/tốc độ."
+        },
+        {
+          "system": "Footprint và wear",
+          "title": "Balanced wide contact footprint",
+          "mechanism": "Bề rộng và hình dạng tiếp xúc được tối ưu để phân bố áp lực tương đối đều trên mặt gai, nhằm giảm mòn tập trung và tăng tuổi thọ theo claim Kumho.",
+          "practicalMeaning": "Không khắc phục quá tải hoặc toe/camber sai. Không có mileage bảo đảm áp dụng cho mọi size/thị trường."
+        },
+        {
+          "system": "NVH",
+          "title": "Variable-pitch tread blocks",
+          "mechanism": "Các bước khối gai khác nhau làm giảm sự lặp đều của xung lực và cộng hưởng âm khi gai tiếp xúc mặt đường.",
+          "practicalMeaning": "Giảm pattern noise là mục tiêu; không có trị số dB chung cho mọi cỡ lốp."
+        },
+        {
+          "system": "Wet traction",
+          "title": "Circumferential + lateral grooves",
+          "mechanism": "Rãnh dọc dẫn nước theo chu vi và rãnh ngang hỗ trợ thoát nước sang hai bên khỏi vùng footprint.",
+          "practicalMeaning": "Tăng khả năng quản lý nước nhưng không loại bỏ aquaplaning; áp suất, tốc độ, độ sâu nước và gai còn lại vẫn quan trọng."
+        },
+        {
+          "system": "Compound",
+          "title": "All-season performance compound",
+          "mechanism": "Kumho mô tả hợp chất gai mới cân bằng grip và wear. Tài liệu sản phẩm công khai không công bố tỷ lệ silica/polymer hoặc công thức hoá học PA51.",
+          "practicalMeaning": "Không tự gán compound silica percentage hoặc công nghệ hóa học chưa được hãng công bố."
+        }
+      ],
+      "useProfile": [
+        "Sedan/coupe và một số crossover hiệu năng cao dùng hàng ngày, muốn cân bằng dry/wet handling và comfort.",
+        "Người dùng cần all-season theo thị trường bán và không vận hành thường xuyên ở điều kiện tuyết/băng nặng."
+      ],
+      "tradeoffsAndLimits": [
+        "Kumho Australia phân loại PA51 là performance all-season; brochure khu vực cũng mô tả all-season và asymmetric pattern. Không suy ra 3PMSF nếu sidewall của SKU không có symbol.",
+        "Kumho rating/benefit trên website hãng là mục tiêu thiết kế hoặc đánh giá nội bộ, không phải thử nghiệm ADAC/TÜV độc lập.",
+        "PA51 khác PA31: PA51 bất đối xứng, PA31 directional. Không gộp hai model chỉ vì cùng Ecsta PA-series.",
+        "Warranty và size chart khác theo thị trường; bảo hành Bắc Mỹ không tự áp dụng cho lốp nhập khẩu tại Việt Nam."
+      ],
+      "fitmentChecks": [
+        "Kiểm tra PA51 đúng size, LI/SI, XL/SL và OE approval; không dùng thông số một size làm chuẩn cho toàn dòng.",
+        "Đọc marking INSIDE/OUTSIDE nếu có; không tự gắn ROTATION arrow của PA31 lên PA51.",
+        "Nếu khách cần đi tuyết, xác minh 3PMSF trên lốp thật và kiểm tra quy định tại thị trường."
+      ],
+      "variantScope": "Áp dụng riêng Ecsta PA51. Không gộp Ecsta PA31 (directional), PA51 OE-only, PS71 hoặc HS-series. Các ứng dụng all-season, LI/SI, warranty giữ theo từng size/market.",
+      "evidenceNote": "Nguồn chính Kumho Australia và brochure sản phẩm Kumho. Các trang hãng mô tả công nghệ và performance positioning, chưa bổ sung bài test độc lập cùng SKU.",
+      "sources": [
+        {
+          "label": "Kumho Australia — Ecsta PA51 official technology and size table",
+          "url": "https://www.kumho.com.au/tyres/passenger/ecsta-pa51/",
+          "supports": "Nguồn hãng cho asymmetric tread, full-depth sides/sipes, central rib, rigid outside shoulder, wide footprint, variable pitch và water grooves."
+        },
+        {
+          "label": "Kumho Australia — Tyre Range Brochure, PA51",
+          "url": "https://www.kumho.com.au/images/pdf/Kumho_Tyre_Range_Brochure_Final_for_Website.pdf#page=7",
+          "supports": "Xác nhận performance all-season, quiet comfort, handling/sport/wet braking, asymmetric pattern and regional UTQG listing."
+        },
+        {
+          "label": "Kumho Australia — PA51 product announcement/technology overview",
+          "url": "https://kumho.com.au/news-media/news/drive-like-a-champion-with-kumho-tyres",
+          "supports": "Nguồn hãng bổ sung cho asymmetric tread/full-depth sipes, central rib, rigid shoulder, variable pitch and wet drainage."
+        },
+        {
+          "label": "US Autoforce — Kumho passenger tyre data guide, PA51",
+          "url": "https://www.usautoforce.com/wp-content/uploads/2025/03/Kumho_PCLT_Data_Guide.pdf#page=18",
+          "supports": "Đối chiếu phân khúc all-season và một số thông số thị trường Bắc Mỹ; không dùng warranty hoặc size như dữ liệu của Việt Nam."
+        }
+      ],
+      "cardHighlights": [
+        "Asymmetric · full-depth sipes",
+        "Strong centre rib · variable pitch"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "DURAVIS R630",
+        "R630"
+      ],
+      "title": "Bridgestone Duravis R630 · light-commercial",
+      "badge": "DURAVIS R630 · LCV",
+      "segment": "Lốp light truck / commercial van",
+      "summary": "R630 là lốp thương mại nhẹ ưu tiên tuổi thọ gai, độ bền và wet handling cho light truck/van. Bridgestone nêu super long-link carbon compound, advanced tread design và non-directional pattern; tài liệu hãng không công bố công thức compound hay cấu trúc bố/đai chi tiết theo tất cả SKU.",
+      "designIntent": "Dành cho xe thương mại nhẹ sử dụng liên tục, nơi wear life, vận hành ướt và comfort quan trọng hơn hiệu suất off-road. Pattern không directional giúp thuận tiện bố trí/luân chuyển lốp khi phù hợp với hướng dẫn của xe.",
+      "points": [
+        "Super long-link carbon compound được hãng mô tả giúp tăng tuổi thọ gai.",
+        "Advanced tread design hướng đến wet handling.",
+        "Non-directional tread pattern giảm road noise và tăng comfort.",
+        "Size list có C/load ratings khác nhau theo từng cỡ; không lấy một SKU 235/65R16C làm chuẩn cho toàn dòng."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Tuổi thọ gai",
+          "title": "Super long-link carbon compound",
+          "mechanism": "Bridgestone mô tả vật liệu carbon-chain/compound có liên kết dài giúp cải thiện wear life trong điều kiện sử dụng thương mại nhẹ.",
+          "practicalMeaning": "Hãng không công bố polymer recipe, carbon black ratio hoặc mileage guarantee cho mọi size; wear vẫn phụ thuộc tải, áp suất và alignment."
+        },
+        {
+          "system": "Wet handling",
+          "title": "Advanced tread design",
+          "mechanism": "Thiết kế gai được Bridgestone mô tả cải thiện khả năng điều khiển trên đường ướt; thông số công khai không xác định một rãnh/lamella cụ thể tạo ra mức cải thiện định lượng.",
+          "practicalMeaning": "Không đưa ra phần trăm wet braking hoặc tốc độ chống aquaplaning nếu hãng không công bố điều kiện thử đúng SKU."
+        },
+        {
+          "system": "Tiếng ồn và luân chuyển",
+          "title": "Non-directional tread pattern",
+          "mechanism": "Mẫu gai không có hướng quay bắt buộc cho phép lắp đặt theo cấu hình bánh phù hợp mà không bị giới hạn bởi ROTATION arrow; Bridgestone liên hệ với giảm road noise.",
+          "practicalMeaning": "Non-directional không đồng nghĩa asymmetric hay symmetric. Cần kiểm tra thêm INSIDE/OUTSIDE, nếu có, và sơ đồ đảo lốp OEM."
+        },
+        {
+          "system": "Khai thác thương mại",
+          "title": "Light-commercial casing and service description",
+          "mechanism": "Danh mục R630 có các size van/light truck với service description và tải riêng; phần carcass, load range và áp suất được xác định ở cấp SKU.",
+          "practicalMeaning": "Không suy ra ply count, tải kép hoặc áp suất vận hành từ mô tả chung R630; dùng nhãn lốp và tài liệu xe."
+        }
+      ],
+      "useProfile": [
+        "Van và light truck dùng đường nhựa/đô thị hoặc giao hàng, ưu tiên mileage, wet handling và sự thoải mái.",
+        "Đội xe thương mại cần kiểm tra định kỳ áp suất, tải và mòn."
+      ],
+      "tradeoffsAndLimits": [
+        "R630 không phải A/T hoặc M/T; trang hãng định vị cho light truck và commercial van.",
+        "Trang Bridgestone Australia nêu các tính năng chung nhưng size/load data thay đổi theo SKU và thị trường.",
+        "Không có bài kiểm nghiệm độc lập gắn với đúng R630 trong nguồn đã rà; không tự công bố điểm wet grip hoặc mileage.",
+        "Không gộp R630 với R623/R624; mỗi pattern có thiết kế và claim khác nhau."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu size, C/LT, LI đơn/kép, SI, rim width và áp suất theo tải trục.",
+        "Kiểm tra DOT, độ sâu gai, mòn vai/giữa và hông nếu xe chạy liên tục hoặc quá tải.",
+        "Mẫu gai non-directional không bỏ qua yêu cầu INSIDE/OUTSIDE hoặc OE marking của SKU."
+      ],
+      "variantScope": "Áp dụng riêng Bridgestone Duravis R630. Không gộp với R623/R624; size, LI/SI, ply/load range và áp suất giữ đúng product code.",
+      "evidenceNote": "Nguồn Bridgestone Australia/NZ mô tả R630 là lốp light truck/van với carbon compound, wet tread design và non-directional pattern. Không có công thức hoá học/ply detail áp dụng toàn model.",
+      "sources": [
+        {
+          "label": "Bridgestone Australia — Duravis R630 product features",
+          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/duravis/r630",
+          "supports": "Nguồn chính cho light truck/van positioning, super long-link carbon compound, wet tread design and non-directional low-noise pattern."
+        },
+        {
+          "label": "Bridgestone New Zealand — Duravis R630",
+          "url": "https://www.bridgestone.co.nz/tyres/nz/bridgestone/duravis/r630",
+          "supports": "Đối chiếu product identity, market size range and commercial-vehicle usage."
+        },
+        {
+          "label": "Bridgestone New Zealand — R630 235/65R16C 121/119R SKU",
+          "url": "https://www.bridgestone.co.nz/tyres/nz/bridgestone/duravis/r630/11001426",
+          "supports": "Ví dụ SKU-specific dimensions and service description. Values are not transferred to other sizes."
+        }
+      ],
+      "cardHighlights": [
+        "Long-link carbon compound",
+        "Wet handling · non-directional tread"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "DURAVIS R624",
+        "R624"
+      ],
+      "title": "Bridgestone Duravis R624 · van / light truck",
+      "badge": "DURAVIS R624 · COMMERCIAL",
+      "segment": "Lốp thương mại cho van và light/medium truck",
+      "summary": "R624 là lốp thương mại nhẹ/medium truck với aggressive pattern, wide tread, Duravis casing và Flask Sipe. Các giải pháp được Bridgestone mô tả hướng đến tuổi thọ, mòn đều, wet/dry traction, durability và bảo vệ vai/hông; phân loại all-season/winter-ready thay đổi theo thị trường.",
+      "designIntent": "Dành cho van và light truck chở hàng, nơi lốp phải chịu tải thường xuyên, chống mòn không đều và duy trì kiểm soát trên đường ướt/khô. Pattern R624 khác R630 và R623; các claim thị trường châu Á/MEA không nên tự động chuyển thành một chứng nhận mùa cho mọi SKU.",
+      "points": [
+        "Aggressive pattern và wide tread tăng diện tích tiếp xúc/độ cứng block.",
+        "Optimised lug and sipe arrangement được hãng dùng để kiểm soát irregular wear.",
+        "Duravis casing hướng đến tuổi thọ và độ bền khi dùng thương mại.",
+        "Flask Sipe giữ chức năng sipe ở vai trong giai đoạn gai mòn, nhằm giảm suy giảm hiệu suất theo mô tả Bridgestone.",
+        "Một số danh mục hãng nêu sidewall protector rib và wet-grip/winter-ready claims; phải xác nhận theo đúng thị trường/SKU."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Footprint và tuổi thọ",
+          "title": "Aggressive pattern · wide tread",
+          "mechanism": "Bề rộng tiếp xúc và block stiffness tăng theo mô tả hãng; pattern lugs được bố trí để phân bố tải đều hơn và giảm irregular wear.",
+          "practicalMeaning": "Giúp thiết kế hướng tới durability/mileage, nhưng mòn lệch vẫn có thể do quá tải, áp suất sai, toe/camber hoặc hệ thống treo."
+        },
+        {
+          "system": "Mòn theo thời gian",
+          "title": "Optimised lug / sipe arrangement",
+          "mechanism": "Vị trí và hình học lug/sipe được tối ưu để điều chỉnh biến dạng block và shoulder, kiểm soát mòn không đều.",
+          "practicalMeaning": "Không thay thế kiểm tra mòn vai/heel-toe và alignment, đặc biệt trên xe van thường xuyên chở tải."
+        },
+        {
+          "system": "Duy trì hiệu năng khi mòn",
+          "title": "Flask Sipe",
+          "mechanism": "Bridgestone mô tả hình học Flask Sipe duy trì hoạt động của sipe ở vùng shoulder đến giai đoạn cuối tuổi thọ gai, nhằm hạn chế sự suy giảm performance khi mòn.",
+          "practicalMeaning": "Không có nghĩa lốp vẫn an toàn khi dưới giới hạn mòn pháp lý hoặc gai quá thấp; đây là thiết kế duy trì rãnh, không phải kéo dài tuổi thọ vô hạn."
+        },
+        {
+          "system": "Độ bền thân lốp",
+          "title": "Duravis casing",
+          "mechanism": "Bridgestone mô tả Duravis casing như một cấu trúc tăng durability/long life cho mục tiêu khai thác van và light truck; nguồn product sheet công khai không nêu đầy đủ ply/material cho tất cả size.",
+          "practicalMeaning": "Không suy ra số lớp bố hoặc tải cho phép ngoài LI/PR ghi trên đúng lốp."
+        },
+        {
+          "system": "Bảo vệ hông và wet grip",
+          "title": "Sidewall protector rib · wet-oriented tread",
+          "mechanism": "Một số regional pages liệt kê sidewall protector rib và wet-grip index/all-season use; thiết kế gờ bảo vệ tạo vùng đệm chống cọ quệt nhẹ, còn pattern hướng tới kiểm soát nước.",
+          "practicalMeaning": "Protector rib không chống thủng/cắt hông. Seasonal labeling varies by market; verify sidewall markings for individual product."
+        }
+      ],
+      "useProfile": [
+        "Van và light/medium truck chạy đường nhựa, giao hàng và vận tải nhẹ, cần tuổi thọ và wet/dry control.",
+        "Người dùng cần lốp commercial pattern chứ không phải passenger touring hay off-road."
+      ],
+      "tradeoffsAndLimits": [
+        "R624 được các regional Bridgestone sites phân loại hơi khác: Taiwan mô tả all-year/winter-ready, MEA có tiêu đề All Season Van; cần theo đúng thị trường và marking của SKU.",
+        "Tread/sidewall protector claims khác nhau theo trang thị trường; không tự khẳng định mọi size R624 đều có sidewall protector rib.",
+        "LI/SI và cấu hình C thay đổi theo size. Ví dụ 155R12C 88R không đại diện các SKU 185R14C hoặc 225/75R16.",
+        "Không có phép thử độc lập cụ thể cho R624 được thêm vào hồ sơ này; không đưa ra phần trăm wet braking hoặc mileage định lượng."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng R624, C/van size, LI/SI, ply/load range và approved rim width theo SKU.",
+        "Kiểm tra sidewall protector rib trên đúng kích thước thay vì suy từ trang model tổng quát.",
+        "Theo dõi mòn vai, rãnh sipe, hông và bead; kiểm tra áp suất/lỗi alignment trước khi kết luận mòn bất thường.",
+        "Không xem all-season/winter-ready regional label là bằng chứng 3PMSF nếu sidewall không có biểu tượng."
+      ],
+      "variantScope": "Áp dụng riêng Bridgestone Duravis R624. Không gộp R623/R630. Seasonal rating, sidewall protector, ply, LI/SI và các size C giữ riêng theo từng market/SKU.",
+      "evidenceNote": "Nguồn chính Bridgestone Taiwan/MEA và product sheet APAC. Các claims winter-ready/sidewall rib chỉ dùng ở phạm vi các thị trường nơi hãng công bố; không suy rộng thành 3PMSF.",
+      "sources": [
+        {
+          "label": "Bridgestone Taiwan — Duravis R624 product and size list",
+          "url": "https://www.bridgestone.com.tw/en/tire/duravis-r624",
+          "supports": "Nguồn chính cho light/medium truck positioning, specifications, wet-grip/winter-ready regional description and sidewall protector rib."
+        },
+        {
+          "label": "Bridgestone APAC — Light Trucks & Vans tyre list, R624 features",
+          "url": "https://www.bridgestone.com.tw/content/dam/bridgestone/consumer/bst/apac/my/tyres/light_trucks_vans/Light_Trucks_Vans_Tyre_List-02-1.1.pdf#page=2",
+          "supports": "Product sheet mô tả aggressive pattern/wide tread, block stiffness, lug/sipe arrangement, Duravis casing and Flask Sipe."
+        },
+        {
+          "label": "Bridgestone MEA — Duravis R624",
+          "url": "https://www.bridgestone-mea.com/en/our-products/car-tyres/summer-tyres-duravis/r624",
+          "supports": "Đối chiếu định vị van all-season, wet/dry control, wear and regional feature description."
+        },
+        {
+          "label": "Bridgestone Lebanon — R624 technical description",
+          "url": "https://www.bridgestonelb.com/bridgestone-product/Details/55/r624",
+          "supports": "Nguồn hãng/distributor khu vực cho aggressive tread, silica-compound claim, even wear and handling; dùng như regional corroboration, not universal SKU chemistry."
+        }
+      ],
+      "cardHighlights": [
+        "Wide tread · Flask Sipe",
+        "Duravis casing · commercial durability"
+      ]
     }
   ],
   "ratingReferences": [
@@ -3813,8 +4187,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 22,
-    "researchBatch": "Model-level research batches 1–6",
-    "note": "Added Kumho Road Venture RT/Rugged Terrain and Ecsta PA31 with explicit A/T-M/T distinction and directional rotation guidance."
+    "expandedModelProfiles": 26,
+    "researchBatch": "Model-level research batches 1–7",
+    "note": "Added BFGoodrich KO2, Kumho PA51, Bridgestone R630 and R624 with claim-scoped sources and exact market/SKU boundaries."
   }
 }
