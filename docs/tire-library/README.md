@@ -25,10 +25,10 @@ The optimized image collection is 999.04 MiB. Binary images stay in R2; they are
 
 The model research catalog is maintained in lostproject-site/src/data/tire-technical-reference.json. It is separate from the R2 product identity/gallery dataset: research claims are added only when a manufacturer, OEM or standard source supports them.
 
-The first five deep-research batches add twenty-one system-level dossiers for:
+The first six deep-research batches add twenty-three system-level dossiers for:
 - Bridgestone Turanza T005A/T05A, Turanza 6/T06 and Duravis R623;
 - Yokohama BluEarth-Van RY55, ADVAN Neova AD09, ADVAN V61 (V61A/V61F series codes), GEOLANDAR X-CV G057 (G057B/G057M model codes) and Delivery Star RY818;
-- Kumho PorTran KC53, Solus TA51a, Road Venture MT71, PorTran KC55, Ecsta HS51, Solus HS63, Solus TA31 and Majesty 9 Solus TA91 EV;
+- Kumho PorTran KC53, Solus TA51a, Road Venture MT71, PorTran KC55, Ecsta HS51, Solus HS63, Solus TA31, Road Venture RT, Ecsta PA31 and Majesty 9 Solus TA91 EV;
 - Marshal Road Venture AT51, Road Venture APT KL51 and MU12;
 - Michelin Primacy 3 ZP (run-flat variant scope) and Primacy SUV+.
 
@@ -43,7 +43,7 @@ A deep dossier may contain:
 
 The detail page renders these as a technical dossier rather than a single marketing summary. All manufacturer feature claims remain clearly identified as manufacturer evidence, not independent comparative test results. EU label values, 3PMSF, acoustic foam, OE marks, run-flat limitations and load/speed data are scoped to exact sizes/variants when the source requires it.
 
-**Coverage is not 924 fully researched models.** The original 53 profiles were model/family-level matching profiles; the current branch contains 71 profiles in total, of which twenty-one currently have the deeper mechanism/fitment fields. The last successful CI before this three-model batch found 111 products across 78 unmatched model labels (813/924 covered); the latest head CI must establish the revised count. Those labels require identity normalization and source research before adding a profile. A product with no matching source-backed profile must remain explicitly unresearched rather than inheriting claims from its brand or broad product family.
+**Coverage is not 924 fully researched models.** The original 53 profiles were model/family-level matching profiles; the current branch contains 73 profiles in total, of which twenty-three currently have the deeper mechanism/fitment fields. The last successful CI before the latest RT/PA31 batch found 104 products across the unmatched labels (820/924 covered); the latest head CI must establish the revised count. Those labels require identity normalization and source research before adding a profile. A product with no matching source-backed profile must remain explicitly unresearched rather than inheriting claims from its brand or broad product family.
 
 ## R2 object layout
 
