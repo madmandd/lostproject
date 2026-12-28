@@ -332,6 +332,38 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
     profile.tokens.includes('PRIMACY SUV') && profile.requiredIdentityStrings?.includes('SUV+')) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('D400 RUNFLAT') && profile.requiredIdentityStrings?.includes('RUNFLAT'));
+const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
+  Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
+);
+const deepTireResearchValid = deepTireResearchProfiles.length >= 7 &&
+  deepTireResearchProfiles.every(profile =>
+    profile.designIntent && profile.segment &&
+    Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
+    Array.isArray(profile.tradeoffsAndLimits) && profile.tradeoffsAndLimits.length > 0 &&
+    Array.isArray(profile.fitmentChecks) && profile.fitmentChecks.length > 0 &&
+    profile.variantScope &&
+    profile.engineeringBreakdown.every(item => item.system && item.title && item.mechanism && item.practicalMeaning) &&
+    profile.sources.length >= 3 &&
+    profile.sources.every(source => source.supports)
+  ) &&
+  ['DURAVIS R623','BLU E ARTH-VAN RY55','ADVAN NEOVA AD09','PORTRAN KC53','MAJESTY 9 SOLUS TA91 EV'].every(token =>
+    tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
+  ) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('TA91 EV') && profile.requiredIdentityStrings?.includes('EV')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('PRIMACY 3') && profile.requiredIdentityStrings?.includes('ZP')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('DURAVIS R623')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('TURANZA T005A') && profile.tokens.includes('T05A')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
+    profile.tokens.includes('ADVAN SPORT V107') && profile.tokens.includes('ADVAN V107')) &&
+  tireDetailTemplateSource.includes('ts-tech-engineering-grid') &&
+  tireDetailTemplateSource.includes('ts-tech-lists') &&
+  tireDetailTemplateSource.includes('ts-tech-scope') &&
+  tireDetailTemplateSource.includes('source.supports');
+
 const tireProductJsonLdMatch = tireSocialPage.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
 const tireProductJsonLd = tireProductJsonLdMatch ? JSON.parse(tireProductJsonLdMatch[1]) : null;
 const tireJsonLdProperties = new Map((tireProductJsonLd?.additionalProperty || []).map(property => [property.name, property.value]));
@@ -375,6 +407,7 @@ const checks=[
  ['LI 0–126 and standard SI reference mappings include the expected boundary and 101/V values',tireRatingTablesValid],
  ['manufacturer technology claims are restricted to the exact size supported by the source evidence',tireTechnologyScopeValid],
  ['manufacturer technology library contains 20+ sourced model profiles and expected high-volume models',technologyProfilesValid],
+ ['deep model research includes engineering mechanisms, practical meaning, limitations, fitment checks and variant gates',deepTireResearchValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
  ['audited cross-model and brand-ambiguous product galleries use safe fallback illustrations',tireSocialImageSafetyValid],
  ['brand name',/LostProject/i.test(home)],
