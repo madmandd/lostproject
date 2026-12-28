@@ -179,7 +179,7 @@ def construction_label(product: dict[str, Any]) -> str:
 
 def technology_profile(product: dict[str, Any], reference: dict[str, Any]) -> dict[str, Any] | None:
     identity = " ".join(str(product.get(key) or "") for key in ("brand_name", "name", "sku", "id")).upper()
-    tire_size = re.sub(r"\\s+", "", str(product.get("tire_size") or "")).upper()
+    tire_size = re.sub(r"\s+", "", str(product.get("tire_size") or "")).upper()
     for profile in reference.get("profiles", []):
         if profile.get("brandId") != product.get("brand_id"):
             continue
