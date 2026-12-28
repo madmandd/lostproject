@@ -1522,3 +1522,25 @@
   .tire-page .ts-tech-lists { grid-template-columns: 1fr; }
   .tire-page .ts-tech-engineering-item { padding: 12px; }
 }
+
+
+/* Product-specific size and service-description interpretation */
+.tire-page .ts-size-interpretation { margin-top: 16px; padding: 16px; border: 1px solid #d9e1e6; border-radius: 8px; background: #fbfcfd; }
+.tire-page .ts-size-interpretation>header { margin-bottom: 11px; }
+.tire-page .ts-size-interpretation>header h3 { margin: 5px 0; color: #263742; font-size: 13px; }
+.tire-page .ts-size-interpretation>header p:last-child { margin: 0; color: #687680; font-size: 9px; line-height: 1.7; }
+.tire-page .ts-size-interpretation-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tire-page .ts-size-interpretation-grid article { min-width: 0; padding: 11px; background: #edf1f4; border-radius: 6px; }
+.tire-page .ts-size-interpretation-grid article span,
+.tire-page .ts-service-interpretation article>span { display: block; margin-bottom: 6px; color: #78858e; font-size: 7px; font-weight: 900; letter-spacing: .55px; }
+.tire-page .ts-size-interpretation-grid article strong { display: block; color: #283944; font-size: 16px; }
+.tire-page .ts-size-interpretation-grid article small { display: block; margin-top: 4px; color: #77838c; font-size: 8px; }
+.tire-page .ts-size-interpretation-note { margin: 11px 0 0; color: #65737d; font-size: 8px; line-height: 1.75; }
+.tire-page .ts-service-interpretation { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-top: 12px; }
+.tire-page .ts-service-interpretation article { min-width: 0; padding: 13px 15px; border: 1px solid #dce3e8; border-radius: 7px; background: #fff; }
+.tire-page .ts-service-interpretation article strong { display: block; color: #263742; font-size: 13px; }
+.tire-page .ts-service-interpretation article p { margin: 7px 0 0; color: #5a6973; font-size: 9px; line-height: 1.8; }
+@media (max-width: 680px) {
+  .tire-page .ts-size-interpretation-grid { grid-template-columns: 1fr; }
+  .tire-page .ts-service-interpretation { grid-template-columns: 1fr; }
+}
