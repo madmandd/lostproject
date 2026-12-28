@@ -64,14 +64,14 @@ const snapshotLabel = priceMatch?.snapshotAt
     <div class="ts-product-commerce">
       <div>
         <strong>{priceMatch?.priceVnd ? formatPrice(priceMatch.priceVnd) : priceMatch ? 'Nguồn chưa công bố giá' : 'Chưa có giá ghép chính xác'}</strong>
-        <small>{priceMatch ? 'Giá nguồn OTOTA · snapshot ' + snapshotLabel : 'Không gán giá theo kích thước đơn thuần'}</small>
+        <small>{priceMatch ? 'Nguồn nhà cung cấp (OTOTA) · snapshot ' + snapshotLabel : 'Không gán giá theo kích thước đơn thuần'}</small>
       </div>
       <span class="ts-image-count-label">{stockLabel}</span>
     </div>
     <div class="ts-product-actions">
       <a class="ts-detail-link" href={productHref}>XEM CHI TIẾT <span>↗</span></a>
       {priceMatch?.productUrl
-        ? <a class="ts-price-link" href={priceMatch.productUrl} target="_blank" rel="noopener noreferrer">NGUỒN GIÁ OTOTA ↗</a>
+        ? <a class="ts-price-link" href={priceMatch.productUrl} target="_blank" rel="noopener noreferrer">XEM GIÁ NHÀ CUNG CẤP ↗</a>
         : <span class="ts-no-price-link">CHƯA CÓ NGUỒN KHỚP</span>}
     </div>
     {product.sku && <p class="ts-product-sku">SKU THAM CHIẾU · {product.sku}</p>}
