@@ -808,6 +808,32 @@
           "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-latitude-sport-3"
         }
       ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ECSTA PS31",
+        "PS31"
+      ],
+      "title": "Công nghệ Kumho Ecsta PS31",
+      "badge": "ECSTA PS31 · DIRECTIONAL UHP",
+      "summary": "Kumho mô tả PS31 là lốp hiệu suất cao với pattern định hướng, thoát nước nhanh và lực kéo/phanh.",
+      "points": [
+        "Pattern định hướng được hãng mô tả tăng traction và braking.",
+        "Thiết kế rãnh gai hỗ trợ thoát nước và hạn chế hiện tượng aquaplaning.",
+        "Kumho Việt Nam nêu thêm mục tiêu giảm tiếng ồn khi xe chạy ở tốc độ cao."
+      ],
+      "evidenceNote": "Nguồn sản phẩm mô tả đặc tính và pattern; không công bố công thức hợp chất cao su, cấu trúc lớp bố/đai hay số liệu thử nghiệm định lượng riêng trong trang được tham chiếu.",
+      "sources": [
+        {
+          "label": "Kumho Tire Việt Nam — Ecsta PS31: thoát nước, pattern định hướng và tiếng ồn",
+          "url": "https://www.kumhotire.com/vn/tire/global/view.do?cate1=MC001199&langCd=LN000019&menuCd=MN000952&ord=0001-0002-0001-0001&returnType=L&seq=2013&winter=N"
+        },
+        {
+          "label": "Kumho Tire Global — Ecsta PS31 model and applied technology",
+          "url": "https://www.kumhotire.com/en/tire/view.do?seq=779"
+        }
+      ]
     }
   ],
   "ratingReferences": [
