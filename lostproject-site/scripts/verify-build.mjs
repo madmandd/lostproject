@@ -335,7 +335,7 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
 const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
 );
-const deepTireResearchValid = deepTireResearchProfiles.length >= 21 &&
+const deepTireResearchValid = deepTireResearchProfiles.length >= 23 &&
   deepTireResearchProfiles.every(profile =>
     profile.designIntent && profile.segment &&
     Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
@@ -401,6 +401,13 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 21 &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
     profile.tokens.includes('SOLUS TA31') && profile.tokens.includes('TA31') &&
     profile.engineeringBreakdown?.length >= 3) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ROAD VENTURE RT') && profile.tokens.includes('RT51') &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ECSTA PA31') && profile.tokens.includes('PA31') &&
+    profile.engineeringBreakdown?.length >= 5 &&
+    profile.sources.some(source => source.url.includes('ecsta-pa31'))) &&
   tireDetailTemplateSource.includes('ts-tech-engineering-grid') &&
   tireDetailTemplateSource.includes('ts-tech-lists') &&
   tireDetailTemplateSource.includes('ts-tech-scope') &&
