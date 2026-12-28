@@ -268,7 +268,9 @@
     {
       "brandId": "bridgestone",
       "tokens": [
-        "TURANZA T005A"
+        "TURANZA T005A",
+        "T05A",
+        "TURANZA T05A"
       ],
       "title": "Công nghệ Bridgestone Turanza T005A",
       "badge": "TURANZA T005A · ÊM ÁI / BÁM ƯỚT",
@@ -282,18 +284,83 @@
       "evidenceNote": "Thông tin này là công nghệ hãng công bố cho dòng Turanza T005A. Không suy diễn rằng mọi biến thể OE hoặc mọi kích thước có cùng cấu trúc/hợp chất chi tiết.",
       "sources": [
         {
-          "label": "Bridgestone Việt Nam — Turanza T005A, đặc tính và công nghệ",
-          "url": "https://www.bridgestone.com.vn/vi/tire/turanza-t005a"
+          "label": "Bridgestone Việt Nam — Turanza T005A: tính năng, cấu trúc và công nghệ",
+          "url": "https://www.bridgestone.com.vn/vi/tire/turanza-t005a",
+          "supports": "Nguồn chính cho pitch variation, sipe, chamfering, NanoPro-Tech, tiếp xúc và giới hạn tuyên bố hiệu suất."
         },
         {
-          "label": "Bridgestone Việt Nam — mô tả Nano Pro-Tech và T005A",
-          "url": "https://www.bridgestone.com.vn/vi/thong-tin-huu-ich/chia-se-ve-lop/danh-gia-lop-turanza-t005a-moi-sau-khi-su-dung-hon-200-km"
+          "label": "Bridgestone Singapore — Turanza T005A: technical feature descriptions",
+          "url": "https://www.bridgestone.com.sg/en/tyre/turanza-t005a",
+          "supports": "Đối chiếu tên và cơ chế của Optimised Pitch Variation, High-angle Sipes, NanoPro-Tech, Chamfering, Optimised Contact Design và Reinforced Sidewall."
+        },
+        {
+          "label": "Bridgestone Việt Nam — đánh giá T005A sau hành trình thử nghiệm 200 km",
+          "url": "https://www.bridgestone.com.vn/vi/thong-tin-huu-ich/chia-se-ve-lop/danh-gia-lop-turanza-t005a-moi-sau-khi-su-dung-hon-200-km",
+          "supports": "Bài chia sẻ của nhà sản xuất về trải nghiệm vận hành và cách hãng giải thích NanoPro-Tech; không phải thử nghiệm độc lập hoặc thử nghiệm so sánh có kiểm soát."
         }
       ],
       "cardHighlights": [
         "Nano Pro-Tech™",
         "Gai vai vát cạnh · giảm ồn"
-      ]
+      ],
+      "segment": "Lốp du lịch touring thiên về êm ái và yên tĩnh",
+      "designIntent": "Bridgestone định vị T005A cho xe du lịch, đặc biệt nhấn mạnh độ êm, giảm tiếng ồn và khả năng vận hành ổn định trên đường khô/ướt. Đây là định hướng thiết kế do nhà sản xuất công bố, không phải kết luận rằng T005A luôn êm hoặc phanh tốt hơn mọi đối thủ trong mọi kích thước.",
+      "engineeringBreakdown": [
+        {
+          "system": "Tiếng ồn gai lốp",
+          "title": "Optimised Pitch Variation · High-angle sipes",
+          "mechanism": "Các khối gai được bố trí với bước/nhịp khác nhau giữa vai trong, vùng giữa và vai ngoài; góc rãnh sipe cũng được điều chỉnh. Sự thay đổi nhịp tiếp xúc phân tán âm thanh theo chu kỳ, còn sipe góc cao làm mềm tương tác giữa khối gai và mặt đường.",
+          "practicalMeaning": "Mục tiêu là giảm tiếng ồn do mẫu gai và cảm giác va đập khi lăn. Kết quả còn phụ thuộc mặt đường, độ mòn, áp suất và cách âm của xe.",
+          "sourceLabels": [
+            "Bridgestone Việt Nam — Turanza T005A",
+            "Bridgestone Singapore — Turanza T005A"
+          ]
+        },
+        {
+          "system": "Tiếp xúc và phanh",
+          "title": "Chamfering · cạnh gai vát",
+          "mechanism": "Cạnh khối gai được bo/vát để hạn chế biến dạng cục bộ khi khối gai chịu lực tiếp xúc và lực phanh; nhà sản xuất mô tả mục tiêu là giữ vùng tiếp xúc phẳng và cải thiện phanh.",
+          "practicalMeaning": "Đây là giải pháp kiểm soát biến dạng khối gai, không phải bằng chứng về một quãng đường phanh cụ thể. Không suy diễn thành kết quả phanh định lượng khi không có phép thử đúng size/xe/điều kiện.",
+          "sourceLabels": [
+            "Bridgestone Việt Nam — Turanza T005A",
+            "Bridgestone Singapore — Turanza T005A"
+          ]
+        },
+        {
+          "system": "Hợp chất mặt gai",
+          "title": "NanoPro-Tech™ tread compound",
+          "mechanism": "Bridgestone mô tả công nghệ làm tăng liên kết/diện tích tương tác giữa silica và polymer trong hợp chất gai, đồng thời giảm sinh nhiệt và tổn hao năng lượng.",
+          "practicalMeaning": "Hãng gắn giải pháp này với hiệu suất đường ướt và năng lượng lăn. Trang sản phẩm không công bố công thức hóa học, tỷ lệ silica hay giá trị lực cản lăn cụ thể cho từng SKU.",
+          "sourceLabels": [
+            "Bridgestone Việt Nam — Turanza T005A",
+            "Bridgestone Singapore — Turanza T005A"
+          ]
+        },
+        {
+          "system": "Độ êm và hông lốp",
+          "title": "Optimised Contact Design · Reinforced Sidewall",
+          "mechanism": "Biên dạng tiếp xúc hướng tới phân bố áp lực đều hơn để giảm xung lực/tiếng ồn; hông lốp được gia cường nhằm kiểm soát biến dạng và dao động truyền lên thân xe.",
+          "practicalMeaning": "Bridgestone lưu ý phần hông gia cường không áp dụng tương tự cho lốp tỷ lệ hông thấp. Không được dùng mô tả này để suy đoán cấu trúc hông của mọi kích thước T005A.",
+          "sourceLabels": [
+            "Bridgestone Singapore — Turanza T005A"
+          ]
+        }
+      ],
+      "useProfile": [
+        "Xe du lịch sử dụng đường nhựa hằng ngày và hành trình cao tốc",
+        "Người ưu tiên độ êm, tiếng ồn và sự ổn định hơn một định hướng lốp thể thao thuần túy"
+      ],
+      "tradeoffsAndLimits": [
+        "Nguồn Bridgestone Việt Nam mô tả bảng hiệu suất như hướng dẫn so sánh theo công nghệ, không phải dữ liệu thử nghiệm đối đầu. Không diễn giải nó thành thứ hạng hoặc phần trăm cải thiện độc lập.",
+        "Cảm nhận ồn/êm thay đổi theo kích thước, tỷ lệ hông, mâm, áp suất nguội, tải xe, độ cách âm, mặt đường và độ mòn.",
+        "Tài liệu T005A không cung cấp công thức compound, tỷ lệ silica, cấu trúc bố/đai chi tiết hoặc kết quả phanh định lượng áp dụng cho mọi SKU."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng kích thước, LI/SI, tải đơn/kép và phiên bản được nhà sản xuất xe cho phép.",
+        "Với kích thước hông thấp, không mặc định áp dụng mô tả gia cường hông như các size hông cao.",
+        "Khi so sánh với lốp khác, cần cùng xe, cùng size, độ sâu gai, áp suất, mặt đường và điều kiện thử; trang hãng không thay thế phép thử độc lập."
+      ],
+      "variantScope": "Profile T005A áp dụng cho đúng pattern T005A/T05A được ghi trong tên sản phẩm. Không dùng hồ sơ này cho Turanza T005, T005B, T006/Turanza 6 hoặc các mã ER-series chỉ vì cùng tên Turanza."
     },
     {
       "brandId": "bridgestone",
@@ -495,7 +562,8 @@
     {
       "brandId": "yokohama",
       "tokens": [
-        "ADVAN SPORT V107"
+        "ADVAN SPORT V107",
+        "ADVAN V107"
       ],
       "title": "Công nghệ Yokohama Advan Sport V107",
       "badge": "ADVAN SPORT V107 · ULTRA-HIGH PERFORMANCE",
@@ -836,7 +904,8 @@
     {
       "brandId": "yokohama",
       "tokens": [
-        "ADVAN SPORT V105"
+        "ADVAN SPORT V105",
+        "ADVAN V105"
       ],
       "title": "Công nghệ Yokohama Advan Sport V105",
       "badge": "ADVAN SPORT V105 · HIGH PERFORMANCE",
@@ -1737,6 +1806,516 @@
         "Reinforced sidewall · Run-Flat",
         "5-block tread · O-Bead"
       ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "DURAVIS R623",
+        "R623"
+      ],
+      "title": "Bridgestone Duravis R623 · lốp thương mại nhẹ",
+      "badge": "DURAVIS R623 · LIGHT COMMERCIAL",
+      "segment": "Lốp radial cho van và xe thương mại nhẹ",
+      "summary": "R623 được Bridgestone định vị cho van/car-derived van và xe giao hàng, cân bằng tuổi thọ gai, kiểm soát ướt, độ bền và cảm giác điều khiển gần với xe du lịch.",
+      "points": [
+        "Gai sâu hướng tới tuổi thọ sử dụng; rãnh rộng nhằm tăng traction trên mặt đường trơn/nhờn.",
+        "Đai thép tải nặng được hãng nêu để tăng khả năng chống va đập và độ bền ở tốc độ vận hành; vai liên tục giúp chống mòn bất thường.",
+        "Cấu trúc bead/cap và compound được Bridgestone mô tả nhằm hỗ trợ handling, durability và ride comfort."
+      ],
+      "designIntent": "Dòng thương mại nhẹ cho vận chuyển hằng ngày và giao hàng, nơi lốp phải chịu chu kỳ tải, dừng/chạy và điều kiện mặt đường không đồng nhất. Không phải lốp off-road chuyên dụng hoặc lốp du lịch thiên comfort thuần túy.",
+      "engineeringBreakdown": [
+        {
+          "system": "Độ bền gai",
+          "title": "Deep tread",
+          "mechanism": "Độ sâu gai lớn hơn được hãng gắn với wear life dài hơn; tuổi thọ thực tế vẫn phụ thuộc tải, áp suất, toe/camber, nhiệt và thói quen sử dụng.",
+          "practicalMeaning": "Cần kiểm tra sâu gai nhiều vị trí và kiểu mòn, không dựa vào mô tả deep tread để dự đoán số kilomet."
+        },
+        {
+          "system": "Thoát nước / mặt đường trơn",
+          "title": "Wide groove tread",
+          "mechanism": "Rãnh rộng tạo đường dẫn cho nước/bùn mỏng rời vùng tiếp xúc và được hãng mô tả hỗ trợ traction trên greasy roads.",
+          "practicalMeaning": "Không đồng nghĩa chống aquaplaning tuyệt đối; tốc độ, độ sâu nước, gai còn lại, áp suất và mặt đường vẫn chi phối."
+        },
+        {
+          "system": "Chịu tải / va đập",
+          "title": "Heavy-duty steel belts",
+          "mechanism": "Hãng nêu đai thép chịu tải nặng tăng khả năng kháng tác động và durability ở tốc độ cao.",
+          "practicalMeaning": "Không được suy ra số lớp bố, tải cho phép hay khả năng chịu ổ gà của một size cụ thể nếu catalogue size đó không ghi."
+        },
+        {
+          "system": "Ổn định mòn",
+          "title": "Continuous shoulder rib",
+          "mechanism": "Gân vai liên tục tạo vùng vai ổn định hơn và được hãng liên hệ với khả năng chống mòn không đều.",
+          "practicalMeaning": "Mòn vai bất thường vẫn cần chẩn đoán áp suất, tải trục, góc đặt bánh và tình trạng hệ thống treo."
+        }
+      ],
+      "useProfile": [
+        "Van chở hàng/xe thương mại nhẹ theo tải và cỡ lốp OEM",
+        "Vận hành đô thị, giao hàng và cung đường hỗn hợp có mặt đường ướt"
+      ],
+      "tradeoffsAndLimits": [
+        "R623 là lốp thương mại nhẹ; không so sánh trực tiếp với lốp du lịch chỉ bằng cảm giác êm hoặc LI.",
+        "Các trang chính thức có bảng size khác nhau theo khu vực; phải kiểm tra đúng SKU, kích thước và chỉ số service description của lốp đang bán.",
+        "Không có dữ liệu trong nguồn đã trích để khẳng định một mức mileage, quãng phanh hoặc khả năng chống thủng áp dụng cho toàn bộ dải kích thước."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu ký hiệu C/LT, load index đơn/kép và áp suất tải theo tài liệu xe/lốp.",
+        "Không thay thế lốp thương mại bằng lốp du lịch chỉ vì cùng đường kính mâm hoặc bề rộng.",
+        "Kiểm tra bead, hông lốp, vết phồng/cắt và hiện tượng mòn vai theo chu kỳ khai thác."
+      ],
+      "variantScope": "Áp dụng khi tên sản phẩm thể hiện rõ pattern R623. Không gán sang R624/R630, Duravis khác, Firestone hoặc các mẫu lốp C chỉ vì cùng nhóm xe thương mại.",
+      "evidenceNote": "Nguồn chính là nhà sản xuất Bridgestone ở Australia/MEA. Bảng size và mô tả cấu trúc có thể khác theo thị trường; đây là profile theo model, không phải xác nhận cấu tạo của từng SKU cụ thể.",
+      "sources": [
+        {
+          "label": "Bridgestone Australia — Duravis R623",
+          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/r623",
+          "supports": "Nguồn chính cho mục đích van/light commercial, hợp chất wet handling, bead/cap construction, deep tread, wide grooves, steel belts và continuous shoulder rib."
+        },
+        {
+          "label": "Bridgestone Australia — R623 175R13C 97R",
+          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/r623/11002109",
+          "supports": "Đối chiếu cách hãng mô tả thông số theo một biến thể kích thước cụ thể; không đại diện cho mọi size R623."
+        },
+        {
+          "label": "Bridgestone Middle East & Africa — Duravis R623",
+          "url": "https://www.bridgestone-mea.com/en/our-products/car-tyres/summer-tyres-duravis/r623",
+          "supports": "Xác nhận định vị R623 là lốp van mùa hè và các ưu tiên durability/economy, wet control/stability."
+        },
+        {
+          "label": "Bridgestone Việt Nam — bảng giá và danh mục SKU lốp",
+          "url": "https://www.bridgestone.com.vn/vi/khuyen-mai/bang-gia-ban-le-lop-xe-du-lich-bridgestone",
+          "supports": "Đối chiếu sự hiện diện của Duravis R623 và một số kích thước/SKU trong danh mục Việt Nam; không phải tài liệu giải thích cấu trúc kỹ thuật."
+        }
+      ],
+      "cardHighlights": [
+        "Deep tread · wide grooves",
+        "Steel belts · shoulder rib"
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "BLUEARTH-VAN RY55",
+        "BLUEARTH VAN RY55",
+        "VAN RY55",
+        "RY55"
+      ],
+      "title": "Yokohama BluEarth-Van RY55 · lốp van thương mại",
+      "badge": "BLUEARTH-VAN RY55 · COMMERCIAL",
+      "segment": "Lốp van / light truck thiên về mileage",
+      "summary": "RY55 tập trung tuổi thọ gai và độ bền cho van/light truck, đồng thời cải thiện wet grip, độ ổn định và lực cản lăn so với thế hệ RY818 mà Yokohama dùng làm mốc so sánh.",
+      "designIntent": "Lốp thương mại nhẹ phục vụ transporter, van, light truck, cargo và pickup. Thiết kế ưu tiên chống mòn không đều khi xe làm việc thường xuyên, nhưng vẫn duy trì khả năng phanh ướt và hiệu quả lăn.",
+      "points": [
+        "Compound triple-polymer hướng tới chống mòn không đều và durability; silica được hãng liên hệ với wet grip và rolling resistance.",
+        "Ba pitch pattern và khối tam giác tăng độ cứng gai, phân tán tiếng ồn và bổ sung cạnh bám; vai có lug/sipe sâu hỗ trợ thoát nước và ổn định.",
+        "Biên dạng tiếp xúc và áp lực tiếp xúc được tối ưu đồng đều hơn nhằm giảm mòn lệch."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Hợp chất gai",
+          "title": "Triple polymer + silica",
+          "mechanism": "Yokohama mô tả triple polymer nhằm tăng durability/chống mòn không đều, còn silica hỗ trợ wet grip và giảm rolling resistance.",
+          "practicalMeaning": "Đây là mô tả chức năng vật liệu ở cấp sản phẩm; hãng không công bố công thức tỷ lệ polymer/silica trong tài liệu nguồn."
+        },
+        {
+          "system": "Hình học gai",
+          "title": "Multiple Triangle Blocks",
+          "mechanism": "Khối tam giác có độ cứng và edge volume, hỗ trợ bám/thoát nước trên đường ướt theo mô tả hãng.",
+          "practicalMeaning": "Thiết kế này hướng tới lốp thương mại đa dụng, không nên suy ra năng lực bùn/đá như một lốp A/T."
+        },
+        {
+          "system": "Ổn định & mòn",
+          "title": "Powerful Profile · contact pressure",
+          "mechanism": "Profile và hình dạng vùng tiếp xúc được tối ưu để phân bố áp lực đều hơn, nhằm hạn chế mòn không đều.",
+          "practicalMeaning": "Hiệu quả vẫn phụ thuộc căn chỉnh góc đặt bánh, tải và áp suất thực tế; cấu trúc gai không thể bù cho sai lệch cơ khí."
+        },
+        {
+          "system": "Thoát nước / tiếng ồn",
+          "title": "Wide straight grooves · 3-pitch pattern",
+          "mechanism": "Rãnh dọc rộng tạo đường thoát nước; pitch thay đổi giúp giảm tiếng ồn mẫu gai và chống mòn không đều theo mô tả nhà sản xuất.",
+          "practicalMeaning": "Không diễn giải thành một cấp ồn cố định; EU label phải đọc theo size cụ thể."
+        },
+        {
+          "system": "Bảo vệ vai",
+          "title": "Deep shoulder lugs and sipes",
+          "mechanism": "Rãnh vai sâu kết hợp lugs/sipes nhằm giữ chức năng thoát nước và độ ổn định khi gai mòn.",
+          "practicalMeaning": "Không được hiểu là hông chống cắt hoặc chống va đập; đó là tuyên bố riêng cần tài liệu khác."
+        }
+      ],
+      "useProfile": [
+        "Van chở hàng, transporter, light truck và cargo",
+        "Xe chạy thường xuyên cần cân bằng mileage, wet braking và tiêu hao năng lượng"
+      ],
+      "tradeoffsAndLimits": [
+        "Mức hơn 50% wear resistance, phanh ướt ngắn hơn 9% và rolling resistance thấp hơn 19% là so sánh Yokohama công bố với RY818, không phải bảo đảm kết quả cho từng xe hoặc mọi size.",
+        "Nguồn launch release nêu một size 235/65R16C 115/113R cho minh họa tread-life; không áp mọi chỉ số/điều kiện thử cho toàn bộ model.",
+        "RY55 là lốp van thương mại, không nên gán chỉ tiêu sử dụng như lốp passenger comfort hoặc lốp off-road."
+      ],
+      "fitmentChecks": [
+        "Kiểm tra chính xác C, LI đơn/kép và SI; loại lốp thương mại có yêu cầu tải khác lốp du lịch.",
+        "Theo dõi mòn vai và mòn dạng răng cưa; kiểm tra tải trục, toe và áp suất trước khi kết luận lỗi compound.",
+        "Đọc EU label đúng kích thước nếu tham khảo nhãn từ thị trường châu Âu."
+      ],
+      "variantScope": "Áp dụng cho BluEarth-Van RY55. Không gộp với RY818, RY01, RY61 hoặc các pattern RY khác.",
+      "evidenceNote": "Các tỷ lệ cải thiện là kết quả/claim so sánh do Yokohama công bố so với RY818. Chưa đưa vào đây kết quả thử độc lập cùng size/xe để xác nhận độc lập các tỷ lệ đó.",
+      "sources": [
+        {
+          "label": "Yokohama Global — BluEarth-Van RY55",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/van/ry55/",
+          "supports": "Nguồn chính cho thiết kế gai, profile, compound triple-polymer/silica, rãnh, pitch và mục tiêu vận hành."
+        },
+        {
+          "label": "Yokohama Rubber — RY55 launch release (5 January 2018)",
+          "url": "https://www.y-yokohama.com/release/?id=2932&lang=en",
+          "supports": "Giải thích mục tiêu phát triển, các công nghệ và số liệu so với RY818; số liệu là tuyên bố nhà sản xuất theo phép so sánh được hãng mô tả."
+        },
+        {
+          "label": "Yokohama Europe — BluEarth-Van RY55",
+          "url": "https://www.yokohama.eu/tyres/bluearth-van-ry55/",
+          "supports": "Đối chiếu phân khúc van/light-truck, ứng dụng và nhãn EU theo kích thước được bán tại thị trường châu Âu."
+        }
+      ],
+      "cardHighlights": [
+        "Triple-polymer + silica",
+        "Tough profile · wet drainage"
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "ADVAN NEOVA AD09",
+        "NEOVA AD09",
+        "AD09"
+      ],
+      "title": "Yokohama ADVAN Neova AD09 · lốp street/track",
+      "badge": "ADVAN NEOVA AD09 · STREET / TRACK",
+      "segment": "Lốp summer ultra-high-performance cho đường phố và track day",
+      "summary": "AD09 là lốp thể thao đường phố hợp pháp có định hướng track use, tập trung tiếp xúc mặt đường, độ cứng casing, steering response, grip khô và wet grip so với thiết kế UHP thiên khô truyền thống.",
+      "designIntent": "Tối đa hóa phản hồi lái và độ bám cho xe thể thao/tuning/club-racing trong điều kiện lốp mùa hè. Không phải lốp touring êm ái hoặc lốp all-season.",
+      "points": [
+        "Gai bất đối xứng: phần trong ưu tiên drainage/wet performance, phần ngoài tăng contact area/rigidity cho dry performance.",
+        "Large continuous tread blocks và solid center rib giữ nhiều cao su tiếp xúc mặt đường, tăng độ chính xác phản hồi lái.",
+        "Casing high-turn-up ply, biên dạng tròn hơn và cấu trúc belt cover hai lớp được Yokohama mô tả nhằm tăng rigidity và cornering force.",
+        "High-silica compound cải thiện wet cornering/braking; chamfered grooves được thiết kế để duy trì hiệu quả pattern khi mòn."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Bố trí bất đối xứng",
+          "title": "Inside for wet · outside for dry",
+          "mechanism": "Phía trong sử dụng rãnh gợn/wide grooves để tăng drainage và hỗ trợ chống trượt nước; phía ngoài tăng bề rộng vai và vùng tiếp xúc để gia tăng độ cứng mẫu gai khi chịu lực ngang.",
+          "practicalMeaning": "Khi lắp phải tuân thủ INSIDE/OUTSIDE. Đây không phải lốp directional chỉ có ROTATION; kiểm tra marking trên hông lốp."
+        },
+        {
+          "system": "Casing và phản hồi lái",
+          "title": "High-turn-up ply · solid center rib",
+          "mechanism": "Yokohama mô tả ply turn-up cao để tạo casing cứng hơn; gân giữa đặc duy trì tiếp xúc ổn định khi đánh lái.",
+          "practicalMeaning": "Mục tiêu là giảm độ trễ phản hồi/biến dạng khi vào cua; không phải phép đo trực tiếp về độ cứng của mọi size."
+        },
+        {
+          "system": "Khả năng bám khô",
+          "title": "Large continuous blocks · wide shoulder",
+          "mechanism": "Khối gai lớn và vai rộng tăng diện tích cao su tiếp xúc và độ cứng pattern ở phía ngoài.",
+          "practicalMeaning": "Định hướng track/street có thể đánh đổi một phần comfort/noise và tính đa dụng của lốp touring."
+        },
+        {
+          "system": "Bám ướt và duy trì gai",
+          "title": "High-silica compound · chamfered grooves",
+          "mechanism": "Hợp chất silica tối ưu được hãng mô tả tăng wet cornering/braking; cạnh rãnh được làm vát để tăng khả năng chống mòn và duy trì hình dạng mẫu gai.",
+          "practicalMeaning": "Không suy ra AD09 an toàn trong nước sâu hoặc mưa lớn ở mọi tốc độ; cần kiểm tra độ sâu gai, áp suất và điều kiện mặt đường."
+        }
+      ],
+      "useProfile": [
+        "Xe thể thao, xe tuning và người dùng có track day nhưng vẫn cần lốp road-legal theo thị trường",
+        "Người ưu tiên dry grip/steering response hơn comfort và độ êm touring"
+      ],
+      "tradeoffsAndLimits": [
+        "AD09 là lốp summer; không suy diễn thành lốp all-season hoặc phù hợp sử dụng trong điều kiện lạnh/tuyết.",
+        "Nhãn EU (fuel efficiency/wet grip/noise) thay đổi theo kích thước/sku. Không gắn một rating của thị trường châu Âu cho hàng Nhật hoặc mọi size.",
+        "Yokohama công bố các mục tiêu công nghệ và ưu điểm; không đưa ra trong các trang nguồn này dữ liệu thử độc lập đồng nhất giữa mọi xe/size."
+      ],
+      "fitmentChecks": [
+        "Tuân thủ INSIDE/OUTSIDE; xác minh size, load/speed index, độ rộng mâm cho phép và yêu cầu OEM.",
+        "Kiểm tra wear pattern ở vai ngoài và mép khối gai nếu sử dụng track day; đảo lốp theo hướng dẫn của nhà sản xuất và cấu hình xe.",
+        "Đừng chọn lốp chỉ vì có ký hiệu ZR hoặc tốc độ danh nghĩa cao; phải khớp LI/SI và được OEM cho phép."
+      ],
+      "variantScope": "Profile chỉ áp dụng cho ADVAN Neova AD09. Không gộp AD08R, ADVAN Sport V105/V107, S35A hoặc OE-specific ADVAN patterns.",
+      "evidenceNote": "Nhiều thông tin kỹ thuật là tuyên bố/giải thích của chính Yokohama. Trang Europe có nhãn theo danh mục thị trường; chỉ đối chiếu đúng size và SKU.",
+      "sources": [
+        {
+          "label": "Yokohama Global — ADVAN Neova AD09",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/advan_neova_ad09/",
+          "supports": "Nguồn chính cho bố trí bất đối xứng wet/dry, rãnh, chamfer, biên dạng, belt cover và các mục tiêu bám đường."
+        },
+        {
+          "label": "Yokohama Tire USA — ADVAN Neova AD09",
+          "url": "https://www.yokohamatire.com/tires/advan-neova-ad09",
+          "supports": "Mô tả cấu trúc casing high-turn-up ply, center rib, khối gai lớn, chamfered grooves và high-silica compound."
+        },
+        {
+          "label": "Yokohama Europe — ADVAN Neova AD09",
+          "url": "https://www.yokohama.eu/tyres/advan-neova-ad09/",
+          "supports": "Đối chiếu phân khúc summer sport/street-track, applications và nhãn theo danh mục size châu Âu; không gán nhãn của một size cho tất cả."
+        },
+        {
+          "label": "Yokohama Tire — thông cáo ra mắt AD09 (11 July 2022)",
+          "url": "https://www.yokohamatruck.com/newsroom/race-born-street-ready-yokohama-tires-new-advan-neova-ad09-is-raring-to-go",
+          "supports": "Nguồn công bố phát triển và mục tiêu street/track; bổ sung đối chiếu từ nhà sản xuất."
+        }
+      ],
+      "cardHighlights": [
+        "Asymmetric wet/dry tread",
+        "High-turn-up casing · high silica"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "PORTRAN KC53",
+        "KC53"
+      ],
+      "title": "Kumho PorTran KC53 · lốp van thương mại",
+      "badge": "PORTRAN KC53 · LIGHT COMMERCIAL",
+      "segment": "Lốp light-commercial cho van và xe chở hàng",
+      "summary": "KC53 được Kumho phát triển cho van, people mover và xe thương mại nhẹ. Thiết kế cân bằng xử lý khô/ướt, khả năng thoát nước, lực cản lăn và tuổi thọ.",
+      "designIntent": "Tập trung vào hoạt động thương mại nhẹ với chu kỳ chạy liên tục và chở tải. Mục tiêu là giữ ổn định gân gai khi làm việc, giảm lực cản lăn và hỗ trợ wet handling.",
+      "points": [
+        "Mặt gai rộng hơn cùng solid center rib hỗ trợ dry handling; khoang rãnh dọc lớn tăng thoát nước và giảm nguy cơ aquaplaning.",
+        "Rib-style tread pattern và multi-pitch sequence hướng tới rolling resistance thấp, mileage cao và giảm tiếng ồn theo mô tả Kumho.",
+        "Void design được tối ưu để duy trì độ cứng của các gân gai."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Điều khiển đường khô",
+          "title": "Wider tread width · solid center rib",
+          "mechanism": "Bề rộng gai và gân giữa đặc tạo nền tiếp xúc liên tục, giúp giữ độ cứng gân và ổn định hướng khi chạy thẳng.",
+          "practicalMeaning": "Mô tả hãng cho dry handling; không thay thế kiểm tra áp suất, độ mòn và giới hạn tải của từng SKU."
+        },
+        {
+          "system": "Đường ướt",
+          "title": "Wide straight circumferential grooves",
+          "mechanism": "Rãnh dọc rộng và thể tích khoang rãnh lớn hỗ trợ đưa nước ra khỏi vùng tiếp xúc; Kumho liên hệ thiết kế này với khả năng wet handling/aquaplaning.",
+          "practicalMeaning": "Không thể loại bỏ rủi ro trượt nước. Độ sâu gai, độ sâu nước, tốc độ và áp suất vẫn là biến số quyết định."
+        },
+        {
+          "system": "Tuổi thọ và lực cản lăn",
+          "title": "Rib pattern · optimised multi-pitch",
+          "mechanism": "Mẫu gai kiểu rib giữ độ cứng theo chu vi; chuỗi pitch biến thiên giảm lặp lại nhịp va chạm, còn tỷ lệ void được hiệu chỉnh để không làm yếu gân gai.",
+          "practicalMeaning": "Mục tiêu là mileage, rolling resistance và noise; nguồn chưa đưa ra con số kilomet hoặc dB dùng cho mọi size."
+        }
+      ],
+      "useProfile": [
+        "Van, people mover, mobile home và xe thương mại nhẹ theo danh mục Kumho",
+        "Người dùng cần ưu tiên sử dụng lâu, xử lý ổn định và vận hành đường nhựa"
+      ],
+      "tradeoffsAndLimits": [
+        "KC53 là light-commercial; không dùng mô tả này để kết luận lốp phù hợp với xe tải nặng hoặc tải vượt nhãn.",
+        "Nhãn EU cho KC53 thay đổi giữa các kích thước; nguồn EPREL cho thấy có size đạt nhãn khác nhau.",
+        "Tài liệu được khảo sát không công bố hợp chất hóa học, số lớp bố/đai hoặc tuổi thọ kilomet đảm bảo cho mỗi size."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu ký hiệu C, LI đơn/kép và SI với yêu cầu trục/tải của xe.",
+        "Kiểm tra tải thực tế và áp suất nguội theo tài liệu xe hoặc bảng tải/áp suất của nhà sản xuất lốp.",
+        "Nếu chạy đường mưa, theo dõi độ sâu gai và tình trạng rãnh dọc; không dựa vào cụm từ chống aquaplaning để chạy nhanh qua nước."
+      ],
+      "variantScope": "Áp dụng riêng cho pattern PorTran KC53. Không áp dụng sang KC55, CX11, CW11 hoặc các dòng PorTran khác.",
+      "evidenceNote": "Kumho công bố công nghệ theo model, nhưng size chart và nhãn EU khác nhau theo thị trường. Hồ sơ này không thay thế thông số sidewall của SKU cụ thể.",
+      "sources": [
+        {
+          "label": "Kumho Australia — PorTran KC53",
+          "url": "https://www.kumho.com.au/tyres/light-commercial/portran-kc53/",
+          "supports": "Nguồn chính cho thiết kế lốp van thương mại, bản gai rib, center rib, rãnh thoát nước, multi-pitch và tối ưu void."
+        },
+        {
+          "label": "Kumho New Zealand — PorTran KC53",
+          "url": "https://www.kumhotyres.co.nz/tyres/commercial/kc53",
+          "supports": "Đối chiếu giải thích handling khô/ướt, aquaplaning, low rolling resistance và mileage."
+        },
+        {
+          "label": "Kumho Việt Nam — danh mục lốp tải nhẹ PorTran",
+          "url": "https://www.kumhotire.com/vn/tire/list.do?menuCd=MN000954",
+          "supports": "Xác nhận KC53 được Kumho Việt Nam xếp trong danh mục lốp xe thương mại/tải nhẹ; không dùng làm bằng chứng cho cấu trúc chi tiết."
+        },
+        {
+          "label": "Kumho EU Tyre Label — PorTran KC53",
+          "url": "https://www.kumho-eu-tyre-label.eu/en/our-tyres/KC53-170.html",
+          "supports": "Đối chiếu một số SKU/size và nhãn EU theo từng biến thể; nhãn không đại diện cho mọi size KC53."
+        }
+      ],
+      "cardHighlights": [
+        "Solid centre rib · wide grooves",
+        "Multi-pitch · low rolling resistance"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "MAJESTY 9 SOLUS TA91 EV",
+        "MAJESTY9 TA91 EV",
+        "TA91 EV"
+      ],
+      "requiredIdentityStrings": [
+        "EV"
+      ],
+      "title": "Kumho Majesty 9 Solus TA91 EV · lốp touring cho xe điện",
+      "badge": "MAJESTY 9 TA91 EV · EV TOURING",
+      "segment": "Lốp touring/comfort cho xe điện, theo cấu hình size EV",
+      "summary": "TA91 EV được Kumho định vị cho xe điện với mô-men xoắn cao và tải lớn hơn, đồng thời tập trung độ êm, wet/dry grip, độ mòn và giảm cộng hưởng tiếng ồn.",
+      "designIntent": "Phiên bản EV-specific của Majesty 9, không đồng nhất với mọi bản TA91 hoặc lốp Majesty truyền thống. Kumho mô tả mục tiêu tăng grip, wear resistance và ổn định dưới đặc tính mô-men xoắn/tải của xe điện.",
+      "points": [
+        "Advanced silica tread compound được hãng liên hệ với grip và wear resistance dưới tải mô-men xoắn EV.",
+        "Mẫu gai bất đối xứng, multi-pitch và 3D interlocking sipes nhằm giảm ồn đồng thời hỗ trợ handling/braking.",
+        "Cấu trúc cường lực và tối ưu hông nhằm cải thiện độ đồng đều footprint cho braking/handling.",
+        "K-Silent dùng foam polyurethane giảm cộng hưởng, nhưng chỉ trang bị ở một số kích thước được chỉ định."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Hợp chất EV",
+          "title": "Advanced silica tread compound",
+          "mechanism": "Kumho mô tả hợp chất silica nâng grip và khả năng chống mòn dưới mô-men xoắn cao của EV.",
+          "practicalMeaning": "Không mặc định mọi lốp ghi EV đều có cùng compound; phải xác nhận đúng TA91 EV và size."
+        },
+        {
+          "system": "Độ ồn",
+          "title": "Multi-pitch · 3D interlocking sipes",
+          "mechanism": "Các bước khối gai thay đổi giảm sự lặp lại của xung lực/âm thanh; sipe 3D đan khóa giúp giữ độ cứng khối gai khi chịu lực phanh và lực ngang.",
+          "practicalMeaning": "Mục tiêu là giảm noise mà không làm mất quá nhiều độ cứng gai; không phải bằng chứng về một trị số dB cho tất cả size."
+        },
+        {
+          "system": "Ổn định thân lốp",
+          "title": "High-strength structure · sidewall optimisation",
+          "mechanism": "Kumho mô tả kết cấu cường lực và hông tối ưu để làm footprint đồng đều hơn dưới mô-men và tải cao của xe điện.",
+          "practicalMeaning": "Không suy luận chỉ số tải cao hơn ngoài LI ghi trên đúng size; tải xe vẫn phải tuân thủ giới hạn lốp/xe."
+        },
+        {
+          "system": "Foam tiêu âm",
+          "title": "K-Silent polyurethane foam",
+          "mechanism": "Vật liệu polyurethane gắn bên trong khoang lốp hấp thụ một phần cộng hưởng không khí trong lốp.",
+          "practicalMeaning": "Kumho ghi rõ chỉ có ở một số size. Không được kết luận mọi TA91 EV hoặc TA91 thường đều có foam; kiểm tra mã size và marking cụ thể."
+        }
+      ],
+      "useProfile": [
+        "Xe điện passenger/CUV có size TA91 EV được nhà sản xuất xe chấp thuận",
+        "Người ưu tiên độ êm, noise refinement và cân bằng wet/dry grip"
+      ],
+      "tradeoffsAndLimits": [
+        "Không áp dụng hồ sơ EV này cho tên XL TA91 nếu dữ liệu không có marker EV hoặc không có xác nhận SKU từ catalogue hãng.",
+        "Foam K-Silent chỉ hiện diện trên một số size; không suy ra từ tên model đơn lẻ.",
+        "Tuyên bố EV-specific không làm tăng payload cho phép của xe và không thay thế LI/áp suất khuyến nghị."
+      ],
+      "fitmentChecks": [
+        "Xác minh chính xác phiên bản TA91 EV và size được hãng xe chấp thuận; không tự thay TA91 thường bằng TA91 EV hoặc ngược lại.",
+        "Kiểm tra có K-Silent foam ở đúng size bằng catalogue/nhãn SKU thay vì suy từ tên pattern.",
+        "Đọc LI/SI, XL và pressure requirement riêng cho xe điện; không tăng áp suất hoặc tải theo suy đoán."
+      ],
+      "variantScope": "Cổng khớp yêu cầu marker EV. Không gán cho các bản TA91 không ghi EV; không gán foam K-Silent cho mọi size TA91 EV.",
+      "evidenceNote": "Hồ sơ sử dụng tài liệu Kumho Australia/USA và báo cáo doanh nghiệp. Danh mục size/foam có thể thay đổi theo thị trường; nguồn hãng Australia liệt kê 255/45R19 104V và các size khác theo phiên bản.",
+      "sources": [
+        {
+          "label": "Kumho Australia — Majesty 9 Solus TA91 EV",
+          "url": "https://kumho.com.au/tyres/passenger/majesty-9-solus-ta91-ev/",
+          "supports": "Nguồn chính cho advanced silica compound, asymmetric tread, multi-pitch, 3D interlocking sipes, high-strength structure, sidewall optimization và K-Silent foam (chỉ một số size)."
+        },
+        {
+          "label": "Kumho Australia — EV-specific tyre range announcement (2 July 2026)",
+          "url": "https://www.kumho.com.au/news-media/news/kumho-answers-the-growing-demand-for-electric-vehicles-withev-specific-tyre-range",
+          "supports": "Nêu TA91 EV là lốp touring/comfort cho xe điện và giải thích mục tiêu độ êm, grip, wear và đặc tính moment xoắn."
+        },
+        {
+          "label": "Kumho Tire USA — Majesty 9 EV TA91",
+          "url": "https://kumhotireusa.com/tires/majesty-9-ev-ta91",
+          "supports": "Đối chiếu định vị EV passenger/CUV touring, K-Silent và thông tin tính năng theo thị trường Mỹ."
+        },
+        {
+          "label": "Kumho Tire — Annual Report 2023, EV product development",
+          "url": "https://www.kumhotire.com/fileViewer/pdf/1719964348760_2811983050257807492/attr/company/2023%20Annual%20Report%28EN%29.pdf#page=27",
+          "supports": "Nguồn doanh nghiệp về mục tiêu tối ưu low rolling resistance, tải, phản hồi và wear cho mẫu EV; không thay thế bảng thông số từng size."
+        }
+      ],
+      "cardHighlights": [
+        "Advanced silica · EV carcass",
+        "K-Silent foam · selected sizes"
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PRIMACY 3"
+      ],
+      "requiredIdentityStrings": [
+        "ZP"
+      ],
+      "title": "Michelin Primacy 3 ZP · hồ sơ phiên bản run-flat",
+      "badge": "PRIMACY 3 ZP · ZERO PRESSURE",
+      "segment": "Lốp passenger touring, biến thể run-flat ZP",
+      "summary": "Với marking ZP, Michelin xác định đây là lốp run-flat Zero Pressure: thành bên được gia cường để hỗ trợ tải xe trong thời gian giới hạn sau khi mất áp suất. Tài liệu hiện có không đủ để xác nhận compound hoặc thiết kế gai riêng của từng mã Primacy 3 ZP.",
+      "designIntent": "Lớp công nghệ được xác minh ở cấp run-flat marking, không phải nghiên cứu toàn bộ thiết kế gai Primacy 3. MOE, nếu có trên lốp, là định danh Mercedes-Benz Original Extended cho ứng dụng được Mercedes chấp thuận; không phải tên một compound Michelin.",
+      "points": [
+        "Michelin mô tả lốp run-flat self-supporting bằng hông gia cường, giúp giữ khả năng nâng đỡ xe và cho phép di chuyển có giới hạn sau khi mất áp.",
+        "Michelin dùng marking ZP (Zero Pressure) hoặc EMT để nhận diện các lốp run-flat của hãng.",
+        "Mercedes định nghĩa MOE là Mercedes-Benz Original Extended và ghi rõ là run-flat tyre chỉ cho một số bánh/cấu hình nhất định."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Hỗ trợ khi mất áp",
+          "title": "Self-supporting reinforced sidewall",
+          "mechanism": "Khi áp suất mất, hông lốp được gia cường chịu một phần biến dạng/tải trọng để lốp còn duy trì khả năng vận hành khẩn cấp trong giới hạn nhà sản xuất.",
+          "practicalMeaning": "Khả năng này giúp tiếp cận điểm sửa chữa; không biến lốp thành puncture-proof và không cho phép tiếp tục hành trình bình thường."
+        },
+        {
+          "system": "Nhận diện Michelin",
+          "title": "ZP · Zero Pressure / EMT",
+          "mechanism": "Đây là marking dùng để nhận diện run-flat theo cách đặt tên Michelin. Marking của các hãng khác có thể khác.",
+          "practicalMeaning": "Đối chiếu sidewall thực tế. Không dựa vào mô tả người bán hoặc hình ảnh catalogue để xác nhận một lốp là run-flat."
+        },
+        {
+          "system": "Homologation OE",
+          "title": "MOE · Mercedes-Benz Original Extended",
+          "mechanism": "Mercedes phân biệt MO (Mercedes-Benz Original) và MOE (Mercedes-Benz Original Extended); MOE gắn với lốp run-flat được thích ứng và phê duyệt cho một số xe/bánh cụ thể.",
+          "practicalMeaning": "MOE không tự động có nghĩa phù hợp mọi xe Mercedes. Phải đối chiếu model xe, kích thước, hệ thống TPMS/cảnh báo áp suất và manual tương ứng."
+        }
+      ],
+      "useProfile": [
+        "Chỉ dùng như giải thích marking đối với các sản phẩm Primacy 3 có ZP; không áp dụng cho Primacy 3 ST tiêu chuẩn.",
+        "Xe vốn được phê duyệt run-flat và có hệ thống cảnh báo/giám sát áp suất phù hợp."
+      ],
+      "tradeoffsAndLimits": [
+        "Không đưa ra khoảng cách hay tốc độ limp-home cố định cho Primacy 3 ZP vì giới hạn phụ thuộc xe, tải, nhiệt độ, mặt đường, tình trạng hư hỏng và tài liệu cụ thể.",
+        "MOE là homologation/định danh OE của Mercedes, không phải bằng chứng độc lập về công nghệ gai Michelin hoặc bảo đảm lắp được trên mọi Mercedes.",
+        "Run-flat không có nghĩa chống thủng; hư hỏng hông, nứt, va đập hoặc cấu trúc hỏng có thể khiến không được chạy tiếp."
+      ],
+      "fitmentChecks": [
+        "Xác nhận đúng sidewall ZP/EMT và đúng chỉ số tải/tốc độ; profile này không thay thế catalogue Primacy 3 theo SKU.",
+        "Với marker MOE, đối chiếu chính xác cỡ lốp và xe được Mercedes chấp thuận; giữ TPMS/cảnh báo áp suất hoạt động.",
+        "Sau cảnh báo mất áp suất, giảm tốc, tránh đánh lái/phanh đột ngột và làm theo manual của xe; không áp con số khoảng cách từ mẫu xe khác."
+      ],
+      "variantScope": "Cổng khớp yêu cầu ZP. Không gán cho Primacy 3 ST không có ZP, Primacy 4 MO, Primacy SUV hoặc các sản phẩm khác chỉ cùng họ Primacy.",
+      "evidenceNote": "Nguồn Michelin xác nhận nguyên lý ZP/EMT ở cấp công nghệ run-flat; Mercedes xác nhận ý nghĩa MOE ở cấp homologation. Nguồn đã khảo sát không xác nhận công thức hoặc cấu trúc tread riêng cho mỗi SKU Primacy 3 ZP.",
+      "sources": [
+        {
+          "label": "Michelin Middle East — run-flat tyre technology and ZP/EMT markings",
+          "url": "https://middle-east.michelin.com/en/auto/advice/tyre-basics/runflat-tyres",
+          "supports": "Michelin xác định sidewall gia cường và các mã ZP/EMT trên lốp Michelin; khoảng cách/tốc độ khẩn cấp phụ thuộc tải, nhiệt độ, đường và model."
+        },
+        {
+          "label": "Michelin UK — run-flat tyre FAQ",
+          "url": "https://www.michelin.co.uk/auto/advice/tyre-basics/runflat-tyres",
+          "supports": "Đối chiếu nguyên lý self-supporting sidewall, giới hạn lái sau khi mất áp và các biến thể mã run-flat."
+        },
+        {
+          "label": "Mercedes-Benz — Owner’s Manual: notes on selecting and replacing tyres",
+          "url": "https://www.mercedes-benz.co.uk/passengercars/services/manuals.html/e-class-estate-2020-04-s213-mbux/wheel-change/notes-on-selecting-fitting-and-replacing-tyres",
+          "supports": "Định nghĩa MO/MOE; MOE là Mercedes-Benz Original Extended, chỉ các lốp run-flat và chỉ trên một số bánh; yêu cầu dùng cỡ/loại được Mercedes chấp thuận."
+        },
+        {
+          "label": "Mercedes-Benz — MOExtended tyre instructions, 2026 CLA manual",
+          "url": "https://www.mercedes-benz.co.uk/vans/services/manuals.html/cla-saloon-2026-09-c174-mbux/flat-tyre/notes-on-moextended-tyres-run-flat-tyres",
+          "supports": "Nêu điều kiện TPMS, giới hạn emergency mode và cảnh báo handling; thông số theo đúng manual xe, không áp dụng đại trà cho Primacy 3 ZP."
+        }
+      ],
+      "cardHighlights": [
+        "ZP · reinforced run-flat sidewall",
+        "MOE · Mercedes OE approval"
+      ]
     }
   ],
   "ratingReferences": [
@@ -1760,5 +2339,11 @@
       "label": "Michelin — bảng quy đổi Load Index / Speed Rating và điều kiện áp suất",
       "url": "https://www.michelin.co.uk/auto/advice/tyre-basics/tyre-load-rating-speed-rating"
     }
-  ]
+  ],
+  "researchMetadata": {
+    "lastResearchedAt": "2026-12-28",
+    "expandedModelProfiles": 6,
+    "researchBatch": "Model-level research batch 1",
+    "note": "Deep model analysis is published only where sources support mechanism and scope. OE/EV/run-flat variants use explicit identity gates."
+  }
 }
