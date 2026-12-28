@@ -125,6 +125,22 @@ const technologyProfile = technicalReference.profiles.find((profile) =>
   (!profile.requiredIdentityStrings?.length || profile.requiredIdentityStrings.every((required) => productIdentity.includes(required.toUpperCase()))) &&
   (!profile.exactTireSizes?.length || profile.exactTireSizes.includes(normalizedTireSize))
 );
+type TireTechnologyDetails = {
+  segment?: string;
+  designIntent?: string;
+  engineeringBreakdown?: Array<{
+    system: string;
+    title: string;
+    mechanism: string;
+    practicalMeaning?: string;
+  }>;
+  useProfile?: string[];
+  tradeoffsAndLimits?: string[];
+  fitmentChecks?: string[];
+  variantScope?: string;
+  sources?: Array<{ label: string; url: string; supports?: string }>;
+};
+const technologyDetails = technologyProfile as unknown as TireTechnologyDetails | undefined;
 const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as Record<string, { tubeless?: boolean }>;
 const verifiedSkuFacts = verifiedSkuFactsBySku[String(product.sku || '').toUpperCase()] ?? {};
 const tubelessConfirmed = product.tubeless === true || (product.tubeless == null && verifiedSkuFacts.tubeless === true);
@@ -297,10 +313,69 @@ const jsonLd = {
         <h3 id="ts-technology-title">{technologyProfile?.title || 'Công nghệ riêng của model chưa có tài liệu xác nhận'}</h3>
         <p>{technologyProfile?.summary || 'LOSTPROJECT chưa có nguồn kỹ thuật từ nhà sản xuất để xác nhận công nghệ hợp chất cao su, cấu trúc lớp bố/đai hoặc thiết kế gai riêng cho model này. Không suy diễn công nghệ từ tên thương hiệu.'}</p>
         {technologyProfile && <ul>{technologyProfile.points.map((point) => <li>{point}</li>)}</ul>}
+        {technologyDetails?.designIntent && (
+          <div class="ts-tech-intro">
+            <div>
+              <span>DESIGN INTENT</span>
+              <strong>Định hướng thiết kế</strong>
+            </div>
+            <p>{technologyDetails.designIntent}</p>
+            {technologyDetails.segment && <small>{technologyDetails.segment}</small>}
+          </div>
+        )}
+        {technologyDetails?.engineeringBreakdown?.length && (
+          <div class="ts-tech-engineering">
+            <header>
+              <span>ENGINEERING / MECHANISM</span>
+              <h4>Phân tích cơ chế kỹ thuật</h4>
+              <p>Diễn giải theo tài liệu của nhà sản xuất; phần “ý nghĩa thực tế” là cách đọc kỹ thuật, không phải kết quả thử nghiệm độc lập.</p>
+            </header>
+            <div class="ts-tech-engineering-grid">
+              {technologyDetails.engineeringBreakdown.map((item, index) => (
+                <article class="ts-tech-engineering-item">
+                  <span class="ts-tech-index">{String(index + 1).padStart(2, '0')} / {item.system}</span>
+                  <h5>{item.title}</h5>
+                  <p>{item.mechanism}</p>
+                  {item.practicalMeaning && <p class="ts-tech-implication"><strong>Ý nghĩa khi sử dụng:</strong> {item.practicalMeaning}</p>}
+                </article>
+              ))}
+            </div>
+          </div>
+        )}
+        {(technologyDetails?.useProfile?.length || technologyDetails?.tradeoffsAndLimits?.length || technologyDetails?.fitmentChecks?.length) && (
+          <div class="ts-tech-lists">
+            {technologyDetails?.useProfile?.length && (
+              <section>
+                <h4>Ứng dụng phù hợp theo định hướng thiết kế</h4>
+                <ul>{technologyDetails.useProfile.map((item) => <li>{item}</li>)}</ul>
+              </section>
+            )}
+            {technologyDetails?.tradeoffsAndLimits?.length && (
+              <section>
+                <h4>Đánh đổi và giới hạn cần hiểu đúng</h4>
+                <ul>{technologyDetails.tradeoffsAndLimits.map((item) => <li>{item}</li>)}</ul>
+              </section>
+            )}
+            {technologyDetails?.fitmentChecks?.length && (
+              <section>
+                <h4>Điểm cần kiểm tra trước khi chọn/lắp</h4>
+                <ul>{technologyDetails.fitmentChecks.map((item) => <li>{item}</li>)}</ul>
+              </section>
+            )}
+          </div>
+        )}
+        {technologyDetails?.variantScope && (
+          <p class="ts-tech-scope"><strong>Phạm vi khớp biến thể:</strong> {technologyDetails.variantScope}</p>
+        )}
         <p class="ts-technology-evidence">{technologyProfile?.evidenceNote || 'Hồ sơ sẽ được bổ sung khi có catalogue hoặc tài liệu kỹ thuật chính thức đúng model/mã gai.'}</p>
         {technologyProfile && <div class="ts-technology-sources">
-          <strong>Nguồn công nghệ của nhà sản xuất</strong>
-          {technologyProfile.sources.map((source) => <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a>)}
+          <strong>Nguồn công nghệ và phạm vi chứng cứ</strong>
+          {(technologyDetails?.sources ?? []).map((source) => (
+            <div class="ts-source-item">
+              <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a>
+              {source.supports && <small>{source.supports}</small>}
+            </div>
+          ))}
         </div>}
         <div class="ts-technology-sources ts-rating-sources">
           <strong>Chuẩn đọc chỉ số LI / SI</strong>
