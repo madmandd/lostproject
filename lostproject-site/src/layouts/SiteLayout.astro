@@ -516,6 +516,8 @@ const resolvedSocialDescription = socialDescription ?? description;
         root.dataset.catalogReady = 'true';
 
         const queryInput = root.querySelector('[data-catalog-query]');
+        const requestedCatalogQuery = new URLSearchParams(window.location.search).get('q');
+        if (queryInput && requestedCatalogQuery) queryInput.value = requestedCatalogQuery;
         const brandSelect = root.querySelector('[data-catalog-brand]');
         const widthSelect = root.querySelector('[data-catalog-width]');
         const aspectSelect = root.querySelector('[data-catalog-aspect]');

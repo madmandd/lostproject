@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const root = path.resolve('dist');
 const required = [
-  'index.html','tires/index.html','tires/brands/index.html',
+  'index.html','tires/index.html','tires/catalog/index.html','tires/brands/index.html','tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
   'tires/brands/michelin/index.html','tires/brands/bridgestone/index.html','tires/brands/continental/index.html','tires/brands/goodyear/index.html','tires/brands/pirelli/index.html','tires/brands/hankook/index.html','tires/brands/kumho/index.html','tires/brands/yokohama/index.html',
   'autocare/services/detail-wash/index.html','autocare/services/interior-care/index.html','autocare/services/paint-correction/index.html','autocare/services/paint-protection/index.html','autocare/services/wheel-and-tire-care/index.html',
   'maintenance/services/engine-oil/index.html','maintenance/services/filters/index.html','maintenance/services/general-inspection/index.html',
@@ -167,6 +167,7 @@ if (catalogErrors.length) {
 }
 const tireCatalogPage = fs.readFileSync(path.join(root, 'tires/index.html'), 'utf8');
 const tireCatalogClient = fs.readFileSync(path.resolve('src/layouts/SiteLayout.astro'), 'utf8');
+const tireLibrarySource = fs.readFileSync(path.resolve('src/pages/tires/catalog.astro'), 'utf8');
 const tireCatalogUiChecks = [
   ['size type filter', tireCatalogPage.includes('data-catalog-size-type')],
   ['stock state filter', tireCatalogPage.includes('data-catalog-stock')],
@@ -259,6 +260,12 @@ const cssFiles=fs.existsSync(cssDir)?fs.readdirSync(cssDir).filter(n=>n.endsWith
 const css=cssFiles.map(n=>fs.readFileSync(path.join(cssDir,n),'utf8')).join('\n');
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 const knowledgeLanding=fs.readFileSync(path.join(root,'knowledge/index.html'),'utf8');
+const tireLibraryPage=fs.readFileSync(path.join(root,'tires/catalog/index.html'),'utf8');
+const tireStoreSource=fs.readFileSync(path.resolve('src/components/TireProductGrid.astro'),'utf8');
+const tireDetailSource=fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'),'utf8');
+const tireStorePage=fs.readFileSync(path.join(root,'tires/index.html'),'utf8');
+const tireProductDirs=fs.readdirSync(path.join(root,'tires'),{withFileTypes:true}).filter((entry)=>entry.isDirectory()&&!['brands','catalog'].includes(entry.name));
+const tireSampleDetail=fs.readFileSync(path.join(root,'tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html'),'utf8');
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 const sitemapCount=(sitemap.match(/<loc>/g)??[]).length;
 const canonicalMissing=htmlFiles.filter(file=>file.endsWith('404.html')?false:!(/rel="canonical"/.test(fs.readFileSync(file,'utf8'))));
@@ -283,6 +290,12 @@ const checks=[
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
+ ['separate tire reference library page references v2 R2 data and remains non-commercial',tireLibraryPage.includes('data-tire-library')&&tireLibraryPage.includes('lostproject-tire-library-v2.json.gz')&&tireLibraryPage.includes('REFERENCE DATA')&&tireLibraryPage.includes('760 sản phẩm')],
+ ['tire ecommerce catalogue includes filters, real product links and explicit unverified-price status',tireStoreSource.includes('data-tire-store')&&tireStoreSource.includes('data-store-brand-select')&&tireStoreSource.includes('data-store-query')&&tireStoreSource.includes('getTireProductPath')&&tireStorePage.includes('Chưa có giá xác minh')&&tireStorePage.includes('Danh mục lốp ô tô')],
+ ['924 individual static tire detail pages render multi-image galleries and Product structured data',tireProductDirs.length===924&&tireSampleDetail.includes('data-tire-product-detail')&&tireSampleDetail.includes('data-gallery-thumb')&&tireSampleDetail.includes('"@type":"Product"')&&tireDetailSource.includes('getStaticPaths')],
+ ['tire product details do not invent price or inventory claims',tireSampleDetail.includes('Chưa có giá xác minh')&&tireSampleDetail.includes('Tồn kho: chưa có dữ liệu')&&!tireSampleDetail.includes('MUA NGAY')&&!tireSampleDetail.includes('Add to cart')],
+ ['tire library preserves source folder, original image paths and exact R2 object keys',tireLibrarySource.includes('source_folder_path')&&tireLibrarySource.includes('source_original_relative_path')&&tireLibrarySource.includes('target_public_path')&&tireLibrarySource.includes('schema_version) !== 2')],
+ ['OTOTA price lookup links carry a prefilled query into the existing tyre catalogue',tireLibrarySource.includes('/lostproject/tires/?q=')&&tireCatalogClient.includes('requestedCatalogQuery')],
  ['catalog records have validated brand, size-format and stock fields',catalogErrors.length===0&&[...catalogSizeTypeCounts.values()].reduce((sum,count)=>sum+count,0)===(tireCatalog.products||[]).length],
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];

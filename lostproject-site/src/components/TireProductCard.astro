@@ -1,0 +1,64 @@
+---
+import {
+  getTireImageUrl,
+  getTirePriceLookupHref,
+  getTireProductPath,
+  type TireProduct,
+} from '../data/tire-library';
+
+interface Props {
+  product: TireProduct;
+  assetBaseUrl: string;
+  base: string;
+  coveredBrands: string[];
+  index?: number;
+}
+
+const { product, assetBaseUrl, base, coveredBrands, index = 0 } = Astro.props;
+const images = [...product.images].sort((a, b) => a.display_order - b.display_order);
+const primaryImage = images.find((image) => image.display_order === 1) ?? images[0];
+const primaryUrl = getTireImageUrl(assetBaseUrl, primaryImage);
+const productHref = base + getTireProductPath(product);
+const priceLookupHref = getTirePriceLookupHref(product, base, coveredBrands);
+const loadIndex = [product.load_index, product.secondary_load_index].filter((value) => value !== null && value !== undefined && value !== '');
+const loadSpeed = loadIndex.length
+  ? 'LI ' + loadIndex.join('/') + (product.speed_symbol || '')
+  : product.speed_symbol
+    ? 'SI ' + product.speed_symbol
+    : '';
+---
+<article class="ts-product-card" data-product-id={product.id}>
+  <a class="ts-product-media" href={productHref} aria-label={'Xem chi tiết ' + product.name}>
+    {primaryUrl && <img src={primaryUrl} alt={product.name + ' – ảnh lốp tham chiếu'} loading={index < 4 ? 'eager' : 'lazy'} decoding="async" />}
+    <span class="ts-photo-count">{product.image_count} ẢNH</span>
+    {product.review_required && <span class="ts-review-flag">CẦN RÀ SOÁT</span>}
+  </a>
+  <div class="ts-product-body">
+    <div class="ts-product-brand-row">
+      <span class={'ts-brand-badge ts-brand-' + product.brand_id}>{product.brand_name}</span>
+      <span class="ts-product-reference">MẪU THAM CHIẾU</span>
+    </div>
+    <h3><a href={productHref}>{product.name}</a></h3>
+    <div class="ts-product-specs">
+      <strong>{product.tire_size || 'Chưa xác định cỡ lốp'}</strong>
+      {loadSpeed && <span>{loadSpeed}</span>}
+      {product.rim_diameter_in && <span>Mâm R{product.rim_diameter_in}</span>}
+      {product.xl && <span>XL</span>}
+      {product.run_flat && <span>Run-flat</span>}
+    </div>
+    <div class="ts-product-commerce">
+      <div>
+        <strong>Chưa có giá xác minh</strong>
+        <small>Giá và tồn kho chưa được cung cấp</small>
+      </div>
+      <span class="ts-image-count-label">{product.image_count} ảnh</span>
+    </div>
+    <div class="ts-product-actions">
+      <a class="ts-detail-link" href={productHref}>XEM CHI TIẾT <span>↗</span></a>
+      {priceLookupHref
+        ? <a class="ts-price-link" href={priceLookupHref}>TRA GIÁ THAM KHẢO</a>
+        : <span class="ts-no-price-link">CHƯA CÓ NGUỒN GIÁ</span>}
+    </div>
+    {product.sku && <p class="ts-product-sku">SKU THAM CHIẾU · {product.sku}</p>}
+  </div>
+</article>

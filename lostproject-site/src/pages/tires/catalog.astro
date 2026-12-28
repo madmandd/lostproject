@@ -1,0 +1,356 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import SectionIntro from '../../components/SectionIntro.astro';
+
+const canonical = 'https://madmandd.github.io/lostproject/tires/catalog/';
+const dataUrl = 'https://pub-c6b367d25956410cb059bef089e610a5.r2.dev/assets/data/lostproject-tire-library-v2.json.gz';
+const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích thước và mã sản phẩm. Dữ liệu giá và tồn kho không được cung cấp; thông số cần đối chiếu trước khi lựa chọn.';
+---
+<SiteLayout
+  title="Thư viện lốp ô tô theo thương hiệu và kích thước | LOSTPROJECT"
+  description={description}
+  canonical={canonical}
+  image="assets/images/tires/tires-stack.webp"
+  imageAlt="Các lốp ô tô được xếp chồng trong khu vực kỹ thuật"
+  socialTitle="Thư viện lốp ô tô | LOSTPROJECT"
+  socialDescription={description}
+>
+  <div class="page-wrap tire-page tl-page" data-tire-library data-catalog-url={dataUrl} data-page-size="24">
+    <SectionIntro
+      eyebrow="01 / TIRES · IMAGE LIBRARY"
+      title="Thư viện lốp.<br/><em>Tra cứu bằng dữ liệu.</em>"
+      description="Thư viện tham chiếu gồm tên sản phẩm, thương hiệu, kích thước và bộ ảnh riêng. Dùng để nhận diện, đối chiếu sản phẩm; không thay thế việc xác nhận thông số trên thành lốp và hướng dẫn của nhà sản xuất xe."
+      image="assets/images/tires/tires-stack.webp"
+      imageAlt="Các lốp ô tô được xếp chồng, nhìn rõ hoa lốp và thành lốp"
+    />
+    <nav class="tire-quick-nav" aria-label="Điều hướng khu vực lốp">
+      <a href="/lostproject/tires/">Tổng quan lốp <span>01</span></a>
+      <a href="/lostproject/tires/catalog/" aria-current="page">Thư viện sản phẩm <span>02</span></a>
+      <a href="/lostproject/knowledge/tires/">Kiến thức lốp <span>03</span></a>
+    </nav>
+    <section class="content-panel tl-panel" aria-labelledby="tl-title">
+      <header class="tl-heading">
+        <div>
+          <p class="eyebrow">PRODUCT REFERENCE / CLOUDFLARE R2</p>
+          <h2 id="tl-title">Danh mục sản phẩm và bộ ảnh</h2>
+          <p>Tra cứu theo tên, SKU, thương hiệu hoặc thông số. Mỗi sản phẩm có một bộ ảnh riêng được phân phối từ Cloudflare R2.</p>
+        </div>
+        <span class="tl-source">REFERENCE DATA · KHÔNG PHẢI TỒN KHO</span>
+      </header>
+      <div class="tl-stats" aria-live="polite">
+        <article><span>SẢN PHẨM</span><strong data-tl-products>924</strong><small>Hồ sơ tham chiếu</small></article>
+        <article><span>THƯƠNG HIỆU</span><strong data-tl-brands>7</strong><small>Có sản phẩm trong bộ dữ liệu</small></article>
+        <article><span>ẢNH WEBP</span><strong data-tl-images>6.235</strong><small>Lưu trữ trên Cloudflare R2</small></article>
+        <article><span>CẦN RÀ SOÁT</span><strong data-tl-review>80</strong><small>Được gắn cờ kiểm tra</small></article>
+      </div>
+      <aside class="tl-notice" role="note">
+        <strong>Giới hạn dữ liệu</strong>
+        <p>Hồ sơ nhập hiện có 0/924 giá bán đã xác minh. Nguồn tham khảo OTOTA độc lập có 767 sản phẩm, trong đó 760 sản phẩm có giá, nhưng chỉ gồm Bridgestone, Kumho và Michelin; feed không có SKU để ghép tự động. Nút tra giá chỉ mở tìm kiếm theo thương hiệu + cỡ lốp; cần đối chiếu model, LI/SI và trang nguồn trước khi dùng giá. Không suy diễn tồn kho hoặc khả năng tương thích.</p>
+      </aside>
+      <div class="tl-filters" aria-label="Bộ lọc thư viện lốp">
+        <label class="tl-search"><span>Tìm sản phẩm</span><input type="search" data-tl-query placeholder="Tên lốp, SKU, kích thước…" autocomplete="off" /></label>
+        <label><span>Thương hiệu</span><select data-tl-brand><option value="">Tất cả thương hiệu</option></select></label>
+        <label><span>Chiều rộng</span><select data-tl-width><option value="">Tất cả</option></select></label>
+        <label><span>Tỷ lệ hông</span><select data-tl-aspect><option value="">Tất cả</option></select></label>
+        <label><span>Đường kính mâm</span><select data-tl-rim><option value="">Tất cả</option></select></label>
+        <label><span>Trạng thái rà soát</span><select data-tl-review-filter><option value="all">Tất cả hồ sơ</option><option value="review">Cần rà soát</option><option value="clear">Chưa gắn cờ</option></select></label>
+        <label><span>Sắp xếp</span><select data-tl-sort><option value="brand">Thương hiệu A–Z</option><option value="name">Tên A–Z</option><option value="size">Kích thước</option></select></label>
+        <button type="button" data-tl-reset>Đặt lại bộ lọc</button>
+      </div>
+      <div class="tl-price-coverage" data-tl-price-coverage role="note"></div>
+      <div class="tl-results-head"><p data-tl-status aria-live="polite">Đang tải thư viện sản phẩm…</p><span>R2 · WEBP</span></div>
+      <div class="tl-grid" data-tl-grid aria-live="polite" aria-busy="true"></div>
+      <div class="tl-empty" data-tl-empty hidden><strong>Không tìm thấy sản phẩm phù hợp.</strong><span>Thử bỏ bớt bộ lọc hoặc tìm bằng một phần SKU/kích thước.</span></div>
+      <nav class="tl-pagination" data-tl-pagination aria-label="Phân trang thư viện" hidden>
+        <button type="button" data-tl-prev disabled>← Trang trước</button><span data-tl-page>Trang 1</span><button type="button" data-tl-next>Trang sau →</button>
+      </nav>
+    </section>
+  </div>
+</SiteLayout>
+
+<script>
+  const text = (tag, className, value) => {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (value !== undefined) el.textContent = String(value ?? '');
+    return el;
+  };
+  const norm = (value) => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+  const fmt = (value) => new Intl.NumberFormat('vi-VN').format(Number(value || 0));
+
+  function initTireLibrary() {
+    const root = document.querySelector('[data-tire-library]');
+    if (!root || root.dataset.ready === 'yes') return;
+    root.dataset.ready = 'yes';
+
+    const q = root.querySelector('[data-tl-query]');
+    const brand = root.querySelector('[data-tl-brand]');
+    const width = root.querySelector('[data-tl-width]');
+    const aspect = root.querySelector('[data-tl-aspect]');
+    const rim = root.querySelector('[data-tl-rim]');
+    const review = root.querySelector('[data-tl-review-filter]');
+    const sort = root.querySelector('[data-tl-sort]');
+    const grid = root.querySelector('[data-tl-grid]');
+    const status = root.querySelector('[data-tl-status]');
+    const pagination = root.querySelector('[data-tl-pagination]');
+    const prev = root.querySelector('[data-tl-prev]');
+    const next = root.querySelector('[data-tl-next]');
+    const pageLabel = root.querySelector('[data-tl-page]');
+    const empty = root.querySelector('[data-tl-empty]');
+    const size = Number(root.dataset.pageSize || 24);
+    let data;
+    let products = [];
+    let page = 1;
+
+    const setOptions = (select, values, label, formatter = String) => {
+      const current = select.value;
+      select.replaceChildren(new Option(label, ''));
+      values.forEach((v) => select.add(new Option(formatter(v), String(v))));
+      if (values.some((v) => String(v) === current)) select.value = current;
+    };
+
+    const imageFor = (product, order) => (product.images || []).find((image) => Number(image.display_order) === Number(order)) || null;
+    const imgPath = (product, imageOrOrder) => {
+      const image = typeof imageOrOrder === 'object' ? imageOrOrder : imageFor(product, imageOrOrder);
+      const target = image?.target_public_path;
+      if (!target || !target.startsWith(data.asset_prefix)) return '';
+      return data.asset_base_url.replace(/\/+$/, '') + '/' + target.split('/').map(encodeURIComponent).join('/');
+    };
+
+    const cardFor = (p) => {
+      const card = text('article', 'tl-card');
+      const media = text('div', 'tl-media');
+      const imageCount = Number(p.image_count || 0);
+      const primaryImage = imageFor(p, 1);
+      if (imageCount > 0 && primaryImage && imgPath(p, primaryImage)) {
+        const img = text('img');
+        img.src = imgPath(p, primaryImage);
+        img.alt = (p.brand_name || '') + ' ' + (p.tire_size || '') + ' – ảnh tham chiếu';
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.onerror = () => { img.remove(); media.append(text('span','tl-missing','Ảnh chưa tải được')); };
+        media.append(img);
+        media.append(text('span','tl-image-tag','ẢNH 01 · ẢNH ĐẠI DIỆN DỰ KIẾN'));
+      } else media.append(text('span','tl-missing','Chưa có ảnh tham chiếu'));
+
+      const body = text('div','tl-body');
+      const badges = text('div','tl-badges');
+      badges.append(text('span','tl-brand tl-brand-' + p.brand_id,p.brand_name || 'Chưa rõ thương hiệu'));
+      if (p.review_required) badges.append(text('span','tl-review-badge','Cần rà soát'));
+      body.append(badges);
+      body.append(text('h3','tl-name',p.name || 'Sản phẩm lốp chưa có tên'));
+      const specs = text('div','tl-specs');
+      specs.append(text('span','tl-size',p.tire_size || 'Chưa phân tích được kích thước'));
+      const li = [p.load_index,p.secondary_load_index].filter((v) => v !== null && v !== undefined && v !== '');
+      if (li.length) specs.append(text('span','', 'LI ' + li.join('/') + (p.speed_symbol || '')));
+      if (p.rim_diameter_in) specs.append(text('span','', 'Mâm R' + p.rim_diameter_in));
+      body.append(specs);
+      const meta = text('div','tl-meta');
+      meta.append(text('span','',p.sku ? 'SKU ' + p.sku : 'Chưa có SKU'));
+      meta.append(text('span','',fmt(imageCount) + ' ảnh'));
+      body.append(meta);
+      const sourceFolder = [p.source_parent_brand_folder,p.source_folder_name].filter(Boolean).join('/');
+      body.append(text('p','tl-source-folder',sourceFolder ? 'FOLDER NGUỒN · ' + sourceFolder : 'Chưa có đường dẫn folder nguồn'));
+      body.append(text('p','tl-note','Giá và tồn kho của hồ sơ nhập chưa được xác minh.'));
+      const lookupBrands = new Set(['Bridgestone','Kumho','Michelin']);
+      if (lookupBrands.has(p.brand_name)) {
+        const lookup = text('a','tl-price-lookup','TÌM GIÁ THAM KHẢO TRÊN OTOTA ↗');
+        const lookupQuery = [p.brand_name,p.tire_size].filter(Boolean).join(' ');
+        lookup.href = '/lostproject/tires/?q=' + encodeURIComponent(lookupQuery) + '#san-pham';
+        body.append(lookup);
+        body.append(text('p','tl-price-note','Tìm theo hãng + cỡ lốp. Tự xác nhận model, LI/SI và biến thể trước khi dùng giá nguồn.'));
+      } else {
+        body.append(text('p','tl-price-note','Thương hiệu này chưa có trong snapshot giá OTOTA hiện tại.'));
+      }
+      if (p.review_required) body.append(text('p','tl-review-hint','Đối chiếu SKU và thông số với ảnh thực tế trước khi sử dụng dữ liệu.'));
+      card.append(media,body);
+
+      if (imageCount > 1) {
+        const details = text('details','tl-gallery');
+        details.append(text('summary','', 'Xem bộ ảnh (' + imageCount + ')'));
+        const images = text('div','tl-gallery-grid');
+        for (const imageMeta of (p.images || []).slice().sort((a,b) => a.display_order - b.display_order)) {
+          const imageUrl = imgPath(p,imageMeta);
+          if (!imageUrl) continue;
+          const item = text('div','tl-gallery-cell');
+          const a = text('a','tl-gallery-item');
+          a.href = imageUrl;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.setAttribute('aria-label','Mở ' + (imageMeta.source_filename || 'ảnh ' + imageMeta.display_order) + ' của ' + p.name);
+          const img = text('img');
+          img.src = imageUrl;
+          img.alt = p.name + ' – ảnh ' + imageMeta.display_order;
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          a.append(img);
+          item.append(a);
+          item.append(text('small','tl-gallery-caption',imageMeta.source_filename || 'Ảnh ' + imageMeta.display_order));
+          images.append(item);
+        }
+        details.append(images);
+        card.append(details);
+      }
+      return card;
+    };
+
+    const filtered = () => {
+      const query = norm(q.value);
+      const matches = products.filter((p) => {
+        const imageSearch = (p.images || []).flatMap((image) => [image.source_filename,image.source_original_relative_path,image.source_optimized_relative_path]);
+        const blob = norm([p.name,p.sku,...(p.sku_codes || []),p.brand_name,p.tire_size,p.tire_size_raw,p.id,p.load_index,p.speed_symbol,p.source_parent_brand_folder,p.source_folder_name,p.source_folder_path,p.designation_text_raw,...imageSearch].join(' '));
+        if (query && !blob.includes(query)) return false;
+        if (brand.value && p.brand_id !== brand.value) return false;
+        if (width.value && String(p.width ?? '') !== width.value) return false;
+        if (aspect.value && String(p.aspect_ratio ?? '') !== aspect.value) return false;
+        if (rim.value && String(p.rim_diameter_in ?? '') !== rim.value) return false;
+        if (review.value === 'review' && !p.review_required) return false;
+        if (review.value === 'clear' && p.review_required) return false;
+        return true;
+      });
+      if (sort.value === 'name') matches.sort((a,b) => a.name.localeCompare(b.name,'vi'));
+      else if (sort.value === 'size') matches.sort((a,b) => (Number(a.width)||0)-(Number(b.width)||0) || (Number(a.aspect_ratio)||0)-(Number(b.aspect_ratio)||0) || (Number(a.rim_diameter_in)||0)-(Number(b.rim_diameter_in)||0));
+      else matches.sort((a,b) => a.brand_name.localeCompare(b.brand_name,'vi') || a.name.localeCompare(b.name,'vi'));
+      return matches;
+    };
+
+    const render = () => {
+      if (!data) return;
+      const list = filtered();
+      const pages = Math.max(1,Math.ceil(list.length/size));
+      page = Math.min(page,pages);
+      grid.replaceChildren(...list.slice((page-1)*size,page*size).map(cardFor));
+      grid.setAttribute('aria-busy','false');
+      status.textContent = fmt(list.length) + ' / ' + fmt(products.length) + ' sản phẩm phù hợp';
+      empty.hidden = list.length !== 0;
+      pagination.hidden = list.length <= size;
+      prev.disabled = page <= 1;
+      next.disabled = page >= pages;
+      pageLabel.textContent = 'Trang ' + fmt(page) + ' / ' + fmt(pages);
+    };
+    const refresh = () => { page = 1; render(); };
+
+    [q,brand,width,aspect,rim,review,sort].forEach((el) => el.addEventListener(el === q ? 'input' : 'change',refresh));
+    root.querySelector('[data-tl-reset]').addEventListener('click',() => {
+      q.value = ''; [brand,width,aspect,rim].forEach((el) => { el.value = ''; });
+      review.value = 'all'; sort.value = 'brand'; refresh();
+    });
+    prev.addEventListener('click',() => { page = Math.max(1,page-1); render(); });
+    next.addEventListener('click',() => { page += 1; render(); });
+
+    fetch(root.dataset.catalogUrl,{headers:{Accept:'application/gzip'}})
+      .then(async (response) => {
+        if (!response.ok) throw new Error('Không tải được dữ liệu catalog (' + response.status + ').');
+        if (typeof DecompressionStream !== 'function') throw new Error('Trình duyệt không hỗ trợ giải nén gzip.');
+        const compressed = await response.arrayBuffer();
+        const stream = new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'));
+        return JSON.parse(await new Response(stream).text());
+      })
+      .then((json) => {
+        if (Number(json.schema_version) !== 2 || !Array.isArray(json.products)) throw new Error('Catalog schema v2 không hợp lệ.');
+        products = json.products;
+        if (!products.every((p) => p.source_folder_path && Array.isArray(p.images) && Number(p.image_count) === p.images.length)) throw new Error('Thiếu folder nguồn hoặc image mapping trong catalog.');
+        const targetPaths = products.flatMap((p) => p.images.map((image) => image.target_public_path));
+        if (targetPaths.length !== Number(json.summary?.image_count) || new Set(targetPaths).size !== targetPaths.length || targetPaths.some((path) => !path || !path.startsWith(json.asset_prefix))) throw new Error('Asset paths không duy nhất hoặc không khớp image manifest.');
+        if (products.length !== Number(json.summary?.product_count)) throw new Error('Số sản phẩm không khớp metadata.');
+        const images = products.reduce((sum,p) => sum + Number(p.image_count || 0),0);
+        if (images !== Number(json.summary?.image_count)) throw new Error('Số ảnh tham chiếu không khớp metadata.');
+        if (!Array.isArray(json.brands) || json.brands.length !== Number(json.summary?.brand_count)) throw new Error('Danh sách thương hiệu không khớp metadata.');
+        data = json;
+        root.querySelector('[data-tl-products]').textContent = fmt(json.summary.product_count);
+        root.querySelector('[data-tl-brands]').textContent = fmt(json.summary.brand_count);
+        root.querySelector('[data-tl-images]').textContent = fmt(json.summary.image_count);
+        root.querySelector('[data-tl-review]').textContent = fmt(json.summary.review_required_product_count);
+        const priceCoverage = root.querySelector('[data-tl-price-coverage]');
+        const priceSource = (json.price_lookup_sources || []).find((source) => source.name === 'OTOTA public tire catalogue');
+        if (priceCoverage && priceSource) priceCoverage.textContent = 'GIÁ NHẬP ĐÃ XÁC MINH: ' + fmt(json.summary.imported_product_prices_available) + '/' + fmt(json.summary.product_count) + ' hồ sơ. Nguồn tham khảo OTOTA: ' + fmt(priceSource.records_with_published_price) + '/' + fmt(priceSource.catalogue_records) + ' sản phẩm có giá · ' + priceSource.brands_covered.join(', ') + ' · snapshot ' + new Date(priceSource.snapshot_at).toLocaleDateString('vi-VN') + '. Không tự ghép giá vì nguồn không có SKU.';
+        setOptions(brand,json.brands.map((b) => b.brand_id),'Tất cả thương hiệu',(id) => json.brands.find((b) => b.brand_id === id)?.name || id);
+        setOptions(width,[...new Set(products.map((p) => p.width).filter((v) => v != null))].sort((a,b)=>a-b),'Tất cả');
+        setOptions(aspect,[...new Set(products.map((p) => p.aspect_ratio).filter((v) => v != null))].sort((a,b)=>a-b),'Tất cả',(v)=>v+'%');
+        setOptions(rim,[...new Set(products.map((p) => p.rim_diameter_in).filter((v) => v != null))].sort((a,b)=>a-b),'Tất cả',(v)=>'R'+v);
+        render();
+      })
+      .catch((error) => {
+        grid.setAttribute('aria-busy','false');
+        status.textContent = 'Không thể tải thư viện sản phẩm. Vui lòng thử tải lại trang.';
+        console.error('[LOSTPROJECT tire library]',error);
+      });
+  }
+  initTireLibrary();
+  document.addEventListener('astro:page-load',initTireLibrary);
+</script>
+
+<style>
+.tl-page { padding-bottom: 72px; }
+.tl-panel { margin-top: 18px; }
+.tl-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:22px; }
+.tl-heading h2 { margin:0 0 9px; color:#17232e; font-size:clamp(28px,3.2vw,42px); line-height:1.05; letter-spacing:-.5px; text-transform:none; }
+.tl-heading p:last-child { max-width:720px; color:#566572; font-size:12px; line-height:1.8; }
+.tl-source { flex:0 0 auto; padding:9px 11px; border:1px solid #dce3e8; border-radius:7px; background:#f5f7f9; color:#52616e; font:800 9px "Be Vietnam Pro",sans-serif; letter-spacing:.5px; }
+.tl-stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:0 0 18px; }
+.tl-stats article { display:grid; gap:6px; min-height:112px; padding:17px; border:1px solid #e1e7eb; border-radius:10px; background:#f8fafb; }
+.tl-stats article span { color:#64727e; font-size:9px; font-weight:800; letter-spacing:1px; }
+.tl-stats article strong { color:#17232e; font:800 clamp(25px,3vw,34px)/1 "Barlow Condensed",sans-serif; font-variant-numeric:tabular-nums; }
+.tl-stats article small { color:#697783; font-size:10px; line-height:1.5; }
+.tl-stats article:last-child strong { color:#94611b; }
+.tl-notice { margin:0 0 20px; padding:16px 18px; border:1px solid #ead9bd; border-left:3px solid #94611b; border-radius:8px; background:#fffbf4; }
+.tl-notice strong { display:block; margin-bottom:5px; color:#704b16; font-size:11px; }
+.tl-notice p { margin:0; color:#6b5a41; font-size:11px; line-height:1.75; }
+.tl-filters { display:grid; grid-template-columns:minmax(220px,2fr) repeat(3,minmax(125px,1fr)); gap:11px; margin:18px 0; padding:16px; border:1px solid #e1e7eb; border-radius:11px; background:#f8fafb; }
+.tl-filters label { display:grid; align-content:start; gap:6px; min-width:0; color:#4d5c68; font-size:10px; font-weight:700; }
+.tl-filters label span { color:#62717d; font-size:9px; letter-spacing:.35px; text-transform:uppercase; }
+.tl-filters input,.tl-filters select { width:100%; min-height:42px; padding:9px 11px; border:1px solid #d5dde3; border-radius:7px; outline:none; background:#fff; color:#17232e; font:500 11px "Be Vietnam Pro",sans-serif; }
+.tl-filters input:focus,.tl-filters select:focus { border-color:#b52232; box-shadow:0 0 0 3px rgba(181,34,50,.12); }
+.tl-filters button,.tl-pagination button { min-height:38px; padding:8px 12px; border:1px solid #dce3e8; border-radius:6px; background:#fff; color:#263541; font-size:10px; font-weight:800; cursor:pointer; }
+.tl-filters button { align-self:end; }
+.tl-results-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:12px 0; color:#566572; font-size:10px; font-weight:700; }
+.tl-results-head span { color:#7a8791; font:600 9px "IBM Plex Mono",monospace; }
+.tl-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.tl-card { min-width:0; overflow:hidden; border:1px solid #e0e6eb; border-radius:11px; background:#fff; box-shadow:0 5px 18px rgba(19,34,48,.035); transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease; }
+.tl-card:hover { transform:translateY(-2px); border-color:#c9d2da; box-shadow:0 11px 26px rgba(19,34,48,.075); }
+.tl-media { position:relative; display:grid; place-items:center; aspect-ratio:16/10; overflow:hidden; background:#f4f6f8; }
+.tl-media img { width:100%; height:100%; padding:12px; object-fit:contain; background:#fff; }
+.tl-missing { color:#6d7a85; font-size:11px; }
+.tl-image-tag { position:absolute; left:10px; bottom:10px; padding:5px 7px; border:1px solid rgba(220,227,232,.85); border-radius:4px; background:rgba(255,255,255,.92); color:#52616e; font:700 8px "Be Vietnam Pro",sans-serif; letter-spacing:.35px; }
+.tl-body { padding:15px; }
+.tl-badges { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-bottom:10px; }
+.tl-brand { display:inline-flex; align-items:center; min-height:25px; padding:5px 9px; border:1px solid #cbd4dc; border-radius:5px; background:#17232e; color:#fff; font-size:9px; font-weight:800; letter-spacing:.35px; }
+.tl-brand-michelin { border-color:#315eae; background:#17488d; }
+.tl-brand-kumho { border-color:#a51d2b; background:#821c28; }
+.tl-brand-bridgestone { border-color:#3f4953; background:#202a35; }
+.tl-brand-yokohama { border-color:#244f8c; background:#153e77; }
+.tl-brand-marshal { border-color:#566b82; background:#334b63; }
+.tl-brand-bfgoodrich { border-color:#243d5b; background:#192f4b; }
+.tl-brand-goodyear { border-color:#263c4e; background:#1c354c; }
+.tl-review-badge { display:inline-flex; align-items:center; min-height:25px; padding:5px 8px; border:1px solid #ead9bd; border-radius:5px; background:#fffbf4; color:#80571c; font-size:9px; font-weight:800; }
+.tl-name { min-height:44px; margin:0 0 11px; color:#17232e; font-size:13px; font-weight:800; line-height:1.55; text-transform:none; }
+.tl-specs { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-bottom:12px; }
+.tl-specs span { padding:6px 8px; border:1px solid #e2e7eb; border-radius:5px; background:#f7f9fa; color:#566572; font:700 9px "IBM Plex Mono",monospace; }
+.tl-specs .tl-size { border-color:#e7c6ca; background:#fff7f8; color:#8e1c29; font-size:12px; }
+.tl-meta { display:flex; flex-wrap:wrap; justify-content:space-between; gap:7px; padding-top:10px; border-top:1px solid #edf0f2; color:#697783; font:600 9px "IBM Plex Mono",monospace; }
+.tl-note,.tl-review-hint { margin:10px 0 0; color:#7b8791; font-size:9px; line-height:1.55; }
+.tl-review-hint { padding:8px; border-radius:6px; background:#fffbf4; color:#80571c; }
+.tl-gallery { padding:0 15px 14px; }
+.tl-gallery summary { display:inline-flex; align-items:center; min-height:32px; padding:6px 9px; border:1px solid #dce3e8; border-radius:5px; color:#566572; font-size:9px; font-weight:800; cursor:pointer; list-style-position:inside; }
+.tl-gallery[open] summary { margin-bottom:10px; border-color:#d8a1a8; color:#8e1c29; }
+.tl-gallery-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px; }
+.tl-gallery-item { display:block; overflow:hidden; border:1px solid #e0e6eb; border-radius:5px; background:#f4f6f8; }
+.tl-gallery-item img { display:block; width:100%; aspect-ratio:1; object-fit:contain; background:#fff; }
+.tl-empty { display:grid; gap:5px; justify-items:center; padding:48px 16px; color:#566572; text-align:center; }
+.tl-empty[hidden] { display:none; }
+.tl-empty strong { color:#17232e; font-size:14px; }
+.tl-empty span { font-size:11px; }
+.tl-pagination { display:flex; align-items:center; justify-content:center; gap:15px; margin-top:22px; }
+.tl-pagination button:disabled { opacity:.42; cursor:not-allowed; }
+.tl-pagination span { color:#566572; font:700 10px "IBM Plex Mono",monospace; }
+@media(max-width:980px) { .tl-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .tl-filters { grid-template-columns:repeat(3,minmax(0,1fr)); } .tl-search { grid-column:span 2; } }
+@media(max-width:640px) { .tl-heading { align-items:flex-start; flex-direction:column; gap:12px; } .tl-stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .tl-filters { grid-template-columns:repeat(2,minmax(0,1fr)); padding:12px; } .tl-search { grid-column:1/-1; } .tl-grid { grid-template-columns:1fr; } .tl-pagination { gap:8px; } }
+@media(prefers-reduced-motion:reduce) { .tl-card { transition:none; } .tl-card:hover { transform:none; } }
+.tl-price-coverage { margin:16px 0; padding:14px 16px; border:1px solid #d6e1e8; border-left:3px solid #b52232; border-radius:8px; background:#f6f9fb; color:#52616e; font-size:10px; line-height:1.75; }
+.tl-source-folder { margin:10px 0 0; padding:8px 9px; border:1px dashed #d7dfe5; border-radius:6px; color:#53616d; background:#f8fafb; font:600 9px/1.55 "IBM Plex Mono",monospace; overflow-wrap:anywhere; }
+.tl-price-lookup { display:inline-flex; align-items:center; justify-content:center; min-height:36px; margin-top:12px; padding:8px 11px; border:1px solid #d6a0a7; border-radius:6px; background:#fff7f8; color:#8e1c29; font-size:9px; font-weight:900; letter-spacing:.3px; text-decoration:none; }
+.tl-price-lookup:hover,.tl-price-lookup:focus-visible { border-color:#b52232; background:#fff; color:#761722; }
+.tl-price-note { margin:7px 0 0; color:#75818a; font-size:9px; line-height:1.6; }
+.tl-gallery-cell { min-width:0; }
+.tl-gallery-caption { display:block; padding:5px 2px 1px; color:#687681; font:500 8px/1.45 "IBM Plex Mono",monospace; overflow-wrap:anywhere; }
+</style>

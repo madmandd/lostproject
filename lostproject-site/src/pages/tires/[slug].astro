@@ -1,0 +1,248 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import TireProductCard from '../../components/TireProductCard.astro';
+import '../../styles/tires.css';
+import '../../styles/tires-commerce.css';
+import {
+  getTireImageUrl,
+  getTireLibrary,
+  getTireProductPath,
+  getTireProductSlug,
+  type TireLibraryData,
+  type TireProduct,
+} from '../../data/tire-library';
+
+export async function getStaticPaths() {
+  const library = await getTireLibrary();
+  return library.products.map((product) => {
+    const relatedSameSize = library.products.filter((item) =>
+      item.id !== product.id &&
+      item.brand_id === product.brand_id &&
+      item.tire_size === product.tire_size
+    );
+    const related = (relatedSameSize.length
+      ? relatedSameSize
+      : library.products.filter((item) => item.brand_id === product.brand_id && item.id !== product.id)
+    ).slice(0, 4);
+    return {
+      params: { slug: getTireProductSlug(product) },
+      props: {
+        product,
+        relatedProducts: related,
+        assetBaseUrl: library.asset_base_url,
+        summary: library.summary,
+        priceSource: library.price_lookup_sources[0],
+        brands: library.brands,
+      },
+    };
+  });
+}
+
+interface Props {
+  product: TireProduct;
+  relatedProducts: TireProduct[];
+  assetBaseUrl: string;
+  summary: TireLibraryData['summary'];
+  priceSource: TireLibraryData['price_lookup_sources'][number];
+  brands: TireLibraryData['brands'];
+}
+
+const { product, relatedProducts, assetBaseUrl, priceSource, brands } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const images = [...product.images].sort((a, b) => a.display_order - b.display_order);
+const primaryImage = images.find((image) => image.display_order === 1) ?? images[0];
+const primaryImageUrl = getTireImageUrl(assetBaseUrl, primaryImage);
+const lookupHref = priceSource.brands_covered.includes(product.brand_name)
+  ? base + 'tires/?q=' + encodeURIComponent([product.brand_name, product.tire_size].filter(Boolean).join(' ')) + '#san-pham'
+  : '';
+const brandRecord = brands.find((item) => item.brand_id === product.brand_id);
+const loadIndex = [product.load_index, product.secondary_load_index]
+  .filter((value) => value !== null && value !== undefined && value !== '');
+const loadSpeed = loadIndex.length
+  ? loadIndex.join('/') + (product.speed_symbol || '')
+  : product.speed_symbol || 'Chưa phân tích';
+const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
+const description = product.name + ' – thông số ' + (product.tire_size || 'chưa xác định') +
+  ', bộ ảnh tham chiếu và thông tin kiểm tra trên LOSTPROJECT. Giá bán và tồn kho chưa được xác minh.';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: product.name,
+  sku: product.sku || undefined,
+  brand: { '@type': 'Brand', name: product.brand_name },
+  image: images.map((image) => getTireImageUrl(assetBaseUrl, image)),
+  description,
+  category: 'Automotive Tires',
+  additionalProperty: [
+    { '@type': 'PropertyValue', name: 'Kích thước', value: product.tire_size || 'Chưa xác định' },
+    { '@type': 'PropertyValue', name: 'Chỉ số tải / tốc độ', value: loadSpeed },
+    { '@type': 'PropertyValue', name: 'Đường kính mâm', value: product.rim_diameter_in ? 'R' + product.rim_diameter_in : 'Chưa xác định' },
+  ],
+};
+---
+<SiteLayout
+  title={product.name + ' | Thông số và bộ ảnh lốp | LOSTPROJECT'}
+  description={description}
+  canonical={canonical}
+  image={primaryImageUrl || 'assets/images/tires/tires-stack.webp'}
+  imageAlt={product.name + ' – ảnh lốp tham chiếu'}
+  socialTitle={product.name + ' | LOSTPROJECT'}
+  socialDescription="Bộ ảnh và thông số tham chiếu. Giá, tồn kho và khả năng tương thích cần được xác nhận riêng."
+>
+  <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id}>
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
+    <nav class="ts-breadcrumbs" aria-label="Breadcrumb">
+      <a href={base}>Trang chủ</a><span>/</span><a href={base + 'tires/'}>Lốp xe</a><span>/</span><span>{product.brand_name}</span>
+    </nav>
+
+    <div class="ts-detail-heading">
+      <div>
+        <p class="eyebrow">TIRES / PRODUCT REFERENCE</p>
+        <span class={'ts-brand-badge ts-brand-' + product.brand_id}>{product.brand_name}</span>
+        <h1>{product.name}</h1>
+        <p class="ts-detail-subtitle">Hồ sơ sản phẩm và bộ ảnh tham chiếu · {product.tire_size || 'Chưa xác định kích thước'}</p>
+      </div>
+      <div class="ts-detail-id">
+        <span>MÃ HỒ SƠ</span>
+        <strong>{product.sku || product.id}</strong>
+        {product.review_required && <em>CẦN RÀ SOÁT DỮ LIỆU</em>}
+      </div>
+    </div>
+
+    <div class="ts-detail-layout">
+      <section class="ts-detail-gallery-panel" aria-label="Bộ ảnh sản phẩm">
+        <div class="ts-gallery-main">
+          {primaryImageUrl ? (
+            <a href={primaryImageUrl} target="_blank" rel="noopener noreferrer" data-gallery-main-link aria-label="Mở ảnh sản phẩm ở kích thước đầy đủ">
+              <img src={primaryImageUrl} alt={product.name + ' – ảnh tham chiếu'} data-gallery-main decoding="async" fetchpriority="high" />
+              <span>MỞ ẢNH ĐẦY ĐỦ ↗</span>
+            </a>
+          ) : <p>Chưa có ảnh tham chiếu.</p>}
+          <span class="ts-gallery-total">{images.length} ẢNH THAM CHIẾU</span>
+        </div>
+        <div class="ts-gallery-thumbs" data-product-gallery aria-label="Chọn ảnh sản phẩm">
+          {images.map((image, index) => {
+            const url = getTireImageUrl(assetBaseUrl, image);
+            return (
+              <button
+                type="button"
+                class:list={['ts-gallery-thumb', index === 0 ? 'is-active' : '']}
+                data-gallery-thumb
+                data-image-url={url}
+                data-image-alt={product.name + ' – ảnh tham chiếu ' + (index + 1)}
+                aria-label={'Xem ảnh ' + (index + 1)}
+                aria-pressed={index === 0 ? 'true' : 'false'}
+              >
+                <img src={url} alt={product.name + ' – ảnh tham chiếu thu nhỏ ' + (index + 1)} loading={index === 0 ? 'eager' : 'lazy'} decoding="async" />
+                <span>{String(index + 1).padStart(2, '0')}</span>
+              </button>
+            );
+          })}
+        </div>
+        <p class="ts-gallery-note">Ảnh được lưu theo hồ sơ nguồn và phân phối từ Cloudflare R2. Ảnh đầu tiên là ảnh đại diện dự kiến, chưa được duyệt bằng kiểm tra thị giác; cần đối chiếu hình dạng, marking và mã thực tế trước khi giao dịch.</p>
+      </section>
+
+      <aside class="ts-detail-purchase">
+        <div class="ts-price-box">
+          <span class="eyebrow">GIÁ BÁN / PRICE STATUS</span>
+          <strong>Chưa có giá xác minh</strong>
+          <p>Hồ sơ nhập LOSTPROJECT chưa cung cấp giá bán cho sản phẩm này.</p>
+          <div class="ts-stock-state"><span></span> Tồn kho: chưa có dữ liệu</div>
+        </div>
+
+        {lookupHref ? (
+          <div class="ts-price-source-box">
+            <strong>Có nguồn giá tham khảo độc lập</strong>
+            <p>OTOTA có snapshot công khai cho Bridgestone, Kumho và Michelin. Dữ liệu không có SKU để ghép tự động; hãy so đúng model, kích thước, LI/SI và mở trang nguồn trước khi dùng giá.</p>
+            <a href={lookupHref}>TRA GIÁ THAM KHẢO OTOTA ↗</a>
+            <small>{priceSource.records_with_published_price}/{priceSource.catalogue_records} hồ sơ OTOTA có giá trong snapshot {new Date(priceSource.snapshot_at).toLocaleDateString('vi-VN')}.</small>
+          </div>
+        ) : (
+          <div class="ts-price-source-box is-unavailable">
+            <strong>Chưa có nguồn giá trong snapshot hiện tại</strong>
+            <p>OTOTA hiện không bao phủ thương hiệu {product.brand_name}. Không thể suy ra giá thị trường từ các thương hiệu khác.</p>
+          </div>
+        )}
+
+        <div class="ts-fitment-warning">
+          <strong>Kiểm tra khả năng tương thích</strong>
+          <p>Không chọn lốp chỉ vì cùng kích thước. Đối chiếu tải trọng, tốc độ, cấu hình XL/run-flat, kích thước được OEM chấp thuận và yêu cầu theo đúng đời xe.</p>
+        </div>
+
+        <a class="ts-back-to-store" href={base + 'tires/'}>← TRỞ LẠI DANH MỤC SẢN PHẨM</a>
+        {brandRecord?.official_website && <a class="ts-brand-official" href={brandRecord.official_website} target="_blank" rel="noopener noreferrer">Website chính thức của {product.brand_name} ↗</a>}
+      </aside>
+    </div>
+
+    <section class="ts-detail-specs content-panel" aria-labelledby="ts-specs-title">
+      <header>
+        <p class="eyebrow">TECHNICAL DATA / REFERENCE ONLY</p>
+        <h2 id="ts-specs-title">Thông số sản phẩm</h2>
+        <p>Trường dữ liệu được phân tích từ hồ sơ nguồn. Hãy xác minh trên thành lốp thực tế; không dùng riêng bảng này để kết luận khả năng lắp đặt.</p>
+      </header>
+      <div class="ts-spec-grid">
+        <article><span>KÍCH THƯỚC</span><strong>{product.tire_size || 'Chưa xác định'}</strong></article>
+        <article><span>CHỈ SỐ TẢI / TỐC ĐỘ</span><strong>{loadSpeed}</strong></article>
+        <article><span>BỀ RỘNG</span><strong>{product.width ? product.width + ' mm' : 'Chưa xác định'}</strong></article>
+        <article><span>TỶ LỆ HÔNG</span><strong>{product.aspect_ratio ? product.aspect_ratio + '%' : 'Chưa xác định'}</strong></article>
+        <article><span>KẾT CẤU</span><strong>{product.construction || 'Chưa xác định'}</strong></article>
+        <article><span>ĐƯỜNG KÍNH MÂM</span><strong>{product.rim_diameter_in ? 'R' + product.rim_diameter_in : 'Chưa xác định'}</strong></article>
+        <article><span>XL / EXTRA LOAD</span><strong>{product.xl === true ? 'Có ghi nhận' : product.xl === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
+        <article><span>RUN-FLAT</span><strong>{product.run_flat === true ? 'Có ghi nhận' : product.run_flat === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
+        <article><span>TUBELESS</span><strong>{product.tubeless === true ? 'Có ghi nhận' : product.tubeless === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
+        <article><span>PLY RATING</span><strong>{product.ply_rating || 'Chưa xác định'}</strong></article>
+        <article><span>SKU</span><strong>{product.sku || 'Chưa có mã SKU'}</strong></article>
+        <article><span>SỐ ẢNH</span><strong>{images.length} ảnh WebP</strong></article>
+      </div>
+      {product.review_required && (
+        <aside class="ts-review-notes" role="note">
+          <strong>Hồ sơ này cần rà soát</strong>
+          <ul>{(product.review_notes || ['Cần đối chiếu dữ liệu với ảnh và marking thực tế.']).map((note) => <li>{note}</li>)}</ul>
+        </aside>
+      )}
+    </section>
+
+    {relatedProducts.length > 0 && (
+      <section class="ts-related" aria-labelledby="ts-related-title">
+        <header>
+          <p class="eyebrow">MORE FROM {product.brand_name.toUpperCase()}</p>
+          <h2 id="ts-related-title">Sản phẩm tham chiếu liên quan</h2>
+          <p>Ưu tiên mẫu cùng thương hiệu và cùng kích thước trong thư viện. Đây không phải khuyến nghị thay thế tương đương.</p>
+        </header>
+        <div class="ts-store-grid ts-related-grid">
+          {relatedProducts.map((related, index) => (
+            <TireProductCard product={related} assetBaseUrl={assetBaseUrl} base={base} coveredBrands={priceSource.brands_covered} index={index} />
+          ))}
+        </div>
+      </section>
+    )}
+
+    <p class="ts-detail-disclaimer">LOSTPROJECT hiện hiển thị bộ dữ liệu tham chiếu, không xác nhận hàng sẵn có, giá bán, bảo hành, xuất xứ hoặc khả năng tương thích. Xác nhận trực tiếp với đơn vị bán hàng và nhà sản xuất xe trước khi quyết định.</p>
+  </div>
+</SiteLayout>
+
+<script>
+  const initTireProductGallery = () => {
+    const root = document.querySelector('[data-tire-product-detail]');
+    if (!root || root.dataset.galleryReady === 'yes') return;
+    root.dataset.galleryReady = 'yes';
+    const mainImage = root.querySelector('[data-gallery-main]');
+    const mainLink = root.querySelector('[data-gallery-main-link]');
+    const thumbs = [...root.querySelectorAll('[data-gallery-thumb]')];
+    thumbs.forEach((button) => button.addEventListener('click', () => {
+      const nextUrl = button.getAttribute('data-image-url');
+      if (!nextUrl || !mainImage) return;
+      mainImage.src = nextUrl;
+      mainImage.alt = button.getAttribute('data-image-alt') || 'Ảnh sản phẩm tham chiếu';
+      if (mainLink) mainLink.href = nextUrl;
+      thumbs.forEach((item) => {
+        const active = item === button;
+        item.classList.toggle('is-active', active);
+        item.setAttribute('aria-pressed', String(active));
+      });
+    }));
+  };
+
+  initTireProductGallery();
+  document.addEventListener('astro:page-load', initTireProductGallery);
+</script>
