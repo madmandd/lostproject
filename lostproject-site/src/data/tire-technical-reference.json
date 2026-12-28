@@ -2542,6 +2542,11 @@
           "label": "Kumho EU — HS51 size and EPREL label list",
           "url": "https://www.kumhotire.com/it/eu/tire/view.do?idcate=MC000532&iditem=504&langCd=LN000013&menuCd=MN000382&ord=0001-0002-0001-0001-0006&returnType=L",
           "supports": "Đối chiếu các SKU, kích thước và EU label theo đúng mã; không xác nhận công nghệ gai chi tiết."
+        },
+        {
+          "label": "Kumho Australia — 2015 passenger tyre brochure, Ecsta HS51",
+          "url": "https://www.kumho.com.au/images/catalogue/2015-Kumho-Car-Brochure.pdf#page=10",
+          "supports": "Xác nhận mẫu gai bất đối xứng và định vị cân bằng handling, braking, comfort/noise; đây là brochure theo thời điểm, không đại diện cho toàn bộ danh mục hiện hành."
         }
       ],
       "cardHighlights": [
