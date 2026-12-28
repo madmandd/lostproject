@@ -317,7 +317,7 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 20 &&
   ['TURANZA T005A','CRUGEN HP71','ECSTA PS71','ECOWING ES31','ROAD VENTURE AT52','GEOLANDAR A/T G015','ADVAN SPORT V107','ADVAN SPORT V105','ADVAN DB V553','BLUEARTH-GT AE51','BLUEARTH-ES ES32','ALL-TERRAIN T/A KO3','EFFICIENTGRIP SUV','PRIMACY 5','PILOT SPORT 5','PILOT SPORT 4 SUV','AGILIS 3','LTX TRAIL'].every(token =>
     tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
   );
-const tireProductJsonLdMatch = tireSocialPage.match(/<script type="application\\/ld\\+json"[^>]*>([\\s\\S]*?)<\\/script>/i);
+const tireProductJsonLdMatch = tireSocialPage.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
 const tireProductJsonLd = tireProductJsonLdMatch ? JSON.parse(tireProductJsonLdMatch[1]) : null;
 const tireJsonLdProperties = new Map((tireProductJsonLd?.additionalProperty || []).map(property => [property.name, property.value]));
 const tireStructuredDataValid = tireProductJsonLd?.['@type'] === 'Product' &&
