@@ -335,7 +335,7 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
 const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
 );
-const deepTireResearchValid = deepTireResearchProfiles.length >= 7 &&
+const deepTireResearchValid = deepTireResearchProfiles.length >= 10 &&
   deepTireResearchProfiles.every(profile =>
     profile.designIntent && profile.segment &&
     Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
@@ -355,6 +355,13 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 7 &&
     profile.tokens.includes('PRIMACY 3') && profile.requiredIdentityStrings?.includes('ZP')) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('DURAVIS R623')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('TURANZA 6') && profile.tokens.includes('TURANZA T06')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ECSTA HS51') && profile.tokens.includes('HS51')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('PRIMACY SUV') && profile.requiredIdentityStrings?.includes('SUV+') &&
+    Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 3) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('TURANZA T005A') && profile.tokens.includes('T05A')) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
