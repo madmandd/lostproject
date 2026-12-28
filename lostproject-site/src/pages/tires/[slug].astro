@@ -113,7 +113,7 @@ const constructionLabel = /bias|diagonal/i.test(rawConstruction)
     ? 'Radial (bố tỏa tròn)'
     : rawConstruction || 'Chưa xác định';
 const productIdentity = [product.name, product.sku, product.id].filter(Boolean).join(' ').toUpperCase();
-const normalizedTireSize = String(product.tire_size || '').replace(/\\s+/g, '').toUpperCase();
+const normalizedTireSize = String(product.tire_size || '').replace(/\s+/g, '').toUpperCase();
 const technologyProfile = technicalReference.profiles.find((profile) =>
   profile.brandId === product.brand_id &&
   profile.tokens.some((token) => productIdentity.includes(token)) &&
