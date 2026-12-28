@@ -275,8 +275,8 @@ const tireTechnicalPageValid = tireSocialPage.includes('825 kg/lốp') &&
   tireSocialPage.includes('V · 240 km/h') &&
   tireSocialPage.includes('Radial (bố tỏa tròn)') &&
   tireSocialPage.includes('Tubeless') &&
-  tireSocialPage.includes('Công nghệ thuộc dòng Bridgestone Ecopia') &&
-  tireSocialPage.includes('NanoPro-Tech') &&
+  tireSocialPage.includes('Công nghệ được công bố cho Bridgestone Ecopia H/L001') &&
+  tireSocialPage.includes('Nano Pro-Tech') &&
   tireTechnicalReference.loadIndexKg['101'] === 825 &&
   tireTechnicalReference.speedSymbolKmh['V'] === 240;
 const tireTechnicalGenerator = fs.readFileSync(path.resolve('scripts/build-tire-social-previews.py'), 'utf8');
