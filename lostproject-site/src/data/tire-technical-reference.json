@@ -4430,6 +4430,147 @@
         "FlexMax 2.0 · StabiliGrip",
         "EvenPeak · CushionGuard"
       ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "E PRIMACY ST",
+        "E.PRIMACY ST"
+      ],
+      "requiredIdentityStrings": [
+        "ST"
+      ],
+      "title": "Michelin e.Primacy ST · energy-efficient passenger tyre",
+      "badge": "E.PRIMACY ST · LOW ROLLING RESISTANCE",
+      "segment": "Lốp passenger low-rolling-resistance cho xe xăng, hybrid và EV; phân loại mùa cần kiểm tra theo thị trường/SKU",
+      "summary": "e.Primacy được Michelin thiết kế để giảm tổn hao năng lượng khi lốp biến dạng, qua đó hạ lực cản lăn và mức tiêu thụ năng lượng. Hồ sơ tách sáu công nghệ Michelin công bố khỏi kết quả thử máy do Michelin yêu cầu và thử nghiệm độc lập ADAC. Nguồn công khai đã rà không giải thích ý nghĩa hậu tố ST; vì vậy ST chỉ được giữ như mã nhận diện trong catalog, không diễn giải thành một công nghệ.",
+      "designIntent": "Giảm rolling resistance trong suốt vòng đời lốp mà vẫn duy trì các yêu cầu về wet grip và độ bền. Michelin nêu e.Primacy có thể dùng trên xe ICE, hybrid và EV, chứ không chỉ dành riêng cho EV. Hiệu quả tiết kiệm nhiên liệu/điện năng phụ thuộc xe, áp suất, tải và cách lái; giảm lực cản lăn không tự chứng minh phanh ướt tốt hơn đối thủ.",
+      "points": [
+        "Energy Passive Compound: elastomer đàn hồi cao và liên kết elastomer–filler được cải thiện để giảm năng lượng thất thoát khi cao su biến dạng.",
+        "Slim Belt: lớp belt trên mỏng hơn nhưng được thiết kế để giữ mức kháng lực, giảm nguyên liệu và rolling resistance so với thiết kế truyền thống.",
+        "Energy AirShield: belt có độ kín khí cao, được Michelin liên hệ với giảm tổn hao năng lượng và lực cản lăn.",
+        "CoolRunning Sidewalls: thành lốp hấp thụ ít năng lượng hơn khi uốn cong.",
+        "U-Shape Groove: hình học rãnh nhằm thoát nước hiệu quả khi gai còn mới và khi đã mòn.",
+        "MaxTouch Construction: tối ưu diện tích tiếp xúc và phân bố lực phanh, tăng tốc, vào cua để hỗ trợ mòn đều."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Hợp chất mặt gai / rolling resistance",
+          "title": "Energy Passive Compound",
+          "mechanism": "Michelin mô tả elastomer có độ đàn hồi cao và sự liên kết elastomer–filler được cải thiện bên trong compound. Cơ chế được hãng nêu là giảm năng lượng thất thoát trong mỗi chu kỳ biến dạng của cao su, từ đó hạ rolling resistance.",
+          "practicalMeaning": "Đây là trọng tâm kỹ thuật cho hiệu quả năng lượng. Michelin không công bố trong brochure tỷ lệ silica, carbon black, polymer hoặc công thức compound cụ thể; không tự suy diễn các thành phần hay tỷ lệ đó."
+        },
+        {
+          "system": "Đai lốp / khối lượng và rolling resistance",
+          "title": "Slim Belt",
+          "mechanism": "Các top belt mỏng hơn, được thiết kế để duy trì mức kháng lực nhưng cần ít nguyên liệu hơn. Michelin liên hệ thiết kế này với rolling resistance thấp hơn so với thiết kế truyền thống.",
+          "practicalMeaning": "Nguồn không công bố số lớp belt, vật liệu, góc đặt hay khối lượng giảm cho từng SKU e.Primacy ST. Không suy ra cấu trúc carcass cụ thể của biến thể đang bán."
+        },
+        {
+          "system": "Độ kín khí vùng belt",
+          "title": "Energy AirShield",
+          "mechanism": "Michelin mô tả Energy AirShield là một belt có độ kín khí cao (highly hermetic belt), giúp giảm năng lượng thất thoát và góp phần giảm rolling resistance.",
+          "practicalMeaning": "Nguồn công khai mô tả chức năng tổng quát nhưng không công bố chi tiết vật liệu/lớp cấu tạo hoặc chỉ số permeability. Không diễn giải thành công nghệ chống thủng hay chống mất áp."
+        },
+        {
+          "system": "Hông lốp / biến dạng chu kỳ",
+          "title": "CoolRunning Sidewalls",
+          "mechanism": "Michelin cho biết một thành phần vật liệu ở sidewall làm thành lốp hấp thụ ít năng lượng hơn khi uốn cong, giúp giảm năng lượng tiêu thụ và hỗ trợ tăng tầm hoạt động EV.",
+          "practicalMeaning": "Đây là tối ưu tổn hao năng lượng do hông uốn cong, không phải run-flat hoặc lớp bảo vệ hông. Tài liệu không công bố compound recipe của sidewall."
+        },
+        {
+          "system": "Thoát nước / wet grip khi gai mòn",
+          "title": "U-Shape Groove · EverGrip",
+          "mechanism": "Rãnh U-shape có hình học được Michelin mô tả để thoát nước hiệu quả bất kể độ sâu gai còn lại; hãng liên hệ công nghệ EverGrip với khả năng duy trì wet performance ở trạng thái mới và mòn.",
+          "practicalMeaning": "Không hiểu đây là khả năng chống aquaplaning tuyệt đối hoặc cho phép sử dụng lốp dưới giới hạn gai hợp pháp. Tốc độ, nước sâu, áp suất và độ sâu gai vẫn là các yếu tố quyết định."
+        },
+        {
+          "system": "Footprint / tuổi thọ gai",
+          "title": "MaxTouch Construction",
+          "mechanism": "Michelin mô tả cấu trúc này tối đa hóa tiếp xúc giữa lốp và mặt đường, đồng thời phân bố đều lực phanh, tăng tốc và vào cua trên footprint.",
+          "practicalMeaning": "Mục tiêu là hạn chế mòn tập trung và hỗ trợ tread life. Điều này không sửa được áp suất sai, quá tải, toe/camber lệch hoặc hệ thống treo hỏng."
+        }
+      ],
+      "useProfile": [
+        "Xe passenger ICE, hybrid và EV được phê duyệt đúng kích thước/service description, ưu tiên rolling resistance và hiệu quả năng lượng.",
+        "Người dùng chủ yếu chạy đường nhựa và vẫn phải đặt wet grip, phanh và điều kiện mưa lên cùng bàn cân với mức tiết kiệm năng lượng."
+      ],
+      "tradeoffsAndLimits": [
+        "ADAC 2023 thử 50 lốp mùa hè kích thước 205/55 R16 V; e.Primacy có quãng phanh ướt 43,7 m, trong khi Continental PremiumContact 6 tốt nhất trong bài thử đạt 34,4 m. ADAC đồng thời ước tính tuổi thọ gần 72.000 km. Đây là kết quả của kích thước/bài thử năm 2023, không áp cho mọi cỡ hoặc biến thể e.Primacy ST.",
+        "Phép đo rolling resistance Applus IDIADA năm 2020 do Michelin yêu cầu, trên máy, kích thước 205/55 R16 91V: e.Primacy 5,58 kg/t khi mới và 5,13 kg/t khi mài còn 2 mm; Primacy 4 tương ứng 7,74 và 6,25 kg/t. Đây không phải thử nghiệm do LOSTPROJECT tiến hành.",
+        "Trong cùng brochure, Michelin công bố e.Primacy duy trì ngưỡng wet grip R117 trên mẫu 205/55 R16 91V khi mới và khi mài đến Tread Wear Indicator. Đây là tuyên bố theo một phép thử của hãng, không phủ định kết quả ADAC trên đường ướt.",
+        "Michelin South Africa dùng nhãn all-season cho e.Primacy ST, trong khi trang e.Primacy ở Singapore mô tả dòng e.Primacy là summer tyre. Phân loại mùa có thể phụ thuộc thị trường/SKU; không gán nhãn all-season cho mọi sản phẩm chỉ dựa vào họ tên.",
+        "Các nguồn công khai đã rà không giải thích ý nghĩa hậu tố ST. Không diễn giải ST thành Silent, Sport, summer, snow hay homologation nếu chưa có catalogue của đúng SKU xác nhận.",
+        "Acoustic foam không được xác nhận cho tất cả e.Primacy ST. Chỉ ghi có vật liệu tiêu âm khi SKU/sidewall/catalogue ghi rõ Acoustic hoặc nguồn chính thức xác nhận chính xác cỡ đó.",
+        "Michelin nêu savings/EV-range gains dưới dạng ước tính cho xe và điều kiện tham chiếu riêng; không cam kết mức tiết kiệm cố định cho xe khách hàng."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu nguyên văn tên e.Primacy ST, size, LI/SI, XL/SL và mã OE với nhãn xe; không suy tải EV chỉ từ chữ e.Primacy.",
+        "Kiểm tra seasonal classification trên đúng SKU/thị trường; xác minh 3PMSF trên sidewall nếu khách cần đi tuyết, không dựa vào nhãn all-season ở một thị trường khác.",
+        "Không mặc định có acoustic foam. Cần kiểm tra marker Acoustic và mã kích thước/OE cụ thể.",
+        "Theo dõi độ sâu gai và áp suất nguội; giảm rolling resistance không bù được gai mòn, áp suất thấp, quá tải hoặc wet grip không phù hợp.",
+        "Nếu dùng cho EV/hybrid, so khớp yêu cầu tải của xe, LI/SI, XL và approved fitment; không tự tăng áp suất ngoài hướng dẫn OEM."
+      ],
+      "variantScope": "Chỉ áp dụng cho các bản ghi được nhận diện rõ là e.Primacy ST trong catalog. Các nguồn Michelin công khai đã rà không định nghĩa hậu tố ST, nên nó được giữ nguyên như mã định danh thay vì diễn giải. Không gộp với e.Primacy Acoustic/OE nếu không có marker/catalogue đúng SKU; không tự gán acoustic foam, homologation, seasonal category hoặc cấu trúc lớp belt giữa các biến thể.",
+      "evidenceNote": "Các công nghệ sáu điểm lấy từ brochure kỹ thuật Michelin e.Primacy. Applus IDIADA là phép thử rolling resistance trên máy do Michelin yêu cầu; ADAC 2023 là bài thử độc lập trên cỡ 205/55 R16 V. Hai kết quả không chứng minh mẫu thử chính là biến thể e.Primacy ST/OE/Acoustic trong catalog.",
+      "sources": [
+        {
+          "label": "Michelin e.Primacy — official technical/product brochure",
+          "url": "https://mb.cision.com/Public/55/3237841/893965529c4b8c54.pdf",
+          "supports": "Nguồn chính cho Energy Passive Compound, Slim Belt, Energy AirShield, CoolRunning Sidewalls, U-Shape Groove, MaxTouch Construction, Applus IDIADA test setup/values and R117 wet-grip statement."
+        },
+        {
+          "label": "Michelin Singapore — e.Primacy product page and technical/legal notes",
+          "url": "https://www.michelin.com.sg/auto/tyres/michelin-e-primacy",
+          "supports": "Nguồn Michelin theo thị trường cho định vị ICE/hybrid/EV, rolling-resistance claims, technology summary and limits of savings estimates."
+        },
+        {
+          "label": "Michelin South Africa — e.Primacy ST product listing",
+          "url": "https://www.michelin.co.za/auto/tyres/michelin-e-primacy",
+          "supports": "Nguồn Michelin khu vực hiển thị tên e.Primacy ST và phân loại all-season tại thị trường này; không được dùng để diễn giải ý nghĩa chữ ST hoặc gắn season label cho mọi thị trường."
+        },
+        {
+          "label": "ADAC — 2023 summer tyre test, 205/55 R16 V",
+          "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/205-55-r16/",
+          "supports": "Nguồn thử nghiệm độc lập cho e.Primacy trong bài 50 mẫu năm 2023; ghi wet braking 43.7 m versus 34.4 m best result and projected wear almost 72,000 km."
+        }
+      ],
+      "testEvidence": [
+        {
+          "evidenceType": "Thử nghiệm lực cản lăn do nhà sản xuất yêu cầu",
+          "organization": "Applus IDIADA",
+          "year": 2020,
+          "dimension": "205/55 R16 91V",
+          "setup": "Đo trên máy thử rolling resistance theo yêu cầu Michelin vào tháng 6/2020 với lốp mới và tháng 8/2020 với lốp được mài nhân tạo còn 2 mm gai. Brochure so sánh e.Primacy với Michelin Primacy 4 và một số lốp premium khác.",
+          "findings": [
+            "e.Primacy: 5,58 kg/t khi mới và 5,13 kg/t khi mài còn 2 mm.",
+            "Michelin Primacy 4 trong cùng ghi chú: 7,74 kg/t khi mới và 6,25 kg/t khi mài còn 2 mm.",
+            "Các con số là rolling resistance đo trên máy, không phải mức tiêu hao nhiên liệu đo trên đường."
+          ],
+          "limitations": "Đây là phép thử do Michelin yêu cầu và được Michelin công bố trong brochure, không phải bài test độc lập do LOSTPROJECT thực hiện. Kết quả chỉ áp dụng cho 205/55 R16 91V, quy trình máy thử và hai trạng thái gai nêu trên; không suy rộng sang mọi SKU hoặc biến thể ST/OE/Acoustic.",
+          "sourceLabel": "Michelin e.Primacy technical brochure — Applus IDIADA footnote 4",
+          "sourceUrl": "https://mb.cision.com/Public/55/3237841/893965529c4b8c54.pdf"
+        },
+        {
+          "evidenceType": "Thử nghiệm độc lập lốp mùa hè",
+          "organization": "ADAC",
+          "year": 2023,
+          "dimension": "205/55 R16 V",
+          "setup": "Bài kiểm tra mùa hè ADAC 2023 gồm 50 mẫu lốp cùng kích thước. ADAC chấm theo nhóm an toàn lái xe và môi trường; dữ liệu dưới đây chỉ mô tả mẫu e.Primacy trong bài thử năm đó.",
+          "findings": [
+            "Phanh ướt của e.Primacy: 43,7 m; kết quả tốt nhất trong bài thử là 34,4 m.",
+            "ADAC ước tính tuổi thọ gai gần 72.000 km trong điều kiện mô hình của bài thử.",
+            "ADAC xếp kết quả tổng thể của e.Primacy ở mức 'ausreichend' (đủ), dù có điểm tốt về tuổi thọ."
+          ],
+          "limitations": "Kết quả chỉ thuộc bài thử ADAC 2023 và kích thước 205/55 R16 V. Không chứng minh mẫu thử là e.Primacy ST, OE-specific hoặc Acoustic đúng SKU catalog; không suy rộng quãng phanh hay tuổi thọ này sang cỡ khác.",
+          "sourceLabel": "ADAC — summer tyre test 2023, 205/55 R16 V",
+          "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/205-55-r16/"
+        }
+      ],
+      "cardHighlights": [
+        "Energy Passive Compound · Slim Belt",
+        "U-Shape Groove · MaxTouch Construction"
+      ]
     }
   ],
   "ratingReferences": [
@@ -4456,8 +4597,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 29,
-    "researchBatch": "Model-level research batches 1–9",
-    "note": "Legacy Primacy SUV is now a separately matched model from Primacy SUV+, with CATARC 2015 evidence scoped to the tested 225/65R17 Honda CR-V configuration."
+    "expandedModelProfiles": 30,
+    "researchBatch": "Model-level research batches 1–10",
+    "note": "Added e.Primacy ST with six Michelin technologies, manufacturer-commissioned Applus rolling-resistance tests and separately scoped independent ADAC 2023 wet-braking/wear results; ST suffix meaning and Acoustic fitment remain unconfirmed."
   }
 }
