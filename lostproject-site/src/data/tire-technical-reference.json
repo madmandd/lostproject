@@ -3334,6 +3334,271 @@
         "Solid centre rib · notched shoulder",
         "Four wide grooves · UHP summer"
       ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "DELIVERY STAR RY818",
+        "VAN RY818",
+        "RY818"
+      ],
+      "title": "Yokohama Delivery Star RY818 · lốp van thương mại",
+      "badge": "DELIVERY STAR RY818 · LCV",
+      "segment": "Lốp light-commercial cho van, transporter và xe chở hàng",
+      "summary": "RY818 ưu tiên mileage, mòn đều, wet performance và bảo vệ hông cho van/xe thương mại nhẹ chạy tải và quãng đường dài. Hãng nhấn mạnh contour phẳng, áp lực tiếp xúc đồng đều, compound tuổi thọ cao, ba rãnh dọc rộng và kerbing rib ở một số kích thước.",
+      "designIntent": "Thiết kế dành cho xe thương mại nhẹ, nơi tải trọng và hành trình dài làm lốp chịu nhiệt, mòn và va quệt lề đường thường xuyên. Hướng phát triển là kéo dài tuổi thọ, giữ handling và thoát nước sau khi lốp đã chạy nhiều km, chứ không phải off-road traction.",
+      "points": [
+        "Flat contour và contact pressure đồng đều giảm mòn không đều, tăng diện tích footprint và hỗ trợ handling.",
+        "Long-life compound hướng đến high-mileage operation.",
+        "Ba rãnh dọc rộng tăng khả năng thoát nước và hãng mô tả vẫn giữ hiệu quả aquaplaning sau khi đã đi quãng đường dài.",
+        "High-grip compound hỗ trợ wet performance.",
+        "Kerbing rib bảo vệ vùng hông trước hư hỏng do cọ lề; không có trên size dưới 14 inch."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Footprint và mòn đều",
+          "title": "Flat contour · uniform contact pressure",
+          "mechanism": "Biên dạng phẳng hơn và phân bố áp suất tiếp xúc đều giúp tăng diện tích tiếp xúc, giảm vùng chịu áp lực cục bộ và hạn chế mòn lệch theo thiết kế Yokohama.",
+          "practicalMeaning": "Mục tiêu là mòn đều/mileage; không thể sửa sai áp suất, quá tải, toe/camber hoặc hệ thống treo có vấn đề."
+        },
+        {
+          "system": "Tuổi thọ gai",
+          "title": "Long-life compound",
+          "mechanism": "Yokohama mô tả hợp chất có tuổi thọ cao dành cho commercial tyre, phối hợp với footprint tăng diện tích tiếp xúc để hỗ trợ chạy nhiều kilomet.",
+          "practicalMeaning": "Nguồn không đưa ra công thức hoặc mileage guarantee cho mọi kích thước; tuổi thọ vẫn phụ thuộc tải, áp suất, tốc độ, nhiệt và tuyến đường."
+        },
+        {
+          "system": "Thoát nước / aquaplaning",
+          "title": "Three wide circumferential grooves",
+          "mechanism": "Ba rãnh dọc rộng tạo đường thoát nước khỏi vùng tiếp xúc. Yokohama nêu mục tiêu duy trì wet drainage và aquaplaning performance ngay cả sau long mileage.",
+          "practicalMeaning": "Không có nghĩa lốp mòn vẫn an toàn như mới hoặc không thể trượt nước; cần đo gai còn lại và giảm tốc khi gặp nước sâu."
+        },
+        {
+          "system": "Wet grip",
+          "title": "High-grip wet compound",
+          "mechanism": "Hợp chất bám ướt được hãng mô tả hỗ trợ wet performance song song với mẫu gai thoát nước.",
+          "practicalMeaning": "Không suy ra quãng phanh hoặc cấp wet-grip label của EU cho mọi SKU từ mô tả chung."
+        },
+        {
+          "system": "Bảo vệ hông",
+          "title": "Kerbing rib",
+          "mechanism": "Gờ bảo vệ ở vùng hông tạo một phần nhô ra để nhận va quệt nhẹ từ lề đường trước khi thành lốp chịu tác động trực tiếp.",
+          "practicalMeaning": "Kerbing rib không phải lớp chống cắt, không bảo vệ trước ổ gà hoặc vật sắc. Yokohama ghi rõ không trang bị trên các size dưới 14 inch."
+        }
+      ],
+      "useProfile": [
+        "Van, transporter, cargo và xe thương mại nhẹ chạy đường nhựa, có tải và quãng đường dài.",
+        "Đơn vị vận tải cần ưu tiên mileage, wet handling và giảm nguy cơ hư hại hông do cọ lề."
+      ],
+      "tradeoffsAndLimits": [
+        "RY818 thuộc nhóm light-commercial/mileage; không phải lốp off-road hoặc passenger touring.",
+        "Kerbing rib chỉ có trên size từ 14 inch trở lên theo tài liệu Yokohama; phải kiểm tra đúng SKU.",
+        "Catalogue 2017 và nhãn EU cũ có thể không phản ánh toàn bộ dải size đang bán tại Việt Nam. Không gán nhãn EU F/B/73–74 dB của một catalogue cũ cho tất cả SKU hiện tại.",
+        "Không tìm thấy thử nghiệm độc lập cùng size/xe cho RY818 trong nguồn hiện tại; không công bố mileage km hay quãng phanh định lượng."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu kích thước C, LI đơn/kép, SI và áp suất theo tải trục; không dùng chỉ số passenger nếu xe yêu cầu commercial tyre.",
+        "Xác nhận kerbing rib trên đúng size; size dưới 14 inch có thể không có.",
+        "Theo dõi mòn vai/trung tâm, áp suất nguội, nhiệt và hư hại hông; kiểm tra góc đặt bánh nếu mòn lệch."
+      ],
+      "variantScope": "Áp dụng cho pattern Delivery Star RY818. Các mã Japan, C-market, size C và tải đơn/kép phải giữ riêng ở cấp SKU; profile model không thay thế homologation/LI/SI theo từng lốp.",
+      "evidenceNote": "Nguồn chính là Yokohama Global và catalogue commercial cũ. Mô tả kerbing rib có điều kiện theo đường kính mâm; size và nhãn phải xác minh từ mã sản phẩm đang bán.",
+      "sources": [
+        {
+          "label": "Yokohama Global — RY818 Delivery Star technical description",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/van/ry818_deliverystar/",
+          "supports": "Nguồn chính cho flat contour, uniform contact pressure, long-life compound, 3 wide grooves, wet drainage và kerbing rib; nêu ngoại lệ size dưới 14 inch."
+        },
+        {
+          "label": "Yokohama Global — 2017 light-commercial tyre catalogue, RY818",
+          "url": "https://www.y-yokohama.com/global/product/tire/pdf/tires/catalogue/YOKOHAMA_eng_20170217_fix05.pdf#page=19",
+          "supports": "Nguồn catalogue cho phân khúc LCV, mileage, wet handling, three wide grooves, kerbing rib và bảng size/overall diameter/approved rim."
+        },
+        {
+          "label": "Yokohama Australia — Delivery Star RY818 size and market listing",
+          "url": "https://www.yokohama.com.au/our-range/tyres/Delivery%20Star%20RY818?code=&type=ALL+TYRES",
+          "supports": "Đối chiếu ứng dụng tải nặng/đường dài và một số size 155R12 đến 235/60R17; không thay thế catalogue theo từng SKU."
+        }
+      ],
+      "cardHighlights": [
+        "Three wide grooves · long-life compound",
+        "Flat contour · kerbing rib on selected sizes"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "SOLUS HS63",
+        "HS63"
+      ],
+      "title": "Kumho Solus HS63 · performance summer passenger",
+      "badge": "SOLUS HS63 · PERFORMANCE SUMMER",
+      "segment": "Lốp passenger summer performance cho sedan/coupe",
+      "summary": "HS63 được Kumho mô tả là lốp passenger summer hiệu năng cao, cân bằng độ êm, độ ồn, grip khô/ướt và wear. Các điểm kỹ thuật được hãng công bố gồm độ cứng belt/carcass, variable pitch, silica phân tán cao và sidewall holographic knurling.",
+      "designIntent": "HS63 hướng đến sedan/coupe cần phản hồi và ổn định ở tốc độ hành trình nhưng vẫn giữ NVH dễ chịu. Đây là summer passenger tyre theo dữ liệu Kumho regional; không gán đặc tính winter/all-season của một số model Solus khác.",
+      "points": [
+        "Tăng belt/carcass stiffness và tối ưu hình dạng footprint để cải thiện driving performance/stability.",
+        "Variable-pitch tread giảm tiếng ồn do mẫu gai lặp nhịp.",
+        "Highly dispersible silica compound hỗ trợ wear performance.",
+        "High-end holographic sidewall/knurling là chi tiết hoàn thiện bề mặt hông; không phải công nghệ tăng grip."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Cấu trúc và footprint",
+          "title": "Improved belt / carcass stiffness",
+          "mechanism": "Kumho mô tả kết cấu belt và carcass cứng hơn kết hợp tối ưu hình dạng vùng tiếp xúc để tăng ổn định và giữ footprint trong khi chịu tải ngang.",
+          "practicalMeaning": "Mục tiêu là ổn định lái và kiểm soát block; tài liệu không công bố số lớp bố/đai hoặc modulus theo từng SKU."
+        },
+        {
+          "system": "Giảm tiếng ồn",
+          "title": "Variable-pitch tread design",
+          "mechanism": "Các bước gai có chiều dài khác nhau làm phân tán tần số xung lực khi các block lần lượt tiếp xúc mặt đường, hạn chế tiếng ồn tập trung ở một dải lặp lại.",
+          "practicalMeaning": "Đây là kỹ thuật quản lý pattern noise; không suy ra trị số dB cụ thể cho mọi size hoặc mọi xe."
+        },
+        {
+          "system": "Hợp chất và wear",
+          "title": "Highly dispersible silica compound",
+          "mechanism": "Silica phân tán tốt trong hợp chất gai nhằm cải thiện độ bền mòn theo mô tả của Kumho. Trang hãng không nêu tỷ lệ silica, loại polymer hay coupling-agent formula.",
+          "practicalMeaning": "Không tự gán compound percentage hoặc một mức mileage guarantee; wear còn phụ thuộc áp suất, căn chỉnh, tải và driving style."
+        },
+        {
+          "system": "Grip và braking",
+          "title": "Optimised tread block and groove geometry",
+          "mechanism": "Kumho mô tả thiết kế khối gai/rãnh được tối ưu để kết hợp noise reduction với braking performance; trang mô tả khu vực China bổ sung advanced resin/high-tech materials cho dry/wet grip.",
+          "practicalMeaning": "Đây là claim nhà sản xuất, không phải kết quả thử độc lập. Không đưa số mét phanh nếu không có phép thử đúng size/xe."
+        },
+        {
+          "system": "Hoàn thiện sidewall",
+          "title": "Holographic-style sidewall knurling",
+          "mechanism": "Họa tiết dập nổi holographic tạo hiệu ứng thẩm mỹ trên hông lốp.",
+          "practicalMeaning": "Không phải lớp gia cường, run-flat support hay sidewall protection; chỉ nên mô tả như yếu tố thẩm mỹ."
+        }
+      ],
+      "useProfile": [
+        "Sedan/coupe dùng đường nhựa trong điều kiện mùa hè, cần cân bằng grip, wear và tiếng ồn.",
+        "Người dùng ưu tiên lốp passenger performance road hơn lốp touring mềm hoặc lốp winter."
+      ],
+      "tradeoffsAndLimits": [
+        "Trang Kumho Australia mô tả HS63 theo passenger range; Kumho regional API nêu summer tyre. Cần theo đúng thị trường vì season categorisation có thể khác.",
+        "Performance ratings trên một số trang Kumho là so sánh nội bộ với các lốp cùng loại, không phải bảng xếp hạng ADAC/TÜV.",
+        "Kumho nói HS63 thay thế HS61 ở một số thị trường; không đồng nhất HS63 với HS61 hoặc HS52 chỉ vì tên gần nhau.",
+        "Chưa tìm thấy test độc lập cụ thể HS63 trong nguồn hiện tại; không suy đoán dry/wet score, fuel consumption hay mileage."
+      ],
+      "fitmentChecks": [
+        "Xác minh đúng Solus HS63, size, LI/SI, XL/SL và phê duyệt OE theo xe; không gộp với HS61/HS52.",
+        "Đọc marking mùa trên lốp/nhãn đúng thị trường; không gọi là all-season nếu SKU chỉ được chứng minh summer.",
+        "Theo dõi mòn giữa/vai và độ ồn; kiểm tra áp suất, toe/camber, cân bằng bánh trước khi kết luận lỗi pattern."
+      ],
+      "variantScope": "Áp dụng riêng Solus HS63. Không chuyển sang HS61/HS52/HS51 hoặc các model Solus khác. Giữ nguyên size, LI/SI và market label theo SKU.",
+      "evidenceNote": "Nguồn chính Kumho Australia và Kumho regional pages. Holographic sidewall là phần hoàn thiện; compound/carcass được mô tả ở mức model, không có thông số cấu tạo chi tiết cho từng size.",
+      "sources": [
+        {
+          "label": "Kumho Australia — Solus HS63 official product page",
+          "url": "https://www.kumho.com.au/tyres/passenger/solus-hs63/",
+          "supports": "Nguồn chính cho non-directional tread, belt/carcass stiffness, variable pitch, high-dispersible silica and sidewall knurling."
+        },
+        {
+          "label": "Kumho Audi — Solus HS63 technical description and size chart",
+          "url": "https://www.kumhosaudi.com/en/product-detail-api/solus-hs63",
+          "supports": "Đối chiếu passenger summer, optimized tread block/groove, reinforced structure, advanced resin/material claims and size/LI/SI table."
+        },
+        {
+          "label": "Kumho China — Solus HS63 official model listing",
+          "url": "https://www.kumhotire.com/cn/tire/global/view.do?cate1=MC001406&cate2=MC001445&idcate=MC001444&langCd=LN000020&menuCd=MN000819&ord=0001-0002-0001-0001&seq=2263",
+          "supports": "Nguồn regional manufacturer cho noise-optimized blocks/grooves, braking, reinforced structure, contact patch, high-performance resin/material and dry/wet grip."
+        }
+      ],
+      "cardHighlights": [
+        "Variable pitch · reinforced carcass",
+        "Dispersible silica · summer performance"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "SOLUS TA31",
+        "TA31"
+      ],
+      "title": "Kumho Solus TA31 · touring all-season",
+      "badge": "SOLUS TA31 · TOURING",
+      "segment": "Lốp touring all-season cho passenger và SUV nhẹ",
+      "summary": "TA31 là lốp touring all-season tập trung comfort, steering response và wet handling khi chạy đô thị. Mẫu gai có vai đóng/notched, bốn rãnh dọc tuyến tính và rãnh ngang rộng; Kumho nhấn mạnh độ bền compound và khả năng thoát nước khi đánh lái.",
+      "designIntent": "Dành cho xe passenger cần sự cân bằng giữa comfort hằng ngày, tiếng ồn, độ bền và khả năng vận hành đa mùa theo thị trường bán. Không phải lốp UHP track hoặc winter tyre chuyên dụng.",
+      "points": [
+        "Closed shoulder tăng block stiffness; groove notch bổ sung cạnh giúp cornering trên đường ướt.",
+        "Wide lateral grooves đẩy nước ngang khi xe đánh lái.",
+        "Bốn main linear grooves tăng khả năng thoát nước dọc và giảm nguy cơ hydroplaning.",
+        "High-tech compound được Kumho mô tả để tối ưu driving performance/durability."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Độ cứng vai và cornering",
+          "title": "Closed & notched shoulder",
+          "mechanism": "Vai gai đóng tăng độ cứng vùng block ngoài; notch trong rãnh ngang tạo cạnh và đường thoát nước bổ sung khi lốp chịu lực đổi hướng.",
+          "practicalMeaning": "Giúp giữ ổn định vai gai khi vào cua ướt; không thay thế giới hạn tốc độ, áp suất và độ sâu gai."
+        },
+        {
+          "system": "Thoát nước khi đánh lái",
+          "title": "Wide lateral grooves",
+          "mechanism": "Rãnh ngang rộng tạo đường di chuyển của nước theo chiều ngang khi bánh trước/sau chịu góc lái và lực ngang.",
+          "practicalMeaning": "Mục tiêu là duy trì wet cornering; không phải lời đảm bảo không trượt nước hoặc giữ grip khi nước sâu."
+        },
+        {
+          "system": "Thoát nước dọc",
+          "title": "Four wide linear main channels",
+          "mechanism": "Bốn rãnh dọc chính tăng thể tích dẫn nước khỏi contact patch, hỗ trợ wet traction và giảm rủi ro aquaplaning.",
+          "practicalMeaning": "Hiệu quả phụ thuộc độ sâu gai còn lại, áp suất, tải và tốc độ; không được dùng từ 'chống trượt nước tuyệt đối'."
+        },
+        {
+          "system": "Compound",
+          "title": "High-technology material and compound",
+          "mechanism": "Kumho mô tả vật liệu/hợp chất công nghệ cao nhằm tối đa hoá driving performance và durability nhưng không công bố tỷ lệ silica, polymer hoặc formulation cụ thể.",
+          "practicalMeaning": "Không tự gán một công thức hoá học hay mileage guarantee khi thiếu tài liệu kỹ thuật/SKU xác nhận."
+        }
+      ],
+      "useProfile": [
+        "Sedan, hatchback và một số SUV nhẹ chạy đô thị/đường nhựa, ưu tiên touring comfort và wet handling.",
+        "Người dùng muốn lốp touring đa mùa theo thị trường, không cần performance summer cực hạn."
+      ],
+      "tradeoffsAndLimits": [
+        "TA31 được Kumho USA/Australia/New Zealand phân loại all-season/touring; không đồng nghĩa đạt 3PMSF hoặc thay thế winter tyre trên tuyết/băng nặng.",
+        "Performance rating nội bộ của Kumho là so sánh với lốp cùng loại trong chính brand, không phải kết quả thử nghiệm độc lập.",
+        "Công nghệ và size chart khác nhau theo thị trường; không chuyển warranty hoặc seasonal label Mỹ sang hàng bán tại Việt Nam.",
+        "Không tìm thấy thử nghiệm độc lập đủ cụ thể cho TA31 trong nguồn hiện tại."
+      ],
+      "fitmentChecks": [
+        "Kiểm tra đúng TA31, size, LI/SI và XL/SL; không gộp với TA51/TA51a hoặc TA71.",
+        "Nếu người mua cần sử dụng tuyết, xác nhận 3PMSF trên đúng sidewall; không dựa vào chữ all-season.",
+        "Kiểm tra áp suất, toe/camber và mòn vai để duy trì wet handling."
+      ],
+      "variantScope": "Áp dụng riêng Solus TA31. Không áp sang TA51/TA51a/TA71 hoặc TA31 OE-specific khác nếu catalogue không xác nhận. Giữ nguyên size/LI/SI theo từng SKU.",
+      "evidenceNote": "Nguồn manufacturer tại Australia/New Zealand/USA được dùng để đối chiếu định vị. Tên all-season mang tính thị trường; không suy ra chứng nhận winter hoặc một mức bảo hành chung.",
+      "sources": [
+        {
+          "label": "Kumho Australia — Solus TA31 product features and sizes",
+          "url": "https://www.kumho.com.au/tyres/passenger/ta31/",
+          "supports": "Nguồn chính cho closed/notched shoulder, wide lateral grooves, four wide main channels and size chart."
+        },
+        {
+          "label": "Kumho Tire USA — Solus TA31 grand touring all-season",
+          "url": "https://kumhotireusa.com/tires/solus-ta31",
+          "supports": "Đối chiếu phân khúc grand touring/all-season, quiet comfort, OE supply and tread/compound positioning."
+        },
+        {
+          "label": "Kumho New Zealand — Solus TA31 touring all-season",
+          "url": "https://www.kumhotyres.co.nz/tyres/passenger/ta31",
+          "supports": "Nguồn regional cho comfort, wet braking, shoulder reinforcement/notch, advanced compound and water dispersion."
+        },
+        {
+          "label": "Kumho Audi — Solus TA31 size and technical table",
+          "url": "https://www.kumhosaudi.com/ar/product-detail-api/solus-ta31",
+          "supports": "Đối chiếu size, LI/SI and regional all-season/passenger product classification."
+        }
+      ],
+      "cardHighlights": [
+        "Closed shoulder · 4 wide channels",
+        "Wide lateral grooves · touring comfort"
+      ]
     }
   ],
   "ratingReferences": [
@@ -3360,8 +3625,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 17,
-    "researchBatch": "Model-level research batches 1–4",
-    "note": "Kumho TA51a, MT71, KC55 and Marshal AT51, KL51, MU12 are separate model dossiers with market-specific and SKU-specific limits."
+    "expandedModelProfiles": 20,
+    "researchBatch": "Model-level research batches 1–5",
+    "note": "Added Yokohama Delivery Star RY818 and Kumho Solus HS63/TA31 with product-specific mechanisms, variant limits and manufacturer sources."
   }
 }
