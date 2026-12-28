@@ -3599,6 +3599,194 @@
         "Closed shoulder · 4 wide channels",
         "Wide lateral grooves · touring comfort"
       ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ROAD VENTURE RT",
+        "RT51"
+      ],
+      "title": "Kumho Road Venture RT · rugged-terrain",
+      "badge": "ROAD VENTURE RT · RUGGED TERRAIN",
+      "segment": "Lốp rugged-terrain 4x4 nằm giữa all-terrain và mud-terrain",
+      "summary": "Road Venture RT được Kumho định vị là Rugged Terrain, nối khoảng trống giữa A/T và M/T. Thiết kế cân bằng traction địa hình, wet performance, chống đá găm, độ bền gai và comfort trên nhựa; không nên gọi nó là lốp touring hay M/T thuần.",
+      "designIntent": "Dành cho SUV/pickup 4x4 thường xuyên gặp đường đá, đường gồ ghề, sỏi và đường đô thị/cao tốc xen kẽ. Vai gai rugged, rãnh trung tâm đa góc và hợp chất silica tạo traction off-road nhưng pitch thay đổi và pattern tối ưu nhằm giảm noise/giữ comfort hơn M/T cực đoan.",
+      "points": [
+        "Rugged shoulder blocks và staggered shoulders tăng biting edges khi đi trên bề mặt rời/địa hình.",
+        "Multi-angled centre grooves và high-rigidity centre blocks tăng traction và stability.",
+        "Optimised groove ratio kết hợp highly dispersible micro-silica hỗ trợ water dispersal/wet performance.",
+        "Multifunction compound và reinforced belt package giữ footprint ổn định, hướng tới tread life và puncture resistance.",
+        "Variable-pitch blocks và anti-stone-retention groove deco giảm pattern noise và stone retention."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Traction địa hình",
+          "title": "Rugged / staggered shoulder blocks",
+          "mechanism": "Vai gai dạng rugged và các block so le tạo thêm cạnh bám khi lốp tiếp xúc đá, sỏi hoặc nền đất gồ ghề; các block cứng giúp duy trì hình dạng khi chịu lực ngang.",
+          "practicalMeaning": "Tăng lực kéo trên đường khó so với lốp highway, nhưng không đồng nghĩa năng lực M/T trên bùn sâu hoặc rock crawling cực đoan."
+        },
+        {
+          "system": "Traction vùng trung tâm",
+          "title": "Multi-angled centre grooves · high-rigidity blocks",
+          "mechanism": "Các rãnh giữa có nhiều góc và block độ cứng cao tạo cạnh bám theo nhiều hướng, đồng thời giữ ổn định footprint khi chuyển từ đường nhựa sang địa hình.",
+          "practicalMeaning": "Thiết kế nhắm versatility; không phải mẫu directional chuyên biệt nếu sidewall không có ROTATION marking."
+        },
+        {
+          "system": "Wet performance",
+          "title": "Optimised groove ratio · highly dispersible micro-silica",
+          "mechanism": "Tỷ lệ rãnh/khối được hiệu chỉnh để tạo đường thoát nước, còn silica phân tán cao được Kumho liên hệ với grip và phanh ướt.",
+          "practicalMeaning": "Đây là claim kỹ thuật của hãng, không có quãng phanh hoặc cấp wet-grip chung cho mọi size. Độ sâu gai và áp suất vẫn quan trọng."
+        },
+        {
+          "system": "Footprint và chống thủng",
+          "title": "Multifunction compound · reinforced belt package",
+          "mechanism": "Kumho mô tả compound đa chức năng phối hợp gói belt gia cường để giữ hình dạng vùng tiếp xúc lâu hơn và tăng khả năng chống puncture theo mục tiêu thiết kế.",
+          "practicalMeaning": "Không có nghĩa chống thủng tuyệt đối hoặc cho phép chạy mất áp; không suy ra số lớp belt/ply cho mọi SKU."
+        },
+        {
+          "system": "Tiếng ồn và chống đá",
+          "title": "Variable-pitch blocks · anti-stone-retention groove deco",
+          "mechanism": "Pitch block thay đổi phân tán xung lực/tiếng ồn; chi tiết hình học trong rãnh hỗ trợ hạn chế đá bị giữ lại và gây stone drilling.",
+          "practicalMeaning": "Cải thiện noise và giảm nguy cơ đá găm là mục tiêu, không đảm bảo cabin yên như lốp touring hoặc miễn nhiễm cut/chip."
+        }
+      ],
+      "useProfile": [
+        "SUV/pickup 4x4 dùng hỗn hợp: đường nhựa hằng ngày, đường đá/sỏi, đường nông thôn và trail vừa.",
+        "Người muốn rugged-terrain traction nhưng vẫn cần mức comfort/noise có thể chấp nhận trên highway."
+      ],
+      "tradeoffsAndLimits": [
+        "Kumho gọi Road Venture RT là Rugged Terrain nằm giữa AT và MT; không gắn tỷ lệ on/off-road 70/30 nếu hãng không công bố cho model này.",
+        "Một số size RT có tải đơn/kép rất cao và SI khác nhau; không chuyển LI/SI hoặc Load Range giữa các size.",
+        "Các điểm số trên website Kumho là rating nội bộ so với model cùng loại, không phải kết quả test độc lập.",
+        "Không tìm thấy test độc lập đúng RT trong nguồn hiện tại; không đưa ra con số dB, mileage hoặc stopping distance."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng Road Venture RT/RT51, size, LI đơn/kép, SI, Load Range và áp suất theo tải.",
+        "Kiểm tra khoảng hở vòm bánh, mâm/offset và tỷ số truyền nếu tăng đường kính lốp off-road.",
+        "Sau địa hình đá, kiểm tra cut/chip, đá găm trong rãnh, hông và bead trước khi chạy tốc độ cao."
+      ],
+      "variantScope": "Áp dụng cho Road Venture RT/Rugged Terrain, mã pattern RT51 trong các danh mục khu vực. Không gộp với AT51/AT52, MT51/MT71 hoặc Marshal branded patterns. Mỗi SKU giữ nguyên kích thước và LI/SI.",
+      "evidenceNote": "Nguồn Kumho Australia/New Zealand và regional product API xác nhận model RT. Tên trang thay đổi giữa `RT` và đường dẫn `RT51`; profile nhận diện hai dạng nhưng không gộp model MT/AT.",
+      "sources": [
+        {
+          "label": "Kumho Australia — Road Venture RT / RT51",
+          "url": "https://www.kumho.com.au/tyres/4x4/road-venture-rt51/",
+          "supports": "Nguồn chính cho phân khúc rugged terrain, rugged/staggered shoulders, multi-angle center grooves, micro-silica, reinforced belt, variable pitch và anti-stone retention."
+        },
+        {
+          "label": "Kumho New Zealand — Road Venture RT rugged terrain",
+          "url": "https://www.kumhotyres.co.nz/tyres/4x4/rt",
+          "supports": "Nguồn regional xác nhận vị trí giữa A/T và M/T, wet compound, high-strength belt, cut/puncture resistance, variable pitch và noise."
+        },
+        {
+          "label": "Kumho Audi — Road Venture RT technical feature data",
+          "url": "https://kumhosaudi.com/en/product-detail-api/road-venture-rt",
+          "supports": "Đối chiếu cấu trúc và công nghệ theo product API của Kumho, dùng xác nhận các nhóm tính năng chính."
+        },
+        {
+          "label": "Kumho Australia — RT51 size table",
+          "url": "https://kumho.com.au/tyres/4x4/road-venture-rt51/",
+          "supports": "Bảng size theo thị trường và các chỉ số tải/tốc độ cụ thể, không dùng thay thế fitment của SKU Việt Nam."
+        }
+      ],
+      "cardHighlights": [
+        "Rugged shoulder · multi-angle grooves",
+        "Micro-silica · anti-stone retention"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ECSTA PA31",
+        "PA31"
+      ],
+      "title": "Kumho Ecsta PA31 · performance all-season",
+      "badge": "ECSTA PA31 · PERFORMANCE A/S",
+      "segment": "Lốp performance all-season cho sedan/coupe thể thao phổ thông",
+      "summary": "PA31 được thiết kế cho sedan/coupe thể thao tầm trung, kết hợp handling khô/ướt, light-snow traction, comfort, tiếng ồn thấp và mileage. Đây là all-season directional pattern, không phải lốp summer thuần hoặc winter chuyên dụng.",
+      "designIntent": "Định hướng daily performance: gai directional và mật độ sipe cao giúp thoát nước/traction, trong khi variable-pitch shoulder giảm tiếng ồn và ESCOT kiểm soát phân bố lực căng cord ở sidewall để cải thiện steering response và tread life.",
+      "points": [
+        "Directional tread với bốn rãnh chu vi và nhiều cross grooves đẩy nước nhanh.",
+        "Sipe density cao và các cạnh khối gai bổ sung traction trên đường ướt và tuyết nhẹ.",
+        "Variable-pitch shoulder blocks giảm pattern noise trong suốt vòng đời gai.",
+        "Balanced tread compound hướng tới all-season traction và mileage.",
+        "ESCOT Technology tối ưu phân bố cord tension trong sidewall, hỗ trợ phản hồi lái và tuổi thọ gai."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Thoát nước và tuyết nhẹ",
+          "title": "High sipe density · large cross grooves",
+          "mechanism": "Nhiều sipe tạo cạnh bám nhỏ; các rãnh ngang lớn hỗ trợ đẩy nước khỏi footprint. Kumho mô tả sự kết hợp này giúp wet/light-snow handling.",
+          "practicalMeaning": "Mục tiêu là all-season traction trong điều kiện nhẹ, không phải khả năng winter nặng. Không suy ra 3PMSF khi không thấy marking trên sidewall."
+        },
+        {
+          "system": "Hướng lăn và thoát nước",
+          "title": "Directional tread · four circumferential grooves",
+          "mechanism": "Pattern directional và bốn rãnh chu vi đưa nước dọc theo lốp, giảm lượng nước bị giữ giữa gai và mặt đường.",
+          "practicalMeaning": "Phải lắp đúng ROTATION arrow; đổi vị trí bánh cần giữ chiều quay theo chỉ dẫn. Không đảo chéo tự do như lốp không directional."
+        },
+        {
+          "system": "Tiếng ồn",
+          "title": "Variable-pitch shoulder blocks",
+          "mechanism": "Các bước block vai thay đổi nhằm phân tán xung lực tiếp xúc và giảm tiếng ồn có tính chu kỳ theo mô tả Kumho.",
+          "practicalMeaning": "Không có trị số dB chung cho mọi size; tiếng ồn còn phụ thuộc mặt đường, xe và độ mòn."
+        },
+        {
+          "system": "Tread compound",
+          "title": "Balanced all-season tread compound",
+          "mechanism": "Hợp chất gai được tối ưu để cân bằng traction đa mùa và treadwear; nguồn Kumho không công bố tỷ lệ polymer, silica hoặc formulation cụ thể.",
+          "practicalMeaning": "Không gán compound chemistry cụ thể hoặc mức mileage bảo đảm từ mô tả chung."
+        },
+        {
+          "system": "Sidewall/carcass",
+          "title": "ESCOT Technology · cord-tension distribution",
+          "mechanism": "ESCOT điều chỉnh phân bố lực căng cord trong sidewall, Kumho liên hệ công nghệ này với steering response và tread life.",
+          "practicalMeaning": "Đây là claim cấu trúc/thiết kế của hãng; không suy ra số lớp bố hoặc khả năng chịu tải cao hơn LI ghi trên lốp."
+        }
+      ],
+      "useProfile": [
+        "Sedan thể thao phổ thông và coupe dùng hằng ngày, cần handling khô/ướt, comfort và traction trong điều kiện mùa lạnh nhẹ.",
+        "Không phù hợp thay winter tyre chuyên dụng khi thường xuyên đi tuyết/băng nặng."
+      ],
+      "tradeoffsAndLimits": [
+        "Kumho regional API phân loại PA31 là all-season; các ratings 1–10 là so sánh nội bộ với lốp Kumho cùng loại, không phải bảng xếp hạng độc lập.",
+        "PA31 có directional tread: khả năng đảo lốp bị giới hạn bởi chiều quay; cần theo đúng sơ đồ đảo lốp của nhà sản xuất xe/lốp.",
+        "Không thấy nguồn đã khảo sát xác nhận 3PMSF cho tất cả SKU PA31; light-snow claim không đồng nghĩa severe-snow certification.",
+        "Không dùng kết quả rating của retailer/Tire Rack như dữ liệu kiểm nghiệm phòng lab."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu size, LI/SI, XL/SL và yêu cầu OE; giữ đúng chiều ROTATION arrow khi lắp và đảo lốp.",
+        "Nếu khách yêu cầu tuyết, kiểm tra 3PMSF trên lốp thật; không chỉ dựa vào chữ all-season.",
+        "Kiểm tra mòn lệch, áp suất, cân bằng và toe/camber để tránh noise hoặc treadwear bị quy sai cho công nghệ."
+      ],
+      "variantScope": "Áp dụng riêng Ecsta PA31. Không gộp với PA51, PS31, PS71 hoặc các Ecsta khác. Hình dạng directional và thông số phải đối chiếu đúng mã size.",
+      "evidenceNote": "Nguồn Kumho regional API mô tả chính các cơ chế directional, sipe, pitch và ESCOT; Tire Rack là nguồn bán lẻ thứ cấp để đối chiếu phân loại/mô tả, không phải nguồn thay thế tài liệu hãng.",
+      "sources": [
+        {
+          "label": "Kumho Audi — Ecsta PA31 product technology and size table",
+          "url": "https://kumhosaudi.com/en/product-detail-api/ecsta-pa31",
+          "supports": "Nguồn chính cho high sipe density, cross grooves, directional tread, variable pitch shoulder, balanced compound, ESCOT and all-season positioning."
+        },
+        {
+          "label": "Kumho Tire USA — legacy Ecsta PA31 technical product sheet",
+          "url": "https://tire.openwebs.com/Kumho/EcstaPA31.pdf",
+          "supports": "Đối chiếu PA31 tread code, directional classification, performance positioning and technical description from Kumho USA's historic product sheet."
+        },
+        {
+          "label": "Tire Rack — Kumho Ecsta PA31 product construction/features",
+          "url": "https://www.tirerack.com/tires/tires.jsp?partnum=05VR5PA31&sidewall=Blackwall&tab=Specs&tireMake=Kumho&tireModel=Ecsta+PA31",
+          "supports": "Nguồn thứ cấp cho directional layout, cross grooves, high sipe density and all-season use; not used as independent test evidence."
+        },
+        {
+          "label": "Kumho Audi — PA31 performance and size data",
+          "url": "https://www.kumhosaudi.com/en/product-detail-api/ecsta-pa31",
+          "supports": "Product API listing for exact family identity and SKU dimensions/LI/SI."
+        }
+      ],
+      "cardHighlights": [
+        "Directional · high sipe density",
+        "ESCOT · variable pitch shoulder"
+      ]
     }
   ],
   "ratingReferences": [
@@ -3625,8 +3813,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 20,
-    "researchBatch": "Model-level research batches 1–5",
-    "note": "Added Yokohama Delivery Star RY818 and Kumho Solus HS63/TA31 with product-specific mechanisms, variant limits and manufacturer sources."
+    "expandedModelProfiles": 22,
+    "researchBatch": "Model-level research batches 1–6",
+    "note": "Added Kumho Road Venture RT/Rugged Terrain and Ecsta PA31 with explicit A/T-M/T distinction and directional rotation guidance."
   }
 }
