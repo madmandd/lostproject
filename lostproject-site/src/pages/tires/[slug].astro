@@ -90,6 +90,7 @@ const jsonLd = {
   socialDescription="Bộ ảnh và thông số tham chiếu. Giá, tồn kho và khả năng tương thích cần được xác nhận riêng."
 >
   <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id}>
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
     <nav class="ts-breadcrumbs" aria-label="Breadcrumb">
       <a href={base}>Trang chủ</a><span>/</span><a href={base + 'tires/'}>Lốp xe</a><span>/</span><span>{product.brand_name}</span>
     </nav>
