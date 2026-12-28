@@ -25,8 +25,8 @@ The optimized image collection is 999.04 MiB. Binary images stay in R2; they are
 
 The model research catalog is maintained in lostproject-site/src/data/tire-technical-reference.json. It is separate from the R2 product identity/gallery dataset: research claims are added only when a manufacturer, OEM or standard source supports them.
 
-The first seven deep-research batches add twenty-seven system-level dossiers for:
-- Bridgestone Turanza T005A/T05A, Turanza 6/T06, Duravis R623, Duravis R630 and Duravis R624;
+The first eight deep-research batches add twenty-nine system-level dossiers for:
+- Bridgestone Turanza T005A/T05A, Turanza 6/T06, Duravis R623, Duravis R630, Duravis R624, Ecopia EP150 and Turanza ER37;
 - Yokohama BluEarth-Van RY55, ADVAN Neova AD09, ADVAN V61 (V61A/V61F series codes), GEOLANDAR X-CV G057 (G057B/G057M model codes) and Delivery Star RY818;
 - Kumho PorTran KC53, Solus TA51a, Road Venture MT71, PorTran KC55, Ecsta HS51, Solus HS63, Solus TA31, Road Venture RT, Ecsta PA31, Ecsta PA51 and Majesty 9 Solus TA91 EV;
 - Marshal Road Venture AT51, Road Venture APT KL51 and MU12;
@@ -44,7 +44,7 @@ A deep dossier may contain:
 
 The detail page renders these as a technical dossier rather than a single marketing summary. All manufacturer feature claims remain clearly identified as manufacturer evidence, not independent comparative test results. EU label values, 3PMSF, acoustic foam, OE marks, run-flat limitations and load/speed data are scoped to exact sizes/variants when the source requires it.
 
-**Coverage is not 924 fully researched models.** The original 53 profiles were model/family-level matching profiles; the current branch contains 77 profiles in total, of which twenty-seven currently have the deeper mechanism/fitment fields. The last successful pre-expansion CI baseline found 820/924 products with a source-backed matching profile across 287 model labels; the latest R630/R624/KO2/PA51 batch must establish the revised count. Those labels require identity normalization and source research before adding a profile. A product with no matching source-backed profile must remain explicitly unresearched rather than inheriting claims from its brand or broad product family.
+**Coverage is not 924 fully researched models.** EP15 is not aliased to EP150 because the Bridgestone Vietnam retail listing identifies EP15 as a separate pattern code; ER37 is kept distinct from ER370/ER30/ER33. The original 53 profiles were model/family-level matching profiles; the current branch contains 78 profiles in total, of which twenty-nine currently have the deeper mechanism/fitment fields. The last successful pre-expansion CI baseline found 820/924 products with a source-backed matching profile across 287 model labels; the current KO2/PA51/R630/R624/EP150/ER37 head CI must establish the revised count. Those labels require identity normalization and source research before adding a profile. A product with no matching source-backed profile must remain explicitly unresearched rather than inheriting claims from its brand or broad product family.
 
 ## R2 object layout
 
