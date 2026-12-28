@@ -122,6 +122,7 @@ const matchesModelToken = (identity: string, token: string) => {
 const technologyProfile = technicalReference.profiles.find((profile) =>
   profile.brandId === product.brand_id &&
   profile.tokens.some((token) => matchesModelToken(normalizedModelIdentity, token)) &&
+  (!profile.requiredIdentityStrings?.length || profile.requiredIdentityStrings.every((required) => productIdentity.includes(required.toUpperCase()))) &&
   (!profile.exactTireSizes?.length || profile.exactTireSizes.includes(normalizedTireSize))
 );
 const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as Record<string, { tubeless?: boolean }>;
