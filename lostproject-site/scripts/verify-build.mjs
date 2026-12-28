@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const root = path.resolve('dist');
 const required = [
-  'index.html','tires/index.html','tires/catalog/index.html','tires/brands/index.html','tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
+  'index.html','googlea6080f35eff25b09.html','tires/index.html','tires/catalog/index.html','tires/brands/index.html','tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
   'tires/brands/michelin/index.html','tires/brands/bridgestone/index.html','tires/brands/continental/index.html','tires/brands/goodyear/index.html','tires/brands/pirelli/index.html','tires/brands/hankook/index.html','tires/brands/kumho/index.html','tires/brands/yokohama/index.html',
   'autocare/services/detail-wash/index.html','autocare/services/interior-care/index.html','autocare/services/paint-correction/index.html','autocare/services/paint-protection/index.html','autocare/services/wheel-and-tire-care/index.html',
   'maintenance/services/engine-oil/index.html','maintenance/services/filters/index.html','maintenance/services/general-inspection/index.html',
@@ -253,6 +253,23 @@ if (linkErrors.length) {
 }
 
 const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const googleVerificationFile = fs.readFileSync(path.join(root, 'googlea6080f35eff25b09.html'), 'utf8');
+const googleVerificationFileValid = googleVerificationFile.trim() === 'google-site-verification: googlea6080f35eff25b09.html';
+const googleVerificationMetaValid = socialMetaValue(home, 'name', 'google-site-verification') === 'zPqkdtQAnCudNmKTeI7jyfAGJVuhfWmzO4_Mu-qHxdc';
+const tireSocialRelative = 'assets/images/tires/social/bridgestone-bst000169-e07af406.jpg';
+const tireSocialAbsolute = 'https://madmandd.github.io/lostproject/' + tireSocialRelative;
+const tireSocialFile = path.join(root, tireSocialRelative);
+const tireSocialPagePath = path.join(root, 'tires/bridgestone-235-55-r19-101v-tl-ecopia-ehl1-bst000169-e07af406/index.html');
+const tireSocialPage = fs.existsSync(tireSocialPagePath) ? fs.readFileSync(tireSocialPagePath, 'utf8') : '';
+const tireSocialFileValid = fs.existsSync(tireSocialFile) && fs.statSync(tireSocialFile).size >= 10_000 && fs.statSync(tireSocialFile).size <= 650_000;
+const tireSocialMetadataValid = tireSocialPage &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image') === tireSocialAbsolute &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image:secure_url') === tireSocialAbsolute &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image:type') === 'image/jpeg' &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image:width') === '1200' &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image:height') === '630' &&
+  socialMetaValue(tireSocialPage, 'name', 'twitter:card') === 'summary_large_image' &&
+  socialMetaValue(tireSocialPage, 'name', 'twitter:image') === tireSocialAbsolute;
 const cssDir=path.join(root,'_astro');
 const cssFiles=fs.existsSync(cssDir)?fs.readdirSync(cssDir).filter(n=>n.endsWith('.css')):[];
 const css=cssFiles.map(n=>fs.readFileSync(path.join(cssDir,n),'utf8')).join('\n');
@@ -275,6 +292,9 @@ const articleDirs=fs.readdirSync(path.join(root,'bai-viet'),{withFileTypes:true}
 const sourceArticleFiles=fs.readdirSync(path.resolve('src/content/articles'),{withFileTypes:true}).filter(x=>x.isFile()&&x.name.endsWith('.md'));
 const publishedSourceCount=sourceArticleFiles.filter(file=>/^status: *published *$/m.test(fs.readFileSync(path.resolve('src/content/articles',file.name),'utf8'))).length;
 const checks=[
+ ['Google Search Console homepage meta verification tag is present',googleVerificationMetaValid],
+ ['Google Search Console HTML verification file is preserved unchanged',googleVerificationFileValid],
+ ['BST000169 has a dedicated accessible 1200x630 product social JPEG',tireSocialFileValid&&tireSocialMetadataValid],
  ['brand name',/LostProject/i.test(home)],
  ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
  ['reduced motion support',/prefers-reduced-motion/.test(css)],
