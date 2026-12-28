@@ -271,6 +271,12 @@ const tireSocialMetadataValid = tireSocialPage &&
   socialMetaValue(tireSocialPage, 'name', 'twitter:card') === 'summary_large_image' &&
   socialMetaValue(tireSocialPage, 'name', 'twitter:image') === tireSocialAbsolute;
 const tireTechnicalReference = JSON.parse(fs.readFileSync(path.resolve('src/data/tire-technical-reference.json'), 'utf8'));
+const tireRatingTablesValid = tireTechnicalReference.loadIndexKg['0'] === 45 &&
+  tireTechnicalReference.loadIndexKg['60'] === 250 &&
+  tireTechnicalReference.loadIndexKg['101'] === 825 &&
+  tireTechnicalReference.loadIndexKg['126'] === 1700 &&
+  tireTechnicalReference.speedSymbolKmh['V'] === 240 &&
+  tireTechnicalReference.speedSymbolKmh['Y'] === 300;
 const tireTechnicalPageValid = tireSocialPage.includes('825 kg/lốp') &&
   tireSocialPage.includes('V · 240 km/h') &&
   tireSocialPage.includes('Radial (bố tỏa tròn)') &&
@@ -315,6 +321,7 @@ const checks=[
  ['Google Search Console HTML verification file is preserved unchanged',googleVerificationFileValid],
  ['BST000169 has a dedicated accessible 1200x630 product social JPEG',tireSocialFileValid&&tireSocialMetadataValid],
  ['BST000169 publishes verified 101 = 825 kg / V = 240 km/h, radial/Tubeless and qualified Ecopia family technology',tireTechnicalPageValid&&tireSocialCardTechnicalValid],
+ ['LI 0–126 and standard SI reference mappings include the expected boundary and 101/V values',tireRatingTablesValid],
  ['manufacturer technology claims are restricted to the exact size supported by the source evidence',tireTechnologyScopeValid],
  ['brand name',/LostProject/i.test(home)],
  ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
