@@ -3066,6 +3066,274 @@
         "Wide tread · zig-zag grooves",
         "Heat management · bead endurance"
       ]
+    },
+    {
+      "brandId": "marshal",
+      "tokens": [
+        "ROAD VENTURE AT51",
+        "AT51"
+      ],
+      "title": "Marshal Road Venture AT51 · all-terrain",
+      "badge": "MARSHAL AT51 · ALL-TERRAIN",
+      "segment": "Lốp all-terrain SUV/pickup, định vị 70% on-road / 30% off-road",
+      "summary": "Marshal định vị AT51 là lốp A/T thiên đường nhựa hơn off-road cực đoan: 70% on-road và 30% off-road theo định hướng hãng. Mẫu gai có rãnh ziczac sâu, block trung tâm dual-pitch, stone ejector và cấu trúc belt/bead tăng độ bền.",
+      "designIntent": "Phục vụ SUV/pickup dùng đường nhựa hằng ngày nhưng thỉnh thoảng đi đường đất, sỏi hoặc địa hình vừa. AT51 cân bằng braking/handling với off-road traction; không phải M/T chuyên bùn sâu hoặc rock-crawling nặng.",
+      "points": [
+        "Full-depth circumferential zig-zag grooves và lateral grooves tạo cạnh bám trên đường hỗn hợp.",
+        "Dual-pitch center blocks cân bằng traction địa hình và block stiffness khi chạy đường nhựa.",
+        "Stone-ejector bar giảm stone pinching trong rãnh gai.",
+        "Marshal nêu robust belt/bead design; tài liệu Kumho cùng họ pattern mô tả cap ply và bead wrapping để tăng durability.",
+        "Chamfer-cut angular blocks hướng đến traction và kiểm soát biến dạng block."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Traction A/T",
+          "title": "Full-depth circumferential zig-zag grooves",
+          "mechanism": "Rãnh ziczac theo chu vi và các rãnh ngang tạo nhiều cạnh bám trên đất/sỏi, đồng thời giữ hình học rãnh khi độ sâu gai giảm theo mòn.",
+          "practicalMeaning": "Hỗ trợ lực kéo trên đường hỗn hợp, nhưng không có nghĩa AT51 hoạt động như M/T trong bùn sâu."
+        },
+        {
+          "system": "Cân bằng đường nhựa/địa hình",
+          "title": "Dual-pitch centre blocks",
+          "mechanism": "Các block vùng trung tâm sử dụng pitch khác nhau để bổ sung traction edges và điều tiết độ cứng, tạo compromise giữa lực kéo off-road và ổn định on-road.",
+          "practicalMeaning": "Tỷ lệ 70/30 là định vị nhà sản xuất, không phải phép đo mức sử dụng. Noise/comfort và wet braking vẫn có thể khác lốp highway cùng size."
+        },
+        {
+          "system": "Chống đá găm",
+          "title": "Stone-ejector bar",
+          "mechanism": "Gờ đẩy đá trong rãnh làm giảm khả năng sỏi bị kẹp sâu hoặc chèn vào đáy rãnh khi lốp quay.",
+          "practicalMeaning": "Giảm nguy cơ stone pinching, không bảo đảm chống cắt gai hoặc thủng hông do vật sắc."
+        },
+        {
+          "system": "Độ bền thân lốp",
+          "title": "Robust belt / bead · cap-ply and bead wrapping",
+          "mechanism": "Marshal mô tả belt/bead bền chắc; trang Kumho cùng pattern nêu cap ply độ cứng cao và bead wrapping là các biện pháp gia tăng durability.",
+          "practicalMeaning": "Nguồn không cung cấp đầy đủ số lớp/vật liệu cho từng SKU Marshal. Không suy ra ply count hoặc khả năng chịu quá tải từ cụm robust."
+        },
+        {
+          "system": "Khối gai và cạnh bám",
+          "title": "Chamfer-cut angular blocks",
+          "mechanism": "Cạnh vát góc ở block được hãng liên hệ với traction và cách block chịu lực trên bề mặt không đều.",
+          "practicalMeaning": "Thiết kế hỗ trợ địa hình nhẹ/vừa; vẫn cần áp suất và tải phù hợp để tránh hư hại gai/hông."
+        }
+      ],
+      "useProfile": [
+        "SUV/pickup dùng chủ yếu trên đường nhựa, có nhu cầu đi đường đất/sỏi hoặc địa hình vừa.",
+        "Người dùng muốn lốp A/T đa dụng chứ không muốn đánh đổi quá nhiều cho một lốp M/T."
+      ],
+      "tradeoffsAndLimits": [
+        "70/30 là tỷ lệ định vị do Marshal công bố, không phải kết quả đo thực tế hoặc giới hạn bắt buộc.",
+        "Không chuyển đặc điểm cấu trúc từ Kumho Road Venture AT51 sang mọi SKU Marshal nếu không xác nhận mã và thị trường; brandId của sản phẩm vẫn là Marshal.",
+        "Nguồn chưa cung cấp thử nghiệm độc lập cho đúng AT51; không đưa ra điểm wet braking, mileage hoặc noise không có nguồn.",
+        "Các size LT/metric và LI/SI khác nhau; không suy ra tải kép hoặc Load Range từ một size mẫu."
+      ],
+      "fitmentChecks": [
+        "Xác nhận đúng thương hiệu Marshal và model AT51; không nhầm với Kumho Road Venture AT52/AT51 hoặc Kumho MT51.",
+        "Đối chiếu LT/metric, LI đơn/kép, SI, Load Range/PR và áp suất theo tải xe.",
+        "Sau off-road, kiểm tra stone pinching, cut/chip, vai và hông trước khi chạy cao tốc."
+      ],
+      "variantScope": "Áp dụng riêng Marshal Road Venture AT51. Không gộp với Kumho AT51/AT52, Kumho MT51 hoặc Marshal KL51. Giữ brandId Marshal và mọi mã LT/size theo SKU.",
+      "evidenceNote": "Nguồn chính là Marshal Australia/NZ. Một trang sản phẩm Kumho cùng pattern có mô tả sâu hơn về cap ply/bead wrapping; chỉ sử dụng khi nhận diện được cùng model Road Venture AT51, không gán sang AT52/MT51.",
+      "sources": [
+        {
+          "label": "Marshal Tyre Australia — Road Venture AT51",
+          "url": "https://www.marshaltyre.com.au/road-venture/road_venture_at51",
+          "supports": "Nguồn sản phẩm chính cho định vị 70/30, full-depth zig-zag, lateral grooves, dual-pitch center block, stone ejector và belt/bead design."
+        },
+        {
+          "label": "Marshal Tyres New Zealand — SUV/4x4 range and AT51",
+          "url": "https://www.marshaltyres.co.nz/suv-tyres",
+          "supports": "Đối chiếu 70/30 use, off-road pattern, stone-ejector bar, durability và size list tại NZ."
+        },
+        {
+          "label": "Marshal Tyre Australia — SUV/4x4 tyre range",
+          "url": "https://www.marshaltyre.com.au/suv-tyres",
+          "supports": "Nguồn catalogue sản phẩm để phân biệt AT51 với KL51/nhóm road-oriented SUV."
+        },
+        {
+          "label": "Kumho Australia — Road Venture AT51 technical detail",
+          "url": "https://www.kumho.com.au/tyres/4x4-suv/road-venture-at51/at51_01/",
+          "supports": "Nguồn sản phẩm cùng model cho chamfer-cut, cut/chip compound, cap ply và bead wrapping; dùng như đối chiếu kỹ thuật chứ không suy ra sự đồng nhất mọi SKU Marshal/Kumho."
+        }
+      ],
+      "cardHighlights": [
+        "70/30 road/off-road · dual pitch",
+        "Stone ejector · durable belt/bead"
+      ]
+    },
+    {
+      "brandId": "marshal",
+      "tokens": [
+        "ROAD VENTURE KL51",
+        "KL51"
+      ],
+      "title": "Marshal Road Venture APT KL51 · SUV road tyre",
+      "badge": "MARSHAL KL51 · ROAD SUV",
+      "segment": "Lốp SUV thiên đường nhựa, comfort và handling",
+      "summary": "KL51 là lốp road-oriented SUV, không phải A/T hay M/T. Solid centre rib, bốn rãnh radial, wide block ribs và closed shoulder hướng tới ổn định đường thẳng, thoát nước, grip khi phanh/tăng tốc và giảm tiếng ồn.",
+      "designIntent": "Phục vụ SUV/crossover chạy phần lớn trên đường nhựa. Thiết kế ưu tiên độ êm và tiếng ồn thấp hơn traction địa hình nặng; tên Road Venture không đồng nghĩa tất cả model Road Venture đều là A/T.",
+      "points": [
+        "Solid centre rib tăng độ cứng vùng trung tâm và ổn định khi chạy thẳng.",
+        "Bốn rãnh radial chính tạo đường dẫn thoát nước dọc chu vi.",
+        "Wide block ribs hỗ trợ grip khi tăng tốc và phanh trên đường khô/ướt.",
+        "Closed shoulder block hạn chế dao động vai gai, hỗ trợ giảm ồn và ổn định khi đổi làn."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Ổn định hướng",
+          "title": "Solid centre rib",
+          "mechanism": "Gân giữa liên tục tăng block stiffness theo chu vi và hỗ trợ giữ vùng tiếp xúc ổn định khi xe chạy thẳng.",
+          "practicalMeaning": "Hỗ trợ cảm giác ổn định ở tốc độ hành trình; không thay thế cân bằng bánh hoặc kiểm tra toe/camber."
+        },
+        {
+          "system": "Thoát nước",
+          "title": "Four main radial grooves",
+          "mechanism": "Bốn rãnh chính chạy theo chu vi tạo không gian dẫn nước ra khỏi footprint và được Marshal gắn với giảm nguy cơ aquaplaning.",
+          "practicalMeaning": "Không loại bỏ hydroplaning. Tốc độ, nước sâu, áp suất và độ sâu gai vẫn chi phối rủi ro."
+        },
+        {
+          "system": "Lực kéo và phanh",
+          "title": "Wide block rib",
+          "mechanism": "Các gân/block rộng tạo nền tiếp xúc có độ cứng cao hơn để truyền lực dọc khi tăng tốc/phanh trên mặt khô và ướt.",
+          "practicalMeaning": "Đây là road SUV pattern; không chuyển claim traction này sang bùn/đá như lốp AT51/MT51."
+        },
+        {
+          "system": "Tiếng ồn và chuyển làn",
+          "title": "Closed shoulder block",
+          "mechanism": "Vai gai khép giảm số cạnh block tự do và hỗ trợ độ cứng ở vùng vai khi chịu lực ngang, đồng thời Marshal liên hệ với tiếng ồn thấp hơn.",
+          "practicalMeaning": "Mục tiêu giảm pattern noise và ổn định lane change; không có một trị số dB duy nhất cho mọi size KL51."
+        }
+      ],
+      "useProfile": [
+        "SUV/crossover vận hành chủ yếu trên đường nhựa, ưu tiên comfort, tiếng ồn và ổn định ở tốc độ hành trình.",
+        "Người dùng thỉnh thoảng đi đường đất nhẹ nhưng không cần mẫu gai địa hình chuyên dụng."
+      ],
+      "tradeoffsAndLimits": [
+        "Không xem KL51 là lốp all-terrain chỉ vì tên dòng Road Venture; Marshal mô tả đây là classic road tyre for SUV.",
+        "EU label theo size trong danh mục KL51 có khác biệt fuel/wet/noise giữa SKU. Không gắn một rating của một cỡ cho toàn dòng.",
+        "Z-shaped sipes và snow/light-mud claim trên một số distributor listing là mô tả bổ sung; cần kiểm tra đúng size/market và không tự gắn 3PMSF.",
+        "Không có bằng chứng thử nghiệm độc lập được thêm cho KL51; không công bố phần trăm phanh hoặc mileage."
+      ],
+      "fitmentChecks": [
+        "Xác nhận đúng KL51, size, LI/SI và OE marking của xe; không nhầm KL21 hoặc các Kumho KL-series.",
+        "Đọc EU label đúng SKU nếu tham khảo nhãn; fuel/wet/noise không đồng nhất giữa kích thước.",
+        "Nếu xe thường xuyên đi bùn/đá, chuyển sang đánh giá A/T hoặc M/T phù hợp thay vì chọn KL51 vì tên Road Venture."
+      ],
+      "variantScope": "Áp dụng riêng Marshal Road Venture APT KL51. Không gộp với Kumho KL21/KL33, Marshal AT51 hoặc MT51. Giữ nguyên size và load/speed description của từng SKU.",
+      "evidenceNote": "Nguồn Marshal Australia mô tả trực tiếp các cấu trúc chính; nhãn EU được phân loại theo từng SKU. Các nội dung thêm về sipe Z từ đại lý chỉ là đối chiếu phụ, không nâng thành claim chung của nhà sản xuất.",
+      "sources": [
+        {
+          "label": "Marshal Tyre Australia — SUV/4x4 range, Road Venture KL51",
+          "url": "https://www.marshaltyre.com.au/suv-tyres",
+          "supports": "Nguồn chính cho solid centre rib, 4 main radial grooves, wide block rib, closed shoulder và danh sách size."
+        },
+        {
+          "label": "Marshal EU Tyre Label — APT KL51 product / EPREL listing",
+          "url": "https://www.marshal-eu-tyre-label.eu/es/nuestros-neumaticos/KL51-100.html",
+          "supports": "Dữ liệu nhãn và SKU theo size, gồm product code, size, LI/SI, fuel efficiency, wet grip và noise."
+        },
+        {
+          "label": "Marshal Tyres New Zealand — SUV/4x4 model catalogue",
+          "url": "https://www.marshaltyres.co.nz/suv-tyres",
+          "supports": "Nguồn khu vực để xác nhận danh mục Road Venture và phân biệt road-oriented KL51 với AT51."
+        },
+        {
+          "label": "Tyrepower — Marshal KL51 size and supplementary features",
+          "url": "https://adelaidetyrepower.com/tyres/marshal-by-yhi/kl51?productcode=TYRMALKR00045",
+          "supports": "Nguồn distributor thứ cấp cho ví dụ 235/60R18 103V và Z-sipes; không dùng thay thế thông số manufacturer."
+        }
+      ],
+      "cardHighlights": [
+        "Solid centre rib · 4 radial grooves",
+        "Wide block rib · closed shoulder"
+      ]
+    },
+    {
+      "brandId": "marshal",
+      "tokens": [
+        "MU12",
+        "MARSHAL MU12"
+      ],
+      "title": "Marshal MU12 · ultra-high-performance summer",
+      "badge": "MARSHAL MU12 · UHP SUMMER",
+      "segment": "Lốp summer UHP cho xe du lịch/performance",
+      "summary": "MU12 là lốp summer ultra-high-performance tập trung handling và phanh khô/ướt. Gân giữa đặc, vai khép/notched và bốn rãnh rộng hướng đến độ cứng block, cornering và thoát nước. Không phải all-season hoặc winter tyre.",
+      "designIntent": "Marshal định vị MU12 cho xe du lịch hiệu năng cao, nơi phản hồi lái, độ ổn định và grip mùa hè được ưu tiên. Cấu trúc gai không đại diện cho mọi sản phẩm Marshal passenger hoặc Kumho UHP.",
+      "points": [
+        "Solid rib-type centre blocks tăng block stiffness và ổn định vùng tiếp xúc.",
+        "Closed/notched shoulder gia cường vai khi vào cua; notch tạo cạnh hỗ trợ wet cornering.",
+        "Bốn rãnh dọc rộng tăng khả năng thoát nước trong điều kiện mưa.",
+        "EU EPREL ghi nhận một SKU 225/55ZR16 95W SL, external rolling noise 71 dB và trạng thái không còn được đặt lên thị trường EU sau 08/01/2024."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Ổn định trung tâm",
+          "title": "Solid rib-type centre design",
+          "mechanism": "Gân trung tâm dạng rib liên tục giữ độ cứng vùng giữa, giảm biến dạng block khi chịu lực phanh hoặc thay đổi hướng.",
+          "practicalMeaning": "Hỗ trợ steering response và wet grip theo mô tả Marshal; không phải một kết quả đo độ cứng hay quãng phanh áp dụng cho mọi size."
+        },
+        {
+          "system": "Vai gai khi cornering",
+          "title": "Closed and notched shoulder",
+          "mechanism": "Vai khép tăng độ cứng khối gai vùng ngoài; các notch tạo cạnh phụ và rãnh ngang giúp hỗ trợ wet cornering.",
+          "practicalMeaning": "Phù hợp định hướng road performance. Cần theo dõi mòn vai và áp suất nếu xe có tải ngang lớn hoặc dùng lốp ở cường độ cao."
+        },
+        {
+          "system": "Thoát nước mùa hè",
+          "title": "Four wide circumferential grooves",
+          "mechanism": "Bốn rãnh dọc rộng tạo thể tích dẫn nước rời khỏi vùng footprint, hỗ trợ wet performance.",
+          "practicalMeaning": "Không loại bỏ aquaplaning khi tốc độ cao/nước sâu hoặc gai mòn; không dùng thay kiểm tra độ sâu gai."
+        },
+        {
+          "system": "Compound và mùa sử dụng",
+          "title": "Summer UHP compound — disclosed limits",
+          "mechanism": "Marshal định vị MU12 là premium ultra-performance summer tyre. Các trang chính thức được khảo sát mô tả pattern/handling nhưng không công bố đầy đủ công thức compound, tỷ lệ silica/polymer hoặc vật liệu cấu trúc cho mọi size.",
+          "practicalMeaning": "Không tự gắn thành phần silica hay tỷ lệ compound chỉ dựa trên mô tả retailer. Lốp summer không được mặc định là phù hợp tuyết/băng."
+        }
+      ],
+      "useProfile": [
+        "Xe passenger/performance chạy đường nhựa trong điều kiện ấm, cần phản hồi lái và handling/phanh theo định hướng summer UHP.",
+        "Không chọn cho xe thường xuyên đi tuyết/băng hoặc cần all-season."
+      ],
+      "tradeoffsAndLimits": [
+        "EPREL record 2208783 chỉ xác nhận một SKU 225/55ZR16 95W SL, 71 dB; không áp noise hoặc EU label cho mọi size MU12.",
+        "EPREL ghi model không còn được đặt lên thị trường EU từ 08/01/2024; điều đó không chứng minh model đã ngừng sản xuất/toàn cầu hoặc không còn hàng ở các thị trường khác.",
+        "Không tìm thấy test độc lập đủ cụ thể cho MU12 trong nguồn hiện tại; không tạo điểm số handling/braking tổng hợp.",
+        "MU12 là Marshal pattern; không gộp với Marshal MH12/MU11 hoặc Kumho Ecsta PS71/PS31."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng MU12, size, LI/SI, SL/XL và phê duyệt OEM; không dùng dữ liệu EPREL 225/55ZR16 cho size khác.",
+        "Kiểm tra DOT, bảo quản và tình trạng cao su nếu gặp SKU cũ/nhập khẩu; chú ý trạng thái cung ứng tại thị trường EU không phản ánh tồn kho Việt Nam.",
+        "Dùng đúng mùa; kiểm tra áp suất, độ sâu gai và hư hỏng hông trước khi vận hành hiệu năng cao."
+      ],
+      "variantScope": "Áp dụng riêng Marshal MU12. Không gộp MU11, MH12, MH15 hay các mẫu Kumho Ecsta. EU status/label chỉ áp dụng cho product code 2208783, size 225/55ZR16 95W SL.",
+      "evidenceNote": "Nguồn Marshal Australia mô tả trực tiếp cấu trúc gai; EPREL của Ủy ban châu Âu xác nhận dữ liệu riêng cho SKU 225/55ZR16 95W và trạng thái EU. Không có bằng chứng để khẳng định toàn bộ model đã ngừng trên toàn cầu.",
+      "sources": [
+        {
+          "label": "Marshal Tyre Australia — Passenger vehicles / MU12",
+          "url": "https://www.marshaltyre.com.au/passenger-tyres",
+          "supports": "Nguồn chính cho UHP positioning, solid centre rib, closed/notched shoulder, four wide grooves and size range."
+        },
+        {
+          "label": "Marshal 2024 product catalogue — MU12",
+          "url": "https://www.futuramatires.com.mx/assets/img/catalogo/MARSHAL/CatalogoMarshal_2024.pdf#page=8",
+          "supports": "Đối chiếu product segment max-performance passenger car và four wide grooves/wet road positioning."
+        },
+        {
+          "label": "European Commission — EPREL product record 438910 / product code 2208783",
+          "url": "https://eprel.ec.europa.eu/screen/product/tyres/438910",
+          "supports": "Nguồn registry chính thức cho SKU 225/55ZR16 95W SL, noise 71 dB và EU market dates 04/11/2016–08/01/2024."
+        },
+        {
+          "label": "Varga — Marshal MU12 launch report (2016)",
+          "url": "https://vargaco.com/varga-launches-5-new-marshal-tire-patterns-at-automechanika-dubai/",
+          "supports": "Nguồn lịch sử distributor về thời điểm ra mắt và định vị UHP; không được coi là thử nghiệm hiệu năng."
+        }
+      ],
+      "cardHighlights": [
+        "Solid centre rib · notched shoulder",
+        "Four wide grooves · UHP summer"
+      ]
     }
   ],
   "ratingReferences": [
@@ -3092,8 +3360,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 14,
+    "expandedModelProfiles": 17,
     "researchBatch": "Model-level research batches 1–4",
-    "note": "Added Kumho Solus TA51a, Road Venture MT71 and PorTran KC55 as separate source-scoped dossiers; exact market, SKU and load-range limits are documented."
+    "note": "Kumho TA51a, MT71, KC55 and Marshal AT51, KL51, MU12 are separate model dossiers with market-specific and SKU-specific limits."
   }
 }
