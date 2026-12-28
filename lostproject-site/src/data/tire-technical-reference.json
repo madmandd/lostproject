@@ -109,11 +109,11 @@
       "badge": "ECOPIA · GIẢM LỰC CẢN LĂN",
       "summary": "Bridgestone Việt Nam phân loại mã gai EHL1 trong dòng Ecopia. Ecopia được định vị theo hướng giảm lực cản lăn và hao phí năng lượng để hỗ trợ tiết kiệm nhiên liệu.",
       "points": [
-        "NanoPro-Tech™: Bridgestone mô tả công nghệ kiểm soát tương tác giữa polymer, vật liệu độn và các thành phần cao su ở cấp độ vật liệu nhằm tối ưu đặc tính hợp chất.",
+        "NanoPro-Tech™: Bridgestone mô tả công nghệ kiểm soát tương tác giữa polymer, vật liệu độn và các thành phần cao su ở cấp độ phân tử nhằm tối ưu đặc tính hợp chất.",
         "Fuel Saver Sidewall: tài liệu công nghệ Ecopia của Bridgestone mô tả thiết kế vách hông giúp giảm sinh nhiệt và tổn thất năng lượng.",
-        "Silica compound: các tài liệu Ecopia khác của Bridgestone Việt Nam mô tả hợp chất silica/chất kết dính hỗ trợ giảm lực cản lăn. Không có tài liệu hãng xác nhận tỷ lệ silica hay công thức riêng của EHL1."
+        "Ecopia là dòng lốp được Bridgestone định vị theo hướng lực cản lăn thấp. Đây là định hướng của họ sản phẩm; không phải số liệu thử nghiệm riêng đã công bố cho EHL1."
       ],
-      "evidenceNote": "Nguồn Bridgestone Việt Nam xác nhận EHL1 là mã gai thuộc dòng Ecopia và xác nhận đúng cấu hình 235/55R19 101V. Tài liệu công khai được tìm thấy không công bố riêng công thức cao su, hàm lượng silica, cấu trúc lớp bố/đai hoặc quy trình chế tạo chuyên biệt của EHL1. Vì vậy NanoPro-Tech và Fuel Saver Sidewall được ghi rõ là công nghệ hãng công bố ở cấp dòng Ecopia, không phải danh mục vật liệu đã xác nhận riêng cho mã EHL1.",
+      "evidenceNote": "Nguồn Bridgestone Việt Nam xác nhận EHL1 là mã gai thuộc dòng Ecopia và xác nhận đúng cấu hình 235/55R19 101V T/L, xuất xứ Thái Lan trong bảng giá hãng. Tài liệu công khai được tìm thấy không công bố riêng công thức cao su, hàm lượng silica, cấu trúc lớp bố/đai hoặc thiết kế gai chuyên biệt của EHL1. NanoPro-Tech và Fuel Saver Sidewall được ghi rõ là công nghệ hãng công bố ở cấp dòng Ecopia, không phải danh mục vật liệu đã xác nhận riêng cho mã EHL1. Tài liệu về silica ở các model Ecopia khác không được suy rộng thành thông số của EHL1.",
       "sources": [
         {
           "label": "Bridgestone Việt Nam — bảng giá chính hãng, dòng 235/55R19-EHL1-TL-T, 101V",
@@ -127,7 +127,14 @@
           "label": "Bridgestone Việt Nam — ví dụ công nghệ hợp chất silica và thiết kế gai trên Ecopia EP850",
           "url": "https://www.bridgestone.com.vn/vi/tire/ecopia-ep850/235-55r19"
         }
-      ]
+      ],
+      "verifiedSkus": {
+        "BST000169": {
+          "tubeless": true,
+          "sourceIndex": 0,
+          "evidence": "SKU 235/55R19-EHL1-TL-T in the Bridgestone Vietnam retail catalogue; TL denotes tubeless."
+        }
+      }
     }
   ],
   "ratingReferences": [
