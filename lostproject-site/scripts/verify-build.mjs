@@ -372,8 +372,9 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 30 &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
     profile.tokens.includes('ECSTA HS51') && profile.tokens.includes('HS51')) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
-    profile.tokens.includes('PRIMACY SUV') && profile.requiredIdentityStrings?.includes('SUV+') &&
-    Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 3) &&
+    profile.tokens.includes('PRIMACY SUV') && !profile.requiredIdentityStrings?.includes('SUV+') &&
+    Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 4 &&
+    profile.cardHighlights?.length >= 2) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('TURANZA T005A') && profile.tokens.includes('T05A')) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
