@@ -154,11 +154,11 @@ const description = 'Thư viện ảnh lốp ô tô theo thương hiệu, kích 
       body.append(text('p','tl-note','Giá và tồn kho của hồ sơ nhập chưa được xác minh.'));
       const lookupBrands = new Set(['Bridgestone','Kumho','Michelin']);
       if (lookupBrands.has(p.brand_name)) {
-        const lookup = text('a','tl-price-lookup','TÌM GIÁ THAM KHẢO TRÊN OTOTA ↗');
+        const lookup = text('a','tl-price-lookup','MỞ DANH MỤC ĐÃ GHÉP GIÁ ↗');
         const lookupQuery = [p.brand_name,p.tire_size].filter(Boolean).join(' ');
-        lookup.href = '/lostproject/tires/?q=' + encodeURIComponent(lookupQuery) + '#san-pham';
+        lookup.href = '/lostproject/tires/?q=' + encodeURIComponent(lookupQuery);
         body.append(lookup);
-        body.append(text('p','tl-price-note','Tìm theo hãng + cỡ lốp. Tự xác nhận model, LI/SI và biến thể trước khi dùng giá nguồn.'));
+        body.append(text('p','tl-price-note','Tìm trong danh mục ảnh chính. Chỉ xem giá khi bản ghi nhà cung cấp khớp đúng model, kích thước và LI/SI.'));
       } else {
         body.append(text('p','tl-price-note','Thương hiệu này chưa có trong snapshot giá OTOTA hiện tại.'));
       }
