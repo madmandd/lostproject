@@ -309,8 +309,11 @@ const auditedGalleryBlocks = [
 const tireSocialImageSafetyValid = auditedGalleryBlocks.every((id) => tireTechnicalGenerator.includes(id)) &&
   tireTechnicalGenerator.includes('photo_used_in_card = create_card') &&
   tireTechnicalGenerator.includes('draw_tire_placeholder');
-const tireTechnologyScopeValid = fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'), 'utf8').includes('profile.exactTireSizes.includes(normalizedTireSize)') &&
+const tireDetailTemplateSource = fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'), 'utf8');
+const tireTechnologyScopeValid = tireDetailTemplateSource.includes('profile.exactTireSizes.includes(normalizedTireSize)') &&
+  tireDetailTemplateSource.includes('profile.requiredIdentityStrings.every') &&
   tireTechnicalGenerator.includes('tire_size not in profile["exactTireSizes"]') &&
+  tireTechnicalGenerator.includes('required_identity_strings and not all') &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('EHL1') && profile.exactTireSizes?.includes('235/55R19'));
 const technologyProfilesValid = tireTechnicalReference.profiles.length >= 20 &&
@@ -321,9 +324,11 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 20 &&
     Array.isArray(profile.sources) && profile.sources.length > 0 &&
     profile.sources.every(source => source.label && /^https:\/\//.test(source.url))
   ) &&
-  ['TURANZA T005A','CRUGEN HP71','ECSTA PS71','ECOWING ES31','ROAD VENTURE AT52','GEOLANDAR A/T G015','ADVAN SPORT V107','ADVAN SPORT V105','ADVAN DB V553','BLUEARTH-GT AE51','BLUEARTH-ES ES32','ALL-TERRAIN T/A KO3','EFFICIENTGRIP SUV','PRIMACY 5','PILOT SPORT 5','PILOT SPORT 4 SUV','AGILIS 3','LTX TRAIL'].every(token =>
+  ['TURANZA T005A','CRUGEN HP71','ECSTA PS71','ECOWING ES31','ROAD VENTURE AT52','ROAD VENTURE AT51','GEOLANDAR A/T G015','ADVAN SPORT V107','ADVAN SPORT V105','ADVAN V61','ADVAN DB V553','BLUEARTH-GT AE51','BLUEARTH-ES ES32','BLUEARTH-XT AE61','ALL-TERRAIN T/A KO3','EFFICIENTGRIP SUV','ECOPIA EP30','PRIMACY 5','PRIMACY 3 ST','PILOT SPORT 5','PILOT SPORT 4 S','PILOT SPORT 4 SUV','ENERGY XM 2+','MH15','AGILIS 3','LTX TRAIL'].every(token =>
     tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
-  );
+  ) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('PRIMACY SUV') && profile.requiredIdentityStrings?.includes('SUV+'));
 const tireProductJsonLdMatch = tireSocialPage.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
 const tireProductJsonLd = tireProductJsonLdMatch ? JSON.parse(tireProductJsonLdMatch[1]) : null;
 const tireJsonLdProperties = new Map((tireProductJsonLd?.additionalProperty || []).map(property => [property.name, property.value]));
