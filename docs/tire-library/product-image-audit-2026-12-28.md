@@ -6,8 +6,6 @@
 
 Phạm vi chỉ là LOSTPROJECT. Báo cáo được tạo trên nhánh `audit/tire-product-images-2026-12-28`; production `main` không bị sửa.
 
-Bảng kiểm từng sản phẩm (924 dòng), gồm Product ID, brand/model, kích thước, thư mục nguồn, số ảnh, object R2, ảnh chính, toàn bộ gallery path, source filename, cờ review và trạng thái duyệt thị giác: [product-image-audit-2026-12-28.csv](./product-image-audit-2026-12-28.csv). Trạng thái ảnh trong CSV được đặt rõ là `NOT_VISUALLY_REVIEWED`; số object khớp không đồng nghĩa ảnh đã được xác nhận đúng sản phẩm.
-
 ## Nguồn và phương pháp
 
 - Metadata R2: `assets/data/lostproject-tire-library-v2.json.gz`.
