@@ -328,9 +328,15 @@ def create_card(product: dict[str, Any], photo_bytes: bytes | None, output: Path
     draw.text((x, 600), footer, font=footer_font, fill=MUTED)
 
     output.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(output, "JPEG", quality=87, optimize=True, progressive=True, subsampling=0)
+    for quality in (87, 83, 79, 75, 71):
+        canvas.save(output, "JPEG", quality=quality, optimize=True, progressive=True, subsampling=1)
+        if output.stat().st_size <= 650_000:
+            break
     if not output.is_file() or output.stat().st_size < 10_000 or output.stat().st_size > 650_000:
         raise ValueError(f"{product.get('id')}: generated social JPEG has invalid size.")
+    with Image.open(output) as verification:
+        if verification.format != "JPEG" or verification.size != CANVAS:
+            raise ValueError(f"{product.get('id')}: generated social JPEG must be 1200x630.")
 
 
 def build_all() -> tuple[int, int]:
