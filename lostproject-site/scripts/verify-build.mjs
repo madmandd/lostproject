@@ -169,12 +169,10 @@ const tireCatalogPage = fs.readFileSync(path.join(root, 'tires/index.html'), 'ut
 const tireCatalogClient = fs.readFileSync(path.resolve('src/layouts/SiteLayout.astro'), 'utf8');
 const tireLibrarySource = fs.readFileSync(path.resolve('src/pages/tires/catalog.astro'), 'utf8');
 const tireCatalogUiChecks = [
-  ['size type filter', tireCatalogPage.includes('data-catalog-size-type')],
-  ['stock state filter', tireCatalogPage.includes('data-catalog-stock')],
-  ['multi-product comparison panel', tireCatalogPage.includes('data-tire-compare')],
-  ['three-product comparison limit', tireCatalogPage.includes('data-max-compare="3"')],
-  ['comparison add/remove controls', tireCatalogClient.includes('data-compare-product') && tireCatalogClient.includes('data-compare-remove')],
-  ['comparison table uses published product dimensions and price fields', tireCatalogClient.includes("compareValue(p, 'size_label')") && tireCatalogClient.includes('display_price_vnd') && tireCatalogClient.includes('load_index') && tireCatalogClient.includes('speed_symbol')],
+  ['primary tire catalogue renders the R2 image product library', tireCatalogPage.includes('data-tire-store') && tireCatalogPage.includes('ts-product-card')],
+  ['primary catalogue keeps product search and brand filters', tireCatalogPage.includes('data-store-query') && tireCatalogPage.includes('data-store-brand-select')],
+  ['legacy standalone OTOTA price grid is removed from the main tires route', !tireCatalogPage.includes('data-tire-catalog') && !tireCatalogPage.includes('id="san-pham"')],
+  ['primary product cards receive exact supplier price matches', fs.readFileSync(path.resolve('src/components/TireProductGrid.astro'), 'utf8').includes('getOtotaPriceMatch') && fs.readFileSync(path.resolve('src/components/TireProductGrid.astro'), 'utf8').includes('priceSourceUrl')],
 ];
 const articleSearchDocs = searchIndex.filter((item) => new URL(item.url).pathname.includes('/bai-viet/'));
 const taxonomyErrors = [];
@@ -263,6 +261,7 @@ const knowledgeLanding=fs.readFileSync(path.join(root,'knowledge/index.html'),'u
 const tireLibraryPage=fs.readFileSync(path.join(root,'tires/catalog/index.html'),'utf8');
 const tireStoreSource=fs.readFileSync(path.resolve('src/components/TireProductGrid.astro'),'utf8');
 const tireDetailSource=fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'),'utf8');
+const tirePriceLookupSource=fs.readFileSync(path.resolve('src/data/otota-price-lookup.ts'),'utf8');
 const tireStorePage=fs.readFileSync(path.join(root,'tires/index.html'),'utf8');
 const tireProductDirs=fs.readdirSync(path.join(root,'tires'),{withFileTypes:true}).filter((entry)=>entry.isDirectory()&&!['brands','catalog'].includes(entry.name));
 const tireSampleDetail=fs.readFileSync(path.join(root,'tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html'),'utf8');
@@ -291,11 +290,11 @@ const checks=[
  ['all indexable pages have canonical',canonicalMissing.length===0],
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
  ['separate tire reference library page references v2 R2 data and remains non-commercial',tireLibraryPage.includes('data-tire-library')&&tireLibraryPage.includes('lostproject-tire-library-v2.json.gz')&&tireLibraryPage.includes('REFERENCE DATA')&&tireLibraryPage.includes('760 sản phẩm')],
- ['tire ecommerce catalogue includes filters, real product links and explicit unverified-price status',tireStoreSource.includes('data-tire-store')&&tireStoreSource.includes('data-store-brand-select')&&tireStoreSource.includes('data-store-query')&&tireStoreSource.includes('getTireProductPath')&&tireStorePage.includes('Chưa có giá xác minh')&&tireStorePage.includes('Danh mục lốp ô tô')],
+ ['tire ecommerce catalogue joins OTOTA prices to R2 image products without rendering a second OTOTA grid',tireStoreSource.includes('data-tire-store')&&tireStoreSource.includes('getOtotaPriceMatch')&&tireStoreSource.includes('priceVnd')&&tireStoreSource.includes('Danh mục lốp ô tô')&&!tireStorePage.includes('data-tire-catalog')],
  ['924 individual static tire detail pages render multi-image galleries and Product structured data',tireProductDirs.length===924&&tireSampleDetail.includes('data-tire-product-detail')&&tireSampleDetail.includes('data-gallery-thumb')&&tireSampleDetail.includes('"@type":"Product"')&&tireDetailSource.includes('getStaticPaths')],
- ['tire product details do not invent price or inventory claims',tireSampleDetail.includes('Chưa có giá xác minh')&&tireSampleDetail.includes('Tồn kho: chưa có dữ liệu')&&!tireSampleDetail.includes('MUA NGAY')&&!tireSampleDetail.includes('Add to cart')],
+ ['tire product details show supplier data only when matched and do not invent purchase or inventory claims',tireDetailSource.includes('getOtotaPriceMatch')&&tireDetailSource.includes('priceMatch?.priceVnd')&&tireSampleDetail.includes('Chưa có giá ghép chính xác')&&tireSampleDetail.includes('Chưa ghép được nguồn giá')&&!tireSampleDetail.includes('MUA NGAY')&&!tireSampleDetail.includes('Add to cart')],
  ['tire library preserves source folder, original image paths and exact R2 object keys',tireLibrarySource.includes('source_folder_path')&&tireLibrarySource.includes('source_original_relative_path')&&tireLibrarySource.includes('target_public_path')&&tireLibrarySource.includes('schema_version) !== 2')],
- ['OTOTA price lookup links carry a prefilled query into the existing tyre catalogue',tireLibrarySource.includes('/lostproject/tires/?q=')&&tireCatalogClient.includes('requestedCatalogQuery')],
+ ['OTOTA enrichment requires a unique full product match and retains source provenance',tirePriceLookupSource.includes('candidates.length !== 1')&&tirePriceLookupSource.includes('brand+model+size+LI/SI')&&tirePriceLookupSource.includes('product_url')&&tirePriceLookupSource.includes('snapshot.scraped_at')],
  ['catalog records have validated brand, size-format and stock fields',catalogErrors.length===0&&[...catalogSizeTypeCounts.values()].reduce((sum,count)=>sum+count,0)===(tireCatalog.products||[]).length],
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
