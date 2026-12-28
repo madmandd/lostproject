@@ -710,6 +710,104 @@
           "url": "https://africa.michelin.com/en/auto/tyres/michelin-ltx-trail"
         }
       ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "BLUEARTH-ES ES32",
+        "BLUEARTH-ES32",
+        "ES32"
+      ],
+      "title": "Công nghệ Yokohama BluEarth-Es ES32",
+      "badge": "BLUEARTH-ES ES32 · FUEL / WET / MILEAGE",
+      "summary": "Yokohama mô tả ES32 là lốp tiêu chuẩn hướng tới tiết kiệm nhiên liệu, bám đường ướt, độ bền và sự êm ái.",
+      "points": [
+        "Nano BLEND Compound kết hợp các vật liệu như orange oil và silica để cân bằng hiệu quả nhiên liệu, độ bám ướt và khả năng chống mòn.",
+        "Extra Powerful Profile và shoulder blocks tăng độ cứng, ổn định và hạn chế mòn không đều.",
+        "Lightning Grooves và Wide Straight Grooves hỗ trợ thoát nước, wet braking và chống trượt nước.",
+        "5 Pitch Tread Pattern được thiết kế để giảm tiếng ồn pattern và hỗ trợ chống mòn không đều."
+      ],
+      "evidenceNote": "Yokohama có biến thể ES32 và ES32A tùy bề rộng. Thành phần/thiết kế được mô tả theo sản phẩm; nhãn, size và cấu hình phải đối chiếu đúng thị trường.",
+      "sources": [
+        {
+          "label": "Yokohama Global — BluEarth-Es ES32 product features",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/bluearth_es32/"
+        },
+        {
+          "label": "Yokohama Rubber — ES32 Nano BLEND compound and product launch",
+          "url": "https://www.y-yokohama.com/release/?id=2778&lang=en"
+        }
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "ADVAN SPORT V105"
+      ],
+      "title": "Công nghệ Yokohama Advan Sport V105",
+      "badge": "ADVAN SPORT V105 · HIGH PERFORMANCE",
+      "summary": "Yokohama định vị V105 là lốp hiệu suất cao đường phố, cân bằng độ chính xác lái, grip khô/ướt, ổn định và độ êm.",
+      "points": [
+        "Matrix Body Ply Structure dùng carcass rayon có độ cứng cao để tăng ổn định đánh lái nhưng duy trì comfort.",
+        "Mound Profile tối ưu hình dạng mặt gai để phân bố áp lực tiếp xúc đều hơn.",
+        "Pattern bất đối xứng: vùng trong hỗ trợ wet performance, vùng ngoài ưu tiên dry grip.",
+        "Hợp chất sử dụng microsilica, vật liệu phân tán silica và các polymer chức năng nhằm cân bằng grip ướt, rolling resistance và độ bền mòn.",
+        "Silent Sipe và pitch variation được dùng để giảm tiếng ồn ngoài."
+      ],
+      "evidenceNote": "Một số chi tiết cấu trúc được loại trừ ở một số kích cỡ theo lưu ý của Yokohama. Orange Oil có thể đã được thay thế hoặc phối hợp vật liệu khác trên một số sản xuất từ 2019; không gán orange oil như thành phần bắt buộc của mọi lốp V105.",
+      "sources": [
+        {
+          "label": "Yokohama Global — Advan Sport V105, features and technology",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/advan_sport_v105/"
+        },
+        {
+          "label": "Yokohama Rubber — V105 product development and compound architecture",
+          "url": "https://www.y-yokohama.com/release/?id=1995&lang=en&sp=220"
+        }
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PILOT SPORT 4"
+      ],
+      "title": "Công nghệ Michelin Pilot Sport 4",
+      "badge": "PILOT SPORT 4 · SPORT / WET CONTROL",
+      "summary": "Michelin mô tả Pilot Sport 4 là lốp hiệu suất cao đường phố, tập trung phản hồi lái, điều khiển trên đường ướt, phanh ướt và tuổi thọ.",
+      "points": [
+        "Dynamic Response Technology tối ưu truyền chỉ đạo đánh lái tới mặt đường nhằm tăng phản hồi và độ chính xác.",
+        "Pattern gai siêu phản ứng thích ứng với bề mặt, tối ưu vùng tiếp xúc và kiểm soát lái trên mặt đường ướt.",
+        "Không đồng nhất Pilot Sport 4 với Pilot Sport 4 S hoặc Pilot Sport 4 SUV; các dòng này có profile riêng."
+      ],
+      "evidenceNote": "Đây là thông tin model Pilot Sport 4 tiêu chuẩn. Các cấu hình ZP, OE homologation, acoustic và kích thước có thể khác nhau theo mã sản phẩm.",
+      "sources": [
+        {
+          "label": "Michelin Middle East — Pilot Sport 4 product features",
+          "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-pilot-sport-4"
+        }
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "LATITUDE SPORT 3"
+      ],
+      "title": "Công nghệ Michelin Latitude Sport 3",
+      "badge": "LATITUDE SPORT 3 · SUV PERFORMANCE",
+      "summary": "Michelin định vị Latitude Sport 3 là lốp mùa hè hiệu suất cao cho SUV, tập trung điều khiển linh hoạt, phanh ướt và tuổi thọ.",
+      "points": [
+        "Hợp chất cao su cải tiến được Michelin mô tả hỗ trợ độ bám/phanh trên đường ướt và mileage.",
+        "Gân trung tâm liên tục giúp truyền mô-men khi tăng tốc và phanh.",
+        "Carcass hai lớp được hãng mô tả tăng độ bền kết cấu cho sử dụng đường trường SUV.",
+        "Pattern và rãnh được tối ưu cho an toàn trên đường ướt."
+      ],
+      "evidenceNote": "Michelin công bố thử nghiệm phanh ướt của Latitude Sport 3 so với thế hệ trước trên size 235/65 R17 trong điều kiện TÜV SÜD năm 2013; không chuyển kết quả đó thành hiệu suất đo cho mọi kích thước.",
+      "sources": [
+        {
+          "label": "Michelin Middle East — Latitude Sport 3 product, compound and construction",
+          "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-latitude-sport-3"
+        }
+      ]
     }
   ],
   "ratingReferences": [
