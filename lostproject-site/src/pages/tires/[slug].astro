@@ -97,7 +97,7 @@ const jsonLd = {
   image={primaryImageUrl || 'assets/images/tires/tires-stack.webp'}
   imageAlt={product.name + ' – ảnh lốp tham chiếu'}
   socialTitle={product.name + ' | LOSTPROJECT'}
-  socialDescription="Bộ ảnh và thông số tham chiếu. Giá, tồn kho và khả năng tương thích cần được xác nhận riêng."
+  socialDescription={priceMatch?.priceVnd ? "Bộ ảnh và thông số tham chiếu; có giá nguồn cung cấp được ghép theo định danh sản phẩm." : "Bộ ảnh và thông số tham chiếu; kiểm tra nguồn giá nếu có đối chiếu chính xác."}
 >
   <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id}>
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
@@ -154,9 +154,9 @@ const jsonLd = {
 
       <aside class="ts-detail-purchase">
         <div class="ts-price-box">
-          <span class="eyebrow">GIÁ BÁN / PRICE STATUS</span>
+          <span class="eyebrow">GIÁ TỪ NHÀ CUNG CẤP</span>
           <strong>{priceMatch?.priceVnd ? formatPrice(priceMatch.priceVnd) : 'Chưa có giá ghép chính xác'}</strong>
-          <p>{priceMatch ? 'Giá được ghép từ bản ghi OTOTA có cùng thương hiệu, model, kích thước, chỉ số tải và ký hiệu tốc độ.' : 'Chưa có bản ghi nguồn giá khớp duy nhất với đầy đủ thông tin sản phẩm. LOSTPROJECT không gán giá theo kích thước đơn thuần.'}</p>
+          <p>{priceMatch ? 'Giá nhà cung cấp được ghép từ bản ghi OTOTA có cùng thương hiệu, model, kích thước, chỉ số tải và ký hiệu tốc độ.' : 'Chưa có bản ghi nguồn giá khớp duy nhất với đầy đủ thông tin sản phẩm. LOSTPROJECT không gán giá theo kích thước đơn thuần.'}</p>
           <div class="ts-stock-state"><span></span> {stockLabel}</div>
           {priceMatch?.productUrl && <a class="ts-detail-source-link" href={priceMatch.productUrl} target="_blank" rel="noopener noreferrer">MỞ SẢN PHẨM NGUỒN OTOTA ↗</a>}
           {priceMatch?.snapshotAt && <small>Snapshot giá: {new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN')}</small>}
