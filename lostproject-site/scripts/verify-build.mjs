@@ -346,7 +346,7 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 7 &&
     profile.sources.length >= 3 &&
     profile.sources.every(source => source.supports)
   ) &&
-  ['DURAVIS R623','BLU E ARTH-VAN RY55','ADVAN NEOVA AD09','PORTRAN KC53','MAJESTY 9 SOLUS TA91 EV'].every(token =>
+  ['DURAVIS R623','BLUEARTH-VAN RY55','ADVAN NEOVA AD09','PORTRAN KC53','MAJESTY 9 SOLUS TA91 EV'].every(token =>
     tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
   ) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
