@@ -335,7 +335,7 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
 const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
 );
-const deepTireResearchValid = deepTireResearchProfiles.length >= 23 &&
+const deepTireResearchValid = deepTireResearchProfiles.length >= 27 &&
   deepTireResearchProfiles.every(profile =>
     profile.designIntent && profile.segment &&
     Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
@@ -408,6 +408,24 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 23 &&
     profile.tokens.includes('ECSTA PA31') && profile.tokens.includes('PA31') &&
     profile.engineeringBreakdown?.length >= 5 &&
     profile.sources.some(source => source.url.includes('ecsta-pa31'))) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bfgoodrich' &&
+    profile.tokens.includes('ALL-TERRAIN T/A KO2') && profile.tokens.includes('KO2') &&
+    profile.engineeringBreakdown?.length >= 5 &&
+    profile.sources.some(source => source.url.includes('bfgoodrichtires.com'))) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ECSTA PA51') && profile.tokens.includes('PA51') &&
+    profile.engineeringBreakdown?.length >= 5 &&
+    profile.sources.some(source => source.url.includes('ecsta-pa51'))) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('DURAVIS R630') && profile.tokens.includes('R630') &&
+    profile.engineeringBreakdown?.length >= 3) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('DURAVIS R624') && profile.tokens.includes('R624') &&
+    profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ECSTA PA31') &&
+    profile.variantScope.includes('directional') &&
+    profile.tokens.includes('PA31')) &&
   tireDetailTemplateSource.includes('ts-tech-engineering-grid') &&
   tireDetailTemplateSource.includes('ts-tech-lists') &&
   tireDetailTemplateSource.includes('ts-tech-scope') &&
