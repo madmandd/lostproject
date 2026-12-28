@@ -162,6 +162,54 @@
   },
   "profiles": [
     {
+      "brandId": "michelin",
+      "tokens": [
+        "PRIMACY 5 ENERGY"
+      ],
+      "title": "Công nghệ Michelin Primacy 5 Energy",
+      "badge": "PRIMACY 5 ENERGY · ENERGY EFFICIENCY",
+      "summary": "Michelin công bố Primacy 5 Energy là lốp mùa hè kết hợp hiệu năng, độ bền và hiệu quả năng lượng cho nhiều dạng hệ truyền động.",
+      "points": [
+        "EverGrip và EverTread được dùng để tối ưu cấu trúc gai, thoát nước và hiệu năng đường ướt qua vòng đời sử dụng.",
+        "Silent Rib Gen-3 dùng multi-zoning void tuning và intermediate ribs để giảm rung và tiếng ồn.",
+        "MaxTouch phân bổ lực tăng tốc, phanh và vào cua đều hơn để hỗ trợ tuổi thọ gai.",
+        "Không trộn công nghệ của bản Primacy 5 thường hoặc bản Energy với nhau nếu trang sản phẩm/tài liệu không xác nhận biến thể."
+      ],
+      "evidenceNote": "Hồ sơ dành cho bản Primacy 5 Energy. Các kết quả thử nghiệm hoặc nhãn lốp cần được đọc theo đúng kích thước/phiên bản trong tài liệu Michelin.",
+      "sources": [
+        {
+          "label": "Michelin — Introducing Primacy 5 Energy and Pilot Sport 5 Energy",
+          "url": "https://www.michelin.com/en/publications/products-and-services/new-michelin-primacy-5-energy-michelin-pilot-sport-5-energy"
+        },
+        {
+          "label": "Michelin Africa — Primacy 5 technology overview (family background)",
+          "url": "https://africa.michelin.com/en/auto/michelin-primacy-5-launches-in-africa"
+        }
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PILOT SPORT 5 ENERGY"
+      ],
+      "title": "Công nghệ Michelin Pilot Sport 5 Energy",
+      "badge": "PILOT SPORT 5 ENERGY · PERFORMANCE / EFFICIENCY",
+      "summary": "Michelin định vị Pilot Sport 5 Energy để kết hợp trải nghiệm thể thao với hiệu quả năng lượng, độ bám và tuổi thọ.",
+      "points": [
+        "Dynamic Response truyền lệnh đánh lái tới mặt đường với độ phản hồi cao.",
+        "Adaptive Grip Compound được Michelin mô tả nhằm hỗ trợ độ bám trên đường khô và ướt.",
+        "MaxTouch tối ưu vùng tiếp xúc và phân phối lực tăng tốc/phanh/đánh lái đồng đều hơn.",
+        "Energy Passive compound trên vai lốp được hãng mô tả nhằm giảm rolling resistance."
+      ],
+      "evidenceNote": "Đây là mô tả dành riêng cho bản Pilot Sport 5 Energy theo thông cáo Michelin năm 2026, không thay cho hồ sơ của Pilot Sport 5 tiêu chuẩn.",
+      "sources": [
+        {
+          "label": "Michelin — Pilot Sport 5 Energy and Primacy 5 Energy technology",
+          "url": "https://www.michelin.com/en/publications/products-and-services/new-michelin-primacy-5-energy-michelin-pilot-sport-5-energy"
+        }
+      ]
+    },
+    {
       "brandId": "bridgestone",
       "tokens": [
         "EHL1"
@@ -203,6 +251,459 @@
       },
       "exactTireSizes": [
         "235/55R19"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "TURANZA T005A"
+      ],
+      "title": "Công nghệ Bridgestone Turanza T005A",
+      "badge": "TURANZA T005A · ÊM ÁI / BÁM ƯỚT",
+      "summary": "Bridgestone Việt Nam mô tả T005A là lốp touring hướng đến độ êm, tiếng ồn thấp và độ ổn định khi chạy trên đường ướt.",
+      "points": [
+        "Nano Pro-Tech™: tăng độ liên kết giữa silica và polymer trong hợp chất, giúp giảm sinh nhiệt và tổn thất năng lượng, đồng thời hỗ trợ hiệu suất đường ướt.",
+        "Thiết kế khối gai tiếp xúc đa dạng và góc vát rãnh gai cao giúp phân tán tiếng ồn phát sinh tại các vùng tiếp xúc.",
+        "Cạnh vai vát chéo hạn chế biến dạng khối gai, hỗ trợ duy trì vùng tiếp xúc khi phanh trên mặt đường ướt.",
+        "Biên dạng tiếp xúc tối ưu và hông lốp gia cường (tùy tỷ lệ hông) hỗ trợ giảm rung và tăng ổn định."
+      ],
+      "evidenceNote": "Thông tin này là công nghệ hãng công bố cho dòng Turanza T005A. Không suy diễn rằng mọi biến thể OE hoặc mọi kích thước có cùng cấu trúc/hợp chất chi tiết.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Turanza T005A, đặc tính và công nghệ",
+          "url": "https://www.bridgestone.com.vn/vi/tire/turanza-t005a"
+        },
+        {
+          "label": "Bridgestone Việt Nam — mô tả Nano Pro-Tech và T005A",
+          "url": "https://www.bridgestone.com.vn/vi/thong-tin-huu-ich/chia-se-ve-lop/danh-gia-lop-turanza-t005a-moi-sau-khi-su-dung-hon-200-km"
+        }
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "ECOPIA EP150"
+      ],
+      "title": "Công nghệ Bridgestone Ecopia EP150",
+      "badge": "ECOPIA EP150 · LỰC CẢN LĂN THẤP",
+      "summary": "Ecopia EP150 được Bridgestone định vị cho hiệu quả nhiên liệu, độ bền và các đặc tính vận hành đường khô/ướt.",
+      "points": [
+        "Khối gai liên kết tạo vùng tiếp xúc đồng nhất khi phanh.",
+        "Khối gai 3D được tối ưu để hạn chế biến dạng và duy trì tiếp xúc với mặt đường.",
+        "Hợp chất cao su Ecopia được mô tả hướng tới giảm lực cản lăn và năng lượng thất thoát.",
+        "Thiết kế cân bằng vật liệu nhằm giảm khối lượng/lực cản lăn nhưng vẫn giữ độ bền theo mô tả của nhà sản xuất."
+      ],
+      "evidenceNote": "Đây là mô tả công nghệ dành riêng cho model EP150 trên trang Bridgestone Việt Nam. Trang hãng lưu ý bảng hiệu suất là hướng dẫn so sánh dựa trên công nghệ được trình bày, không phải dữ liệu thử nghiệm riêng cho mọi kích cỡ.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Ecopia EP150, đặc tính và hợp chất Ecopia",
+          "url": "https://www.bridgestone.com.vn/vi/tire/ecopia-ep150"
+        }
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "CRUGEN HP71"
+      ],
+      "title": "Công nghệ Kumho Crugen HP71",
+      "badge": "CRUGEN HP71 · SUV / ÊM ÁI",
+      "summary": "Kumho mô tả HP71 là lốp all-season cho CUV/SUV, ưu tiên êm ái, giảm ồn, tuổi thọ và hiệu suất phanh đường ướt.",
+      "points": [
+        "Hợp chất gai mới được Kumho mô tả hỗ trợ phanh ướt và khả năng vận hành trên tuyết.",
+        "Cấu trúc được tối ưu theo từng loại CUV/SUV, gồm xe thiên về hiệu suất hoặc tải nặng.",
+        "Định hướng thiết kế tập trung vào độ êm, tiếng ồn và tuổi thọ gai."
+      ],
+      "evidenceNote": "Nguồn hãng công bố đặc tính và mục tiêu thiết kế ở cấp model, không đưa thành phần hóa học hay tỷ lệ silica cụ thể; trang không suy diễn công thức cao su.",
+      "sources": [
+        {
+          "label": "Kumho Tire — Crugen HP71, applied technology và thông số model",
+          "url": "https://www.kumhotire.com/en/tire/view.do?seq=835"
+        }
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ECSTA PS71"
+      ],
+      "title": "Công nghệ Kumho Ecsta PS71",
+      "badge": "ECSTA PS71 · ULTRA-HIGH PERFORMANCE",
+      "summary": "Kumho định vị PS71 là lốp hiệu suất cao, tập trung khả năng điều khiển và phanh trên mặt đường khô/ướt, độ ổn định ở tốc độ cao.",
+      "points": [
+        "Hợp chất HDMS (High Dispersible Micro-Silica) được Kumho công bố cho phiên bản PS71 tại trang thị trường châu Âu.",
+        "Hãng nêu mục tiêu cải thiện khả năng xử lý/phanh khô và ướt, ổn định điều khiển ở tốc độ cao và tuổi thọ sử dụng.",
+        "Không suy ra cấu trúc bố, số lớp đai hoặc công thức đầy đủ chỉ từ tên hợp chất HDMS."
+      ],
+      "evidenceNote": "Trang Kumho có khác biệt mô tả ở một số khu vực bán hàng; chi tiết HDMS xuất hiện trên trang EU, còn trang global mô tả handling/braking without giving formula. Đây là tên công nghệ hãng công bố, không phải phân tích thành phần độc lập.",
+      "sources": [
+        {
+          "label": "Kumho Tire EU — Ecsta PS71, HDMS compound và đặc tính",
+          "url": "https://www.kumhotire.com/uk/eu/tire/view.do?iditem=401&menuCd=MN000421"
+        },
+        {
+          "label": "Kumho Tire — Ecsta PS71 global model và size chart",
+          "url": "https://www.kumhotire.com/en/tire/view.do?cate1=MC000794&langCd=LN000002&returnType=L&seq=857"
+        }
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ECOWING ES31"
+      ],
+      "title": "Công nghệ Kumho Ecowing ES31",
+      "badge": "ECOWING ES31 · LOW ROLLING RESISTANCE",
+      "summary": "Kumho định vị ES31 là lốp lực cản lăn thấp nhằm hỗ trợ tiết kiệm nhiên liệu, cân bằng độ bám ướt, độ bền và quãng đường sử dụng.",
+      "points": [
+        "Công nghệ giảm lực cản lăn được hãng mô tả hướng tới hiệu quả nhiên liệu.",
+        "Thiết kế gai và vật liệu mới được mô tả nhằm cân bằng phanh/bám đường ướt, độ bền, tiếng ồn và mileage.",
+        "Không diễn giải ECOWING thành tuyên bố tổng thể về tác động môi trường của sản phẩm; Kumho phân biệt rõ ý nghĩa dòng sản phẩm với đánh giá vòng đời."
+      ],
+      "evidenceNote": "Thông tin lấy từ trang sản phẩm và công bố doanh nghiệp Kumho; các chỉ số nhãn EU thay đổi theo kích thước và không được áp cho mọi size.",
+      "sources": [
+        {
+          "label": "Kumho Tire EU — Ecowing ES31, đặc tính và nhãn",
+          "url": "https://www.kumhotire.com/uk/eu/tire/view.do?iditem=405&menuCd=MN000421"
+        },
+        {
+          "label": "Kumho Tire — ES31 low rolling resistance và cân bằng hiệu năng trong hồ sơ CDP",
+          "url": "https://www.kumhotire.com/upload/attr/pdf/KumhoTireCDPClimateChange2023.pdf"
+        }
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ROAD VENTURE AT52"
+      ],
+      "title": "Công nghệ Kumho Road Venture AT52",
+      "badge": "ROAD VENTURE AT52 · ALL-TERRAIN",
+      "summary": "Kumho mô tả AT52 là lốp all-terrain cho bán tải/SUV, hướng tới sử dụng đa mùa, độ bền gai, độ êm và lực kéo trên nhiều điều kiện.",
+      "points": [
+        "Hợp chất mới được hãng mô tả hỗ trợ chống cắt/mẻ (cut-chip resistance) và traction trong điều kiện mùa đông.",
+        "Model có chứng nhận 3PMSF ở các cấu hình được liệt kê trên trang Kumho khu vực.",
+        "Định hướng tread compound và pattern dành cho pickup/SUV; không gán cùng kết cấu hoặc mọi thông số chứng nhận cho tất cả kích thước."
+      ],
+      "evidenceNote": "Kumho công bố đặc tính theo model và từng size trong size chart; chứng nhận 3PMSF/nhãn phụ thuộc cấu hình cụ thể.",
+      "sources": [
+        {
+          "label": "Kumho Tire EU — Road Venture AT52, đặc tính, compound và size chart",
+          "url": "https://www.kumhotire.com/en-se/eu/tire/view.do?iditem=4198&menuCd=MN003023"
+        }
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ROAD VENTURE MT51"
+      ],
+      "title": "Công nghệ Kumho Road Venture MT51",
+      "badge": "ROAD VENTURE MT51 · MUD-TERRAIN",
+      "summary": "Kumho mô tả MT51 là lốp mud-terrain cân bằng khả năng off-road và vận hành trên đường nhựa.",
+      "points": [
+        "Thiết kế khối gai lớn và dual-pitch được nêu cho khả năng vận hành bùn đá và cân bằng khi chạy on-road.",
+        "Khối gai ba tầng, rãnh zigzag và vai có notching được mô tả nhằm tăng độ cứng, traction off-road và chống hư hại.",
+        "Thanh đẩy đá và rãnh dưới gai hỗ trợ đẩy sỏi/bùn ra khỏi rãnh gai."
+      ],
+      "evidenceNote": "Đây là các tính năng thiết kế do Kumho công bố cho model MT51; không tự quy đổi thành giới hạn tải, độ bền hay hiệu suất đo lường định lượng.",
+      "sources": [
+        {
+          "label": "Kumho Tire Australia — Road Venture MT51, features và size chart",
+          "url": "https://www.kumhotire.com/au/tire/global/view.do?menuCd=MN000975&seq=2164"
+        }
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "GEOLANDAR A/T G015",
+        "GEOLANDAR G015"
+      ],
+      "title": "Công nghệ Yokohama Geolandar A/T G015",
+      "badge": "GEOLANDAR A/T G015 · ALL-TERRAIN",
+      "summary": "Yokohama mô tả G015 là lốp all-terrain cho SUV/4x4/pickup, cân bằng traction off-road với độ êm và độ bền khi chạy trên đường.",
+      "points": [
+        "3-D shaped sipes dạng nhiều tầng giúp tăng độ cứng khối gai, hạn chế biến dạng và hỗ trợ chống mòn không đều.",
+        "Bốn rãnh chính sâu hỗ trợ thoát nước và giảm nguy cơ trượt nước.",
+        "Lug grooves tối ưu và biên dạng vai tăng độ bám trên bề mặt off-road.",
+        "Pitch variation, nylon full cover và tread profile rộng được liệt kê trong tài liệu dòng sản phẩm."
+      ],
+      "evidenceNote": "Các tính năng là tuyên bố kỹ thuật của Yokohama cho G015. Hiệu năng nhãn EU và 3PMSF cần đối chiếu đúng size/market; không đồng nhất mọi biến thể.",
+      "sources": [
+        {
+          "label": "Yokohama Global — Geolandar A/T G015: 3D sipes, rãnh thoát nước và lug grooves",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/geolandar_g015/"
+        },
+        {
+          "label": "Yokohama Europe — Geolandar A/T G015 specifications and performance",
+          "url": "https://www.yokohama.eu/tyres/geolandar-a-t-g015/"
+        }
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "ADVAN SPORT V107"
+      ],
+      "title": "Công nghệ Yokohama Advan Sport V107",
+      "badge": "ADVAN SPORT V107 · ULTRA-HIGH PERFORMANCE",
+      "summary": "Yokohama định vị V107 là lốp hiệu suất cao mùa hè, tập trung grip khô/ướt, phản hồi lái, ổn định tốc độ cao và giảm tiếng ồn.",
+      "points": [
+        "Ultra-Microsilica Compound kết hợp gai bất đối xứng được hãng mô tả tăng grip khô/ướt.",
+        "Rayon Matrix Body Ply và gân giữa đặc giúp tăng phản hồi lái và độ ổn định khi vào cua.",
+        "Biên dạng tiếp xúc tối ưu cùng rayon/polyamide cap plies hỗ trợ phân bố áp lực và độ cứng cấu trúc.",
+        "Silent Sipe Technology được thiết kế để giảm tiếng ồn mặt đường."
+      ],
+      "evidenceNote": "Đây là công nghệ và tính năng sản phẩm do Yokohama công bố cho V107; không dùng chúng để gán thông số hiệu suất định lượng cho từng size nếu hãng không nêu kết quả thử cụ thể.",
+      "sources": [
+        {
+          "label": "Yokohama Tire — Advan Sport V107, compound, construction and Silent Sipe",
+          "url": "https://www.yokohamatire.com/tires/advan-sport-v107"
+        }
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "ADVAN DB V553",
+        "ADVAN D B V553",
+        "V553"
+      ],
+      "title": "Công nghệ Yokohama Advan dB V553",
+      "badge": "ADVAN dB V553 · LUXURY SILENCE",
+      "summary": "Yokohama định vị V553 là lốp comfort cao cấp hướng tới độ êm và yên tĩnh bền vững, đồng thời giữ khả năng thoát nước và hiệu năng khi gai mòn.",
+      "points": [
+        "Mặt gai chia thành 144 khối nhỏ giúp giảm tiếng ồn do từng khối gai va vào mặt đường.",
+        "Rãnh và sipes bố trí lệch, phối hợp tối ưu độ cứng khối gai và phân tán tần số.",
+        "Bốn rãnh chính phân vai thoát nước và ổn định điều khiển; xử lý chamfer và 3D sipes giúp tối ưu độ cứng vai.",
+        "Hợp chất silica phân tán bằng coupling agents/dispersants và A.R.T. mixing được hãng mô tả cân bằng độ bám ướt, độ mòn và lực cản lăn."
+      ],
+      "evidenceNote": "V553 là sản phẩm Yokohama dB mới với cấu trúc gai được thiết kế để duy trì độ êm và wet performance khi lốp mòn. Dấu E+ chỉ xác nhận định hướng tương thích xe điện theo quy định hãng, không đồng nghĩa tự động với foam tiêu âm bên trong.",
+      "sources": [
+        {
+          "label": "Yokohama Global — Advan dB V553, block pattern, sipe, drainage and compound",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/advan_sport_v553/"
+        },
+        {
+          "label": "Yokohama Rubber — press release introducing Advan dB V553",
+          "url": "https://www.y-yokohama.com/release/?id=4192&lang=en&sp=220"
+        }
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "BLUEARTH-GT AE51",
+        "BLUEARTH GT AE51",
+        "AE51"
+      ],
+      "title": "Công nghệ Yokohama BluEarth-GT AE51",
+      "badge": "BLUEARTH-GT AE51 · GRAND TOURING",
+      "summary": "Yokohama phát triển AE51 cho touring, cân bằng ổn định đường thẳng, khả năng xử lý, comfort, wet grip và hiệu quả nhiên liệu.",
+      "points": [
+        "Triple Center Rib tăng độ cứng vững và ổn định khi chạy thẳng ở tốc độ cao.",
+        "Blade Cut Sipes và Lightning Grooves tăng cạnh bám và khả năng grip trên đường ướt.",
+        "A.R.T. Mixing cải thiện độ phân tán silica trong hợp chất cao su.",
+        "Cấu trúc nhẹ, độ cứng cao và profile tiếp xúc được tối ưu để cân bằng độ bền, ổn định và hiệu quả nhiên liệu."
+      ],
+      "evidenceNote": "Các chi tiết này được Yokohama mô tả cho BluEarth-GT AE51. Kết quả hiệu suất cụ thể có thể khác theo kích cỡ và thị trường.",
+      "sources": [
+        {
+          "label": "Yokohama Global — BluEarth-GT AE51 compound, pattern and construction",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/bluearth-gt_ae51/"
+        },
+        {
+          "label": "Yokohama Rubber — AE51 product development and two-layer tread compound",
+          "url": "https://www.y-yokohama.com/release/?id=3372&lang=en"
+        }
+      ]
+    },
+    {
+      "brandId": "bfgoodrich",
+      "tokens": [
+        "ALL-TERRAIN T/A KO3",
+        "ALL TERRAIN KO3",
+        "T/A KO3",
+        "KO3"
+      ],
+      "title": "Công nghệ BFGoodrich All-Terrain T/A KO3",
+      "badge": "BFGOODRICH KO3 · ALL-TERRAIN",
+      "summary": "BFGoodrich mô tả KO3 là lốp all-terrain cải tiến cho CUV/SUV/pickup, tập trung độ bền, tuổi thọ gai và bảo vệ hông lốp khi off-road.",
+      "points": [
+        "Hợp chất gai all-terrain mới và footprint tối ưu nhằm phân bố ứng suất đều, hỗ trợ mòn đều on/off-road.",
+        "Full-depth locking 3-D sipes tăng độ ổn định khối gai và hỗ trợ mòn đều.",
+        "CoreGard Technology sử dụng cao su hông chống xé/va đập, phát triển từ kinh nghiệm đua Baja.",
+        "Advanced Deflection Design giúp vật cản trượt khỏi hông lốp thay vì móc/xé; extended shoulder rubber tăng vùng bảo vệ hông."
+      ],
+      "evidenceNote": "Công nghệ do BFGoodrich công bố cho KO3. Các tuyên bố về durability hoặc snow service cần kiểm tra đúng cấu hình và size; 3PMSF không mặc nhiên tồn tại trên mọi thị trường/size.",
+      "sources": [
+        {
+          "label": "BFGoodrich — All-Terrain T/A KO3 product technology",
+          "url": "https://www.bfgoodrichtires.com/auto/tire-highlights/all-terrain-t-a-ko3"
+        },
+        {
+          "label": "BFGoodrich — KO3 product catalogue and available sizes",
+          "url": "https://www.bfgoodrichtires.com/auto/tires/bfgoodrich-all-terrain-t-a-ko3"
+        }
+      ]
+    },
+    {
+      "brandId": "goodyear",
+      "tokens": [
+        "EFFICIENTGRIP SUV"
+      ],
+      "title": "Công nghệ Goodyear EfficientGrip SUV",
+      "badge": "EFFICIENTGRIP SUV · LOW ROLLING RESISTANCE",
+      "summary": "Goodyear công bố EfficientGrip SUV là model đầu tiên dùng thế hệ silica mới trong hợp chất gai nhằm cải thiện lực cản lăn đồng thời duy trì traction đường ướt.",
+      "points": [
+        "Silica xử lý hóa học thế hệ mới được Goodyear phát triển cùng PPG để cải thiện rolling resistance.",
+        "Hợp chất gai mới và pattern gai mới được hãng mô tả đồng thời cải thiện rolling resistance và wet traction.",
+        "Không quy đổi tuyên bố công nghệ thành mức tiết kiệm nhiên liệu phần trăm cụ thể nếu không có dữ liệu thử cùng điều kiện."
+      ],
+      "evidenceNote": "Nguồn là thông cáo Goodyear năm 2015 về việc giới thiệu silica mới trên EfficientGrip SUV ở thị trường Mỹ Latin. Áp dụng công nghệ được xác nhận ở cấp model; không suy diễn chi tiết hóa học/ tỷ lệ vật liệu.",
+      "sources": [
+        {
+          "label": "Goodyear Newsroom — next-generation silica first used in EfficientGrip SUV",
+          "url": "https://news.goodyear.com/goodyear_introduces_?pubDate=20261021"
+        }
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PILOT SPORT 5"
+      ],
+      "title": "Công nghệ Michelin Pilot Sport 5",
+      "badge": "PILOT SPORT 5 · SPORT PERFORMANCE",
+      "summary": "Michelin mô tả Pilot Sport 5 là lốp hiệu suất cao tập trung độ chính xác lái, lực bám khô/ướt và tuổi thọ gai.",
+      "points": [
+        "Dynamic Response tối ưu truyền phản hồi đánh lái tới mặt đường.",
+        "Dual Sport Tread Design: vùng gai trong với rãnh dọc lớn hỗ trợ thoát nước; vùng ngoài với block cứng tăng grip trên đường khô.",
+        "MaxTouch phân phối lực tăng tốc, phanh và vào cua đồng đều hơn, hỗ trợ tăng tuổi thọ gai."
+      ],
+      "evidenceNote": "Áp dụng cho Pilot Sport 5 tiêu chuẩn. Không gán các công nghệ riêng của bản Pilot Sport 5 Energy hoặc biến thể OE homologation.",
+      "sources": [
+        {
+          "label": "Michelin Middle East — Pilot Sport 5 features and technical notes",
+          "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-pilot-sport-5"
+        }
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PRIMACY 5"
+      ],
+      "title": "Công nghệ Michelin Primacy 5",
+      "badge": "PRIMACY 5 · COMFORT / WET SAFETY",
+      "summary": "Michelin công bố Primacy 5 tập trung an toàn đường ướt, tuổi thọ, giảm ồn và hiệu quả năng lượng cho sedan/SUV.",
+      "points": [
+        "EverTread: pattern mới và rãnh sâu hơn được hãng mô tả nhằm tối ưu thoát nước.",
+        "EverGrip: functional elastomers thế hệ mới hỗ trợ duy trì wet braking trong suốt vòng đời gai.",
+        "Silent Rib Gen-3 dùng multi-zoning void tuning và intermediate ribs để giảm rung/ồn.",
+        "MaxTouch tối ưu vùng tiếp xúc và phân phối lực tăng tốc, phanh, vào cua đều hơn."
+      ],
+      "evidenceNote": "Tài liệu Michelin công bố các con số cải thiện wet braking/lifespan/rolling resistance trong các phép thử cụ thể với size và xe thử ghi rõ. Không đưa phần trăm đó lên sản phẩm nếu chưa trùng đúng kích cỡ, xe và phương pháp thử.",
+      "sources": [
+        {
+          "label": "Michelin — Primacy 5: technology and product development",
+          "url": "https://www.michelin.com/en/publications/products-and-services/michelin-primacy5-tire-saloons-suv"
+        },
+        {
+          "label": "Michelin Africa — Primacy 5 EverTread, EverGrip, Silent Rib Gen-3 and MaxTouch",
+          "url": "https://africa.michelin.com/en/auto/michelin-primacy-5-launches-in-africa"
+        }
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PRIMACY 4 ST"
+      ],
+      "title": "Công nghệ Michelin Primacy 4 ST",
+      "badge": "PRIMACY 4 ST · WET SAFETY / QUIET",
+      "summary": "Michelin mô tả Primacy 4 ST là lốp touring hướng tới phanh đường ướt bền vững, sự êm ái và giảm tiếng ồn.",
+      "points": [
+        "EverGrip tăng không gian/rãnh gai để thoát nước và giữ vùng tiếp xúc linh hoạt nhằm hỗ trợ độ bám ướt.",
+        "Second-generation Silent Rib Technology tạo cầu nối giữa các khối gai để giảm rung và tiếng ồn.",
+        "Không gán các công nghệ của Primacy 5 như EverTread hoặc Silent Rib Gen-3 cho Primacy 4 ST."
+      ],
+      "evidenceNote": "Trang Michelin Middle East dùng tên Primacy 4 ST nhưng phần nội dung kỹ thuật mô tả dòng Primacy 4; profile giữ nguyên phạm vi mô tả đó, không khẳng định công thức riêng của ST nếu hãng không phân tách.",
+      "sources": [
+        {
+          "label": "Michelin Middle East — Primacy 4 ST and EverGrip / Silent Rib technology",
+          "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-primacy-4-st"
+        }
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PILOT SPORT 4 SUV"
+      ],
+      "title": "Công nghệ Michelin Pilot Sport 4 SUV",
+      "badge": "PILOT SPORT 4 SUV · HIGH-PERFORMANCE SUV",
+      "summary": "Michelin mô tả Pilot Sport 4 SUV là lốp đường trường hiệu suất cao cho SUV, kết hợp độ bám khô/ướt, độ chính xác lái và độ bền.",
+      "points": [
+        "Dual Sport Tread Design: rãnh dọc lớn ở vùng trong hỗ trợ thoát nước, block cứng ở vùng ngoài hướng tới grip khô.",
+        "Dynamic Response tối ưu truyền phản hồi chỉ đạo lái tới mặt đường.",
+        "MaxTouch phân bố lực tăng tốc, phanh và vào cua đều hơn để hỗ trợ tuổi thọ gai.",
+        "Kiến trúc lốp và pattern gai được Michelin mô tả nhằm tăng độ êm và giảm tiếng ồn cho SUV."
+      ],
+      "evidenceNote": "Thông số wet grip và các tuyên bố thử nghiệm phải được đọc theo đúng size và điều kiện trong phần legal mentions của Michelin; không mở rộng sang mọi cấu hình.",
+      "sources": [
+        {
+          "label": "Michelin Middle East — Pilot Sport 4 SUV features and technical notes",
+          "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-pilot-sport-4-suv"
+        }
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "AGILIS 3"
+      ],
+      "title": "Công nghệ Michelin Agilis 3",
+      "badge": "AGILIS 3 · COMMERCIAL VAN",
+      "summary": "Michelin định vị Agilis 3 cho van/xe thương mại nhẹ, tập trung tuổi thọ, tiết kiệm nhiên liệu và độ bền khi sử dụng đô thị/đường dài.",
+      "points": [
+        "Hông lốp có kerbing shields dày để bảo vệ khỏi va quệt lề đường.",
+        "Hợp chất cao su chống mài mòn được Michelin mô tả là kế thừa công nghệ lốp tải.",
+        "Công nghệ đẩy đá được dùng để hỗ trợ làm sạch rãnh và bảo vệ pattern gai.",
+        "Michelin công bố quãng đường cao hơn Agilis+ trong phép thử của hãng; kết quả phụ thuộc điều kiện và cấu hình."
+      ],
+      "evidenceNote": "Đây là công nghệ cho dòng thương mại Agilis 3. Không tự suy ra lốp có thể retread/regroove; Michelin ghi rõ Agilis 3 không được retread hoặc regroove.",
+      "sources": [
+        {
+          "label": "Michelin Middle East — Agilis 3 product and feature overview",
+          "url": "https://b2b.middle-east.michelin.com/tyres/michelin-agilis-3"
+        },
+        {
+          "label": "Michelin Africa Pro — Agilis 3 robustness and technical information",
+          "url": "https://pro.africa.michelin.com/en/tyres/michelin-agilis-3"
+        }
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "LTX TRAIL"
+      ],
+      "title": "Công nghệ Michelin LTX Trail",
+      "badge": "LTX TRAIL · ON / OFF-ROAD SUV",
+      "summary": "Michelin định vị LTX Trail cho sử dụng SUV/bán tải trên đường và đường mòn, hướng tới tuổi thọ, an toàn đường ướt và độ êm.",
+      "points": [
+        "Michelin công bố độ bám/phanh đường ướt được duy trì ngay cả khi gai đã mòn đến điều kiện thử của hãng.",
+        "Pattern và cấu trúc được hãng mô tả hướng tới tuổi thọ dài trên đường nhựa và điều kiện off-road nhẹ.",
+        "Thiết kế tiếng ồn thấp hỗ trợ comfort khi vận hành."
+      ],
+      "evidenceNote": "Trang sản phẩm xác nhận các lợi ích và điều kiện sử dụng; không nêu chi tiết công thức hợp chất hoặc cấu trúc lớp bố, nên hồ sơ không suy đoán thành phần vật liệu.",
+      "sources": [
+        {
+          "label": "Michelin South Africa — LTX Trail product overview",
+          "url": "https://africa.michelin.com/en/auto/tyres/michelin-ltx-trail"
+        }
       ]
     }
   ],
