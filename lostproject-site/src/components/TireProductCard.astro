@@ -41,6 +41,22 @@ const stockLabel = priceMatch?.stockStatus === 'in_stock'
 const snapshotLabel = priceMatch?.snapshotAt
   ? new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN')
   : '';
+const brandMarks: Record<string, string> = {
+  michelin: 'M', bridgestone: 'B', kumho: 'K', yokohama: 'Y',
+  goodyear: 'G', bfgoodrich: 'BF', marshal: 'MS',
+};
+const brandMark = brandMarks[product.brand_id] ?? product.brand_name.slice(0, 2).toUpperCase();
+const referenceLabel = priceMatch?.priceVnd
+  ? 'CÓ GIÁ NGUỒN'
+  : priceMatch
+    ? 'KHỚP · CHƯA CÓ GIÁ'
+    : 'MẪU THAM CHIẾU';
+const referenceClass = priceMatch?.priceVnd ? ' is-priced' : '';
+const stockClass = priceMatch?.stockStatus === 'in_stock'
+  ? ' is-in-stock'
+  : priceMatch?.stockStatus === 'out_of_stock'
+    ? ' is-out-of-stock'
+    : '';
 ---
 <article class="ts-product-card" data-product-id={product.id}>
   <a class="ts-product-media" href={productHref} aria-label={'Xem chi tiết ' + product.name}>
@@ -50,8 +66,8 @@ const snapshotLabel = priceMatch?.snapshotAt
   </a>
   <div class="ts-product-body">
     <div class="ts-product-brand-row">
-      <span class={'ts-brand-badge ts-brand-' + product.brand_id}>{product.brand_name}</span>
-      <span class="ts-product-reference">{priceMatch ? 'ĐÃ ĐỐI CHIẾU NGUỒN' : 'MẪU THAM CHIẾU'}</span>
+      <span class={'ts-brand-badge ts-brand-' + product.brand_id} data-mark={brandMark}>{product.brand_name}</span>
+      <span class={'ts-product-reference' + referenceClass}>{referenceLabel}</span>
     </div>
     <h3><a href={productHref}>{product.name}</a></h3>
     <div class="ts-product-specs">
@@ -64,9 +80,9 @@ const snapshotLabel = priceMatch?.snapshotAt
     <div class="ts-product-commerce">
       <div>
         <strong>{priceMatch?.priceVnd ? formatPrice(priceMatch.priceVnd) : priceMatch ? 'Nguồn chưa công bố giá' : 'Chưa có giá ghép chính xác'}</strong>
-        <small>{priceMatch ? 'Nguồn nhà cung cấp (OTOTA) · snapshot ' + snapshotLabel : 'Không gán giá theo kích thước đơn thuần'}</small>
+        <small>{priceMatch?.priceVnd ? 'Nguồn OTOTA · snapshot ' + snapshotLabel : priceMatch ? 'Nguồn chưa công bố giá' : 'Không gán giá theo kích thước đơn thuần'}</small>
       </div>
-      <span class="ts-price-stock-label">{stockLabel}</span>
+      <span class={'ts-price-stock-label' + stockClass}>{stockLabel}</span>
     </div>
     <div class="ts-product-actions">
       <a class="ts-detail-link" href={productHref}>XEM CHI TIẾT <span>↗</span></a>
