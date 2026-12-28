@@ -170,7 +170,7 @@ def construction_label(product: dict[str, Any]) -> str:
     raw = str(product.get("construction") or "").strip()
     if re.search(r"bias|diagonal", raw, re.IGNORECASE):
         return "BIAS"
-    if re.search(r"radial|^r$", raw, re.IGNORECASE) or re.search(r"R\\d{2}", str(product.get("tire_size") or ""), re.IGNORECASE):
+    if re.search(r"radial|^r$", raw, re.IGNORECASE) or re.search(r"R\d{2}", str(product.get("tire_size") or ""), re.IGNORECASE):
         return "RADIAL"
     return raw.upper()[:12] if raw else "—"
 
