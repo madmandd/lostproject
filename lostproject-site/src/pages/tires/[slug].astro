@@ -107,7 +107,7 @@ const speedLabel = speedKmh
 const rawConstruction = String(product.construction || '').trim();
 const constructionLabel = /bias|diagonal/i.test(rawConstruction)
   ? 'Bias (bố chéo)'
-  : /radial|^r$/i.test(rawConstruction) || /R\\d{2}/i.test(String(product.tire_size || ''))
+  : /radial|^r$/i.test(rawConstruction) || /R\d{2}/i.test(String(product.tire_size || ''))
     ? 'Radial (bố tỏa tròn)'
     : rawConstruction || 'Chưa xác định';
 const productIdentity = [product.name, product.sku, product.id].filter(Boolean).join(' ').toUpperCase();
