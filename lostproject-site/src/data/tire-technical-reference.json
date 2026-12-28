@@ -1438,7 +1438,9 @@
       "brandId": "yokohama",
       "tokens": [
         "ADVAN V61",
-        "V61"
+        "V61",
+        "V61A",
+        "V61F"
       ],
       "title": "Công nghệ Yokohama Advan V61",
       "badge": "ADVAN V61 · PREMIUM SUV OE",
@@ -1449,25 +1451,95 @@
         "Hợp chất được phát triển bằng công nghệ phối trộn A.R.T. Mixing để cân bằng hiệu quả nhiên liệu, độ bám và chống mòn.",
         "Một số kích cỡ có ký hiệu E+; Yokohama lưu ý dấu E+ không có trên tất cả size."
       ],
-      "evidenceNote": "Công nghệ hãng công bố cho ADVAN V61; E+ chỉ áp dụng trên các kích thước được đánh dấu. Không gán homologation OE cho mọi SKU aftermarket.",
+      "evidenceNote": "Tài liệu Yokohama Global/Japan xác nhận mô tả pattern và phương pháp hợp chất/AI. Hãng ghi cấu trúc/profile có thể thay đổi theo kích thước và E+ mark không có ở mọi size. Đây là hồ sơ pattern-level, không phải xác nhận một mã OE cụ thể cho mọi xe.",
       "sources": [
         {
-          "label": "Yokohama Global — ADVAN V61 exclusive pattern, inner/outer design and E+ limitation",
-          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/advan_v61/"
+          "label": "Yokohama Global — ADVAN V61 product technology",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/advan_v61/",
+          "supports": "Nguồn chính cho inner/outer pattern, non-penetrating lug grooves, lightning-edge grooves, bốn rãnh dọc + rãnh hẹp, compound silica/A.R.T. và profile chịu tải."
         },
         {
-          "label": "Yokohama Rubber — ADVAN V61 launch and A.R.T. Mixing",
-          "url": "https://www.y-yokohama.com/release/?id=4447&lang=en"
+          "label": "Yokohama Global — ADVAN V61 launch release",
+          "url": "https://www.y-yokohama.com/release/?id=4447&lang=en",
+          "supports": "Nguồn ra mắt model và công bố OE approval cho Lexus RX, Mazda CX-80, Toyota bZ4X và Subaru SOLTERRA; giải thích HAICoLab/AI, mô phỏng, compound và thiết kế custom."
         },
         {
-          "label": "Yokohama Rubber — ADVAN V61 OE fitment on 2026 Toyota RAV4",
-          "url": "https://www.y-yokohama.com/release/?id=4690&lang=en&sp=40"
+          "label": "Yokohama Japan — ADVAN V61 size table and variant code definitions",
+          "url": "https://www.y-yokohama.com/product/tire/advan_v61_size/",
+          "supports": "Nguồn kỹ thuật theo kích thước, mã hàng, LI/SI, EU/Japan label data và giải thích A=V61A, F=V61F; nêu rõ cấu hình asymmetric và marking INSIDE/OUTSIDE."
+        },
+        {
+          "label": "Yokohama Middle East — 2025 Passenger Car Tyre Catalogue, ADVAN V61",
+          "url": "https://www.y-yokohama.com/global/product/tire/pdf/tires/catalogue/Passenger_Car_Tire_Catalogue_Middle_East2025_02.pdf#page=14",
+          "supports": "Đối chiếu pattern, phân vùng wet/dry, silica, profile tối ưu AI và phạm vi cấu trúc theo size."
+        },
+        {
+          "label": "Yokohama Japan — ADVAN V61 dedicated structure and E+ description",
+          "url": "https://www.y-yokohama.com/product/tire/advan_v61/",
+          "supports": "Nguồn bổ sung về cấu trúc cho SUV nặng, AI/HAICoLab, profile contact optimization và giải thích mark E+ cho BEV/PHEV/HEV/FCEV; E+ không xuất hiện mọi size."
         }
       ],
       "cardHighlights": [
-        "A.R.T. Mixing compound",
-        "Asymmetric wet / dry pattern"
-      ]
+        "A.R.T. silica · AI-optimised SUV profile",
+        "Wet inner / rigid dry outer pattern"
+      ],
+      "segment": "Lốp OE premium SUV, thiên về êm ái, hiệu suất ướt và kiểm soát tải",
+      "designIntent": "Yokohama định vị ADVAN V61 là lốp OE premium SUV, cân bằng wet/dry performance, tiếng ồn, comfort, fuel efficiency và tải trọng xe SUV nặng. Pattern được phát triển theo hướng bất đối xứng, tách nhiệm vụ rõ giữa mặt trong thoát nước và mặt ngoài giữ độ cứng/diện tích tiếp xúc khi vào cua.",
+      "engineeringBreakdown": [
+        {
+          "system": "Phân vùng wet/dry",
+          "title": "Asymmetric inner/outer pattern",
+          "mechanism": "Phía trong có diện tích rãnh lớn hơn và các rãnh nhỏ để tăng drainage trên đường ướt; phía ngoài dùng khối gai cứng hơn và contact area lớn để duy trì grip/handling khô khi xe chịu lực ngang.",
+          "practicalMeaning": "Lắp phải tuân thủ marking INSIDE/OUTSIDE. Không phải gai directional; Yokohama hướng dẫn lốp có thể có hướng rãnh khác nhau giữa hai bên xe nhưng vẫn đúng lắp khi theo marking."
+        },
+        {
+          "system": "Giảm ồn do khí nén trong rãnh",
+          "title": "Non-penetrating lug grooves",
+          "mechanism": "Yokohama giải thích âm pumping phát sinh khi không khí bị nén giữa lốp và mặt đường rồi thoát ra. Rãnh lug không xuyên suốt được thiết kế để chặn/giảm đường thoát khí, từ đó giảm xung âm.",
+          "practicalMeaning": "Đây là kiểm soát nguồn âm trong mẫu gai, khác với polyurethane foam tiêu âm dán bên trong lốp. Không suy ra mức dB cố định cho mọi size."
+        },
+        {
+          "system": "Thoát nước và độ cứng gai",
+          "title": "Lightning-edge grooves",
+          "mechanism": "Các cạnh rãnh zigzag ở hai bên gân trung tâm và mép rãnh tăng chiều dài/cạnh tiếp xúc với màng nước, đồng thời duy trì độ cứng của gân gai để không đánh đổi quá nhiều dry handling.",
+          "practicalMeaning": "Mục tiêu là cân bằng wet grip và block rigidity; không có số liệu quãng phanh độc lập cho từng SKU trong nguồn sản phẩm."
+        },
+        {
+          "system": "Thoát nước dọc",
+          "title": "Four straight grooves + one narrow inner groove",
+          "mechanism": "Bốn rãnh chính và một rãnh hẹp ở phía trong tạo đường thoát nước bổ sung, đặc biệt khi lốp lăn trên mặt đường ướt.",
+          "practicalMeaning": "Thiết kế rãnh không loại bỏ hydroplaning. Tốc độ, nước đọng, áp suất, tải và độ sâu gai vẫn chi phối."
+        },
+        {
+          "system": "Hợp chất silica",
+          "title": "A.R.T. Mixing · coupling agents · silica dispersants",
+          "mechanism": "Yokohama mô tả silica hạt nhỏ tăng ma sát bám dính vi mô/ướt và wear resistance. Hỗn hợp coupling agents và silica dispersants giúp phân tán silica đồng đều; A.R.T. Mixing hỗ trợ quá trình phân tán để cân bằng wet performance, wear và rolling resistance.",
+          "practicalMeaning": "Tài liệu công khai không cho biết tỷ lệ silica/polymer cụ thể theo SKU; không được chuyển thành con số thành phần hóa học."
+        },
+        {
+          "system": "Profile chịu tải SUV",
+          "title": "Wide profile · AI-optimised contact shape",
+          "mechanism": "Profile rộng tăng diện tích tiếp xúc; Yokohama áp dụng AI/HAICoLab và thuật toán tiến hóa/genetic algorithms để tối ưu phân bố áp lực, hình dạng tiếp xúc và chuỗi pitch, cân bằng wet performance, fuel efficiency, tải và tiếng ồn.",
+          "practicalMeaning": "Đây là phương pháp thiết kế/ tối ưu hoá của hãng, không phải công nghệ AI nằm trong lốp. Chi tiết carcass/belt có thể khác theo size."
+        }
+      ],
+      "useProfile": [
+        "SUV/crossover premium chạy chủ yếu trên đường nhựa; ưu tiên wet performance, comfort, noise refinement và khả năng chịu tải đúng LI.",
+        "Ứng dụng OE của một số mẫu SUV như Lexus RX, Mazda CX-80, Toyota bZ4X và Subaru Solterra được Yokohama công bố; điều đó không có nghĩa mọi size V61 đều homologated cho mọi mẫu xe."
+      ],
+      "tradeoffsAndLimits": [
+        "V61 là sản phẩm OE premium SUV; mã V61A/V61F là các biến thể/series code theo bảng kích thước Yokohama, không tự động là cùng một phê duyệt xe hoặc cùng thông số LI/SI.",
+        "E+ mark không có trên mọi size. Yokohama nói các size giao OE trước khi đưa mark vào vẫn có thể là sản phẩm phù hợp EV; không dùng việc thiếu E+ để kết luận không tương thích, cũng không dùng tên V61 để khẳng định tất cả SKU đều có E+.",
+        "Profile/structure có thể thay đổi theo size; hãng ghi chú điều này trên tài liệu. Không tuyên bố tất cả SKU đều có cùng hai lớp hông hoặc cấu trúc carcass/belt.",
+        "Các mô tả hiệu suất là thông tin nhà sản xuất. Không có thử nghiệm độc lập đối đầu được gắn với tất cả các size V61 trong nguồn đã khảo sát."
+      ],
+      "fitmentChecks": [
+        "Tra đúng hậu tố V61A/V61F, mã sản phẩm, kích thước và chỉ số tải/tốc độ; không gộp các phiên bản OE thành một SKU chung.",
+        "Tuân thủ marking INSIDE/OUTSIDE. V61 là asymmetric nhưng không phải directional; không bắt buộc ROTATION nếu sidewall/catalogue đúng size không ghi.",
+        "Xác nhận phê duyệt đúng xe/đời xe, đặc biệt ở các cấu hình OE Lexus/Mazda/Toyota/Subaru; đối chiếu LI/SI, XL và yêu cầu áp suất.",
+        "Không xem E+ là một loại run-flat hoặc foam tiêu âm; đây là marking thể hiện sản phẩm đáp ứng một số nhu cầu của xe điện theo Yokohama."
+      ],
+      "variantScope": "Hồ sơ áp dụng cho pattern ADVAN V61, bao gồm series-code V61A và V61F được Yokohama liệt kê trong bảng size. Các mã A/F và OE vehicle approval vẫn phải giữ lại ở cấp SKU; không suy rộng homologation giữa các hãng xe hoặc size."
     },
     {
       "brandId": "yokohama",
@@ -2616,6 +2688,110 @@
           "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/205-55-r16/kumho-ecsta-hs51-id-4466/"
         }
       ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "GEOLANDAR X-CV G057",
+        "GEOLANDAR G057",
+        "G057",
+        "G057B",
+        "G057M"
+      ],
+      "title": "Yokohama Geolandar X-CV G057 · premium crossover touring",
+      "badge": "GEOLANDAR X-CV G057 · SUV TOURING",
+      "segment": "Lốp touring on-road cho premium/performance crossover SUV",
+      "designIntent": "Yokohama phát triển Geolandar X-CV G057 cho crossover SUV thiên đường nhựa, ưu tiên wet handling, mileage, comfort, giảm ồn và rolling resistance. Cách phân loại mùa thay đổi giữa thị trường: catalogue Asia/Oceania mô tả Performance A/S, trong khi Yokohama Europe xếp là lốp mùa hè; không được gắn nhãn all-season hoặc winter chung cho mọi thị trường/SKU.",
+      "summary": "G057 sử dụng mẫu gai bất đối xứng ba gân, bốn rãnh dọc lớn, sipe 2D/3D, năm nhịp khối gai và compound micro-silica kết hợp silica end-locked polymer. Thiết kế nhắm cân bằng thoát nước, độ cứng gai, tiếng ồn và mòn đều cho SUV đường nhựa.",
+      "points": [
+        "Asymmetric 3-rib pattern phân vùng trong/ngoài; phần trong thiên thoát nước, phần ngoài hỗ trợ dry handling.",
+        "Bốn rãnh dọc thẳng rộng tăng thể tích thoát nước và được Yokohama gắn với khả năng giảm nguy cơ hydroplaning.",
+        "Sipe 2D/3D tạo cạnh bám và hỗ trợ độ cứng khối gai, wet/light-snow traction cùng mileage.",
+        "Năm pitch variation phân tán tiếng ồn mẫu gai; profile rộng/phẳng được hãng liên hệ với phân bố áp lực và mòn đều.",
+        "Micro silica hỗ trợ ổn định khô; silica end-locked polymer duy trì độ mềm và wet grip, đồng thời giảm tổn hao năng lượng."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Phân vùng khô/ướt",
+          "title": "Asymmetric 3-rib pattern · inner/outer shoulders",
+          "mechanism": "Thiết kế ba gân với các khối vai trong/ngoài khác nhau để cân bằng traction, handling và noise. Yokohama chỉ rõ mẫu bất đối xứng hỗ trợ cả wet và dry surfaces.",
+          "practicalMeaning": "Khi lắp, đọc INSIDE/OUTSIDE nếu được dập trên sidewall; không tự coi đó là directional nếu không có marking ROTATION."
+        },
+        {
+          "system": "Thoát nước và hydroplaning",
+          "title": "Four wide straight grooves",
+          "mechanism": "Bốn rãnh dọc thẳng có thể tích thoát nước lớn hơn, dẫn nước khỏi footprint khi lốp lăn trên đường ướt.",
+          "practicalMeaning": "Đây là thiết kế giảm rủi ro, không bảo đảm chống trượt nước. Tốc độ, độ sâu nước, áp suất và độ sâu gai vẫn là biến số quan trọng."
+        },
+        {
+          "system": "Bám ướt/độ cứng gai",
+          "title": "2D/3D combination sipes",
+          "mechanism": "Sipe 2D bổ sung cạnh bám và rãnh nhỏ; sipe 3D có hình học khóa liên kết được Yokohama mô tả hỗ trợ block rigidity, traction trên bề mặt ướt/tuyết nhẹ và mileage.",
+          "practicalMeaning": "Không suy ra khả năng đi tuyết nặng hay lốp winter; cần kiểm tra 3PMSF/marking và đúng thị trường nếu khách yêu cầu dùng mùa đông."
+        },
+        {
+          "system": "Tiếng ồn mẫu gai",
+          "title": "Five-pitch block variation",
+          "mechanism": "Chiều dài/nhịp khối gai thay đổi theo chu kỳ để giảm tiếng ồn có tính lặp lại và phân tán năng lượng âm theo phổ tần.",
+          "practicalMeaning": "Mục tiêu là noise refinement; dB và noise class thay đổi theo size/nhãn thị trường, không phải một trị số chung."
+        },
+        {
+          "system": "Hợp chất mặt gai",
+          "title": "Micro silica · silica end-locked polymer",
+          "mechanism": "Yokohama mô tả micro silica hỗ trợ ổn định khô; silica end-locked polymer cải thiện phân tán silica và giữ compound mềm hơn cho wet/light-snow performance, đồng thời giảm năng lượng thất thoát trong compound.",
+          "practicalMeaning": "Không có công thức phần trăm silica/polymer công khai trong catalogue; không tự gán hàm lượng hoặc thành phần hóa học chi tiết."
+        },
+        {
+          "system": "Phân bố áp lực và mòn",
+          "title": "Wide/flat contact profile · two-ply sidewall",
+          "mechanism": "Profile rộng/phẳng được hãng liên hệ với phân bố tải đều và long mileage; catalogue Global nêu sidewall 2PLY construction trên trang sản phẩm và kết quả là even wear/long mileage.",
+          "practicalMeaning": "Không suy ra vật liệu và số lớp bố toàn bộ casing; 2PLY được nêu cho sidewall design, không phải công bố đầy đủ carcass/belt construction của mọi SKU."
+        }
+      ],
+      "useProfile": [
+        "Crossover SUV/premium SUV chạy on-road, người dùng ưu tiên wet performance, comfort, mileage và noise.",
+        "Không phải lựa chọn off-road chuyên sâu: tài liệu định vị on-road / premium crossover SUV."
+      ],
+      "tradeoffsAndLimits": [
+        "Yokohama Europe xếp G057 là summer tyre, trong khi Asia/Oceania catalogue mô tả Performance A/S và đề cập light-snow traction. Phải theo đúng thị trường và marking; không gắn nhãn mùa chung cho tất cả lốp G057.",
+        "EU Label range ở châu Âu thay đổi theo size: fuel efficiency B–D, wet grip B–C, noise class A–B và 68–73 dB trên danh mục được khảo sát. Không lấy một đầu của dải này để gắn cho SKU không rõ mã.",
+        "Nguồn độc lập được tìm thấy không có magazine tyre test cụ thể của G057; không đưa điểm số từ tổng hợp người dùng thành điểm thử nghiệm phòng lab.",
+        "Các hậu tố G057B/G057M được trang Yokohama Thailand liệt kê như model code trong một số size. Điều này không thay thế kiểm tra mã hàng, OE marking và đúng xe ứng dụng.",
+        "Treadwear 520 trên trang Yokohama Australia là nhãn UTQG theo hệ thống/market tương ứng, không chuyển thành số kilomet tuổi thọ."
+      ],
+      "fitmentChecks": [
+        "Kiểm tra đúng G057/G057B/G057M, size, LI/SI và đúng thị trường; không suy thông số của một mã cho toàn họ.",
+        "Đọc EU label/UTQG đúng size và đúng thị trường; không so sánh chéo các nhãn hệ thống khác nhau.",
+        "Kiểm tra marking INSIDE/OUTSIDE, áp suất nguội, tải trục và tình trạng gai; không coi wide grooves là thay thế cho việc giảm tốc khi đường ngập nước."
+      ],
+      "variantScope": "Profile áp dụng cho họ pattern Geolandar X-CV G057 và các model code G057B/G057M được Yokohama Thailand liệt kê trong danh mục size. Hậu tố vẫn được giữ trong product title/SKU và không tự suy ra homologation OE hoặc thông số tải/tốc độ ngoài từng mã.",
+      "evidenceNote": "Mô tả công nghệ đến từ Yokohama Global/Europe/Asia-Oceania; season label khác giữa các thị trường. Không có kết quả magazine test độc lập cho đúng G057 trong nguồn kiểm tra hiện tại; các mục tiêu hiệu suất được trình bày như tuyên bố nhà sản xuất.",
+      "sources": [
+        {
+          "label": "Yokohama Global — GEOLANDAR X-CV / G057 technical tread and compound",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/geolandar_x-cv/",
+          "supports": "Nguồn chính cho 3-rib asymmetric, 4 wide straight grooves, 2D/3D sipes, five-pitch, micro silica, silica end-locked polymer và sidewall 2PLY."
+        },
+        {
+          "label": "Yokohama Europe — GEOLANDAR X-CV G057 product and EU label range",
+          "url": "https://www.yokohama.eu/tyres/geolandar-x-cv-g057/",
+          "supports": "Định vị SUV/crossover touring summer, 18–22 inch, dải nhãn fuel B-D, wet B-C, noise A-B / 68–73 dB và các công nghệ chính."
+        },
+        {
+          "label": "Yokohama Asia/Oceania 2024 — Passenger Car Tyre Catalogue, G057",
+          "url": "https://www.y-yokohama.com/global/product/tire/pdf/tires/catalogue/Passenger_Car_Tire_Catalogue_Asia-Oceania2024_01.pdf#page=19",
+          "supports": "Đối chiếu 3-rib asymmetric, inner/outer shoulders, 4 grooves, 2D/3D sipes, compound, market classification A/S and snow-related claims."
+        },
+        {
+          "label": "Yokohama Thailand — GEOLANDAR X-CV G057 size and model-code list",
+          "url": "https://yokohamathailand.com/Tires/GEOLANDAR_XCV_G057.asp",
+          "supports": "Xác nhận các model code G057, G057M và G057B xuất hiện trong danh mục kích thước/thông số của nhà phân phối Yokohama tại Thái Lan."
+        }
+      ],
+      "cardHighlights": [
+        "Asymmetric 3-rib · 4 wide grooves",
+        "2D/3D sipes · silica end-locked polymer"
+      ]
     }
   ],
   "ratingReferences": [
@@ -2642,8 +2818,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 9,
-    "researchBatch": "Model-level research batches 1–2",
-    "note": "Deep dossiers separate manufacturer evidence, technical interpretation, variant gates, test scope and fitment checks."
+    "expandedModelProfiles": 11,
+    "researchBatch": "Model-level research batches 1–3",
+    "note": "G057B/G057M and V61A/V61F are explicit code aliases with SKU-specific fitment/homologation limitations."
   }
 }
