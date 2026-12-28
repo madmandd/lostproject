@@ -251,7 +251,7 @@ const tirePageSchema = {
         </div>
         <div class="tire-brand-grid">
           {brandData.map((item, index) => <a class="tire-brand-card" data-brand-name={item.name} href={base + 'tires/brands/' + item.slug + '/'}>
-            <span class="tire-brand-mark tire-brand-mark-{item.slug}" aria-hidden="true">{tireBrandMarks[item.slug] ?? item.name.slice(0, 2).toUpperCase()}</span>
+            <span class={'tire-brand-mark tire-brand-mark-' + item.slug} aria-hidden="true">{tireBrandMarks[item.slug] ?? item.name.slice(0, 2).toUpperCase()}</span>
             <span class="tire-brand-index">0{index + 1} / {item.country}</span>
             <span class="tire-brand-coverage" data-brand-coverage>ĐANG ĐỐI CHIẾU DỮ LIỆU</span>
             <strong>{item.name}</strong>
