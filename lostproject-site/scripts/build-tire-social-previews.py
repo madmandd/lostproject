@@ -401,14 +401,21 @@ def create_card(
     tubeless_confirmed = product.get("tubeless") is True or (
         product.get("tubeless") is None and verified_sku_facts.get("tubeless") is True
     )
-    technology_label = profile.get("badge") if profile else "CÔNG NGHỆ RIÊNG: CHƯA CÓ NGUỒN XÁC NHẬN"
-    draw.text((x, 466), "CÔNG NGHỆ / ĐẶC TRƯNG ĐƯỢC XÁC MINH", font=load_font(8, bold=True), fill=SUBTLE)
-    tech_font = load_font(13 if len(technology_label) <= 38 else 10, bold=True)
+    technology_label = profile.get("badge") if profile else "CHƯA CÓ HỒ SƠ CÔNG NGHỆ RIÊNG"
+    draw.text((x, 463), "CÔNG NGHỆ THEO HỒ SƠ NHÀ SẢN XUẤT", font=load_font(8, bold=True), fill=SUBTLE)
+    tech_font = load_font(12 if len(technology_label) <= 38 else 10, bold=True)
     tech_lines = wrap_text(draw, technology_label, tech_font, 548)
-    tech_y = 482
+    tech_y = 477
     for line in tech_lines[:2]:
         draw.text((x, tech_y), line, font=tech_font, fill=WHITE)
-        tech_y += tech_font.size + 2
+        tech_y += tech_font.size + 1
+
+    card_highlights = (profile or {}).get("cardHighlights", [])
+    if card_highlights:
+        highlights_text = "  ·  ".join(str(item) for item in card_highlights[:2])
+        highlights_font = load_font(8, bold=True)
+        _, highlight_lines = fit_title(draw, highlights_text, max_width=548, max_lines=1)
+        draw.text((x, 506), highlight_lines[0], font=highlights_font, fill=RED)
 
     feature_flags = []
     if tubeless_confirmed:
@@ -426,13 +433,13 @@ def create_card(
             width = text_width(draw, flag, label_font) + 18
             if feature_x + width > x + 548:
                 break
-            draw.rounded_rectangle((feature_x, 520, feature_x + width, 543), radius=4, outline=(82, 93, 106), width=1)
-            draw.text((feature_x + 9, 526), flag, font=label_font, fill=MUTED)
+            draw.rounded_rectangle((feature_x, 527, feature_x + width, 550), radius=4, outline=(82, 93, 106), width=1)
+            draw.text((feature_x + 9, 533), flag, font=label_font, fill=MUTED)
             feature_x += width + 8
 
     sku = str(product.get("sku") or product.get("id") or "N/A")
-    draw.text((x, 551), "SKU / MÃ THAM CHIẾU", font=load_font(9, bold=True), fill=SUBTLE)
-    draw.text((x, 568), sku, font=load_font(15, bold=True), fill=WHITE)
+    draw.text((x, 558), "SKU / MÃ THAM CHIẾU", font=load_font(9, bold=True), fill=SUBTLE)
+    draw.text((x, 574), sku, font=load_font(15, bold=True), fill=WHITE)
 
     footer = "LI/SI THEO ĐIỀU KIỆN HÃNG  •  TẢI CÓ THỂ GIẢM Ở TỐC ĐỘ CAO"
     footer_font = load_font(8, bold=True)
