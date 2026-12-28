@@ -116,7 +116,8 @@ const productIdentity = [product.name, product.sku, product.id].filter(Boolean).
 const technologyProfile = technicalReference.profiles.find((profile) =>
   profile.brandId === product.brand_id && profile.tokens.some((token) => productIdentity.includes(token))
 );
-const verifiedSkuFacts = technologyProfile?.verifiedSkus?.[String(product.sku || '').toUpperCase()] ?? {};
+const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as Record<string, { tubeless?: boolean }>;
+const verifiedSkuFacts = verifiedSkuFactsBySku[String(product.sku || '').toUpperCase()] ?? {};
 const tubelessConfirmed = product.tubeless === true || (product.tubeless == null && verifiedSkuFacts.tubeless === true);
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
 const productSocialImage = base + 'assets/images/tires/social/' + product.id + '.jpg';
