@@ -306,6 +306,31 @@ const tireTechnologyScopeValid = fs.readFileSync(path.resolve('src/pages/tires/[
   tireTechnicalGenerator.includes('tire_size not in profile["exactTireSizes"]') &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('EHL1') && profile.exactTireSizes?.includes('235/55R19'));
+const technologyProfilesValid = tireTechnicalReference.profiles.length >= 20 &&
+  tireTechnicalReference.profiles.every(profile =>
+    profile.brandId && Array.isArray(profile.tokens) && profile.tokens.length > 0 &&
+    profile.title && profile.badge && profile.summary && profile.evidenceNote &&
+    Array.isArray(profile.points) && profile.points.length > 0 &&
+    Array.isArray(profile.sources) && profile.sources.length > 0 &&
+    profile.sources.every(source => source.label && /^https:\/\//.test(source.url))
+  ) &&
+  ['TURANZA T005A','CRUGEN HP71','ECSTA PS71','ECOWING ES31','ROAD VENTURE AT52','GEOLANDAR A/T G015','ADVAN SPORT V107','ADVAN SPORT V105','ADVAN DB V553','BLUEARTH-GT AE51','BLUEARTH-ES ES32','ALL-TERRAIN T/A KO3','EFFICIENTGRIP SUV','PRIMACY 5','PILOT SPORT 5','PILOT SPORT 4 SUV','AGILIS 3','LTX TRAIL'].every(token =>
+    tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
+  );
+const tireProductJsonLdMatch = tireSocialPage.match(/<script type="application\\/ld\\+json"[^>]*>([\\s\\S]*?)<\\/script>/i);
+const tireProductJsonLd = tireProductJsonLdMatch ? JSON.parse(tireProductJsonLdMatch[1]) : null;
+const tireJsonLdProperties = new Map((tireProductJsonLd?.additionalProperty || []).map(property => [property.name, property.value]));
+const tireStructuredDataValid = tireProductJsonLd?.['@type'] === 'Product' &&
+  tireJsonLdProperties.get('Kích thước lốp') === '235/55 R19' &&
+  tireJsonLdProperties.get('Bề rộng danh nghĩa') === '235 mm' &&
+  tireJsonLdProperties.get('Tỷ lệ chiều cao hông') === '55%' &&
+  tireJsonLdProperties.get('Chỉ số tải (LI)') === 101 &&
+  tireJsonLdProperties.get('Tải tham chiếu theo LI') === '825 kg/lốp' &&
+  tireJsonLdProperties.get('Ký hiệu tốc độ (SI)') === 'V' &&
+  tireJsonLdProperties.get('Cấp tốc độ theo SI') === 'V · 240 km/h' &&
+  tireJsonLdProperties.get('Đường kính vành') === '19 inch' &&
+  tireJsonLdProperties.get('Tubeless') === 'Có' &&
+  tireJsonLdProperties.get('Mã SKU') === 'BST000169';
 const cssDir=path.join(root,'_astro');
 const cssFiles=fs.existsSync(cssDir)?fs.readdirSync(cssDir).filter(n=>n.endsWith('.css')):[];
 const css=cssFiles.map(n=>fs.readFileSync(path.join(cssDir,n),'utf8')).join('\n');
@@ -334,6 +359,8 @@ const checks=[
  ['BST000169 publishes verified 101 = 825 kg / V = 240 km/h, radial/Tubeless and qualified Ecopia family technology',tireTechnicalPageValid&&tireSocialCardTechnicalValid],
  ['LI 0–126 and standard SI reference mappings include the expected boundary and 101/V values',tireRatingTablesValid],
  ['manufacturer technology claims are restricted to the exact size supported by the source evidence',tireTechnologyScopeValid],
+ ['manufacturer technology library contains 20+ sourced model profiles and expected high-volume models',technologyProfilesValid],
+ ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
  ['audited cross-model and brand-ambiguous product galleries use safe fallback illustrations',tireSocialImageSafetyValid],
  ['brand name',/LostProject/i.test(home)],
  ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
