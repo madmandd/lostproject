@@ -412,10 +412,11 @@ def create_card(
 
     card_highlights = (profile or {}).get("cardHighlights", [])
     if card_highlights:
-        highlights_text = "  ·  ".join(str(item) for item in card_highlights[:2])
         highlights_font = load_font(8, bold=True)
-        _, highlight_lines = fit_title(draw, highlights_text, max_width=548, max_lines=1)
-        draw.text((x, 506), highlight_lines[0], font=highlights_font, fill=RED)
+        highlights_text = "  ·  ".join(str(item) for item in card_highlights[:2])
+        if text_width(draw, highlights_text, highlights_font) > 548:
+            highlights_text = str(card_highlights[0])
+        draw.text((x, 506), highlights_text, font=highlights_font, fill=RED)
 
     feature_flags = []
     if tubeless_confirmed:
