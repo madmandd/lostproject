@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "loadIndexKg": {
+    "62": 265,
+    "63": 272,
+    "64": 280,
+    "65": 290,
+    "66": 300,
+    "67": 307,
+    "68": 315,
+    "69": 325,
+    "70": 335,
+    "71": 345,
+    "72": 355,
+    "73": 365,
+    "74": 375,
+    "75": 387,
+    "76": 400,
+    "77": 412,
+    "78": 425,
+    "79": 437,
+    "80": 450,
+    "81": 462,
+    "82": 475,
+    "83": 487,
+    "84": 500,
+    "85": 515,
+    "86": 530,
+    "87": 545,
+    "88": 560,
+    "89": 580,
+    "90": 600,
+    "91": 615,
+    "92": 630,
+    "93": 650,
+    "94": 670,
+    "95": 690,
+    "96": 710,
+    "97": 730,
+    "98": 750,
+    "99": 775,
+    "100": 800,
+    "101": 825,
+    "102": 850,
+    "103": 875,
+    "104": 900,
+    "105": 925,
+    "106": 950,
+    "107": 975,
+    "108": 1000,
+    "109": 1030,
+    "110": 1060,
+    "111": 1090,
+    "112": 1120,
+    "113": 1150,
+    "114": 1180,
+    "115": 1215,
+    "116": 1250,
+    "117": 1285,
+    "118": 1320,
+    "119": 1360,
+    "120": 1400,
+    "121": 1450,
+    "122": 1500,
+    "123": 1550,
+    "124": 1600,
+    "125": 1650,
+    "126": 1700
+  },
+  "speedSymbolKmh": {
+    "E": 70,
+    "F": 80,
+    "G": 90,
+    "J": 100,
+    "K": 110,
+    "L": 120,
+    "M": 130,
+    "N": 140,
+    "P": 150,
+    "Q": 160,
+    "R": 170,
+    "S": 180,
+    "T": 190,
+    "U": 200,
+    "H": 210,
+    "V": 240,
+    "W": 270,
+    "Y": 300
+  },
+  "profiles": [
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "EHL1"
+      ],
+      "title": "Công nghệ thuộc dòng Bridgestone Ecopia",
+      "badge": "ECOPIA · GIẢM LỰC CẢN LĂN",
+      "summary": "Bridgestone Việt Nam phân loại mã gai EHL1 trong dòng Ecopia. Ecopia được định vị theo hướng giảm lực cản lăn và hao phí năng lượng để hỗ trợ tiết kiệm nhiên liệu.",
+      "points": [
+        "NanoPro-Tech™: Bridgestone mô tả công nghệ kiểm soát tương tác giữa polymer, vật liệu độn và các thành phần cao su ở cấp độ vật liệu nhằm tối ưu đặc tính hợp chất.",
+        "Fuel Saver Sidewall: tài liệu công nghệ Ecopia của Bridgestone mô tả thiết kế vách hông giúp giảm sinh nhiệt và tổn thất năng lượng.",
+        "Silica compound: các tài liệu Ecopia khác của Bridgestone Việt Nam mô tả hợp chất silica/chất kết dính hỗ trợ giảm lực cản lăn. Không có tài liệu hãng xác nhận tỷ lệ silica hay công thức riêng của EHL1."
+      ],
+      "evidenceNote": "Nguồn Bridgestone Việt Nam xác nhận EHL1 là mã gai thuộc dòng Ecopia và xác nhận đúng cấu hình 235/55R19 101V. Tài liệu công khai được tìm thấy không công bố riêng công thức cao su, hàm lượng silica, cấu trúc lớp bố/đai hoặc quy trình chế tạo chuyên biệt của EHL1. Vì vậy NanoPro-Tech và Fuel Saver Sidewall được ghi rõ là công nghệ hãng công bố ở cấp dòng Ecopia, không phải danh mục vật liệu đã xác nhận riêng cho mã EHL1.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — bảng giá chính hãng, dòng 235/55R19-EHL1-TL-T, 101V",
+          "url": "https://www.bridgestone.com.vn/vi/khuyen-mai/bang-gia-ban-le-lop-xe-du-lich-bridgestone"
+        },
+        {
+          "label": "Bridgestone — công nghệ lốp tiết kiệm nhiên liệu Ecopia, NanoPro-Tech và Fuel Saver Sidewall",
+          "url": "https://tires.bridgestone.com/en-us/learn/automotive/shopping-for-tires/fuel-efficient-tires"
+        },
+        {
+          "label": "Bridgestone Việt Nam — ví dụ công nghệ hợp chất silica và thiết kế gai trên Ecopia EP850",
+          "url": "https://www.bridgestone.com.vn/vi/tire/ecopia-ep850/235-55r19"
+        }
+      ]
+    }
+  ],
+  "ratingReferences": [
+    {
+      "label": "European Commission — cách đọc chỉ số tải và ký hiệu tốc độ lốp",
+      "url": "https://energy-efficient-products.ec.europa.eu/product-list/tyres/how-read-tyre-parameters_en"
+    },
+    {
+      "label": "Michelin — bảng quy đổi Load Index / Speed Rating và điều kiện áp suất",
+      "url": "https://www.michelin.co.uk/auto/advice/tyre-basics/tyre-load-rating-speed-rating"
+    }
+  ]
+}
