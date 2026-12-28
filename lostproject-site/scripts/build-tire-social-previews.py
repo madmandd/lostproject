@@ -52,6 +52,7 @@ FONT_REGULAR = (
     "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
     "/usr/share/fonts/truetype/lato/Lato-Regular.ttf",
 )
+TECHNICAL_REFERENCE_PATH = ROOT / "src" / "data" / "tire-technical-reference.json"
 
 
 def load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
@@ -130,6 +131,58 @@ def download_bytes(url: str, attempts: int = 3) -> bytes:
             if attempt + 1 < attempts:
                 time.sleep(0.6 * (attempt + 1))
     raise RuntimeError(f"Unable to download {url}: {last_error}")
+
+
+def load_technical_reference() -> dict[str, Any]:
+    with TECHNICAL_REFERENCE_PATH.open("r", encoding="utf-8") as handle:
+        reference = json.load(handle)
+    if reference.get("schemaVersion") != 1:
+        raise ValueError("Unsupported tire technical reference schema.")
+    if reference.get("loadIndexKg", {}).get("101") != 825:
+        raise ValueError("Load index reference is missing the verified 101 = 825 kg mapping.")
+    if reference.get("speedSymbolKmh", {}).get("V") != 240:
+        raise ValueError("Speed symbol reference is missing the verified V = 240 km/h mapping.")
+    return reference
+
+
+def capacity_for_load_index(value: Any, reference: dict[str, Any]) -> int | None:
+    if value is None or str(value).strip() == "":
+        return None
+    try:
+        key = str(int(value))
+    except (TypeError, ValueError):
+        return None
+    result = reference["loadIndexKg"].get(key)
+    return int(result) if result is not None else None
+
+
+def speed_for_symbol(value: Any, reference: dict[str, Any]) -> int | str | None:
+    symbol = str(value or "").strip().upper()
+    if symbol == "(Y)":
+        return "trên 300"
+    if symbol == "ZR":
+        return "trên 240"
+    result = reference["speedSymbolKmh"].get(symbol)
+    return int(result) if result is not None else None
+
+
+def construction_label(product: dict[str, Any]) -> str:
+    raw = str(product.get("construction") or "").strip()
+    if re.search(r"bias|diagonal", raw, re.IGNORECASE):
+        return "BIAS"
+    if re.search(r"radial|^r$", raw, re.IGNORECASE) or re.search(r"R\\d{2}", str(product.get("tire_size") or ""), re.IGNORECASE):
+        return "RADIAL"
+    return raw.upper()[:12] if raw else "—"
+
+
+def technology_profile(product: dict[str, Any], reference: dict[str, Any]) -> dict[str, Any] | None:
+    identity = " ".join(str(product.get(key) or "") for key in ("brand_name", "name", "sku", "id")).upper()
+    for profile in reference.get("profiles", []):
+        if profile.get("brandId") != product.get("brand_id"):
+            continue
+        if any(str(token).upper() in identity for token in profile.get("tokens", [])):
+            return profile
+    return None
 
 
 def load_library() -> dict[str, Any]:
@@ -231,7 +284,12 @@ def draw_tire_placeholder(draw: ImageDraw.ImageDraw) -> None:
     draw.text((290 - text_width(draw, label, font) // 2, 535), label, font=font, fill=MUTED)
 
 
-def create_card(product: dict[str, Any], photo_bytes: bytes | None, output: Path) -> None:
+def create_card(
+    product: dict[str, Any],
+    photo_bytes: bytes | None,
+    output: Path,
+    reference: dict[str, Any],
+) -> None:
     canvas = Image.new("RGB", CANVAS, BG)
     draw = ImageDraw.Draw(canvas)
 
@@ -286,46 +344,79 @@ def create_card(product: dict[str, Any], photo_bytes: bytes | None, output: Path
     size_font = load_font(37, bold=True)
     draw.text((x, 300), size, font=size_font, fill=RED)
 
-    # Three compact, readable spec cells.
+    # Decode the marked service description into rated load and speed limits.
+    primary_load_kg = capacity_for_load_index(product.get("load_index"), reference)
+    secondary_load_kg = capacity_for_load_index(product.get("secondary_load_index"), reference)
+    if primary_load_kg and secondary_load_kg:
+        load_value = f"{primary_load_kg} / {secondary_load_kg} kg"
+        load_label = "LI ĐƠN / KÉP · MỖI LỐP"
+    elif primary_load_kg:
+        load_value = f"{primary_load_kg} kg"
+        load_label = f"LI {product.get('load_index')} · TẢI ĐƠN"
+    else:
+        load_value = "Chưa xác minh"
+        load_label = "CHỈ SỐ TẢI (LI)"
+
+    speed_symbol = str(product.get("speed_symbol") or "").strip().upper()
+    speed_value = speed_for_symbol(speed_symbol, reference)
+    if isinstance(speed_value, int):
+        speed_display = f"{speed_symbol} · {speed_value} km/h"
+    elif speed_value:
+        speed_display = f"{speed_symbol} · {speed_value} km/h"
+    else:
+        speed_display = "Chưa xác minh"
+
     specs = [
-        ("CHỈ SỐ TẢI", str(product.get("load_index") or "—")),
-        ("TỐC ĐỘ", str(product.get("speed_symbol") or "—")),
-        ("ĐƯỜNG KÍNH MÂM", ("R" + str(product.get("rim_diameter_in"))) if product.get("rim_diameter_in") else "—"),
+        (load_label, load_value),
+        ("CẤP TỐC ĐỘ (SI)", speed_display),
+        ("KẾT CẤU BỐ", construction_label(product)),
     ]
-    cell_y, cell_h, gap = 370, 93, 12
+    cell_y, cell_h, gap = 370, 84, 12
     cell_w = (548 - 2 * gap) // 3
     for index, (label, value) in enumerate(specs):
         left = x + index * (cell_w + gap)
         draw.rounded_rectangle((left, cell_y, left + cell_w, cell_y + cell_h), radius=8, fill=PANEL_ALT, outline=(49, 58, 69), width=1)
-        draw.text((left + 13, cell_y + 15), label, font=load_font(10, bold=True), fill=MUTED)
-        value_font = load_font(28, bold=True)
-        draw.text((left + 13, cell_y + 42), value, font=value_font, fill=WHITE)
+        draw.text((left + 11, cell_y + 13), label, font=load_font(8, bold=True), fill=MUTED)
+        value_font = load_font(22 if len(value) > 12 else 25, bold=True)
+        draw.text((left + 11, cell_y + 42), value, font=value_font, fill=WHITE)
+
+    profile = technology_profile(product, reference)
+    technology_label = profile.get("badge") if profile else "CÔNG NGHỆ RIÊNG: CHƯA CÓ NGUỒN XÁC NHẬN"
+    draw.text((x, 466), "CÔNG NGHỆ / ĐẶC TRƯNG ĐƯỢC XÁC MINH", font=load_font(8, bold=True), fill=SUBTLE)
+    tech_font = load_font(13 if len(technology_label) <= 38 else 10, bold=True)
+    tech_lines = wrap_text(draw, technology_label, tech_font, 548)
+    tech_y = 482
+    for line in tech_lines[:2]:
+        draw.text((x, tech_y), line, font=tech_font, fill=WHITE)
+        tech_y += tech_font.size + 2
 
     feature_flags = []
     if product.get("tubeless") is True:
         feature_flags.append("TUBELESS")
     if product.get("xl") is True:
-        feature_flags.append("XL")
+        feature_flags.append("XL / EXTRA LOAD")
     if product.get("run_flat") is True:
         feature_flags.append("RUN-FLAT")
     if product.get("ply_rating"):
         feature_flags.append(str(product["ply_rating"]) + " PR")
     if feature_flags:
-        label_font = load_font(11, bold=True)
+        label_font = load_font(9, bold=True)
         feature_x = x
         for flag in feature_flags[:4]:
-            width = text_width(draw, flag, label_font) + 22
-            draw.rounded_rectangle((feature_x, 481, feature_x + width, 508), radius=4, outline=(82, 93, 106), width=1)
-            draw.text((feature_x + 11, 488), flag, font=label_font, fill=MUTED)
-            feature_x += width + 9
+            width = text_width(draw, flag, label_font) + 18
+            if feature_x + width > x + 548:
+                break
+            draw.rounded_rectangle((feature_x, 520, feature_x + width, 543), radius=4, outline=(82, 93, 106), width=1)
+            draw.text((feature_x + 9, 526), flag, font=label_font, fill=MUTED)
+            feature_x += width + 8
 
     sku = str(product.get("sku") or product.get("id") or "N/A")
-    draw.text((x, 528), "SKU / MÃ THAM CHIẾU", font=load_font(10, bold=True), fill=SUBTLE)
-    draw.text((x, 546), sku, font=load_font(17, bold=True), fill=WHITE)
+    draw.text((x, 551), "SKU / MÃ THAM CHIẾU", font=load_font(9, bold=True), fill=SUBTLE)
+    draw.text((x, 568), sku, font=load_font(15, bold=True), fill=WHITE)
 
-    footer = "THÔNG SỐ THEO HỒ SƠ NGUỒN  •  ẢNH THAM CHIẾU"
-    footer_font = load_font(10, bold=True)
-    draw.text((x, 600), footer, font=footer_font, fill=MUTED)
+    footer = "LI = TẢI TỐI ĐA  •  SI = CẤP TỐC ĐỘ TIÊU CHUẨN"
+    footer_font = load_font(8, bold=True)
+    draw.text((x, 606), footer, font=footer_font, fill=MUTED)
 
     output.parent.mkdir(parents=True, exist_ok=True)
     for quality in (87, 83, 79, 75, 71):
@@ -341,6 +432,7 @@ def create_card(product: dict[str, Any], photo_bytes: bytes | None, output: Path
 
 def build_all() -> tuple[int, int]:
     library = load_library()
+    reference = load_technical_reference()
     products = library["products"]
     known_skus = {
         str(code).strip().upper()
@@ -369,7 +461,7 @@ def build_all() -> tuple[int, int]:
             except Exception as error:
                 print(f"Warning: {product.get('id')}: image unavailable ({error}); using safe placeholder.", file=sys.stderr)
         output = OUTPUT / (str(product["id"]) + ".jpg")
-        create_card(product, photo_bytes, output)
+        create_card(product, photo_bytes, output, reference)
         return str(product["id"]), used_photo
 
     generated = 0
