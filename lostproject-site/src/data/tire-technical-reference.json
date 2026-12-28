@@ -105,27 +105,32 @@
       "tokens": [
         "EHL1"
       ],
-      "title": "Công nghệ thuộc dòng Bridgestone Ecopia",
-      "badge": "ECOPIA · GIẢM LỰC CẢN LĂN",
-      "summary": "Bridgestone Việt Nam phân loại mã gai EHL1 trong dòng Ecopia. Ecopia được định vị theo hướng giảm lực cản lăn và hao phí năng lượng để hỗ trợ tiết kiệm nhiên liệu.",
+      "title": "Công nghệ được công bố cho Bridgestone Ecopia H/L001",
+      "badge": "ECOPIA H/L001 · CÔNG NGHỆ GIẢM LỰC CẢN",
+      "summary": "Brochure chính thức của Bridgestone Việt Nam mô tả Ecopia H/L001 ở cỡ 235/55R19; bảng giá chính thức của hãng đồng thời liệt kê cỡ 235/55R19 với chỉ số 101V dưới mã gai EHL1 thuộc dòng Ecopia. Các tài liệu công khai không trực tiếp xác nhận EHL1 là bí danh của H/L001, nên công nghệ bên dưới được ghi là tài liệu H/L001 liên quan theo cấu hình, kèm giới hạn đối chiếu.",
       "points": [
-        "NanoPro-Tech™: Bridgestone mô tả công nghệ kiểm soát tương tác giữa polymer, vật liệu độn và các thành phần cao su ở cấp độ phân tử nhằm tối ưu đặc tính hợp chất.",
-        "Fuel Saver Sidewall: tài liệu công nghệ Ecopia của Bridgestone mô tả thiết kế vách hông giúp giảm sinh nhiệt và tổn thất năng lượng.",
-        "Ecopia là dòng lốp được Bridgestone định vị theo hướng lực cản lăn thấp. Đây là định hướng của họ sản phẩm; không phải số liệu thử nghiệm riêng đã công bố cho EHL1."
+        "Nano Pro-Tech™: brochure H/L001 mô tả công nghệ tăng cường liên kết giữa silica và polymer, giảm sinh nhiệt nhằm hỗ trợ độ bám đường ướt và lực cản lăn thấp hơn.",
+        "Khối gai vát cạnh: thiết kế cạnh vát giúp hạn chế biến dạng khối gai và duy trì bề mặt tiếp xúc phẳng. Brochure công bố kết quả quãng đường phanh ướt ngắn hơn 12% trong phép thử của hãng với cỡ 225/65R17 102V, không phải kết quả thử riêng cho cỡ 235/55R19.",
+        "Khối gai biến thể ngẫu nhiên: hãng mô tả cách bố trí khối gai nhằm giảm tiếng ồn phát sinh từ mặt lốp.",
+        "Thiết kế hông lốp giảm xóc: brochure mô tả thiết kế vách hông giúp giảm truyền rung/ồn, tăng sự êm ái."
       ],
-      "evidenceNote": "Nguồn Bridgestone Việt Nam xác nhận EHL1 là mã gai thuộc dòng Ecopia và xác nhận đúng cấu hình 235/55R19 101V T/L, xuất xứ Thái Lan trong bảng giá hãng. Tài liệu công khai được tìm thấy không công bố riêng công thức cao su, hàm lượng silica, cấu trúc lớp bố/đai hoặc thiết kế gai chuyên biệt của EHL1. NanoPro-Tech và Fuel Saver Sidewall được ghi rõ là công nghệ hãng công bố ở cấp dòng Ecopia, không phải danh mục vật liệu đã xác nhận riêng cho mã EHL1. Tài liệu về silica ở các model Ecopia khác không được suy rộng thành thông số của EHL1.",
+      "evidenceNote": "Đối chiếu theo hai nguồn hãng: (1) bảng giá Bridgestone Việt Nam ghi 235/55R19-EHL1-TL-T, 101V, dòng Ecopia; (2) brochure Ecopia H/L001 ghi cỡ 235/55R19, 101V và mô tả công nghệ H/L001. Tài liệu hiện có không phát biểu trực tiếp rằng mã gai EHL1 chính là tên thương mại H/L001, vì vậy hồ sơ hiển thị là công nghệ H/L001 được đối chiếu theo kích cỡ/chỉ số, không phải xác nhận alias pháp danh. Kết quả phanh ướt 12% được brochure đo trên cỡ 225/65R17 102V trong điều kiện thử riêng; không áp kết quả đó cho 235/55R19. Hãng không công bố công thức cao su đầy đủ, tỷ lệ silica, cấu trúc lớp bố/đai hoặc thông số chế tạo chi tiết riêng của SKU này.",
       "sources": [
         {
-          "label": "Bridgestone Việt Nam — bảng giá chính hãng, dòng 235/55R19-EHL1-TL-T, 101V",
+          "label": "Bridgestone Việt Nam — brochure Ecopia H/L001: Nano Pro-Tech, khối gai, hông lốp và cỡ 235/55R19 101V",
+          "url": "https://www.bridgestone.com.vn/content/dam/bridgestone/consumer/bst/tires/apac/sg/apac-ecopia/ecopia-hl-001/HL001-0804-FA.pdf"
+        },
+        {
+          "label": "Bridgestone Việt Nam — bảng giá chính hãng: 235/55R19-EHL1-TL-T, 101V, mã gai EHL1",
           "url": "https://www.bridgestone.com.vn/vi/khuyen-mai/bang-gia-ban-le-lop-xe-du-lich-bridgestone"
         },
         {
-          "label": "Bridgestone — công nghệ lốp tiết kiệm nhiên liệu Ecopia, NanoPro-Tech và Fuel Saver Sidewall",
-          "url": "https://tires.bridgestone.com/en-us/learn/automotive/shopping-for-tires/fuel-efficient-tires"
+          "label": "Bridgestone Việt Nam — sản phẩm Ecopia H/L001 cỡ 235/55R19",
+          "url": "https://www.bridgestone.com.vn/vi/tire/ecopia-hl-001/235-55r19"
         },
         {
-          "label": "Bridgestone Việt Nam — ví dụ công nghệ hợp chất silica và thiết kế gai trên Ecopia EP850",
-          "url": "https://www.bridgestone.com.vn/vi/tire/ecopia-ep850/235-55r19"
+          "label": "Bridgestone — công nghệ dòng Ecopia, NanoPro-Tech và Fuel Saver Sidewall",
+          "url": "https://tires.bridgestone.com/en-us/learn/automotive/shopping-for-tires/fuel-efficient-tires"
         }
       ],
       "verifiedSkus": {
