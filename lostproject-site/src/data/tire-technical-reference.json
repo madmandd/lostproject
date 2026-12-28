@@ -282,7 +282,9 @@
     {
       "brandId": "bridgestone",
       "tokens": [
-        "ECOPIA EP150"
+        "ECOPIA EP150",
+        "EP150",
+        "ECOPIA 150"
       ],
       "title": "Công nghệ Bridgestone Ecopia EP150",
       "badge": "ECOPIA EP150 · LỰC CẢN LĂN THẤP",
@@ -304,7 +306,8 @@
     {
       "brandId": "kumho",
       "tokens": [
-        "CRUGEN HP71"
+        "CRUGEN HP71",
+        "HP71"
       ],
       "title": "Công nghệ Kumho Crugen HP71",
       "badge": "CRUGEN HP71 · SUV / ÊM ÁI",
@@ -375,7 +378,8 @@
     {
       "brandId": "kumho",
       "tokens": [
-        "ROAD VENTURE AT52"
+        "ROAD VENTURE AT52",
+        "AT52"
       ],
       "title": "Công nghệ Kumho Road Venture AT52",
       "badge": "ROAD VENTURE AT52 · ALL-TERRAIN",
@@ -396,7 +400,8 @@
     {
       "brandId": "kumho",
       "tokens": [
-        "ROAD VENTURE MT51"
+        "ROAD VENTURE MT51",
+        "MT51"
       ],
       "title": "Công nghệ Kumho Road Venture MT51",
       "badge": "ROAD VENTURE MT51 · MUD-TERRAIN",
