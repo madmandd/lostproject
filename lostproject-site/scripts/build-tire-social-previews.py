@@ -192,7 +192,11 @@ def technology_profile(product: dict[str, Any], reference: dict[str, Any]) -> di
             continue
         if profile.get("exactTireSizes") and tire_size not in profile["exactTireSizes"]:
             continue
-        if any(str(token).upper() in identity for token in profile.get("tokens", [])):
+        token_matches = any(
+            re.search(r"(?<![A-Z0-9])" + re.escape(str(token).upper()) + r"(?![A-Z0-9])", identity)
+            for token in profile.get("tokens", [])
+        )
+        if token_matches:
             return profile
     return None
 
