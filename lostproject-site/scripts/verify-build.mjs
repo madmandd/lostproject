@@ -334,12 +334,19 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
     profile.tokens.includes('PRIMACY SUV') && !profile.requiredIdentityStrings?.includes('SUV+') &&
     profile.engineeringBreakdown?.some(item => item.title.includes('FlexMax 2.0')) &&
     profile.testEvidence?.some(test => test.organization.includes('CATARC') && test.year === 2015)) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('E PRIMACY ST') && profile.requiredIdentityStrings?.includes('ST') &&
+    profile.engineeringBreakdown?.length >= 6 &&
+    profile.testEvidence?.some(test => test.organization.includes('ADAC') && test.year === 2023) &&
+    profile.testEvidence?.some(test => test.organization.includes('Applus IDIADA') && test.year === 2020) &&
+    profile.variantScope.includes('không định nghĩa') &&
+    profile.cardHighlights?.length >= 2) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('D400 RUNFLAT') && profile.requiredIdentityStrings?.includes('RUNFLAT'));
 const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
 );
-const deepTireResearchValid = deepTireResearchProfiles.length >= 30 &&
+const deepTireResearchValid = deepTireResearchProfiles.length >= 31 &&
   deepTireResearchProfiles.every(profile =>
     profile.designIntent && profile.segment &&
     Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
