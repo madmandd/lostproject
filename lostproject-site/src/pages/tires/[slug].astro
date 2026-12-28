@@ -106,6 +106,15 @@ const speedLabel = speedKmh
       : ['Z', 'ZR'].includes(normalizedSpeedSymbol)
         ? normalizedSpeedSymbol + ' · trên 240 km/h; cần ký hiệu SI bổ sung để xác định cấp cụ thể'
         : 'Chưa quy đổi được từ SI';
+const nominalSidewallHeightMm = product.width && product.aspect_ratio
+  ? Number((product.width * product.aspect_ratio / 100).toFixed(1))
+  : null;
+const nominalRimDiameterMm = product.rim_diameter_in
+  ? Number((product.rim_diameter_in * 25.4).toFixed(1))
+  : null;
+const nominalOverallDiameterMm = nominalSidewallHeightMm !== null && nominalRimDiameterMm !== null
+  ? Number((nominalRimDiameterMm + 2 * nominalSidewallHeightMm).toFixed(1))
+  : null;
 const rawConstruction = String(product.construction || '').trim();
 const constructionLabel = /bias|diagonal/i.test(rawConstruction)
   ? 'Bias (bố chéo)'
@@ -305,6 +314,33 @@ const jsonLd = {
         <article><span>PLY RATING</span><strong>{product.ply_rating || 'Chưa xác định'}</strong></article>
         <article><span>SKU</span><strong>{product.sku || 'Chưa có mã SKU'}</strong></article>
         <article><span>SỐ ẢNH</span><strong>{images.length} ảnh WebP</strong></article>
+      </div>
+      {nominalOverallDiameterMm !== null && (
+        <section class="ts-size-interpretation" aria-labelledby="ts-size-interpretation-title">
+          <header>
+            <p class="eyebrow">SIZE CODE / NOMINAL GEOMETRY</p>
+            <h3 id="ts-size-interpretation-title">Giải mã kích thước của chính sản phẩm này</h3>
+            <p>Các số dưới đây được tính từ kích thước danh nghĩa trong catalog; đây không phải bán kính lăn khi có tải hoặc phép đo thực tế của lốp.</p>
+          </header>
+          <div class="ts-size-interpretation-grid">
+            <article><span>CHIỀU CAO HÔNG DANH NGHĨA</span><strong>{nominalSidewallHeightMm} mm</strong><small>{product.width} × {product.aspect_ratio}%</small></article>
+            <article><span>ĐƯỜNG KÍNH MÂM DANH NGHĨA</span><strong>{nominalRimDiameterMm} mm</strong><small>{product.rim_diameter_in} inch × 25,4</small></article>
+            <article><span>ĐƯỜNG KÍNH NGOÀI LÝ THUYẾT</span><strong>{nominalOverallDiameterMm} mm</strong><small>Mâm + 2 × chiều cao hông</small></article>
+          </div>
+          <p class="ts-size-interpretation-note">Công thức: chiều cao hông ≈ bề rộng × tỷ lệ hông; đường kính ngoài lý thuyết ≈ đường kính mâm + hai lần chiều cao hông. Kích thước thực đo có thể khác do thiết kế hãng, chiều rộng mâm đo chuẩn, áp suất, tải, gai và dung sai sản xuất. Không dùng phép tính này để thay thế kiểm tra khoảng hở hoặc phê duyệt fitment.</p>
+        </section>
+      )}
+      <div class="ts-service-interpretation">
+        <article>
+          <span>LOAD INDEX / LI</span>
+          <strong>{product.load_index ?? 'Chưa xác định'}{primaryLoadCapacityKg ? ' · ' + primaryLoadCapacityKg + ' kg/lốp' : ''}</strong>
+          <p>{secondaryLoadCapacityKg ? 'Bản ghi có hai chỉ số tải: tải đơn ' + primaryLoadCapacityKg + ' kg/lốp và tải kép ' + secondaryLoadCapacityKg + ' kg/lốp trong điều kiện quy định.' : primaryLoadCapacityKg ? 'Mức tải tham chiếu tối đa của một lốp ở điều kiện áp suất/tốc độ quy định; không phải tải cho phép của cả trục hoặc tải trọng xe.' : 'Chưa đủ dữ liệu để quy đổi LI thành tải tham chiếu.'}</p>
+        </article>
+        <article>
+          <span>SPEED SYMBOL / SI</span>
+          <strong>{normalizedSpeedSymbol || 'Chưa xác định'}{speedKmh ? ' · ' + speedKmh + ' km/h' : ''}</strong>
+          <p>{speedKmh ? 'Đây là cấp tốc độ kiểm nghiệm/định danh của lốp trong điều kiện quy định, không phải tốc độ lái xe được khuyến nghị. Tải cho phép có thể bị giới hạn theo tốc độ.' : 'Cần tra bảng tốc độ riêng của hãng đối với ký hiệu đặc biệt hoặc ký hiệu chưa được phân tích.'}</p>
+        </article>
       </div>
       <p class="ts-rating-note">Chỉ số tải LI là mức tải tham chiếu tối đa của một lốp ở áp suất quy định; nếu có hai chỉ số tải, giá trị thứ nhất là tải đơn và giá trị thứ hai là tải kép. Ký hiệu tốc độ SI biểu thị cấp tốc độ mà lốp chịu được mức tải tương ứng theo điều kiện của nhà sản xuất. Ở tốc độ cao, tải cho phép có thể phải giảm theo bảng quy định riêng của hãng; không hiểu LI và SI là cam kết đồng thời về tải tối đa ở mọi tốc độ, và SI không phải tốc độ lái xe khuyến nghị. Luôn đối chiếu nhãn áp suất, tài liệu xe và thông số OEM.</p>
 
