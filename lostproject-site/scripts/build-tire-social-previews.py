@@ -301,7 +301,7 @@ def create_card(
     photo_bytes: bytes | None,
     output: Path,
     reference: dict[str, Any],
-) -> None:
+) -> bool:
     canvas = Image.new("RGB", CANVAS, BG)
     draw = ImageDraw.Draw(canvas)
 
@@ -444,6 +444,7 @@ def create_card(
     with Image.open(output) as verification:
         if verification.format != "JPEG" or verification.size != CANVAS:
             raise ValueError(f"{product.get('id')}: generated social JPEG must be 1200x630.")
+    return photo_used
 
 
 def report_rating_coverage(products: list[dict[str, Any]], reference: dict[str, Any]) -> None:
@@ -524,15 +525,21 @@ def build_all() -> tuple[int, int]:
             except Exception as error:
                 print(f"Warning: {product.get('id')}: image unavailable ({error}); using safe placeholder.", file=sys.stderr)
         output = OUTPUT / (str(product["id"]) + ".jpg")
-        create_card(product, photo_bytes, output, reference)
-        return str(product["id"]), used_photo
+        photo_used_in_card = create_card(product, photo_bytes, output, reference)
+        return str(product["id"]), photo_used_in_card
 
     generated = 0
+    product_photo_cards = 0
+    illustration_cards = 0
     with ThreadPoolExecutor(max_workers=10) as executor:
         futures = [executor.submit(render, job) for job in jobs]
         for future in as_completed(futures):
-            product_id, used_photo = future.result()
+            product_id, photo_used = future.result()
             generated += 1
+            if photo_used:
+                product_photo_cards += 1
+            else:
+                illustration_cards += 1
             if generated % 100 == 0:
                 print(f"Generated {generated}/{len(products)} tire social cards...")
 
@@ -541,6 +548,10 @@ def build_all() -> tuple[int, int]:
     missing = expected - actual
     if missing:
         raise RuntimeError(f"Missing generated tire social cards: {sorted(missing)[:10]}")
+    print(
+        f"Social image selection: {product_photo_cards} cards use a downloaded product photo; "
+        f"{illustration_cards} use a safe neutral illustration."
+    )
     return len(products), len(actual)
 
 
