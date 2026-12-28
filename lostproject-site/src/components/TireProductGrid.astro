@@ -90,7 +90,7 @@ const summary = library.summary;
     <div>
       <p class="eyebrow">LOSTPROJECT / TIRE PRODUCT LIBRARY</p>
       <h2 id="ts-store-title">Danh mục lốp ô tô.<br /><em>Tìm theo đúng thông số.</em></h2>
-      <p>Khám phá bộ sưu tập sản phẩm theo thương hiệu, kích thước, chỉ số tải và tốc độ. Mỗi hồ sơ có trang chi tiết cùng bộ ảnh riêng để đối chiếu.</p>
+      <p>Tìm theo thương hiệu và thông số, xem bộ ảnh riêng của từng hồ sơ. Sản phẩm có giá nhà cung cấp được ưu tiên lên trước; hồ sơ chưa có giá nằm phía sau để bạn dễ phân biệt.</p>
     </div>
     <span class="ts-store-source"><span aria-hidden="true"></span> R2 IMAGE LIBRARY <i>+</i> SUPPLIER PRICES</span>
   </header>
@@ -277,9 +277,9 @@ const summary = library.summary;
       price.append(el('strong', '', product.priceVnd
         ? new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND', maximumFractionDigits: 0 }).format(product.priceVnd)
         : product.priceMatched ? 'Nguồn chưa công bố giá' : 'Chưa có giá ghép chính xác'));
-      price.append(el('small', '', product.priceMatched
+      price.append(el('small', '', product.priceVnd
         ? 'Nguồn OTOTA · snapshot ' + new Date(product.priceSnapshotAt).toLocaleDateString('vi-VN')
-        : 'Không gán giá theo kích thước đơn thuần'));
+        : product.priceMatched ? 'Nguồn chưa công bố giá' : 'Không gán giá theo kích thước đơn thuần'));
       commerce.append(price);
       const stockLabel = product.priceStockStatus === 'in_stock'
         ? 'Nguồn ghi nhận còn hàng'
@@ -288,7 +288,12 @@ const summary = library.summary;
           : product.priceMatched
             ? 'Nguồn chưa nêu tồn kho'
             : 'Chưa ghép được nguồn giá';
-      commerce.append(el('span', 'ts-price-stock-label', stockLabel));
+      const stockClass = product.priceStockStatus === 'in_stock'
+        ? ' is-in-stock'
+        : product.priceStockStatus === 'out_of_stock'
+          ? ' is-out-of-stock'
+          : '';
+      commerce.append(el('span', 'ts-price-stock-label' + stockClass, stockLabel));
       body.append(commerce);
 
       const actions = el('div', 'ts-product-actions');
