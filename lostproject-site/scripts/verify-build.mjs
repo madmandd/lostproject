@@ -262,10 +262,10 @@ const tireLibraryPage=fs.readFileSync(path.join(root,'tires/catalog/index.html')
 const tireStoreSource=fs.readFileSync(path.resolve('src/components/TireProductGrid.astro'),'utf8');
 const tireDetailSource=fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'),'utf8');
 const tirePriceLookupSource=fs.readFileSync(path.resolve('src/data/otota-price-lookup.ts'),'utf8');
+const tireStorePage=fs.readFileSync(path.join(root,'tires/index.html'),'utf8');
 const initialTirePriceFlags=[...tireStorePage.matchAll(/<article class="ts-product-card"[^>]*data-has-price="(true|false)"/g)].map((match)=>match[1]);
 const initialTirePriceOrderValid=initialTirePriceFlags.length>0&&!initialTirePriceFlags.some((flag,index)=>flag==='true'&&initialTirePriceFlags.slice(index+1).includes('false'));
 const tireCommerceCss=fs.readFileSync(path.resolve('src/styles/tires-commerce.css'),'utf8');
-const tireStorePage=fs.readFileSync(path.join(root,'tires/index.html'),'utf8');
 const tireProductDirs=fs.readdirSync(path.join(root,'tires'),{withFileTypes:true}).filter((entry)=>entry.isDirectory()&&!['brands','catalog'].includes(entry.name));
 const tireSampleDetail=fs.readFileSync(path.join(root,'tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html'),'utf8');
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
