@@ -324,7 +324,7 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 20 &&
     Array.isArray(profile.sources) && profile.sources.length > 0 &&
     profile.sources.every(source => source.label && /^https:\/\//.test(source.url))
   ) &&
-  ['TURANZA T005A','CRUGEN HP71','ECSTA PS71','ECOWING ES31','ROAD VENTURE AT52','ROAD VENTURE AT51','GEOLANDAR A/T G015','ADVAN SPORT V107','ADVAN SPORT V105','ADVAN V61','ADVAN DB V553','BLUEARTH-GT AE51','BLUEARTH-ES ES32','BLUEARTH-XT AE61','ALL-TERRAIN T/A KO3','EFFICIENTGRIP SUV','ECOPIA EP30','PRIMACY 5','PRIMACY 3 ST','PILOT SPORT 5','PILOT SPORT 4 S','PILOT SPORT 4 SUV','ENERGY XM 2+','MH15','AGILIS 3','LTX TRAIL'].every(token =>
+  ['TURANZA T005A','CRUGEN HP71','ECSTA PS71','ECOWING ES31','ROAD VENTURE AT52','ROAD VENTURE AT51','GEOLANDAR A/T G015','ADVAN SPORT V107','ADVAN SPORT V105','ADVAN V61','ADVAN DB V553','BLUEARTH-GT AE51','BLUEARTH-ES ES32','BLUEARTH-XT AE61','ALL-TERRAIN T/A KO3','EFFICIENTGRIP SUV','ECOPIA EP30','PRIMACY 5','PRIMACY 3 ST','PILOT SPORT 5','PILOT SPORT 4S','PILOT SPORT 4 SUV','ENERGY XM 2+','MH15','AGILIS 3','LTX TRAIL'].every(token =>
     tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
   ) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
