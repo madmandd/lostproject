@@ -148,6 +148,18 @@ type TireTechnologyDetails = {
   fitmentChecks?: string[];
   variantScope?: string;
   sources?: Array<{ label: string; url: string; supports?: string }>;
+  testEvidence?: Array<{
+    evidenceType: string;
+    organization: string;
+    year?: string | number;
+    dimension?: string;
+    vehicle?: string;
+    setup?: string;
+    findings: string[];
+    limitations: string;
+    sourceLabel: string;
+    sourceUrl: string;
+  }>;
 };
 const technologyDetails = technologyProfile as unknown as TireTechnologyDetails | undefined;
 const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as Record<string, { tubeless?: boolean }>;
@@ -377,6 +389,28 @@ const jsonLd = {
               ))}
             </div>
           </div>
+        )}
+        {technologyDetails?.testEvidence?.length && (
+          <section class="ts-tech-tests">
+            <header>
+              <span>TEST EVIDENCE / REAL-WORLD VALIDATION</span>
+              <h4>Kết quả kiểm nghiệm và giới hạn áp dụng</h4>
+              <p>Tách riêng thử nghiệm bên thứ ba, thử nghiệm do nhà sản xuất công bố và mô tả công nghệ của hãng.</p>
+            </header>
+            <div class="ts-tech-tests-grid">
+              {technologyDetails.testEvidence.map((test) => (
+                <article class="ts-tech-test-card">
+                  <span>{test.evidenceType}</span>
+                  <h5>{test.organization}{test.year ? ' · ' + test.year : ''}</h5>
+                  {(test.dimension || test.vehicle) && <p class="ts-tech-test-context">{[test.dimension, test.vehicle].filter(Boolean).join(' · ')}</p>}
+                  {test.setup && <p>{test.setup}</p>}
+                  <ul>{test.findings.map((finding) => <li>{finding}</li>)}</ul>
+                  <p class="ts-tech-test-limits"><strong>Giới hạn:</strong> {test.limitations}</p>
+                  <a href={test.sourceUrl} target="_blank" rel="noopener noreferrer">{test.sourceLabel} ↗</a>
+                </article>
+              ))}
+            </div>
+          </section>
         )}
         {(technologyDetails?.useProfile?.length || technologyDetails?.tradeoffsAndLimits?.length || technologyDetails?.fitmentChecks?.length) && (
           <div class="ts-tech-lists">
