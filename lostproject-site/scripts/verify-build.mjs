@@ -301,7 +301,7 @@ const auditedGalleryBlocks = [
 ];
 const tireSocialImageSafetyValid = auditedGalleryBlocks.every((id) => tireTechnicalGenerator.includes(id)) &&
   tireTechnicalGenerator.includes('photo_used_in_card = create_card') &&
-  tireTechnicalGenerator.includes('safe neutral illustration');
+  tireTechnicalGenerator.includes('draw_tire_placeholder');
 const tireTechnologyScopeValid = fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'), 'utf8').includes('profile.exactTireSizes.includes(normalizedTireSize)') &&
   tireTechnicalGenerator.includes('tire_size not in profile["exactTireSizes"]') &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
