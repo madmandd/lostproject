@@ -335,7 +335,7 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
 const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
 );
-const deepTireResearchValid = deepTireResearchProfiles.length >= 27 &&
+const deepTireResearchValid = deepTireResearchProfiles.length >= 29 &&
   deepTireResearchProfiles.every(profile =>
     profile.designIntent && profile.segment &&
     Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
@@ -422,6 +422,13 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 27 &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('DURAVIS R624') && profile.tokens.includes('R624') &&
     profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('ECOPIA EP150') && profile.engineeringBreakdown?.length >= 5 &&
+    profile.variantScope.includes('EP15')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('TURANZA ER37') && profile.tokens.includes('ER37') &&
+    profile.engineeringBreakdown?.length >= 3 &&
+    profile.variantScope.includes('ER370')) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
     profile.tokens.includes('ECSTA PA31') &&
     profile.variantScope.includes('directional') &&
