@@ -316,15 +316,16 @@ const tireTechnologyScopeValid = tireDetailTemplateSource.includes('profile.exac
   tireTechnicalGenerator.includes('required_identity_strings and not all') &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('EHL1') && profile.exactTireSizes?.includes('235/55R19'));
-const technologyProfilesValid = tireTechnicalReference.profiles.length >= 20 &&
+const technologyProfilesValid = tireTechnicalReference.profiles.length >= 48 &&
   tireTechnicalReference.profiles.every(profile =>
     profile.brandId && Array.isArray(profile.tokens) && profile.tokens.length > 0 &&
     profile.title && profile.badge && profile.summary && profile.evidenceNote &&
     Array.isArray(profile.points) && profile.points.length > 0 &&
     Array.isArray(profile.sources) && profile.sources.length > 0 &&
-    profile.sources.every(source => source.label && /^https:\/\//.test(source.url))
+    profile.sources.every(source => source.label && /^https:\/\//.test(source.url)) &&
+    Array.isArray(profile.cardHighlights) && profile.cardHighlights.length > 0
   ) &&
-  ['TURANZA T005A','CRUGEN HP71','ECSTA PS71','ECOWING ES31','ROAD VENTURE AT52','ROAD VENTURE AT51','GEOLANDAR A/T G015','ADVAN SPORT V107','ADVAN SPORT V105','ADVAN V61','ADVAN DB V553','BLUEARTH-GT AE51','BLUEARTH-ES ES32','BLUEARTH-XT AE61','ALL-TERRAIN T/A KO3','EFFICIENTGRIP SUV','ECOPIA EP30','PRIMACY 5','PRIMACY 3 ST','PILOT SPORT 5','PILOT SPORT 4S','PILOT SPORT 4 SUV','ENERGY XM 2+','MH15','AGILIS 3','LTX TRAIL'].every(token =>
+  ['TURANZA T005A','TURANZA ER33','TURANZA ER30','DUELER H/T D840','DUELER H/T D689','CRUGEN HP71','ECSTA PS71','ECOWING ES31','ROAD VENTURE AT52','ROAD VENTURE AT51','GEOLANDAR A/T G015','GEOLANDAR A/T4','GEOLANDAR H/T4','ADVAN SPORT V107','ADVAN SPORT V105','ADVAN V61','ADVAN DB V553','BLUEARTH-GT AE51','BLUEARTH-ES ES32','BLUEARTH-XT AE61','ALL-TERRAIN T/A KO3','EFFICIENTGRIP SUV','ECOPIA EP30','PRIMACY 5','PRIMACY 3 ST','PILOT SPORT 5','PILOT SPORT 4S','PILOT SPORT 4 SUV','ENERGY XM 2+','MH15','AGILIS 3','LTX FORCE','LTX TRAIL','GEOLANDAR G018','GEOLANDAR G062'].every(token =>
     tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
   ) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
