@@ -1115,7 +1115,7 @@
     {
       "brandId": "michelin",
       "tokens": [
-        "PRIMACY SUV"
+        "PRIMACY SUV+"
       ],
       "requiredIdentityStrings": [
         "SUV+"
@@ -4313,6 +4313,114 @@
         "OE comfort · noise damping",
         "Wet stability · luxury touring"
       ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PRIMACY SUV"
+      ],
+      "title": "Michelin Primacy SUV · on-road premium SUV",
+      "badge": "PRIMACY SUV · FLEXMAX 2.0",
+      "segment": "Lốp premium touring dành riêng cho SUV, định hướng on-road",
+      "summary": "Primacy SUV đời đầu được Michelin phát triển riêng cho SUV châu Á–Thái Bình Dương, ưu tiên phanh khô/ướt, độ êm và kiểm soát tiếng ồn. Bốn công nghệ trọng tâm là FlexMax 2.0, StabiliGrip, EvenPeak và CushionGuard. Không được nhầm với Primacy SUV+ (EverGrip) là sản phẩm/thế hệ khác.",
+      "designIntent": "Michelin giới thiệu Primacy SUV tại châu Á–Thái Bình Dương năm 2015/2016, nhắm tới SUV gia đình chạy đường nhựa và khí hậu mưa nóng. Mục tiêu là duy trì diện tích tiếp xúc của block khi chịu lực, thoát nước, giảm pattern noise và hấp thụ rung động từ mặt đường; đây không phải A/T hoặc lốp off-road.",
+      "points": [
+        "FlexMax 2.0 dùng hợp chất linh hoạt và cạnh block vát để hạn chế block distortion, duy trì contact pressure.",
+        "StabiliGrip dùng các khối tự khóa trong sipe để giữ block rigidity, đồng thời tạo cạnh nhỏ phá màng nước.",
+        "EvenPeak bố trí block với chiều dài/nhịp khác nhau nhằm phân tán tiếng ồn thay vì tập trung vào một peak frequency.",
+        "CushionGuard phối hợp vùng gai linh hoạt, hông hấp thụ chấn động và lớp cao su lọc tiếng ồn để giảm rung truyền lên cabin."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Duy trì diện tích tiếp xúc",
+          "title": "FlexMax 2.0 · chamfered tread-block edges",
+          "mechanism": "Michelin mô tả compound FlexMax 2.0 có khả năng thích ứng với biên dạng mặt đường; cạnh block được vát để giảm xu hướng block biến dạng và mất áp suất tiếp xúc khi chịu tải/phanh.",
+          "practicalMeaning": "Mục tiêu là duy trì rubber contact với đường khi xe chịu tải. Không đồng nghĩa tread block không biến dạng hoặc contact area cố định trong mọi áp suất/nhiệt độ."
+        },
+        {
+          "system": "Độ cứng block và wet grip",
+          "title": "StabiliGrip · self-locking sipe blocks",
+          "mechanism": "Các khối cao su tự khóa nằm trong sipe nhỏ làm giảm biến dạng block khi chịu lực phanh/đánh lái; mật độ sipe tạo thêm cạnh bám, còn các rãnh ngang/dọc sâu rộng hỗ trợ thoát nước.",
+          "practicalMeaning": "Thiết kế tìm cách cân bằng block rigidity với water evacuation. Sipe không thể thay thế độ sâu gai hoặc giảm tốc khi gặp nước sâu."
+        },
+        {
+          "system": "Tiếng ồn mẫu gai",
+          "title": "EvenPeak · variable block length and pitch",
+          "mechanism": "Chiều dài và vị trí các khối gai được phân bố khác nhau để tiếng ồn tiếp xúc không lặp đều ở cùng chu kỳ, từ đó phân tán năng lượng âm theo dải tần rộng hơn và giảm noise peak.",
+          "practicalMeaning": "Đây là tối ưu phổ ồn của mẫu gai, không phải acoustic foam. Không áp một trị số dB cho mọi cỡ hoặc mọi xe."
+        },
+        {
+          "system": "Hấp thụ rung và ride comfort",
+          "title": "CushionGuard · flexible tread, shock-absorbing sidewall and noise-filtering rubber",
+          "mechanism": "Michelin mô tả tổ hợp compound gai linh hoạt, biên dạng hông cong hấp thụ chấn động và lớp cao su lọc tiếng ồn nhằm giảm xung lực từ mặt đường truyền vào thân xe.",
+          "practicalMeaning": "Mục tiêu là giảm harshness và rung cabin; không phải kết cấu run-flat hoặc miếng foam tiêu âm ở mặt trong tread."
+        },
+        {
+          "system": "Thoát nước toàn footprint",
+          "title": "High sipe density · wide/deep main grooves",
+          "mechanism": "Các sipe nhỏ phá vỡ màng nước ở vùng block, trong khi rãnh chính sâu/rộng tạo thể tích và đường dẫn đưa nước khỏi vùng tiếp xúc.",
+          "practicalMeaning": "Hai hệ thống bổ trợ nhau nhưng không loại bỏ aquaplaning. Tốc độ, độ sâu nước, áp suất và độ sâu gai còn lại vẫn quyết định."
+        }
+      ],
+      "useProfile": [
+        "SUV gia đình sử dụng chủ yếu trên đường nhựa đô thị/cao tốc tại khí hậu châu Á–Thái Bình Dương.",
+        "Người dùng ưu tiên độ êm, kiểm soát tiếng ồn và phanh ướt hơn traction trên bùn/đá."
+      ],
+      "tradeoffsAndLimits": [
+        "Primacy SUV là thế hệ đời đầu, không phải Primacy SUV+. Primacy SUV+ dùng hồ sơ EverGrip/U-groove và có cổng nhận dạng SUV+ riêng.",
+        "Michelin công bố thử nghiệm CATARC ngày 11/04/2015 trên Honda CR-V 2.0 VVT, size 225/65R17, áp suất 210 kPa: phanh ướt 80→20 km/h ngắn hơn 2,3 m; phanh khô 100→0 km/h ngắn hơn 3,8 m; wet handling/holding tốt hơn 10% so với nhóm đối thủ cao cấp được hãng chọn. Đây là số liệu hãng công bố cho đúng setup, không áp cho mọi size hoặc xe.",
+        "Nguồn launch tại một số thị trường khác nêu số liệu 2,2 m wet / 1,9 m dry / 6% wet cornering; các con số khác nhau theo bài thử/market nên không trộn vào bộ test CATARC 2015 ở trên.",
+        "Primacy SUV là on-road SUV tyre; không suy ra khả năng off-road từ việc lắp trên SUV.",
+        "Nguồn hãng mô tả công nghệ nhưng không công bố tỷ lệ hóa học FlexMax 2.0, cấu trúc bố/đai hoặc trị số dB chung cho mọi SKU."
+      ],
+      "fitmentChecks": [
+        "Xác nhận đúng Primacy SUV đời đầu, không có dấu +; không gắn profile này cho Primacy SUV+.",
+        "Đối chiếu size, LI/SI, XL và OE approval theo xe. Catalogue khu vực có size khác nhau.",
+        "Kiểm tra áp suất nguội, gai còn lại và mòn vai; test 2015 không thay thế kiểm tra lốp thực tế hoặc tiêu chuẩn hiện hành.",
+        "Nếu khách tìm lốp cho đường đất/bùn thường xuyên, đây không phải model off-road."
+      ],
+      "variantScope": "Chỉ áp dụng cho Michelin Primacy SUV đời đầu, tên sản phẩm không có dấu `+`. Primacy SUV+ được nhận diện bằng token riêng `PRIMACY SUV+` và dùng hồ sơ công nghệ EverGrip; không chuyển FlexMax 2.0/StabiliGrip/EvenPeak/CushionGuard sang SUV+ hoặc ngược lại.",
+      "evidenceNote": "Công nghệ được trích từ brochure Michelin Asia Pacific 2017 và leaflet Michelin Cambodia 2018. CATARC test 2015 là bên thứ ba được Michelin trích dẫn; các điều kiện và số liệu chỉ áp dụng cho Honda CR-V 2.0 VVT / 225/65R17 / 210 kPa.",
+      "sources": [
+        {
+          "label": "Michelin Asia Pacific — Product Guide 2017, Primacy SUV (page 17)",
+          "url": "https://cxf-prod.azureedge.net/b2c-experience-production/attachments/cjilc9kk0124t0gnqpt09l7xw-new-e2a-michelin-product-guide-2017.pdf#page=17",
+          "supports": "Brochure của Michelin nêu rõ FlexMax 2.0, StabiliGrip, EvenPeak, CushionGuard và các kết quả so sánh của Primacy SUV đời đầu."
+        },
+        {
+          "label": "Michelin Cambodia — 2018 product lineup leaflet, Primacy SUV (page 14)",
+          "url": "https://dgaddcosprod.blob.core.windows.net/b2c-experience-production/attachments/cjes66f550puy0hpes7sxrix4-michelin-cambodia-products-2018.pdf#page=14",
+          "supports": "Tài liệu khu vực Michelin tái xác nhận SUV on-road positioning, FlexMax 2.0, StabiliGrip, CushionGuard, EvenPeak và claims 2.3 m wet/3.8 m dry/10% wet holding."
+        },
+        {
+          "label": "AutoPro — Michelin Việt Nam launches Primacy SUV (6 January 2016)",
+          "url": "https://autopro.com.vn/trong-nuoc/michelin-ra-mat-lop-danh-rieng-cho-xe-suv-20160106112913347.chn",
+          "supports": "Nguồn báo chí Việt Nam ghi nhận buổi ra mắt sản phẩm, 4 technology names and explanations in Vietnamese; used as regional launch corroboration, not as an independent test."
+        },
+        {
+          "label": "Michelin / authorized tyre dealer — Primacy SUV specifications and CATARC test details",
+          "url": "https://lopxe.net/primacy-suv",
+          "supports": "Đối chiếu size tables and CATARC setup for the legacy model; used as secondary catalogue reference, not as an independent laboratory report."
+        }
+      ],
+      "testEvidence": [
+        {
+          "evidenceType": "Thử nghiệm bên thứ ba được Michelin công bố",
+          "organization": "CATARC — China Automotive Technology and Research Center",
+          "year": 2015,
+          "dimension": "225/65 R17",
+          "vehicle": "Honda CR-V 2.0 VVT",
+          "setup": "CATARC thử ngày 11/04/2015; áp suất lốp 210 kPa. Wet braking đo từ 80 xuống 20 km/h; dry braking đo từ 100 xuống 0 km/h; so sánh với các đối thủ cao cấp do Michelin lựa chọn.",
+          "findings": [
+            "Phanh ướt ngắn hơn 2,3 m so với nhóm đối thủ trong bài test.",
+            "Phanh khô ngắn hơn 3,8 m so với nhóm đối thủ trong bài test.",
+            "Wet handling/holding cao hơn 10% theo phép so sánh được Michelin công bố."
+          ],
+          "limitations": "CATARC là tổ chức thử nghiệm bên thứ ba nhưng dữ liệu được Michelin trích dẫn trong brochure và nhóm đối thủ/điều kiện so sánh do Michelin xác định. Chỉ áp dụng cho Honda CR-V 2.0 VVT, size 225/65R17, 210 kPa và ngày thử 11/04/2015; không suy rộng cho các size, xe hoặc test khác.",
+          "sourceLabel": "Michelin Product Guide 2017 — Primacy SUV / CATARC footnotes",
+          "sourceUrl": "https://cxf-prod.azureedge.net/b2c-experience-production/attachments/cjilc9kk0124t0gnqpt09l7xw-new-e2a-michelin-product-guide-2017.pdf#page=17"
+        }
+      ]
     }
   ],
   "ratingReferences": [
@@ -4339,8 +4447,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 28,
-    "researchBatch": "Model-level research batches 1–8",
-    "note": "EP150 expanded into full mechanism dossier; ER37 added as a distinct OE luxury comfort profile. EP15 is not aliased to EP150 pending exact model/source confirmation."
+    "expandedModelProfiles": 29,
+    "researchBatch": "Model-level research batches 1–9",
+    "note": "Legacy Primacy SUV is now a separately matched model from Primacy SUV+, with CATARC 2015 evidence scoped to the tested 225/65R17 Honda CR-V configuration."
   }
 }
