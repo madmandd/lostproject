@@ -1,31 +1,46 @@
 ---
 import {
   getTireImageUrl,
-  getTirePriceLookupHref,
   getTireProductPath,
   type TireProduct,
 } from '../data/tire-library';
+import type { OtotaPriceMatch } from '../data/otota-price-lookup';
 
 interface Props {
   product: TireProduct;
   assetBaseUrl: string;
   base: string;
-  coveredBrands: string[];
+  coveredBrands?: string[];
+  priceMatch?: OtotaPriceMatch | null;
   index?: number;
 }
 
-const { product, assetBaseUrl, base, coveredBrands, index = 0 } = Astro.props;
+const { product, assetBaseUrl, base, priceMatch = null, index = 0 } = Astro.props;
 const images = [...product.images].sort((a, b) => a.display_order - b.display_order);
 const primaryImage = images.find((image) => image.display_order === 1) ?? images[0];
 const primaryUrl = getTireImageUrl(assetBaseUrl, primaryImage);
 const productHref = base + getTireProductPath(product);
-const priceLookupHref = getTirePriceLookupHref(product, base, coveredBrands);
 const loadIndex = [product.load_index, product.secondary_load_index].filter((value) => value !== null && value !== undefined && value !== '');
 const loadSpeed = loadIndex.length
   ? 'LI ' + loadIndex.join('/') + (product.speed_symbol || '')
   : product.speed_symbol
     ? 'SI ' + product.speed_symbol
     : '';
+const formatPrice = (value: number) => new Intl.NumberFormat('vi-VN', {
+  style: 'currency',
+  currency: 'VND',
+  maximumFractionDigits: 0,
+}).format(value);
+const stockLabel = priceMatch?.stockStatus === 'in_stock'
+  ? 'Nguồn ghi nhận còn hàng'
+  : priceMatch?.stockStatus === 'out_of_stock'
+    ? 'Nguồn ghi nhận hết hàng'
+    : priceMatch
+      ? 'Nguồn chưa nêu tồn kho'
+      : 'Chưa ghép được nguồn giá';
+const snapshotLabel = priceMatch?.snapshotAt
+  ? new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN')
+  : '';
 ---
 <article class="ts-product-card" data-product-id={product.id}>
   <a class="ts-product-media" href={productHref} aria-label={'Xem chi tiết ' + product.name}>
@@ -36,7 +51,7 @@ const loadSpeed = loadIndex.length
   <div class="ts-product-body">
     <div class="ts-product-brand-row">
       <span class={'ts-brand-badge ts-brand-' + product.brand_id}>{product.brand_name}</span>
-      <span class="ts-product-reference">MẪU THAM CHIẾU</span>
+      <span class="ts-product-reference">{priceMatch ? 'ĐÃ ĐỐI CHIẾU NGUỒN' : 'MẪU THAM CHIẾU'}</span>
     </div>
     <h3><a href={productHref}>{product.name}</a></h3>
     <div class="ts-product-specs">
@@ -48,16 +63,16 @@ const loadSpeed = loadIndex.length
     </div>
     <div class="ts-product-commerce">
       <div>
-        <strong>Chưa có giá xác minh</strong>
-        <small>Giá và tồn kho chưa được cung cấp</small>
+        <strong>{priceMatch?.priceVnd ? formatPrice(priceMatch.priceVnd) : 'Chưa có giá ghép chính xác'}</strong>
+        <small>{priceMatch ? 'Giá nguồn OTOTA · snapshot ' + snapshotLabel : 'Không gán giá theo kích thước đơn thuần'}</small>
       </div>
-      <span class="ts-image-count-label">{product.image_count} ảnh</span>
+      <span class="ts-image-count-label">{stockLabel}</span>
     </div>
     <div class="ts-product-actions">
       <a class="ts-detail-link" href={productHref}>XEM CHI TIẾT <span>↗</span></a>
-      {priceLookupHref
-        ? <a class="ts-price-link" href={priceLookupHref}>TRA GIÁ THAM KHẢO</a>
-        : <span class="ts-no-price-link">CHƯA CÓ NGUỒN GIÁ</span>}
+      {priceMatch?.productUrl
+        ? <a class="ts-price-link" href={priceMatch.productUrl} target="_blank" rel="noopener noreferrer">NGUỒN GIÁ OTOTA ↗</a>
+        : <span class="ts-no-price-link">CHƯA CÓ NGUỒN KHỚP</span>}
     </div>
     {product.sku && <p class="ts-product-sku">SKU THAM CHIẾU · {product.sku}</p>}
   </div>
