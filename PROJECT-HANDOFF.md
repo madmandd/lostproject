@@ -562,4 +562,3 @@ The product detail template sorts each product's images by `display_order`, rend
 
 **Stage 1 status: technical path/identity audit completed; visual review and data remediation remain open.** No image or product metadata changes were made. Do not proceed to product-page redesign/SEO or treat the image stage as complete until all 6,235 images have been visually reviewed or explicitly classified as illustrative/missing, the two cross-SKU galleries are corrected, and the SKU/brand-folder collisions are dispositioned. Do not delete R2 objects or merge duplicate records until original-source ownership is confirmed.
 
-- A row-level inventory is also checked in as `docs/tire-library/product-image-audit-2026-12-28.csv` (924 product rows). It records all gallery paths and source filenames, per-product R2 object counts and automated review flags; every product is explicitly marked `NOT_VISUALLY_REVIEWED` until a human image review is completed.
