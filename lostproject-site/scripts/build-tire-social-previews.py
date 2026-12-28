@@ -439,10 +439,38 @@ def create_card(
             raise ValueError(f"{product.get('id')}: generated social JPEG must be 1200x630.")
 
 
+def report_rating_coverage(products: list[dict[str, Any]], reference: dict[str, Any]) -> None:
+    known_load_indices = set(reference.get("loadIndexKg", {}))
+    known_speed_symbols = set(reference.get("speedSymbolKmh", {})) | {"Z", "ZR", "(W)", "(Y)"}
+    missing_load_indices: set[str] = set()
+    missing_speed_symbols: set[str] = set()
+    for product in products:
+        for field in ("load_index", "secondary_load_index"):
+            value = product.get(field)
+            if value is not None and str(value).strip():
+                try:
+                    key = str(int(value))
+                except (TypeError, ValueError):
+                    missing_load_indices.add(str(value))
+                else:
+                    if key not in known_load_indices:
+                        missing_load_indices.add(key)
+        symbol = str(product.get("speed_symbol") or "").strip().upper()
+        if symbol and symbol not in known_speed_symbols:
+            missing_speed_symbols.add(symbol)
+    if missing_load_indices:
+        print("Rating coverage warning — load indices without a kg table entry: " + ", ".join(sorted(missing_load_indices)))
+    if missing_speed_symbols:
+        print("Rating coverage warning — speed symbols without a km/h table entry: " + ", ".join(sorted(missing_speed_symbols)))
+    if not missing_load_indices and not missing_speed_symbols:
+        print(f"Rating coverage: all {len(products)} products with LI/SI data are covered by the reference tables.")
+
+
 def build_all() -> tuple[int, int]:
     library = load_library()
     reference = load_technical_reference()
     products = library["products"]
+    report_rating_coverage(products, reference)
     known_skus = {
         str(code).strip().upper()
         for product in products
