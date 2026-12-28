@@ -124,6 +124,9 @@ const technologyProfile = technicalReference.profiles.find((profile) =>
   profile.tokens.some((token) => matchesModelToken(normalizedModelIdentity, token)) &&
   (!profile.exactTireSizes?.length || profile.exactTireSizes.includes(normalizedTireSize))
 );
+const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as Record<string, { tubeless?: boolean }>;
+const verifiedSkuFacts = verifiedSkuFactsBySku[String(product.sku || '').toUpperCase()] ?? {};
+const tubelessConfirmed = product.tubeless === true || (product.tubeless == null && verifiedSkuFacts.tubeless === true);
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
 const productSocialImage = base + 'assets/images/tires/social/' + product.id + '.jpg';
 const specSummary = [
