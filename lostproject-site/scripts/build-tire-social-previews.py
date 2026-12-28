@@ -390,7 +390,7 @@ def create_card(
     technology_label = profile.get("badge") if profile else "CÔNG NGHỆ RIÊNG: CHƯA CÓ NGUỒN XÁC NHẬN"
     draw.text((x, 466), "CÔNG NGHỆ / ĐẶC TRƯNG ĐƯỢC XÁC MINH", font=load_font(8, bold=True), fill=SUBTLE)
     tech_font = load_font(13 if len(technology_label) <= 38 else 10, bold=True)
-    tech_lines = wrap_text(draw, technology_label, tech_font, 548)
+    _, tech_lines = wrap_text(draw, technology_label, tech_font, 548)
     tech_y = 482
     for line in tech_lines[:2]:
         draw.text((x, tech_y), line, font=tech_font, fill=WHITE)
