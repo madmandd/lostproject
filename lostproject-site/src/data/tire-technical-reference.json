@@ -352,7 +352,8 @@
     {
       "brandId": "kumho",
       "tokens": [
-        "ECSTA PS71"
+        "ECSTA PS71",
+        "PS71"
       ],
       "title": "Công nghệ Kumho Ecsta PS71",
       "badge": "ECSTA PS71 · ULTRA-HIGH PERFORMANCE",
@@ -381,7 +382,8 @@
     {
       "brandId": "kumho",
       "tokens": [
-        "ECOWING ES31"
+        "ECOWING ES31",
+        "ES31"
       ],
       "title": "Công nghệ Kumho Ecowing ES31",
       "badge": "ECOWING ES31 · LOW ROLLING RESISTANCE",
@@ -941,6 +943,233 @@
       "cardHighlights": [
         "Directional tread",
         "Thoát nước · chống aquaplaning"
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "ENERGY XM2+",
+        "XM2+"
+      ],
+      "title": "Công nghệ Michelin Energy XM2+",
+      "badge": "ENERGY XM2+ · LONG LIFE / WET BRAKING",
+      "summary": "Michelin Việt Nam mô tả Energy XM2+ là lốp mùa hè thiên về độ bền, khả năng chống hư hại và duy trì hiệu quả phanh ướt cả khi gai đã mòn.",
+      "points": [
+        "Hợp chất Michelin cải tiến được hãng nêu là nền tảng cho tuổi thọ gai cao hơn so với mức bình quân các thương hiệu cao cấp trong phép so sánh của hãng.",
+        "Cấu trúc và vật liệu được Michelin mô tả hướng tới khả năng chống hư hại và duy trì an toàn trong quá trình sử dụng.",
+        "Michelin công bố khả năng phanh ướt tốt khi lốp còn mới và khi đã mòn; kết quả thử nghiệm phụ thuộc kích cỡ, xe và điều kiện được ghi trong legal mentions."
+      ],
+      "evidenceNote": "Trang Michelin Việt Nam xác nhận tên model Energy XM2+ và công bố các lợi ích tuổi thọ, chống hư hại, phanh ướt. Không suy diễn thành phần hóa học, tỷ lệ silica hoặc cấu trúc bố/đai cụ thể khi trang hãng không công bố. Các phần trăm so sánh không được đưa lên ảnh nếu không gắn kèm điều kiện thử tương ứng.",
+      "sources": [
+        {
+          "label": "Michelin Việt Nam — Energy XM2+, độ bền, chống hư hại và phanh ướt",
+          "url": "https://www.michelin.vn/auto/tyres/michelin-energy-xm2-plus"
+        },
+        {
+          "label": "Michelin Malaysia — Energy XM2+, compound and longevity benefits",
+          "url": "https://www.michelin.com.my/auto/tyres/michelin-energy-xm2-plus"
+        }
+      ],
+      "cardHighlights": [
+        "Michelin compound thế hệ mới",
+        "Wet braking · high durability"
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PRIMACY SUV"
+      ],
+      "requiredIdentityStrings": [
+        "SUV+"
+      ],
+      "title": "Công nghệ Michelin Primacy SUV+",
+      "badge": "PRIMACY SUV+ · EVERGRIP WET SAFETY",
+      "summary": "Michelin định vị Primacy SUV+ cho SUV, tập trung độ an toàn trên đường ướt, phanh khi gai mới và khi đã mòn, cùng tuổi thọ.",
+      "points": [
+        "EverGrip thế hệ mới kết hợp hợp chất cao su và thiết kế gai để thoát nước, duy trì độ bám ướt.",
+        "Rãnh chữ U và full-depth sipes tiếp tục phá vỡ màng nước khi gai mòn theo mô tả của Michelin.",
+        "Michelin công bố các kết quả phanh ướt/mòn trên cỡ và xe thử cụ thể; không chuyển số liệu đó cho kích cỡ sản phẩm khác."
+      ],
+      "evidenceNote": "Profile này bắt buộc có chuỗi `SUV+` trên định danh sản phẩm để không ghép nhầm Primacy SUV đời cũ. Các kết quả CATARC công bố trên 225/65 R17 106H, Honda CR-V, không áp dụng cho mọi size.",
+      "sources": [
+        {
+          "label": "Michelin Middle East — Primacy SUV+, EverGrip, rãnh chữ U và full-depth sipes",
+          "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-primacy-suv-plus"
+        },
+        {
+          "label": "Michelin South Africa — Primacy SUV+ and test conditions",
+          "url": "https://africa.michelin.com/en/auto/tyres/michelin-primacy-suv-plus"
+        }
+      ],
+      "cardHighlights": [
+        "EverGrip wet compound",
+        "U-grooves · full-depth sipes"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ECOWING KH27",
+        "KH27"
+      ],
+      "title": "Công nghệ Kumho Ecowing ES01 / KH27",
+      "badge": "ECOWING KH27 · FUEL-SAVING",
+      "summary": "Kumho liên kết mã KH27 với Ecowing ES01, dòng lốp định hướng lực cản lăn thấp và tiết kiệm nhiên liệu, đồng thời duy trì khả năng điều khiển và độ bám.",
+      "points": [
+        "Kumho mô tả Ecowing KH27/ES01 là thế hệ lốp tiết kiệm nhiên liệu, tập trung giảm lực cản lăn.",
+        "Trang công nghệ Kumho liệt kê cỡ 195/65 R15 91H KH27 với nhãn EU RR A, wet grip A và noise 71 dB (2); đây là thông số của đúng cấu hình nhãn được nêu, không áp cho mọi kích cỡ.",
+        "Kumho Australia mô tả Ecowing ES01/KH27 có rolling resistance thấp và khả năng xử lý được cải thiện; không suy ra phần trăm tiết kiệm nhiên liệu cho mọi xe."
+      ],
+      "evidenceNote": "Nguồn Kumho dùng cả tên Ecowing ES01 và mã KH27. Nhãn EU A/A và 71 dB chỉ thuộc ví dụ 195/65 R15 91H trên trang công nghệ Kumho; không gán nhãn đó cho mọi SKU KH27.",
+      "sources": [
+        {
+          "label": "Kumho Tire — công nghệ/nhãn EU cho Ecowing ES01 KH27, 195/65 R15 91H",
+          "url": "https://www.kumhotire.com/en/tire/info/technology/index.do"
+        },
+        {
+          "label": "Kumho Australia — Ecowing ES01 KH27 and fuel-saving features",
+          "url": "https://www.kumhotire.com/au/cont/content.do?menuCd=MN000995"
+        },
+        {
+          "label": "Kumho Brazil — Ecowing KH27 model overview",
+          "url": "https://www.kumhotire.com/br/tire/list.do?menuCd=MN000877"
+        }
+      ],
+      "cardHighlights": [
+        "Low rolling resistance",
+        "Fuel efficiency · secure handling"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "CRUGEN HT51",
+        "HT51"
+      ],
+      "title": "Công nghệ Kumho Crugen HT51",
+      "badge": "CRUGEN HT51 · HIGHWAY TERRAIN",
+      "summary": "Kumho mô tả Crugen HT51 cho SUV/pickup, sử dụng mọi thời tiết, tập trung ổn định khi chạy thẳng, tuổi thọ gai và thoát nước.",
+      "points": [
+        "Stiff centre block design gia cường khối trung tâm, hỗ trợ ổn định đường thẳng, traction và handling.",
+        "Khối gai tối ưu cùng layout đối xứng bốn rãnh chính được Kumho mô tả nhằm kéo dài tuổi thọ gai.",
+        "Rãnh dạng zigzag được hãng mô tả giúp tăng khả năng thoát nước trong điều kiện ướt.",
+        "Kumho định vị sản phẩm cho điều kiện all-weather và cả tải tiêu chuẩn/làm việc nặng."
+      ],
+      "evidenceNote": "Thông tin là các tính năng hãng công bố cho Crugen HT51. Không quy đổi thành số km bảo hành hoặc tuyên bố 3PMSF nếu không khớp đúng SKU/khu vực.",
+      "sources": [
+        {
+          "label": "Kumho Australia — Crugen HT51 design and wet-road features",
+          "url": "https://www.kumhotire.com/au/cont/content.do?menuCd=MN000984"
+        },
+        {
+          "label": "Kumho Global — Crugen HT51 model information",
+          "url": "https://www3.kumhotire.com/en-ca/global/tire/view.do?idcate=MC000291&iditem=100&langCd=LN000005&menuCd=MN000209&ord=0001-0002-0001-0002&returnType=L"
+        }
+      ],
+      "cardHighlights": [
+        "Stiff centre block",
+        "4-channel layout · zigzag grooves"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "SUPERMILE TX61",
+        "SUPER MILE TX61",
+        "TX61"
+      ],
+      "title": "Công nghệ Kumho SuperMile TX61",
+      "badge": "SUPERMILE TX61 · HIGH MILEAGE",
+      "summary": "Kumho Việt Nam giới thiệu SuperMile TX61 là lốp du lịch hướng đến tuổi thọ cao, thiết kế gai mới và quãng đường sử dụng dài.",
+      "points": [
+        "Kumho Việt Nam nhấn mạnh thiết kế gai mới và mục tiêu tăng mileage cho dòng SuperMile TX61.",
+        "Hãng quảng bá tuổi thọ/quãng đường dài hơn so với sản phẩm cùng loại; điều kiện so sánh và phương pháp thử không được nêu đầy đủ trên danh mục, vì vậy không đưa phần trăm đó thành kết quả áp dụng chung.",
+        "Không có công thức hợp chất, tỷ lệ silica hoặc cấu trúc lớp bố/đai cụ thể được công bố trong nguồn danh mục đã đối chiếu."
+      ],
+      "evidenceNote": "Nguồn là danh mục sản phẩm chính thức Kumho Việt Nam. Các tuyên bố so sánh mileage được giữ ở mức tuyên bố marketing của hãng, không xem là kết quả kiểm nghiệm độc lập.",
+      "sources": [
+        {
+          "label": "Kumho Tire Việt Nam — SuperMile TX61, gai mới và tuổi thọ",
+          "url": "https://www.kumhotire.com/vn/tire/list.do?menuCd=MN000952"
+        }
+      ],
+      "cardHighlights": [
+        "New tread design",
+        "Long-life mileage positioning"
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "GEOLANDAR H/T G056",
+        "GEOLANDAR G056",
+        "G056"
+      ],
+      "title": "Công nghệ Yokohama Geolandar H/T G056",
+      "badge": "GEOLANDAR H/T G056 · HIGHWAY SUV",
+      "summary": "Yokohama mô tả G056 là lốp highway-terrain cho SUV/pickup, tập trung độ êm, khả năng thoát nước, tuổi thọ gai và handling.",
+      "points": [
+        "Five-pitch variation bố trí các khối gai theo năm nhóm chiều dài để phân tán đỉnh tần số tiếng ồn.",
+        "Bốn rãnh zigzag chính và lug grooves hỗ trợ thoát nước, wet traction và giảm nguy cơ trượt nước.",
+        "Adaptive/interlocking shoulder blocks tăng độ cứng vùng vai, hỗ trợ handling và hạn chế mòn không đều.",
+        "3D sipes dạng nhiều tầng giúp các thành rãnh tự chống đỡ, giảm biến dạng khối gai và tăng cạnh bám.",
+        "Catalogue Yokohama 2024 mô tả lợi ích thiết kế cho wet/comfort/mileage; mọi phần trăm kết quả thử chỉ đúng theo thông số thử ở catalogue."
+      ],
+      "evidenceNote": "Đây là công nghệ và thiết kế do Yokohama công bố cho G056. Không áp các phần trăm đo được trong catalogue cũ cho mọi kích thước, xe hoặc mặt đường.",
+      "sources": [
+        {
+          "label": "Yokohama Global — Geolandar H/T G056, five-pitch, 4 grooves, shoulder blocks and 3D sipes",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/geolandar_ht_g056/"
+        },
+        {
+          "label": "Yokohama Asia-Oceania 2024 catalogue — Geolandar H/T G056",
+          "url": "https://www.y-yokohama.com/global/product/tire/pdf/tires/catalogue/Passenger_Car_Tire_Catalogue_Asia-Oceania2024_01.pdf"
+        }
+      ],
+      "cardHighlights": [
+        "5-pitch noise pattern",
+        "4 zigzag grooves · 3D sipes"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "ALENZA AL01",
+        "AL01",
+        "ALENZA 001"
+      ],
+      "title": "Công nghệ Bridgestone Alenza 001 / AL01",
+      "badge": "ALENZA AL01 · LUXURY SUV",
+      "summary": "Bridgestone Việt Nam xác nhận pattern AL01 thuộc dòng Alenza; trang sản phẩm Alenza 001 công bố các thiết kế gai nhằm tăng tiếp xúc, phanh, handling và comfort trên SUV.",
+      "points": [
+        "Multi-Round Block (MRB) tối ưu các cạnh bo tròn trên sống gai để tăng áp suất tiếp xúc, phản hồi lái và độ bám đường ướt.",
+        "Chamfered edges hạn chế khối gai cong gập khi phanh, giúp duy trì diện tích tiếp xúc trên đường khô và ướt.",
+        "M-shaped 3D grooves và compound mới được hãng mô tả giúp giảm chuyển động mặt gai và hạn chế mòn không đều.",
+        "Trang Bridgestone Australia mô tả thêm bốn rãnh vòng, tread bất đối xứng multi-round block, compound Nano Pro-Tech và sequencing giảm tiếng ồn."
+      ],
+      "evidenceNote": "Bridgestone Việt Nam liệt kê mã gai AL01 thuộc dòng Alenza trong danh mục sản phẩm; trang sản phẩm Việt Nam mô tả Alenza 001, và trang khu vực chính thức của Bridgestone gọi pattern là AL01. Công nghệ được trình bày theo dòng Alenza 001/AL01, không áp sang AL01+ nếu không có xác nhận biến thể.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — ALENZA 001, MRB, chamfered edges and M-shaped 3D grooves",
+          "url": "https://www.bridgestone.com.vn/vi/tire/alenza-001"
+        },
+        {
+          "label": "Bridgestone Việt Nam — product code/pattern AL01 mapped to Alenza",
+          "url": "https://www.bridgestone.com.vn/content/dam/bridgestone/consumer/bst/PDF/danh-sach-san-pham-khoi-loc-khai-xuan-q1-2026.pdf"
+        },
+        {
+          "label": "Bridgestone Lebanon — ALENZA AL01 exact product pattern",
+          "url": "https://www.bridgestonelb.com/bridgestone-product/Details/286/al01"
+        },
+        {
+          "label": "Bridgestone Australia — Alenza 001 compound and asymmetric tread",
+          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/alenza/001"
+        }
+      ],
+      "cardHighlights": [
+        "Multi-Round Block · MRB",
+        "M-shaped 3D grooves · chamfered edges"
       ]
     }
   ],
