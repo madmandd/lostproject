@@ -378,17 +378,83 @@
         "Hợp chất cao su Ecopia được mô tả hướng tới giảm lực cản lăn và năng lượng thất thoát.",
         "Thiết kế cân bằng vật liệu nhằm giảm khối lượng/lực cản lăn nhưng vẫn giữ độ bền theo mô tả của nhà sản xuất."
       ],
-      "evidenceNote": "Đây là mô tả công nghệ dành riêng cho model EP150 trên trang Bridgestone Việt Nam. Trang hãng lưu ý bảng hiệu suất là hướng dẫn so sánh dựa trên công nghệ được trình bày, không phải dữ liệu thử nghiệm riêng cho mọi kích cỡ.",
+      "evidenceNote": "Nguồn chính Bridgestone Việt Nam/Thái Lan/Australia/Singapore. Nguồn hãng nêu rõ một số performance charts là hướng dẫn dựa trên công nghệ, không phải phép thử từng size. EP150 và EP15 được giữ tách biệt.",
       "sources": [
         {
-          "label": "Bridgestone Việt Nam — Ecopia EP150, đặc tính và hợp chất Ecopia",
-          "url": "https://www.bridgestone.com.vn/vi/tire/ecopia-ep150"
+          "label": "Bridgestone Việt Nam — Ecopia EP150 features and size range",
+          "url": "https://www.bridgestone.com.vn/vi/tire/ecopia-ep150",
+          "supports": "Nguồn chính cho connected tread blocks, optimised 3D blocks, Ecopia low-rolling-resistance compound, material balance, local model identity and explicit note that performance guide is not test data."
+        },
+        {
+          "label": "Bridgestone Thailand — Ecopia EP150 technology",
+          "url": "https://www.bridgestone.co.th/en/tire/ecopia-ep150",
+          "supports": "Đối chiếu connected centre block/contact-pressure distribution, wet braking, 3D block, NanoPro-Tech and low rolling resistance claims."
+        },
+        {
+          "label": "Bridgestone Australia — Ecopia EP150 technology",
+          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/ecopia/ep150",
+          "supports": "Nguồn hãng cho NanoPro-Tech rubber, 3D-cut circumferential ribs, Silent AC blocks, wear and noise benefits."
+        },
+        {
+          "label": "Bridgestone Thailand — EP150 selected as OE on Nissan Kicks e-POWER, 21 May 2026",
+          "url": "https://www.bridgestone.co.th/en/media-centre/press-release/2026/bridgestone-ecopia-ep150-x-nissan-kicks-e-power",
+          "supports": "Nguồn OEM-specific cho ENLITEN, lower weight/rolling resistance and the exact Nissan Kicks e-POWER Thai-market application; not a universal EP150 feature claim."
         }
       ],
       "cardHighlights": [
-        "Gai 3D liên kết",
-        "Hợp chất Ecopia · lực cản lăn thấp"
-      ]
+        "NanoPro-Tech · low rolling resistance",
+        "3D blocks · connected centre tread"
+      ],
+      "segment": "Lốp passenger tiết kiệm nhiên liệu / low rolling resistance",
+      "designIntent": "Ecopia EP150 hướng đến lốp xe du lịch có lực cản lăn thấp, giảm tiêu hao năng lượng nhưng vẫn duy trì các yêu cầu về phanh, độ bền và độ êm theo định hướng Bridgestone. Các regional pages mô tả EP150 qua hai cách bổ trợ: compound/khối gai tối ưu ở Việt Nam và NanoPro-Tech/solid circumferential rib ở Australia–Singapore.",
+      "engineeringBreakdown": [
+        {
+          "system": "Phanh và phân bố áp lực",
+          "title": "Connected centre-block tread pattern",
+          "mechanism": "Các khối gai giữa liên kết với nhau để duy trì vùng tiếp xúc đồng nhất khi phanh; Bridgestone Thailand giải thích thiết kế này giúp phân bố áp lực tiếp xúc đều hơn và hỗ trợ phanh trên đường ướt.",
+          "practicalMeaning": "Đây là mô tả cơ chế của hãng, không phải quãng phanh đo được cho từng SKU. Không suy rộng thành mức phanh cụ thể khi không có phép thử đúng xe/size."
+        },
+        {
+          "system": "Độ cứng khối gai",
+          "title": "Optimised 3D tread blocks / 3D-cut circumferential ribs",
+          "mechanism": "Hình học 3D được tối ưu để hạn chế biến dạng block và giữ diện tích tiếp xúc; Bridgestone Australia liên hệ 3D-cut circumferential ribs với giảm mòn và giảm tiếng ồn.",
+          "practicalMeaning": "Độ cứng block và phân bố tiếp xúc có thể hỗ trợ ổn định wear/noise; không thay thế áp suất, cân chỉnh và kiểm tra mòn định kỳ."
+        },
+        {
+          "system": "Lực cản lăn",
+          "title": "Ecopia / NanoPro-Tech compound",
+          "mechanism": "Bridgestone mô tả compound Ecopia và NanoPro-Tech nhằm giảm tổn hao năng lượng trong cao su khi lốp biến dạng, từ đó giảm rolling resistance và cải thiện hiệu quả nhiên liệu.",
+          "practicalMeaning": "Không công bố tỷ lệ silica/polymer hoặc rolling-resistance coefficient cho mọi SKU EP150. Mức tiết kiệm nhiên liệu phụ thuộc xe, áp suất, tải, tốc độ và điều kiện vận hành."
+        },
+        {
+          "system": "Tiếng ồn",
+          "title": "Solid circumferential rib · Silent AC blocks",
+          "mechanism": "Bridgestone Singapore nêu gân chu vi đặc và Silent AC blocks nhằm giảm pattern noise, phối hợp với mẫu gai/khối gai được điều chỉnh.",
+          "practicalMeaning": "Mục tiêu là êm và yên tĩnh; không suy ra dB chung cho mọi size hoặc so sánh với lốp đối thủ khi không có cùng bài thử."
+        },
+        {
+          "system": "Khối lượng và cấu trúc",
+          "title": "Material balance / weight optimisation",
+          "mechanism": "Bridgestone Việt Nam mô tả cân bằng vật liệu để giảm lực cản lăn mà vẫn duy trì độ bền. Thông cáo EP150 được chọn làm OE cho Nissan Kicks e-POWER Thái Lan nói đến ENLITEN để giảm khối lượng và rolling resistance ở phiên bản OE cụ thể.",
+          "practicalMeaning": "Không mặc định mọi EP150 đều có cùng cấu trúc ENLITEN hoặc cùng khối lượng; công nghệ OE được gắn với đúng ứng dụng/size mà hãng công bố."
+        }
+      ],
+      "useProfile": [
+        "Xe passenger chạy đường nhựa, ưu tiên tiết kiệm nhiên liệu/điện năng, độ êm và độ bền gai.",
+        "Xe ICE, hybrid và EV có thể sử dụng khi đúng size/LI/SI và cấu hình được OEM chấp thuận; không xem EV-ready là tăng tải cho phép."
+      ],
+      "tradeoffsAndLimits": [
+        "Bridgestone Việt Nam ghi rõ bảng hiệu suất là hướng dẫn so sánh dựa trên công nghệ, không phải dữ liệu thử nghiệm riêng cho mọi kích thước.",
+        "Nguồn Australia/Singapore mô tả các feature như NanoPro-Tech, solid rib và Silent AC; cấu hình chi tiết có thể khác theo thị trường/SKU.",
+        "Thông cáo ENLITEN tháng 5/2026 liên quan phiên bản OE Nissan Kicks e-POWER tại Thái Lan; không suy ra tất cả EP150 đều có cấu trúc/nhãn EP150 ENLITEN giống nhau.",
+        "Không đưa ra một con số tiết kiệm nhiên liệu hoặc quãng phanh nếu không có test đúng SKU/xe/điều kiện."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng pattern EP150, size, LI/SI, OE marking và thị trường; không nhầm với EP30, EP15 hay EP4A.",
+        "Giữ áp suất theo nhãn xe; lốp low rolling resistance không được bơm quá áp để tìm thêm tiết kiệm nhiên liệu.",
+        "Khi đánh giá mòn hoặc tiêu hao, kiểm tra toe/camber, tải, áp suất, bearing và tình trạng phanh."
+      ],
+      "variantScope": "Áp dụng riêng Ecopia EP150. Không tự alias EP15 thành EP150: catalogue Bridgestone Việt Nam liệt kê EP15 như một mã pattern khác; cần kiểm tra đúng SKU/sidewall trước khi gắn profile. ENLITEN chỉ được khẳng định cho OE application có tài liệu xác nhận."
     },
     {
       "brandId": "kumho",
@@ -4161,6 +4227,92 @@
         "Wide tread · Flask Sipe",
         "Duravis casing · commercial durability"
       ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "TURANZA ER37",
+        "ER37"
+      ],
+      "title": "Bridgestone Turanza ER37 · OE luxury comfort",
+      "badge": "TURANZA ER37 · OE COMFORT",
+      "segment": "Lốp OE comfort/touring cho xe sang và xe du lịch hiệu năng",
+      "summary": "ER37 là mẫu Turanza OE chuyên biệt cho xe du lịch cao cấp, nhấn vào độ êm, tiếng ồn thấp, phản hồi lái và sự ổn định trên đường khô/ướt. Bridgestone mô tả thiết kế mặt gai tiên tiến, giảm chấn và các rãnh thoát nước; không công bố tên compound hoặc cấu trúc bố/đai chi tiết trên trang sản phẩm Việt Nam.",
+      "designIntent": "Được phát triển cho ứng dụng OE của một số xe thể thao sang trọng, ER37 ưu tiên mức NVH và phản hồi phù hợp cấu hình xe gốc. Đây không phải lốp touring aftermarket phổ thông có thể tự động thay thế mọi ER-series hoặc mọi size có cùng đường kính.",
+      "points": [
+        "Advanced tread surface design và damping được Bridgestone mô tả nhằm giảm tiếng ồn truyền vào cabin.",
+        "Tread grooves hỗ trợ chống trượt nước, ổn định và kéo dài tuổi thọ theo mô tả của hãng.",
+        "Model được định vị cho luxury performance cars và OE application; phản hồi lái và ride comfort phải đọc cùng phê duyệt xe."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "NVH / tiếng ồn",
+          "title": "Advanced tread surface · damping design",
+          "mechanism": "Bridgestone Việt Nam mô tả thiết kế bề mặt gai và giảm chấn tối ưu để hạn chế tiếng ồn phát sinh/truyền vào khoang lái. Đây là mô tả ở cấp model, không có sơ đồ acoustic hoặc vật liệu tiêu âm chi tiết được công bố.",
+          "practicalMeaning": "Mục tiêu là cabin yên tĩnh và hành trình êm; không nhầm với acoustic foam bên trong lốp hay khẳng định mức dB của một SKU."
+        },
+        {
+          "system": "Đường ướt",
+          "title": "Water-dispersing tread design",
+          "mechanism": "Hãng mô tả các rãnh gai hỗ trợ chống trượt nước, duy trì ổn định và hiệu suất đường ướt. Trang sản phẩm không nêu tên rãnh hoặc số đo thoát nước riêng.",
+          "practicalMeaning": "Đây là mục tiêu thiết kế, không phải bảo đảm chống hydroplaning. Tốc độ, nước sâu, áp suất và độ sâu gai vẫn quyết định."
+        },
+        {
+          "system": "Ride / steering response",
+          "title": "OE vehicle-specific tuning",
+          "mechanism": "Bridgestone mô tả ER37 là lốp chuyên biệt cho luxury performance cars, dùng OE trên nhiều xe và cân bằng steering response với độ êm. Cách tuning phải phù hợp hệ thống treo, khối lượng và đặc tính xe được phê duyệt.",
+          "practicalMeaning": "OE marking/size/service description là trọng yếu; không suy ra một ER37 phù hợp mọi xe sang hoặc có cùng cảm giác trên mọi chassis."
+        },
+        {
+          "system": "Durability và wear",
+          "title": "Tread design for stability and tread life",
+          "mechanism": "Tài liệu hãng liên hệ thiết kế gai với độ ổn định, hiệu suất khô/ướt và tuổi thọ lốp, nhưng không công bố compound formula hoặc mileage test trong nguồn được khảo sát.",
+          "practicalMeaning": "Không tạo con số tuổi thọ hoặc quãng phanh; kiểm tra mòn, áp suất và alignment theo định kỳ."
+        }
+      ],
+      "useProfile": [
+        "Xe du lịch cao cấp/xe thể thao sang trọng có ER37 là size/option OE được nhà sản xuất xe chấp thuận.",
+        "Người dùng ưu tiên độ yên tĩnh, độ êm và phản hồi phù hợp cấu hình xe gốc hơn lốp off-road hoặc UHP track."
+      ],
+      "tradeoffsAndLimits": [
+        "ER37 là OE-specific; cùng size danh nghĩa không chứng minh tương thích nếu thiếu LI/SI, OE code hoặc yêu cầu chassis.",
+        "Trang hãng ghi nhận một số size 175/65R15 và 185/55R16 ở catalog Việt Nam; không suy ra mọi phiên bản có sẵn hoặc mọi thị trường dùng cùng size.",
+        "Các nội dung 'chống trượt nước', 'êm tuyệt đối' là diễn giải/định vị marketing của nhà sản xuất; không chuyển thành hiệu suất đo lường.",
+        "Không gộp ER37 với ER30, ER33, ER370 hoặc ER300 chỉ vì cùng họ Turanza."
+      ],
+      "fitmentChecks": [
+        "Kiểm tra đúng ER37, size, LI/SI, OE marking và yêu cầu của nhà sản xuất xe; không thay bằng ER30/ER33 chỉ theo đường kính.",
+        "Đối chiếu tuổi DOT, tình trạng lưu kho và warranty thị trường nếu gặp lốp OE đời cũ.",
+        "Đánh giá ồn/êm trên xe thực tế cần giữ cùng size, áp suất, tải và mặt đường; tiếng ồn cũng có thể đến từ bearing, alignment hoặc mặt lốp mòn."
+      ],
+      "variantScope": "Áp dụng riêng Bridgestone Turanza ER37. Không gộp ER370, ER30, ER33, ER300 hoặc Turanza T005/T005A/Tur­anza 6. Giữ riêng OE code, size, LI/SI và ứng dụng xe.",
+      "evidenceNote": "Nguồn chính Bridgestone Việt Nam. Trang Australia ER370 mô tả một model khác; không được sử dụng ER370 để suy ra cấu trúc/công nghệ của ER37.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Turanza ER37 (Vietnamese product page)",
+          "url": "https://www.bridgestone.com.vn/vi/tire/turanza-er37",
+          "supports": "Nguồn chính cho quiet/comfort positioning, advanced tread surface, damping, wet-control/stability and local size range."
+        },
+        {
+          "label": "Bridgestone Việt Nam — Turanza ER37 (English product page)",
+          "url": "https://www.bridgestone.com.vn/en/tire/turanza-er37",
+          "supports": "Đối chiếu luxury performance OE application, steering response, quiet/smooth ride and wet/dry confidence."
+        },
+        {
+          "label": "Bridgestone Vietnam — Comfort tyre category and ER37 positioning",
+          "url": "https://www.bridgestone.com.vn/en/tyre-type/comfort-tyres",
+          "supports": "Đặt ER37 trong nhóm comfort/luxury touring và xác nhận OE positioning, quiet/comfort and handling context."
+        },
+        {
+          "label": "Bridgestone Vietnam — Retail tyre price/specification list",
+          "url": "https://www.bridgestone.com.vn/vi/khuyen-mai/bang-gia-ban-le-lop-xe-du-lich-bridgestone",
+          "supports": "Đối chiếu pattern codes and Vietnamese market SKU records. Distinguishes EP15 from EP150 and confirms ER37 code use by listing."
+        }
+      ],
+      "cardHighlights": [
+        "OE comfort · noise damping",
+        "Wet stability · luxury touring"
+      ]
     }
   ],
   "ratingReferences": [
@@ -4187,8 +4339,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 26,
-    "researchBatch": "Model-level research batches 1–7",
-    "note": "Added BFGoodrich KO2, Kumho PA51, Bridgestone R630 and R624 with claim-scoped sources and exact market/SKU boundaries."
+    "expandedModelProfiles": 28,
+    "researchBatch": "Model-level research batches 1–8",
+    "note": "EP150 expanded into full mechanism dossier; ER37 added as a distinct OE luxury comfort profile. EP15 is not aliased to EP150 pending exact model/source confirmation."
   }
 }
