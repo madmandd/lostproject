@@ -285,7 +285,7 @@ const tireSocialCardTechnicalValid = tireTechnicalGenerator.includes('TẢI ĐƠ
   tireTechnicalGenerator.includes('CÔNG NGHỆ / ĐẶC TRƯNG') &&
   tireTechnicalGenerator.includes('capacity_for_load_index') &&
   tireTechnicalGenerator.includes('speed_for_symbol');
-const tireTechnologyScopeValid = tireDetailSource.includes('profile.exactTireSizes.includes(normalizedTireSize)') &&
+const tireTechnologyScopeValid = fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'), 'utf8').includes('profile.exactTireSizes.includes(normalizedTireSize)') &&
   tireTechnicalGenerator.includes('tire_size not in profile["exactTireSizes"]') &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('EHL1') && profile.exactTireSizes?.includes('235/55R19'));
