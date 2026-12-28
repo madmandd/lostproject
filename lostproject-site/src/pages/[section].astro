@@ -116,6 +116,18 @@ const toSearchText = (body) => body
   .replace(/!\[[^\]]*\]\([^)]+\)/g, ' ')
   .replace(/\s+/g, ' ')
   .trim();
+const tireBrandMarks: Record<string, string> = {
+  michelin: 'M',
+  bridgestone: 'B',
+  continental: 'C',
+  goodyear: 'G',
+  pirelli: 'P',
+  hankook: 'H',
+  kumho: 'K',
+  yokohama: 'Y',
+  bfgoodrich: 'BF',
+  marshal: 'MS',
+};
 const tireArticles = publishedArticles.filter((post) => post.data.category === 'tires');
 const getTireArticles = (slugs: string[]) => slugs
   .map((slug) => tireArticles.find((post) => post.data.slug === slug))
@@ -201,7 +213,7 @@ const tirePageSchema = {
         <a href="/lostproject/tires/catalog/" aria-label="Mở thư viện ảnh gốc và đường dẫn nguồn">Thư viện ảnh <span>02</span></a>
         <a href="#thuong-hieu">Thương hiệu <span>03</span></a>
         <a href="#chon-lop">Hướng dẫn chọn lốp <span>04</span></a>
-        <a href="#cau-hoi-thuong-gap">Câu hỏi thường gặp <span>04</span></a>
+        <a href="#cau-hoi-thuong-gap">Câu hỏi thường gặp <span>05</span></a>
       </nav>
 
       <TireProductGrid base={base} />
@@ -239,6 +251,7 @@ const tirePageSchema = {
         </div>
         <div class="tire-brand-grid">
           {brandData.map((item, index) => <a class="tire-brand-card" data-brand-name={item.name} href={base + 'tires/brands/' + item.slug + '/'}>
+            <span class="tire-brand-mark tire-brand-mark-{item.slug}" aria-hidden="true">{tireBrandMarks[item.slug] ?? item.name.slice(0, 2).toUpperCase()}</span>
             <span class="tire-brand-index">0{index + 1} / {item.country}</span>
             <span class="tire-brand-coverage" data-brand-coverage>ĐANG ĐỐI CHIẾU DỮ LIỆU</span>
             <strong>{item.name}</strong>
