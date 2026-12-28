@@ -58,10 +58,11 @@ const stockClass = priceMatch?.stockStatus === 'in_stock'
     ? ' is-out-of-stock'
     : '';
 ---
-<article class="ts-product-card" data-product-id={product.id}>
+<article class="ts-product-card" data-product-id={product.id} data-has-price={String(Number(priceMatch?.priceVnd ?? 0) > 0)}>
   <a class="ts-product-media" href={productHref} aria-label={'Xem chi tiết ' + product.name}>
     {primaryUrl && <img src={primaryUrl} alt={product.name + ' – ảnh lốp tham chiếu'} loading={index < 4 ? 'eager' : 'lazy'} decoding="async" />}
     <span class="ts-photo-count">{product.image_count} ẢNH</span>
+    {priceMatch?.priceVnd && <span class="ts-price-flag">CÓ GIÁ NGUỒN</span>}
     {product.review_required && <span class="ts-review-flag">CẦN RÀ SOÁT</span>}
   </a>
   <div class="ts-product-body">
