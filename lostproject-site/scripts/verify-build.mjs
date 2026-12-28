@@ -291,6 +291,17 @@ const tireSocialCardTechnicalValid = tireTechnicalGenerator.includes('TẢI ĐƠ
   tireTechnicalGenerator.includes('CÔNG NGHỆ / ĐẶC TRƯNG') &&
   tireTechnicalGenerator.includes('capacity_for_load_index') &&
   tireTechnicalGenerator.includes('speed_for_symbol');
+const auditedGalleryBlocks = [
+  'kumho-kuh2267913-c9fe82bc',
+  'michelin-mcl384716-eff085af',
+  'kumho-kuh2285693-9dee48ca',
+  'kumho-kuh2285693-0ef011d6',
+  'bridgestone-bst000010-9f22f853',
+  'bridgestone-bst000040-67a4d25c',
+];
+const tireSocialImageSafetyValid = auditedGalleryBlocks.every((id) => tireTechnicalGenerator.includes(id)) &&
+  tireTechnicalGenerator.includes('photo_used_in_card = create_card') &&
+  tireTechnicalGenerator.includes('safe neutral illustration');
 const tireTechnologyScopeValid = fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'), 'utf8').includes('profile.exactTireSizes.includes(normalizedTireSize)') &&
   tireTechnicalGenerator.includes('tire_size not in profile["exactTireSizes"]') &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
@@ -323,6 +334,7 @@ const checks=[
  ['BST000169 publishes verified 101 = 825 kg / V = 240 km/h, radial/Tubeless and qualified Ecopia family technology',tireTechnicalPageValid&&tireSocialCardTechnicalValid],
  ['LI 0–126 and standard SI reference mappings include the expected boundary and 101/V values',tireRatingTablesValid],
  ['manufacturer technology claims are restricted to the exact size supported by the source evidence',tireTechnologyScopeValid],
+ ['audited cross-model and brand-ambiguous product galleries use safe fallback illustrations',tireSocialImageSafetyValid],
  ['brand name',/LostProject/i.test(home)],
  ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
  ['reduced motion support',/prefers-reduced-motion/.test(css)],
