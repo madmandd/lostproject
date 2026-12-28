@@ -227,6 +227,7 @@ const summary = library.summary;
     const cardFor = (product) => {
       const card = el('article', 'ts-product-card');
       card.dataset.productId = product.id;
+      card.dataset.hasPrice = String(Number(product.priceVnd ?? 0) > 0);
 
       const media = el('a', 'ts-product-media');
       media.href = product.href;
@@ -240,6 +241,7 @@ const summary = library.summary;
         media.append(image);
       }
       media.append(el('span', 'ts-photo-count', product.imageCount + ' ẢNH'));
+      if (Number(product.priceVnd ?? 0) > 0) media.append(el('span', 'ts-price-flag', 'CÓ GIÁ NGUỒN'));
       if (product.reviewRequired) media.append(el('span', 'ts-review-flag', 'CẦN RÀ SOÁT'));
 
       const body = el('div', 'ts-product-body');
@@ -325,10 +327,11 @@ const summary = library.summary;
         if (sort.value === 'price-desc' && hasPrice(a) && hasPrice(b)) return Number(b.priceVnd) - Number(a.priceVnd) || byBrand(a, b);
         if (sort.value === 'name') return a.name.localeCompare(b.name, 'vi');
         if (sort.value === 'photos') return Number(b.imageCount) - Number(a.imageCount) || byBrand(a, b);
-        if (sort.value === 'size') return
-          (Number(a.width) || 0) - (Number(b.width) || 0) ||
-          (Number(a.rimDiameter) || 0) - (Number(b.rimDiameter) || 0) ||
-          byBrand(a, b);
+        if (sort.value === 'size') {
+          return (Number(a.width) || 0) - (Number(b.width) || 0) ||
+            (Number(a.rimDiameter) || 0) - (Number(b.rimDiameter) || 0) ||
+            byBrand(a, b);
+        }
         return byBrand(a, b);
       };
       // Price availability is always the primary sort, regardless of the selected secondary order.
