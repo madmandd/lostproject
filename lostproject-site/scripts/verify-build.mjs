@@ -270,6 +270,21 @@ const tireSocialMetadataValid = tireSocialPage &&
   socialMetaValue(tireSocialPage, 'property', 'og:image:height') === '630' &&
   socialMetaValue(tireSocialPage, 'name', 'twitter:card') === 'summary_large_image' &&
   socialMetaValue(tireSocialPage, 'name', 'twitter:image') === tireSocialAbsolute;
+const tireTechnicalReference = JSON.parse(fs.readFileSync(path.resolve('src/data/tire-technical-reference.json'), 'utf8'));
+const tireTechnicalPageValid = tireSocialPage.includes('825 kg/lốp') &&
+  tireSocialPage.includes('V · 240 km/h') &&
+  tireSocialPage.includes('Radial (bố tỏa tròn)') &&
+  tireSocialPage.includes('Tubeless') &&
+  tireSocialPage.includes('Công nghệ thuộc dòng Bridgestone Ecopia') &&
+  tireSocialPage.includes('NanoPro-Tech') &&
+  tireTechnicalReference.loadIndexKg['101'] === 825 &&
+  tireTechnicalReference.speedSymbolKmh['V'] === 240;
+const tireTechnicalGenerator = fs.readFileSync(path.resolve('scripts/build-tire-social-previews.py'), 'utf8');
+const tireSocialCardTechnicalValid = tireTechnicalGenerator.includes('TẢI ĐƠN') &&
+  tireTechnicalGenerator.includes('CẤP TỐC ĐỘ (SI)') &&
+  tireTechnicalGenerator.includes('CÔNG NGHỆ / ĐẶC TRƯNG') &&
+  tireTechnicalGenerator.includes('capacity_for_load_index') &&
+  tireTechnicalGenerator.includes('speed_for_symbol');
 const cssDir=path.join(root,'_astro');
 const cssFiles=fs.existsSync(cssDir)?fs.readdirSync(cssDir).filter(n=>n.endsWith('.css')):[];
 const css=cssFiles.map(n=>fs.readFileSync(path.join(cssDir,n),'utf8')).join('\n');
@@ -295,6 +310,7 @@ const checks=[
  ['Google Search Console homepage meta verification tag is present',googleVerificationMetaValid],
  ['Google Search Console HTML verification file is preserved unchanged',googleVerificationFileValid],
  ['BST000169 has a dedicated accessible 1200x630 product social JPEG',tireSocialFileValid&&tireSocialMetadataValid],
+ ['BST000169 publishes verified 101 = 825 kg / V = 240 km/h, radial/Tubeless and qualified Ecopia family technology',tireTechnicalPageValid&&tireSocialCardTechnicalValid],
  ['brand name',/LostProject/i.test(home)],
  ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
  ['reduced motion support',/prefers-reduced-motion/.test(css)],
@@ -308,7 +324,7 @@ const checks=[
  ['every published article has one local three-photo collage with alt text and caption',publishedArticles.every(article=>article.inlineImageCount===1&&article.bodyImage&&article.bodyAlt&&article.hasFigureCaption)],
  ['Knowledge archive and category archives include pagination controls',htmlFiles.filter(file=>file==='knowledge/index.html'||/^knowledge\/(?:tires|maintenance|autocare|projects)\/index\.html$/.test(file)).every(file=>fs.readFileSync(file,'utf8').includes('knowledge-pagination'))],
  ['robots points to sitemap',robots.includes('/lostproject/sitemap.xml')],
- ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
+ ['sitemap generated routes exclude the 404 page and Google ownership verification file',sitemapCount===htmlFiles.length-2],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
