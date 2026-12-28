@@ -2,10 +2,10 @@
 import TireProductCard from './TireProductCard.astro';
 import {
   getTireImageUrl,
-  getTirePriceLookupHref,
   getTireProductPath,
   getTireLibrary,
 } from '../data/tire-library';
+import { getOtotaPriceMatch } from '../data/otota-price-lookup';
 
 interface Props {
   base: string;
@@ -16,7 +16,9 @@ const library = await getTireLibrary();
 const products = [...library.products].sort((a, b) =>
   a.brand_name.localeCompare(b.brand_name, 'vi') || a.name.localeCompare(b.name, 'vi')
 );
-const coveredBrands = library.price_lookup_sources[0]?.brands_covered ?? [];
+const priceMatches = new Map(products.map((product) => [product.id, getOtotaPriceMatch(product)]));
+const matchedPriceCount = [...priceMatches.values()].filter((match) => match?.priceVnd).length;
+const matchedRecordCount = [...priceMatches.values()].filter(Boolean).length;
 const index = products.map((product) => {
   const primary = product.images.find((image) => image.display_order === 1) ?? product.images[0];
   const loadIndex = [product.load_index, product.secondary_load_index]
@@ -24,7 +26,7 @@ const index = products.map((product) => {
   const loadSpeed = loadIndex.length
     ? 'LI ' + loadIndex.join('/') + (product.speed_symbol || '')
     : product.speed_symbol ? 'SI ' + product.speed_symbol : '';
-  const lookupHref = getTirePriceLookupHref(product, base, coveredBrands);
+  const priceMatch = priceMatches.get(product.id) ?? null;
   return {
     id: product.id,
     slug: product.name ? product.id : product.id,
@@ -43,7 +45,12 @@ const index = products.map((product) => {
     reviewRequired: Boolean(product.review_required),
     imageUrl: getTireImageUrl(library.asset_base_url, primary),
     href: base + getTireProductPath(product),
-    lookupHref,
+    priceVnd: priceMatch?.priceVnd ?? null,
+    priceText: priceMatch?.priceText ?? '',
+    priceSourceUrl: priceMatch?.productUrl ?? '',
+    priceStockStatus: priceMatch?.stockStatus ?? '',
+    priceSnapshotAt: priceMatch?.snapshotAt ?? '',
+    priceMatched: Boolean(priceMatch),
     searchText: [
       product.name, product.brand_name, product.sku, product.id, product.tire_size,
       product.tire_size_raw, product.width, product.aspect_ratio, product.rim_diameter_in,
@@ -71,14 +78,14 @@ const summary = library.summary;
       <h2 id="ts-store-title">Danh mục lốp ô tô.<br /><em>Tìm theo đúng thông số.</em></h2>
       <p>Khám phá bộ sưu tập sản phẩm theo thương hiệu, kích thước, chỉ số tải và tốc độ. Mỗi hồ sơ có trang chi tiết cùng bộ ảnh riêng để đối chiếu.</p>
     </div>
-    <span class="ts-store-source">R2 CATALOG · DATASET V2</span>
+    <span class="ts-store-source">R2 PRODUCT IMAGES · OTOTA PRICE SNAPSHOT</span>
   </header>
 
   <div class="ts-store-summary" aria-label="Tổng quan bộ dữ liệu">
     <article><span>HỒ SƠ SẢN PHẨM</span><strong>{summary.product_count.toLocaleString('vi-VN')}</strong><small>Danh mục tham chiếu</small></article>
     <article><span>THƯƠNG HIỆU</span><strong>{summary.brand_count}</strong><small>Đã có trong bộ dữ liệu</small></article>
     <article><span>ẢNH SẢN PHẨM</span><strong>{summary.image_count.toLocaleString('vi-VN')}</strong><small>WebP phân phối qua R2</small></article>
-    <article><span>CẦN RÀ SOÁT</span><strong>{summary.review_required_product_count}</strong><small>Hồ sơ được gắn cờ</small></article>
+    <article><span>ĐÃ GHÉP GIÁ</span><strong>{matchedPriceCount}</strong><small>{matchedRecordCount} hồ sơ có đối chiếu duy nhất</small></article>
   </div>
 
   <div class="ts-brand-strip" aria-label="Lọc theo thương hiệu">
@@ -124,7 +131,7 @@ const summary = library.summary;
 
   <div class="ts-store-results-head">
     <p data-store-status aria-live="polite">{summary.product_count.toLocaleString('vi-VN')} sản phẩm tham chiếu</p>
-    <span>GIÁ VÀ TỒN KHO CHƯA ĐƯỢC XÁC MINH</span>
+    <span>GIÁ NGUỒN THEO SNAPSHOT · KHÔNG PHẢI TỒN KHO REAL-TIME</span>
   </div>
 
   <div class="ts-store-grid" data-store-grid aria-live="polite">
@@ -133,7 +140,7 @@ const summary = library.summary;
         product={product}
         assetBaseUrl={library.asset_base_url}
         base={base}
-        coveredBrands={coveredBrands}
+        priceMatch={priceMatches.get(product.id) ?? null}
         index={itemIndex}
       />
     ))}
@@ -151,10 +158,10 @@ const summary = library.summary;
   </nav>
 
   <aside class="ts-store-data-note" role="note">
-    <strong>Minh bạch dữ liệu</strong>
-    <p>924/924 hồ sơ nhập hiện chưa có giá bán được xác minh; số lượng tồn kho cũng chưa được cung cấp. Nguồn OTOTA độc lập có 767 mẫu, 760 mẫu hiển thị giá và chỉ bao phủ Bridgestone, Kumho, Michelin. Không có SKU để ghép tự động. Hãy mở phần <a href={base + 'tires/?q=Michelin#san-pham'}>giá tham khảo từ OTOTA</a> và đối chiếu đúng model, cỡ lốp, LI/SI trước khi sử dụng giá nguồn.</p>
+    <strong>Giá và nguồn cung được ghép theo từng sản phẩm</strong>
+    <p>Giá chỉ được đưa vào hồ sơ ảnh khi thương hiệu, tên dòng/model, kích thước, chỉ số tải và ký hiệu tốc độ khớp duy nhất với một bản ghi OTOTA. Không ghép chỉ bằng kích thước; trường hợp thiếu hoặc mơ hồ sẽ không được tự gán giá. Giá và trạng thái nguồn phản ánh snapshot OTOTA ngày {new Date(library.price_lookup_sources[0]?.snapshot_at || '').toLocaleDateString('vi-VN')} và cần được nhà cung cấp xác nhận trước giao dịch.</p>
   </aside>
-  <p class="ts-store-disclaimer">Đây là thư viện sản phẩm và hình ảnh tham chiếu, chưa phải hệ thống tồn kho hoặc gian hàng có chức năng đặt mua. Thông số trích xuất từ thư mục nguồn cần được kiểm tra lại trên thành lốp và theo yêu cầu của nhà sản xuất xe.</p>
+  <p class="ts-store-disclaimer">Đây là danh mục hồ sơ sản phẩm có bộ ảnh riêng. Giá và tình trạng cung cấp được dẫn từ nguồn OTOTA khi ghép chính xác; đây không phải tồn kho real-time và LOSTPROJECT không xử lý đơn hàng hoặc thanh toán.</p>
 
   <script type="application/json" id="tire-store-product-index" set:html={indexJson}></script>
 </section>
@@ -219,7 +226,7 @@ const summary = library.summary;
       const body = el('div', 'ts-product-body');
       const brandRow = el('div', 'ts-product-brand-row');
       brandRow.append(el('span', 'ts-brand-badge ts-brand-' + product.brandId, product.brandName));
-      brandRow.append(el('span', 'ts-product-reference', 'MẪU THAM CHIẾU'));
+      brandRow.append(el('span', 'ts-product-reference', product.priceMatched ? 'ĐÃ ĐỐI CHIẾU NGUỒN' : 'MẪU THAM CHIẾU'));
       body.append(brandRow);
 
       const heading = el('h3');
@@ -238,22 +245,35 @@ const summary = library.summary;
 
       const commerce = el('div', 'ts-product-commerce');
       const price = el('div');
-      price.append(el('strong', '', 'Chưa có giá xác minh'));
-      price.append(el('small', '', 'Giá và tồn kho chưa được cung cấp'));
+      price.append(el('strong', '', product.priceVnd
+        ? new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND', maximumFractionDigits: 0 }).format(product.priceVnd)
+        : product.priceMatched ? 'Nguồn chưa công bố giá' : 'Chưa có giá ghép chính xác'));
+      price.append(el('small', '', product.priceMatched
+        ? 'Nguồn OTOTA · snapshot ' + new Date(product.priceSnapshotAt).toLocaleDateString('vi-VN')
+        : 'Không gán giá theo kích thước đơn thuần'));
       commerce.append(price);
-      commerce.append(el('span', 'ts-image-count-label', product.imageCount + ' ảnh'));
+      const stockLabel = product.priceStockStatus === 'in_stock'
+        ? 'Nguồn ghi nhận còn hàng'
+        : product.priceStockStatus === 'out_of_stock'
+          ? 'Nguồn ghi nhận hết hàng'
+          : product.priceMatched
+            ? 'Nguồn chưa nêu tồn kho'
+            : 'Chưa ghép được nguồn giá';
+      commerce.append(el('span', 'ts-price-stock-label', stockLabel));
       body.append(commerce);
 
       const actions = el('div', 'ts-product-actions');
       const detail = el('a', 'ts-detail-link', 'XEM CHI TIẾT ↗');
       detail.href = product.href;
       actions.append(detail);
-      if (product.lookupHref) {
-        const lookup = el('a', 'ts-price-link', 'TRA GIÁ THAM KHẢO');
-        lookup.href = product.lookupHref;
-        actions.append(lookup);
+      if (product.priceSourceUrl) {
+        const source = el('a', 'ts-price-link', 'NGUỒN GIÁ OTOTA ↗');
+        source.href = product.priceSourceUrl;
+        source.target = '_blank';
+        source.rel = 'noopener noreferrer';
+        actions.append(source);
       } else {
-        actions.append(el('span', 'ts-no-price-link', 'CHƯA CÓ NGUỒN GIÁ'));
+        actions.append(el('span', 'ts-no-price-link', 'CHƯA CÓ NGUỒN KHỚP'));
       }
       body.append(actions);
       if (product.sku) body.append(el('p', 'ts-product-sku', 'SKU THAM CHIẾU · ' + product.sku));

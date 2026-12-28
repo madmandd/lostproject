@@ -11,6 +11,7 @@ import {
   type TireLibraryData,
   type TireProduct,
 } from '../../data/tire-library';
+import { getOtotaPriceMatch, type OtotaPriceMatch } from '../../data/otota-price-lookup';
 
 export async function getStaticPaths() {
   const library = await getTireLibrary();
@@ -31,7 +32,7 @@ export async function getStaticPaths() {
         relatedProducts: related,
         assetBaseUrl: library.asset_base_url,
         summary: library.summary,
-        priceSource: library.price_lookup_sources[0],
+        priceMatch: getOtotaPriceMatch(product),
         brands: library.brands,
       },
     };
@@ -43,18 +44,27 @@ interface Props {
   relatedProducts: TireProduct[];
   assetBaseUrl: string;
   summary: TireLibraryData['summary'];
-  priceSource: TireLibraryData['price_lookup_sources'][number];
+  priceMatch: OtotaPriceMatch | null;
   brands: TireLibraryData['brands'];
 }
 
-const { product, relatedProducts, assetBaseUrl, priceSource, brands } = Astro.props;
+const { product, relatedProducts, assetBaseUrl, priceMatch, brands } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const images = [...product.images].sort((a, b) => a.display_order - b.display_order);
 const primaryImage = images.find((image) => image.display_order === 1) ?? images[0];
 const primaryImageUrl = getTireImageUrl(assetBaseUrl, primaryImage);
-const lookupHref = priceSource.brands_covered.includes(product.brand_name)
-  ? base + 'tires/?q=' + encodeURIComponent([product.brand_name, product.tire_size].filter(Boolean).join(' ')) + '#san-pham'
-  : '';
+const formatPrice = (value: number) => new Intl.NumberFormat('vi-VN', {
+  style: 'currency',
+  currency: 'VND',
+  maximumFractionDigits: 0,
+}).format(value);
+const stockLabel = priceMatch?.stockStatus === 'in_stock'
+  ? 'Nguồn ghi nhận còn hàng'
+  : priceMatch?.stockStatus === 'out_of_stock'
+    ? 'Nguồn ghi nhận hết hàng'
+    : priceMatch
+      ? 'Nguồn chưa nêu tồn kho'
+      : 'Chưa ghép được nguồn giá';
 const brandRecord = brands.find((item) => item.brand_id === product.brand_id);
 const loadIndex = [product.load_index, product.secondary_load_index]
   .filter((value) => value !== null && value !== undefined && value !== '');
@@ -63,7 +73,7 @@ const loadSpeed = loadIndex.length
   : product.speed_symbol || 'Chưa phân tích';
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
 const description = product.name + ' – thông số ' + (product.tire_size || 'chưa xác định') +
-  ', bộ ảnh tham chiếu và thông tin kiểm tra trên LOSTPROJECT. Giá bán và tồn kho chưa được xác minh.';
+  ', bộ ảnh tham chiếu riêng và dữ liệu giá từ nguồn cung cấp khi có đối chiếu sản phẩm chính xác.';
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Product',
@@ -87,7 +97,7 @@ const jsonLd = {
   image={primaryImageUrl || 'assets/images/tires/tires-stack.webp'}
   imageAlt={product.name + ' – ảnh lốp tham chiếu'}
   socialTitle={product.name + ' | LOSTPROJECT'}
-  socialDescription="Bộ ảnh và thông số tham chiếu. Giá, tồn kho và khả năng tương thích cần được xác nhận riêng."
+  socialDescription={priceMatch?.priceVnd ? "Bộ ảnh và thông số tham chiếu; có giá nguồn cung cấp được ghép theo định danh sản phẩm." : "Bộ ảnh và thông số tham chiếu; kiểm tra nguồn giá nếu có đối chiếu chính xác."}
 >
   <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id}>
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
@@ -144,25 +154,20 @@ const jsonLd = {
 
       <aside class="ts-detail-purchase">
         <div class="ts-price-box">
-          <span class="eyebrow">GIÁ BÁN / PRICE STATUS</span>
-          <strong>Chưa có giá xác minh</strong>
-          <p>Hồ sơ nhập LOSTPROJECT chưa cung cấp giá bán cho sản phẩm này.</p>
-          <div class="ts-stock-state"><span></span> Tồn kho: chưa có dữ liệu</div>
+          <span class="eyebrow">GIÁ TỪ NHÀ CUNG CẤP</span>
+          <strong>{priceMatch?.priceVnd ? formatPrice(priceMatch.priceVnd) : 'Chưa có giá ghép chính xác'}</strong>
+          <p>{priceMatch ? 'Giá nhà cung cấp được ghép từ bản ghi OTOTA có cùng thương hiệu, model, kích thước, chỉ số tải và ký hiệu tốc độ.' : 'Chưa có bản ghi nguồn giá khớp duy nhất với đầy đủ thông tin sản phẩm. LOSTPROJECT không gán giá theo kích thước đơn thuần.'}</p>
+          <div class="ts-stock-state"><span></span> {stockLabel}</div>
+          {priceMatch?.productUrl && <a class="ts-detail-source-link" href={priceMatch.productUrl} target="_blank" rel="noopener noreferrer">MỞ SẢN PHẨM NGUỒN OTOTA ↗</a>}
+          {priceMatch?.snapshotAt && <small>Snapshot giá: {new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN')}</small>}
         </div>
 
-        {lookupHref ? (
-          <div class="ts-price-source-box">
-            <strong>Có nguồn giá tham khảo độc lập</strong>
-            <p>OTOTA có snapshot công khai cho Bridgestone, Kumho và Michelin. Dữ liệu không có SKU để ghép tự động; hãy so đúng model, kích thước, LI/SI và mở trang nguồn trước khi dùng giá.</p>
-            <a href={lookupHref}>TRA GIÁ THAM KHẢO OTOTA ↗</a>
-            <small>{priceSource.records_with_published_price}/{priceSource.catalogue_records} hồ sơ OTOTA có giá trong snapshot {new Date(priceSource.snapshot_at).toLocaleDateString('vi-VN')}.</small>
-          </div>
-        ) : (
-          <div class="ts-price-source-box is-unavailable">
-            <strong>Chưa có nguồn giá trong snapshot hiện tại</strong>
-            <p>OTOTA hiện không bao phủ thương hiệu {product.brand_name}. Không thể suy ra giá thị trường từ các thương hiệu khác.</p>
-          </div>
-        )}
+        <div class:list={['ts-price-source-box', !priceMatch && 'is-unavailable']}>
+          <strong>{priceMatch ? 'Đã ghép với bản ghi nguồn cung cấp' : 'Chưa có bản ghi nguồn khớp duy nhất'}</strong>
+          <p>{priceMatch ? 'Đối chiếu theo thương hiệu + model + kích thước + LI/SI. Giá và tình trạng nguồn được giữ kèm liên kết gốc và thời điểm snapshot.' : 'Chỉ các trường hợp có một kết quả duy nhất mới được gắn giá. Sản phẩm chưa khớp sẽ không nhận giá suy đoán.'}</p>
+          {priceMatch?.productUrl && <a href={priceMatch.productUrl} target="_blank" rel="noopener noreferrer">XEM BẢN GHI NGUỒN ↗</a>}
+          {priceMatch?.productName && <small>Tên tại nguồn: {priceMatch.productName}</small>}
+        </div>
 
         <div class="ts-fitment-warning">
           <strong>Kiểm tra khả năng tương thích</strong>
@@ -211,13 +216,13 @@ const jsonLd = {
         </header>
         <div class="ts-store-grid ts-related-grid">
           {relatedProducts.map((related, index) => (
-            <TireProductCard product={related} assetBaseUrl={assetBaseUrl} base={base} coveredBrands={priceSource.brands_covered} index={index} />
+            <TireProductCard product={related} assetBaseUrl={assetBaseUrl} base={base} priceMatch={getOtotaPriceMatch(related)} index={index} />
           ))}
         </div>
       </section>
     )}
 
-    <p class="ts-detail-disclaimer">LOSTPROJECT hiện hiển thị bộ dữ liệu tham chiếu, không xác nhận hàng sẵn có, giá bán, bảo hành, xuất xứ hoặc khả năng tương thích. Xác nhận trực tiếp với đơn vị bán hàng và nhà sản xuất xe trước khi quyết định.</p>
+    <p class="ts-detail-disclaimer">Giá và tình trạng nguồn (nếu có) được trích từ snapshot OTOTA, không phải tồn kho real-time. Hãy xác nhận lại giá, phiên bản, bảo hành, xuất xứ và khả năng cung cấp trực tiếp với nhà cung cấp; thông số lắp đặt phải theo khuyến nghị của nhà sản xuất xe.</p>
   </div>
 </SiteLayout>
 
