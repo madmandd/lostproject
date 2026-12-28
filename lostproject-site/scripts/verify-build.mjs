@@ -335,7 +335,7 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
 const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
 );
-const deepTireResearchValid = deepTireResearchProfiles.length >= 18 &&
+const deepTireResearchValid = deepTireResearchProfiles.length >= 21 &&
   deepTireResearchProfiles.every(profile =>
     profile.designIntent && profile.segment &&
     Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
@@ -392,6 +392,15 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 18 &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'marshal' &&
     profile.tokens.includes('MU12') && profile.brandId !== 'kumho' &&
     profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
+    profile.tokens.includes('DELIVERY STAR RY818') && profile.tokens.includes('RY818') &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('SOLUS HS63') && profile.tokens.includes('HS63') &&
+    profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('SOLUS TA31') && profile.tokens.includes('TA31') &&
+    profile.engineeringBreakdown?.length >= 3) &&
   tireDetailTemplateSource.includes('ts-tech-engineering-grid') &&
   tireDetailTemplateSource.includes('ts-tech-lists') &&
   tireDetailTemplateSource.includes('ts-tech-scope') &&
