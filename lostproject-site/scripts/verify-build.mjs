@@ -371,6 +371,13 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 10 &&
   tireDetailTemplateSource.includes('ts-tech-scope') &&
   tireDetailTemplateSource.includes('source.supports');
 
+const tireProductGeometryValid =
+  tireDetailTemplateSource.includes('product.width * product.aspect_ratio / 100') &&
+  tireDetailTemplateSource.includes('product.rim_diameter_in * 25.4') &&
+  tireDetailTemplateSource.includes('nominalRimDiameterMm + 2 * nominalSidewallHeightMm') &&
+  tireDetailTemplateSource.includes('ts-size-interpretation-grid') &&
+  tireDetailTemplateSource.includes('ts-service-interpretation') &&
+  Number(((235 * 55 / 100) * 2 + 19 * 25.4).toFixed(1)) === 741.1;
 const tireProductJsonLdMatch = tireSocialPage.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
 const tireProductJsonLd = tireProductJsonLdMatch ? JSON.parse(tireProductJsonLdMatch[1]) : null;
 const tireJsonLdProperties = new Map((tireProductJsonLd?.additionalProperty || []).map(property => [property.name, property.value]));
@@ -415,6 +422,7 @@ const checks=[
  ['manufacturer technology claims are restricted to the exact size supported by the source evidence',tireTechnologyScopeValid],
  ['manufacturer technology library contains 20+ sourced model profiles and expected high-volume models',technologyProfilesValid],
  ['deep model research includes engineering mechanisms, practical meaning, limitations, fitment checks and variant gates',deepTireResearchValid],
+ ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
  ['audited cross-model and brand-ambiguous product galleries use safe fallback illustrations',tireSocialImageSafetyValid],
  ['brand name',/LostProject/i.test(home)],
