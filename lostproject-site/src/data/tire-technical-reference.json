@@ -1586,6 +1586,157 @@
         "Wet / comfort H/T pattern",
         "Dual sidewall · uneven-wear control"
       ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "CRUGEN PREMIUM KL33",
+        "CRUGEN KL33",
+        "KL33"
+      ],
+      "title": "Công nghệ Kumho Crugen Premium KL33",
+      "badge": "CRUGEN PREMIUM KL33 · SUV COMFORT",
+      "summary": "Kumho xác nhận Crugen Premium KL33 là lốp hiệu suất cao phát triển cho SUV, tập trung độ bền, tiếng ồn thấp, handling trên đường khô/ướt và lực cản lăn.",
+      "points": [
+        "Hợp chất gai High Dispersible Micro Silica được Kumho nêu cho KL33 nhằm hỗ trợ độ bám trên đường ướt và khô.",
+        "Kumho cho biết quá trình phát triển KL33 cho Audi Q5 đặt trọng tâm vào độ bền, tiếng ồn và khả năng vận hành trên bề mặt ướt/khô.",
+        "Hãng mô tả KL33 có rolling resistance được tối ưu, handling và braking tốt cùng khả năng chống aquaplaning.",
+        "Nguồn Kumho xác nhận cỡ 235/55 R19 101H được lắp OE trên Audi Q5; điều này xác nhận size/variant đó, không thay thế việc kiểm tra service description trên SKU khác."
+      ],
+      "evidenceNote": "Đây là mô tả công nghệ hãng Kumho công bố về KL33. Bài thông cáo giới thiệu OE Audi Q5 (2020) cung cấp định danh cỡ và các mục tiêu phát triển, nhưng không công bố phần trăm silica, công thức cao su hoặc số liệu thử độc lập.",
+      "sources": [
+        {
+          "label": "Kumho Tire — official Audi Q5 OE announcement: Crugen Premium KL33, 235/55 R19 101H and High Dispersible Micro Silica",
+          "url": "https://www.kumhotire.com/de/brd/press/view.do?langCd=LN000008&mPage=1&menuCd=MN000276&ord=0001-0002-0002-0001&pcPage=1&rowNum=1.0&seq=1486"
+        }
+      ],
+      "cardHighlights": [
+        "High Dispersible Micro Silica",
+        "Wet / dry grip · low noise"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "SOLUS KL21 ECO",
+        "SOLUS KL21",
+        "KL21"
+      ],
+      "title": "Công nghệ Kumho Solus KL21 eco",
+      "badge": "SOLUS KL21 · ECO TOURING",
+      "summary": "Kumho mô tả Solus KL21 eco là lốp du lịch cân bằng lực cản lăn, tiếng ồn và độ bám trên đường ướt/tuyết.",
+      "points": [
+        "Kumho nêu định hướng cân bằng rolling resistance và noise.",
+        "Thiết kế gai đối xứng được mô tả hỗ trợ lực kéo trên bề mặt ướt và tuyết.",
+        "Trang sản phẩm chính thức trình bày KL21 trong nhóm high-performance passenger, với dải kích cỡ và XL cần đối chiếu theo từng SKU."
+      ],
+      "evidenceNote": "Nguồn chính thức Kumho cung cấp mô tả ở cấp model nhưng không công bố công thức compound, mức giảm lực cản lăn định lượng hoặc thử nghiệm so sánh. Không suy rộng khả năng tuyết thành chứng nhận 3PMSF.",
+      "sources": [
+        {
+          "label": "Kumho Tire Global — Solus KL21 eco, rolling resistance, noise and wet/snow traction",
+          "url": "https://www.kumhotire.com/en/tire/view.do?seq=497"
+        }
+      ],
+      "cardHighlights": [
+        "Low rolling resistance · low noise",
+        "Symmetric wet / snow tread"
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "GEOLANDAR X-CV G058",
+        "GEOLANDAR CV G058",
+        "G058"
+      ],
+      "title": "Công nghệ Yokohama Geolandar X-CV / CV G058",
+      "badge": "GEOLANDAR G058 · CROSSOVER SUV",
+      "summary": "Yokohama định vị G058 là lốp grand-touring cho crossover SUV, tập trung wet grip, comfort, mileage và hiệu quả nhiên liệu.",
+      "points": [
+        "Sipe-based symmetric pattern được hãng mô tả giúp tăng traction và giảm mòn không đều.",
+        "Bốn rãnh chính kết hợp phân vùng giữa/vai để hỗ trợ thoát nước, wet traction và lực kéo trên tuyết.",
+        "2D/3D combination sipes và 3D sipes hỗ trợ traction ướt/tuyết, mileage và độ cứng khối gai.",
+        "Wide-flat contact shape giúp mòn đều; round profile cho từng rib block hướng tới tăng traction.",
+        "Micro silica, silica dispersant và blend polymer cho wet/snow được hãng liệt kê trong compound technology.",
+        "Five-pitch variation được thiết kế để giảm tiếng ồn pattern."
+      ],
+      "evidenceNote": "Yokohama Global gọi sản phẩm là GEOLANDAR X-CV G058; một số catalogue khu vực gọi GEOLANDAR CV G058. Profile chỉ áp dụng các tên chứa GEOLANDAR G058. Thông số và ghi chú M+S cần đối chiếu size/market.",
+      "sources": [
+        {
+          "label": "Yokohama Global — Geolandar X-CV G058, symmetric sipe pattern, four grooves, compound and 5-pitch variation",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/geolandar_cv_g058/"
+        },
+        {
+          "label": "Yokohama Rubber — global launch announcement for Geolandar CV G058",
+          "url": "https://www.y-yokohama.com/release/?id=3370&lang=en"
+        },
+        {
+          "label": "Yokohama Asia-Oceania 2024 passenger tyre catalogue — Geolandar CV G058 features and size table",
+          "url": "https://www.y-yokohama.com/global/product/tire/pdf/tires/catalogue/Passenger_Car_Tire_Catalogue_Asia-Oceania2024_01.pdf"
+        }
+      ],
+      "cardHighlights": [
+        "Sipe-based symmetric pattern",
+        "4 main grooves · 5-pitch noise"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "DUELER H/T 470",
+        "DUELER HT D470",
+        "D470"
+      ],
+      "title": "Công nghệ Bridgestone Dueler H/T D470",
+      "badge": "DUELER H/T D470 · SUV HIGHWAY",
+      "summary": "Bridgestone Việt Nam định vị Dueler H/T D470 là lốp highway-terrain OE cho một số SUV cao cấp, chú trọng ride comfort và handling trên đường khô/ướt.",
+      "points": [
+        "Bridgestone mô tả D470 được phát triển cho highway use và trang bị OE trên một số mẫu SUV cao cấp.",
+        "Hãng nêu mục tiêu vận hành êm ái và kiểm soát lái tốt trên cả đường khô và đường trơn trượt.",
+        "Trang hiệu suất liệt kê dry performance, tread life, wet performance, quiet ride và ride comfort; đây là hướng dẫn tổng quát dựa trên công nghệ, không phải dữ liệu thử nghiệm so sánh."
+      ],
+      "evidenceNote": "Trang sản phẩm chính thức Bridgestone Việt Nam hiện cung cấp mô tả cấp model và các thuộc tính hiệu suất, nhưng bảng size/service description không có dữ liệu đầy đủ. Không tự thêm tên compound, cấu trúc bố/đai hoặc hiệu suất đo lường.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Dueler H/T D470, highway SUV OE and dry/wet handling",
+          "url": "https://www.bridgestone.com.vn/vi/tire/dueler-ht-d470"
+        }
+      ],
+      "cardHighlights": [
+        "Highway SUV original equipment",
+        "Comfort · dry / wet handling"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "DUELER H/L D400 RUNFLAT",
+        "DUELER D400 RUNFLAT",
+        "D400 RUNFLAT"
+      ],
+      "requiredIdentityStrings": [
+        "RUNFLAT"
+      ],
+      "title": "Công nghệ Bridgestone Dueler H/L D400 Run-Flat",
+      "badge": "DUELER D400 RUN-FLAT · SUV OE",
+      "summary": "Bridgestone Việt Nam xác nhận biến thể Dueler H/L D400 Run-Flat có hông gia cường và công nghệ chống xịt, dành cho một số SUV Nhật Bản.",
+      "points": [
+        "Hông lốp được gia cố để hỗ trợ tiếp tục vận hành khi mất áp suất.",
+        "Bridgestone công bố điều kiện run-flat tối đa khoảng 80 km ở tốc độ tối đa 80 km/h khi lốp mất áp suất; phải tuân thủ đúng điều kiện sử dụng và hướng dẫn xe.",
+        "Hoa gai 5 khối, tanh O-Bead, lớp bố bảo vệ không nối và các khối gai xẻ rãnh được nêu trên trang D400, nhằm hỗ trợ yên tĩnh, ổn định và bám khô/ướt.",
+        "Chỉ áp dụng profile cho biến thể Run-Flat; không gán giới hạn 80 km/80 km/h cho D400 thông thường hoặc model khác."
+      ],
+      "evidenceNote": "Các thông số run-flat 80 km/80 km/h là giới hạn hãng công bố cho sản phẩm này, không phải khuyến nghị tiếp tục chạy vô điều kiện. Cần tuân thủ áp suất, tải, tốc độ, điều kiện đường và hướng dẫn trong owner's manual.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Dueler H/L D400 Run-Flat, reinforced sidewall and 80 km / 80 km/h limit",
+          "url": "https://www.bridgestone.com.vn/vi/tire/dueler-d400-runflat"
+        }
+      ],
+      "cardHighlights": [
+        "Reinforced sidewall · Run-Flat",
+        "5-block tread · O-Bead"
+      ]
     }
   ],
   "ratingReferences": [
