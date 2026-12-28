@@ -113,25 +113,17 @@ const constructionLabel = /bias|diagonal/i.test(rawConstruction)
     ? 'Radial (bố tỏa tròn)'
     : rawConstruction || 'Chưa xác định';
 const productIdentity = [product.name, product.sku, product.id].filter(Boolean).join(' ').toUpperCase();
+const normalizedModelIdentity = productIdentity.replace(/[^A-Z0-9]+/g, ' ').trim();
 const normalizedTireSize = String(product.tire_size || '').replace(/\s+/g, '').toUpperCase();
 const matchesModelToken = (identity: string, token: string) => {
-  const escaped = token.replace(/[.*+?^\\x24{}()|[\\]\\\\]/g, '\\const productIdentity = [product.name, product.sku, product.id].filter(Boolean).join(' ').toUpperCase();
-const normalizedTireSize = String(product.tire_size || '').replace(/\s+/g, '').toUpperCase();
-const technologyProfile = technicalReference.profiles.find((profile) =>
-  profile.brandId === product.brand_id &&
-  profile.tokens.some((token) => productIdentity.includes(token)) &&
-  (!profile.exactTireSizes?.length || profile.exactTireSizes.includes(normalizedTireSize))
-);');
-  return new RegExp('(^|[^A-Z0-9])' + escaped + '(?=$|[^A-Z0-9])').test(identity);
+  const normalizedToken = token.toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim();
+  return (' ' + identity + ' ').includes(' ' + normalizedToken + ' ');
 };
 const technologyProfile = technicalReference.profiles.find((profile) =>
   profile.brandId === product.brand_id &&
-  profile.tokens.some((token) => matchesModelToken(productIdentity, token)) &&
+  profile.tokens.some((token) => matchesModelToken(normalizedModelIdentity, token)) &&
   (!profile.exactTireSizes?.length || profile.exactTireSizes.includes(normalizedTireSize))
 );
-const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as Record<string, { tubeless?: boolean }>;
-const verifiedSkuFacts = verifiedSkuFactsBySku[String(product.sku || '').toUpperCase()] ?? {};
-const tubelessConfirmed = product.tubeless === true || (product.tubeless == null && verifiedSkuFacts.tubeless === true);
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
 const productSocialImage = base + 'assets/images/tires/social/' + product.id + '.jpg';
 const specSummary = [
