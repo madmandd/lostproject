@@ -466,11 +466,30 @@ def report_rating_coverage(products: list[dict[str, Any]], reference: dict[str, 
         print(f"Rating coverage: all {len(products)} products with LI/SI data are covered by the reference tables.")
 
 
+def report_model_technology_coverage(products: list[dict[str, Any]], reference: dict[str, Any]) -> None:
+    covered: dict[tuple[str, str], int] = {}
+    uncovered: dict[tuple[str, str], int] = {}
+    for product in products:
+        key = (str(product.get("brand_name") or "Unknown"), model_label(product))
+        bucket = covered if technology_profile(product, reference) else uncovered
+        bucket[key] = bucket.get(key, 0) + 1
+    covered_count = sum(covered.values())
+    print(
+        f"Manufacturer technology profiles: {covered_count}/{len(products)} products "
+        f"have a source-backed matching profile across {len(covered)} model labels."
+    )
+    if uncovered:
+        print("Models still requiring manufacturer technology research:")
+        for (brand, model), count in sorted(uncovered.items(), key=lambda item: (item[0][0], item[0][1])):
+            print(f"  - {brand} | {model} | {count} product records")
+
+
 def build_all() -> tuple[int, int]:
     library = load_library()
     reference = load_technical_reference()
     products = library["products"]
     report_rating_coverage(products, reference)
+    report_model_technology_coverage(products, reference)
     known_skus = {
         str(code).strip().upper()
         for product in products
