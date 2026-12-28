@@ -82,8 +82,18 @@ const loadSpeed = loadIndex.length
   ? loadIndex.join('/') + (product.speed_symbol || '')
   : product.speed_symbol || 'Chưa phân tích';
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
-const description = product.name + ' – thông số ' + (product.tire_size || 'chưa xác định') +
-  ', bộ ảnh tham chiếu riêng và dữ liệu giá từ nguồn cung cấp khi có đối chiếu sản phẩm chính xác.';
+const productSocialImage = base + 'assets/images/tires/social/' + product.id + '.jpg';
+const specSummary = [
+  product.tire_size ? 'Kích thước ' + product.tire_size : '',
+  loadSpeed !== 'Chưa phân tích' ? 'Chỉ số tải/tốc độ ' + loadSpeed : '',
+  product.sku ? 'SKU ' + product.sku : '',
+  product.tubeless === true ? 'Tubeless' : '',
+  product.xl === true ? 'XL' : '',
+  product.run_flat === true ? 'Run-flat' : '',
+].filter(Boolean).join(' · ');
+const matchedPriceText = priceMatch?.priceVnd ? 'Giá nguồn ' + formatPrice(priceMatch.priceVnd) + '.' : '';
+const description = product.name + '. ' + specSummary + '. Ảnh tham chiếu và dữ liệu sản phẩm theo hồ sơ nguồn; xác minh thông số trên thành lốp và theo xe trước khi lắp.';
+const socialDescription = [product.name, specSummary, matchedPriceText, 'Ảnh tham chiếu · LOSTPROJECT'].filter(Boolean).join(' · ');
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Product',
@@ -104,10 +114,13 @@ const jsonLd = {
   title={product.name + ' | Thông số và bộ ảnh lốp | LOSTPROJECT'}
   description={description}
   canonical={canonical}
-  image={primaryImageUrl || 'assets/images/tires/tires-stack.webp'}
-  imageAlt={product.name + ' – ảnh lốp tham chiếu'}
-  socialTitle={product.name + ' | LOSTPROJECT'}
-  socialDescription={priceMatch?.priceVnd ? "Bộ ảnh và thông số tham chiếu; có giá nguồn cung cấp được ghép theo định danh sản phẩm." : "Bộ ảnh và thông số tham chiếu; kiểm tra nguồn giá nếu có đối chiếu chính xác."}
+  image={productSocialImage}
+  imageAlt={product.name + ' – ảnh lốp tham chiếu và bảng thông số sản phẩm'}
+  imageWidth={1200}
+  imageHeight={630}
+  imageType="image/jpeg"
+  socialTitle={product.name + ' | ' + (product.tire_size || 'Lốp xe') + ' | LOSTPROJECT'}
+  socialDescription={socialDescription}
 >
   <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id}>
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
