@@ -179,8 +179,11 @@ def construction_label(product: dict[str, Any]) -> str:
 
 def technology_profile(product: dict[str, Any], reference: dict[str, Any]) -> dict[str, Any] | None:
     identity = " ".join(str(product.get(key) or "") for key in ("brand_name", "name", "sku", "id")).upper()
+    tire_size = re.sub(r"\\s+", "", str(product.get("tire_size") or "")).upper()
     for profile in reference.get("profiles", []):
         if profile.get("brandId") != product.get("brand_id"):
+            continue
+        if profile.get("exactTireSizes") and tire_size not in profile["exactTireSizes"]:
             continue
         if any(str(token).upper() in identity for token in profile.get("tokens", [])):
             return profile
