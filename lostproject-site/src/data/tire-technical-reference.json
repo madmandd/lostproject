@@ -949,7 +949,9 @@
       "brandId": "michelin",
       "tokens": [
         "ENERGY XM2+",
-        "XM2+"
+        "XM2+",
+        "ENERGY XM 2+",
+        "XM 2+"
       ],
       "title": "Công nghệ Michelin Energy XM2+",
       "badge": "ENERGY XM2+ · LONG LIFE / WET BRAKING",
@@ -1170,6 +1172,219 @@
       "cardHighlights": [
         "Multi-Round Block · MRB",
         "M-shaped 3D grooves · chamfered edges"
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PILOT SPORT 4S"
+      ],
+      "title": "Công nghệ Michelin Pilot Sport 4 S",
+      "badge": "PILOT SPORT 4 S · ULTRA-HIGH PERFORMANCE",
+      "summary": "Michelin Việt Nam định vị Pilot Sport 4 S cho đường thường và đường đua, tập trung độ bám khô/ướt, đánh lái chính xác, kiểm soát ở tốc độ cao và tuổi thọ.",
+      "points": [
+        "Dual-compound tread: vùng ngoài được tối ưu cho độ bám khô và vào cua; vùng trong ưu tiên độ bám ướt, theo mô tả công nghệ Michelin cho dòng Pilot Sport 4 S.",
+        "Dynamic Response Technology dùng lớp bố hybrid aramid/nylon để hỗ trợ truyền chính xác lực đánh lái tới mặt đường.",
+        "Bi-Compound technology được Michelin mô tả là phối hợp hai hợp chất ở vùng ngoài và trong gai để cân bằng grip khô/ướt.",
+        "Michelin công bố PS4 S cho cả đường phố và track-day; không đồng nhất sản phẩm với Pilot Sport 4 hoặc Pilot Sport 5."
+      ],
+      "evidenceNote": "Trang Michelin Việt Nam xác nhận mục tiêu sản phẩm và các tính năng. Mô tả Dynamic Response/Bi-Compound là công nghệ hãng công bố cho PS4 S; không gán mức thời gian vòng đua hoặc chỉ số grip cho mọi kích cỡ.",
+      "sources": [
+        {
+          "label": "Michelin Việt Nam — Pilot Sport 4 S, performance, handling and dry/wet grip",
+          "url": "https://www.michelin.vn/auto/tyres/michelin-pilot-sport-4-s"
+        },
+        {
+          "label": "Michelin — Pilot Sport 4 S technology and product overview",
+          "url": "https://www.michelin.com/en/auto/tyres/michelin-pilot-sport-4-s"
+        }
+      ],
+      "cardHighlights": [
+        "Bi-Compound tread",
+        "Dynamic Response · track / road"
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PRIMACY 3 ST"
+      ],
+      "title": "Công nghệ Michelin Primacy 3 ST",
+      "badge": "PRIMACY 3 ST · SAFETY / COMFORT",
+      "summary": "Michelin Việt Nam mô tả Primacy 3 ST là lốp du lịch hướng tới phanh khô/ướt, sự êm ái và giảm ồn, sử dụng công nghệ StabiliGrip.",
+      "points": [
+        "StabiliGrip được Michelin nêu là công nghệ hỗ trợ khả năng xử lý lái.",
+        "Thiết kế gai và cấu trúc lốp hướng tới cân bằng an toàn trên đường khô/ướt và sự thoải mái khi sử dụng.",
+        "Trang hãng liệt kê nhiều cấu hình ZP trong size range của Primacy 3 ST; các thông số và ký hiệu ZP/MOE vẫn phải đọc theo SKU riêng."
+      ],
+      "evidenceNote": "Profile chỉ áp dụng tên model Primacy 3 ST. Không tuyên bố các tính năng Run-flat, MOE hoặc ZP được trang công nghệ chứng minh như một tính năng chung; các biến thể cần được xác nhận ở cấp SKU.",
+      "sources": [
+        {
+          "label": "Michelin Việt Nam — Primacy 3 ST, StabiliGrip, phanh khô/ướt và comfort",
+          "url": "https://www.michelin.vn/auto/tyres/michelin-primacy-3-st"
+        },
+        {
+          "label": "Michelin Car Service Vietnam — Primacy 3 ST ZP/MOE size-specific listing",
+          "url": "https://carservice.michelin.vn/tyre/michelin/primacy-3-st/721907-225-50-r17-94-w--moe-runflat-zp"
+        }
+      ],
+      "cardHighlights": [
+        "StabiliGrip Technology",
+        "Wet/dry braking · reduced noise"
+      ]
+    },
+    {
+      "brandId": "marshal",
+      "tokens": [
+        "MH15",
+        "MARSHAL MH15"
+      ],
+      "title": "Công nghệ Marshal MH15",
+      "badge": "MARSHAL MH15 · ECONOMY TOURING",
+      "summary": "Kumho Tire Japan công bố Marshal MH15 là lốp mùa hè cơ bản, ưu tiên tính kinh tế, độ bền mòn, hiệu suất nhiên liệu và các tính năng vận hành thiết yếu.",
+      "points": [
+        "Closed shoulder tăng độ cứng khối gai để hỗ trợ ổn định điều khiển.",
+        "Thiết kế rib cứng hỗ trợ ổn định chạy và hiệu năng phanh.",
+        "Wide grooves cải thiện khả năng chống hydroplaning; số rãnh thay đổi theo bề rộng lốp: từ 185 mm trở lên có bốn rãnh, từ 175 mm trở xuống có ba rãnh.",
+        "Pattern 5-rib dùng cho size từ 185 mm trở lên; 4-rib cho size nhỏ hơn, theo tài liệu Kumho Japan."
+      ],
+      "evidenceNote": "Các đặc điểm 3/4/5 rãnh thay đổi theo chiều rộng size. Tài liệu này là công bố chính thức của Kumho Tire Japan về sản phẩm Marshal MH15; không suy diễn thành phần hợp chất cao su hoặc số liệu kiểm nghiệm không được hãng công bố.",
+      "sources": [
+        {
+          "label": "Kumho Tire Japan — MARSHAL MH15, closed shoulder, ribs and wide grooves",
+          "url": "https://www.kumhotire.co.jp/tire/marshal_mh15"
+        },
+        {
+          "label": "EU EPREL — Marshal MH15, supplier Kumho Tire Europe and exact 205/65R15 94H record",
+          "url": "https://eprel.ec.europa.eu/screen/product/tyres/446520"
+        }
+      ],
+      "cardHighlights": [
+        "Closed-shoulder tread",
+        "Wide grooves · size-specific 4/5 ribs"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ROAD VENTURE AT51",
+        "AT51"
+      ],
+      "title": "Công nghệ Kumho Road Venture AT51",
+      "badge": "ROAD VENTURE AT51 · ALL-TERRAIN",
+      "summary": "Kumho định vị Road Venture AT51 là lốp all-terrain cho light truck, cân bằng độ bám địa hình, độ bền, phanh/handling và sự thoải mái trên đường nhựa.",
+      "points": [
+        "Full-depth zigzag circumferential grooves, lateral grooves và sipes hỗ trợ on/off-road traction.",
+        "Dual-pitch centre blocks tăng độ cứng và độ bám địa hình.",
+        "Stone-ejector bar giúp hạn chế đá kẹt trong rãnh.",
+        "Cap ply và bead wrapping được Kumho nêu trong thiết kế nhằm tăng độ bền.",
+        "Cut/chip-resistant compound kết hợp tread bất đối xứng hỗ trợ chống cắt/mẻ và traction off-road."
+      ],
+      "evidenceNote": "Tỷ lệ sử dụng 70% on-road/30% off-road là cách Kumho Australia mô tả định vị sản phẩm, không phải giới hạn kỹ thuật bắt buộc. Cấu trúc và tải vẫn phải đối chiếu size/phiên bản.",
+      "sources": [
+        {
+          "label": "Kumho Australia — Road Venture AT51, grooves, dual-pitch, stone ejector and compound",
+          "url": "https://www.kumho.com.au/tyres/4x4-suv/road-venture-at51/at51_01/"
+        },
+        {
+          "label": "Kumho Global — Road Venture AT51 model and specifications",
+          "url": "https://www.kumhotire.com/en/tire/view.do?cate1=MC000794&menuCd=MN000015&seq=795"
+        }
+      ],
+      "cardHighlights": [
+        "Stone-ejector · dual-pitch",
+        "Cut/chip-resistant compound"
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "ADVAN V61",
+        "V61"
+      ],
+      "title": "Công nghệ Yokohama Advan V61",
+      "badge": "ADVAN V61 · PREMIUM SUV OE",
+      "summary": "Yokohama định vị ADVAN V61 là lốp mùa hè SUV cao cấp/OE, cân bằng hiệu suất lái, hiệu quả năng lượng, ổn định handling và độ êm.",
+      "points": [
+        "Thiết kế bất đối xứng: vùng trong tăng diện tích rãnh để thoát nước và hỗ trợ wet performance; vùng ngoài tăng độ cứng và diện tích tiếp xúc cho dry handling.",
+        "Yokohama mô tả pattern mới hướng tới giảm tiếng ồn, wear ổn định và hiệu suất ướt.",
+        "Hợp chất được phát triển bằng công nghệ phối trộn A.R.T. Mixing để cân bằng hiệu quả nhiên liệu, độ bám và chống mòn.",
+        "Một số kích cỡ có ký hiệu E+; Yokohama lưu ý dấu E+ không có trên tất cả size."
+      ],
+      "evidenceNote": "Công nghệ hãng công bố cho ADVAN V61; E+ chỉ áp dụng trên các kích thước được đánh dấu. Không gán homologation OE cho mọi SKU aftermarket.",
+      "sources": [
+        {
+          "label": "Yokohama Global — ADVAN V61 exclusive pattern, inner/outer design and E+ limitation",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/advan_v61/"
+        },
+        {
+          "label": "Yokohama Rubber — ADVAN V61 launch and A.R.T. Mixing",
+          "url": "https://www.y-yokohama.com/release/?id=4447&lang=en"
+        },
+        {
+          "label": "Yokohama Rubber — ADVAN V61 OE fitment on 2026 Toyota RAV4",
+          "url": "https://www.y-yokohama.com/release/?id=4690&lang=en&sp=40"
+        }
+      ],
+      "cardHighlights": [
+        "A.R.T. Mixing compound",
+        "Asymmetric wet / dry pattern"
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "BLUEARTH-XT AE61",
+        "BLUEARTH XT AE61",
+        "BLUEARTH AE61",
+        "AE61"
+      ],
+      "title": "Công nghệ Yokohama BluEarth-XT AE61",
+      "badge": "BLUEARTH-XT AE61 · URBAN SUV",
+      "summary": "Yokohama thiết kế BluEarth-XT AE61 cho SUV đô thị, tập trung bám ướt, hiệu quả nhiên liệu, giảm ồn, độ ổn định đường thẳng và chống mòn không đều.",
+      "points": [
+        "Blade Cut Sipes, inside narrow grooves và four straight grooves hỗ trợ hiệu suất ướt/thoát nước.",
+        "High-rigidity active shoulder và power inside shoulder hướng tới tăng độ cứng và handling cho SUV.",
+        "Five-pitch tread variation và silent edge groove giúp giảm tiếng ồn pattern.",
+        "A.R.T. Mixing giúp phân tán silica tốt hơn; Yokohama mô tả cân bằng wet grip và fuel efficiency.",
+        "Mound Profile tạo áp suất tiếp xúc đều hơn để hỗ trợ chống mòn không đều và ổn định đường thẳng."
+      ],
+      "evidenceNote": "Tính năng được Yokohama công bố cho BluEarth-XT AE61. Không suy diễn các kết quả thử nghiệm định lượng hoặc mức ồn cabin cho từng size ngoài tài liệu hãng.",
+      "sources": [
+        {
+          "label": "Yokohama Global — BluEarth-XT AE61, blade-cut sipes, five-pitch and A.R.T. Mixing",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/passenger/bluearth-xt_ae61/"
+        }
+      ],
+      "cardHighlights": [
+        "A.R.T. Mixing · silica dispersion",
+        "Five-pitch · silent edge groove"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "ECOPIA EP30",
+        "EP30"
+      ],
+      "title": "Công nghệ Bridgestone Ecopia EP30",
+      "badge": "ECOPIA EP30 · FUEL EFFICIENCY",
+      "summary": "Bridgestone Việt Nam mô tả EP30 trong dòng Ecopia có lực cản lăn thấp, hướng tới hiệu quả nhiên liệu, độ bám đường và tuổi thọ.",
+      "points": [
+        "Dòng Ecopia được Bridgestone định vị với rolling resistance thấp để hỗ trợ hiệu quả nhiên liệu.",
+        "Trang hãng có ví dụ thử nghiệm EP30 trên Toyota Camry 2.0, kích thước 215/60R16, áp suất 230 kPa, đường đô thị; kết quả thực tế thay đổi theo xe, bảo dưỡng, phong cách lái và điều kiện đường.",
+        "Không chuyển kết quả tiêu hao nhiên liệu của bài thử Camry thành tỷ lệ tiết kiệm cố định hoặc áp dụng cho mọi kích cỡ EP30."
+      ],
+      "evidenceNote": "Nguồn là trang Ecopia chính thức của Bridgestone Việt Nam, có nhắc tên EP30 và nêu rõ điều kiện ví dụ thử nghiệm. Trang không công bố đầy đủ công thức cao su, tỷ lệ silica hoặc cấu trúc bố/đai EP30.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Ecopia range and EP30 fuel-efficiency example with test conditions",
+          "url": "https://www.bridgestone.com.vn/vi/tire-brand/ecopia"
+        }
+      ],
+      "cardHighlights": [
+        "Low rolling resistance",
+        "Fuel-efficiency claim · test context shown"
       ]
     }
   ],
