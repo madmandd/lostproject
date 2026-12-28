@@ -1386,6 +1386,206 @@
         "Low rolling resistance",
         "Fuel-efficiency claim · test context shown"
       ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "TURANZA ER33",
+        "ER33"
+      ],
+      "title": "Công nghệ Bridgestone Turanza ER33",
+      "badge": "TURANZA ER33 · OE COMFORT",
+      "summary": "Bridgestone Việt Nam mô tả Turanza ER33 là lốp OE cho xe sang, tập trung êm ái, yên tĩnh, độ ổn định và khả năng vận hành khô/ướt.",
+      "points": [
+        "Lớp bố bảo vệ không nối được hãng mô tả giúp cải thiện êm ái và giảm tiếng ồn truyền vào cabin.",
+        "Lớp bố polyester tăng cường hỗ trợ độ ổn định kết cấu và phản hồi điều hướng.",
+        "Độ cứng khối gai được tăng cường để giảm độ ồn.",
+        "Bridgestone liệt kê hệ thống giảm tiếng ồn 5 cấp độ; đây là mô tả công nghệ của hãng, không phải dB đo trong cabin."
+      ],
+      "evidenceNote": "Nguồn là trang sản phẩm Bridgestone Việt Nam. Các mô tả được giữ ở đúng phạm vi ER33; trang không công bố cấu trúc vật liệu chi tiết hoặc kết quả thử nghiệm định lượng cho từng size.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Turanza ER33, carcass plies and noise reduction",
+          "url": "https://www.bridgestone.com.vn/vi/tire/turanza-er33"
+        }
+      ],
+      "cardHighlights": [
+        "Jointless protective ply",
+        "Reinforced polyester · noise control"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "DUELER H/T D840",
+        "DUELER D840",
+        "D840"
+      ],
+      "title": "Công nghệ Bridgestone Dueler H/T D840",
+      "badge": "DUELER H/T D840 · SUV HIGHWAY",
+      "summary": "Bridgestone Việt Nam định vị Dueler H/T D840 cho SUV, kết hợp bám khô/ướt, độ bền và sự thoải mái.",
+      "points": [
+        "Hợp chất cao su gai lốp đặc biệt được Bridgestone mô tả hỗ trợ vận hành trên đường khô và trơn trượt.",
+        "Hoa gai bốn mùa thiết kế bằng máy tính nhằm cải thiện bám ướt và giảm tiếng ồn trong khoang lái.",
+        "Khung lốp biên dạng tròn được hãng mô tả hướng tới hành trình êm ái.",
+        "Dòng size gồm P-Metric và LT-Metric; cần đối chiếu đúng kích cỡ trước khi lắp cho SUV/bán tải."
+      ],
+      "evidenceNote": "Các nội dung là mô tả hãng cho D840. Trang nhắc đến cấu hình P-Metric/LT-Metric và kích thước lớn; không suy rộng cùng mức tải hoặc cấu trúc cho mọi kích cỡ.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Dueler H/T D840, compound and tread design",
+          "url": "https://www.bridgestone.com.vn/vi/tire/dueler-ht-d840"
+        }
+      ],
+      "cardHighlights": [
+        "Computer-designed all-season tread",
+        "Dry / wet grip · comfort"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "DUELER H/T D689",
+        "DUELER D689",
+        "D689"
+      ],
+      "title": "Công nghệ Bridgestone Dueler H/T D689",
+      "badge": "DUELER H/T D689 · SUV ALL-WEATHER",
+      "summary": "Bridgestone Việt Nam mô tả Dueler H/T D689 là lốp SUV có thiết kế gai phù hợp nhiều điều kiện thời tiết, hướng tới êm ái và hiệu suất khô/ướt.",
+      "points": [
+        "Hoa gai bốn mùa thiết kế bằng máy tính được hãng mô tả giúp tăng bám ướt và giảm tiếng ồn cabin.",
+        "Khung lốp biên dạng tròn hỗ trợ sự êm ái khi vận hành.",
+        "Danh mục Bridgestone liệt kê các lựa chọn P-Metric, LT-Metric và lốp kích thước lớn; phải kiểm tra service description theo SKU."
+      ],
+      "evidenceNote": "Nguồn chính thức xác nhận định vị all-weather SUV và các tính năng trên trang sản phẩm. Không suy diễn D689 thành lốp mùa đông chuyên dụng hoặc tự gán chứng nhận 3PMSF.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Dueler/HT D689, all-weather tread and ride comfort",
+          "url": "https://www.bridgestone.com.vn/vi/tire/dueler-ht-d689"
+        }
+      ],
+      "cardHighlights": [
+        "Computer-designed all-weather tread",
+        "Rounded casing · SUV comfort"
+      ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "TURANZA ER30",
+        "ER30"
+      ],
+      "title": "Công nghệ Bridgestone Turanza ER30",
+      "badge": "TURANZA ER30 · OE TOURING",
+      "summary": "Bridgestone mô tả Turanza ER30 là lốp touring OE cho xe hạng sang, chú trọng sự êm ái, ổn định tốc độ cao và hiệu suất ướt.",
+      "points": [
+        "Wide circumferential grooves hỗ trợ traction đường ướt và giảm nguy cơ hydroplaning.",
+        "Reinforced polyester body plies được hãng nêu là giúp tăng ổn định và phản hồi lái.",
+        "Jointless cap ply hỗ trợ cảm giác lái êm hơn và giảm tiếng ồn đường.",
+        "Bridgestone liệt kê thiết kế giảm tiếng ồn 5 độ/cấp trên trang sản phẩm; đây là mô tả hãng, không phải giá trị dB cabin."
+      ],
+      "evidenceNote": "Các tính năng lấy từ trang Bridgestone Việt Nam/tiếng Anh cho ER30. Không gán toàn bộ cấu trúc ER30 cho những dòng Turanza khác.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Turanza ER30, wide circumferential grooves, reinforced polyester plies and cap ply",
+          "url": "https://www.bridgestone.com.vn/en/tire/turanza-er30"
+        }
+      ],
+      "cardHighlights": [
+        "Wide circumferential grooves",
+        "Reinforced polyester · jointless cap ply"
+      ]
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "LTX FORCE",
+        "LTX FORCE SUV"
+      ],
+      "title": "Công nghệ Michelin LTX Force",
+      "badge": "LTX FORCE · SUV / LIGHT OFF-ROAD",
+      "summary": "Michelin Việt Nam định vị LTX Force cho đô thị và địa hình vừa phải, tập trung tuổi thọ, độ bám ướt và hiệu suất trên đường địa hình.",
+      "points": [
+        "CompacTread Technology sử dụng thiết kế gai có rãnh sâu hơn theo mô tả của Michelin nhằm kéo dài tuổi thọ sử dụng.",
+        "Michelin công bố các thử nghiệm tuổi thọ và phanh ướt/trượt nước theo kích thước 265/70 R16 112T; kết quả không được chuyển cho các cỡ khác.",
+        "Sản phẩm được hãng mô tả là lốp đa dụng cho đường thường và địa hình vừa phải; không đồng nhất với một lốp mud-terrain chuyên dụng."
+      ],
+      "evidenceNote": "Michelin công bố thử nghiệm tuổi thọ do DEKRA chứng nhận và thử nghiệm phanh ướt/trượt nước do TÜV SÜD thực hiện năm 2014 cho size 265/70 R16 112T. Các tỷ lệ phần trăm chỉ áp dụng cho cấu hình và đối chứng ghi trong legal mentions; card không đưa ra con số so sánh chung.",
+      "sources": [
+        {
+          "label": "Michelin Việt Nam — LTX Force, CompacTread and legal test-size conditions",
+          "url": "https://www.michelin.vn/auto/tyres/michelin-ltx-force"
+        }
+      ],
+      "cardHighlights": [
+        "CompacTread · deeper tread design",
+        "Wet grip · moderate off-road use"
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "GEOLANDAR A/T4",
+        "GEOLANDAR G018",
+        "G018"
+      ],
+      "title": "Công nghệ Yokohama Geolandar A/T4 (pattern G018)",
+      "badge": "GEOLANDAR A/T4 · PATTERN G018",
+      "summary": "Yokohama xác nhận G018 là mã pattern của Geolandar A/T4, lốp all-terrain cho SUV/pickup, tập trung lực kéo, chống cắt/mẻ, thoát bùn/nước và giảm ồn.",
+      "points": [
+        "Aggressive block tread pattern hướng tới off-road traction, chống cắt/mẻ và giảm tiếng ồn pattern.",
+        "2-in-1 centre blocks tăng traction và resistance to cut/chipping.",
+        "Zigzag deep grooves hỗ trợ traction trên đường ướt và địa hình; wide shoulder grooves cải thiện lực kéo trên tuyết và off-road.",
+        "Stone ejector, 2-in-1 dual sidewall và deep wavy sipes được Yokohama liệt kê trong nhóm tính năng của A/T4.",
+        "Một số size có Snowflake/3PMSF marking; chỉ gán chứng nhận khi SKU cụ thể có ký hiệu tương ứng."
+      ],
+      "evidenceNote": "Nguồn Yokohama Nhật ghi rõ pattern number G018 cho Geolandar A/T4. Không dùng G018 để nhận diện mọi lốp Geolandar có ký hiệu tương tự nếu không khớp thương hiệu/model; mọi dấu mùa đông phải kiểm tra đúng SKU.",
+      "sources": [
+        {
+          "label": "Yokohama Japan — Geolandar A/T4, pattern G018 and product features",
+          "url": "https://www.y-yokohama.com/product/tire/geolandar_at4/"
+        },
+        {
+          "label": "Yokohama Global — 2024 Asia-Oceania passenger tyre catalogue, G018 technical details",
+          "url": "https://www.y-yokohama.com/global/product/tire/pdf/tires/catalogue/Passenger_Car_Tire_Catalogue_Asia-Oceania2024_01.pdf"
+        }
+      ],
+      "cardHighlights": [
+        "2-in-1 centre blocks · stone ejector",
+        "Zigzag grooves · cut/chip resistance"
+      ]
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "GEOLANDAR H/T4",
+        "GEOLANDAR G062",
+        "G062"
+      ],
+      "title": "Công nghệ Yokohama Geolandar H/T4 (pattern G062)",
+      "badge": "GEOLANDAR H/T4 · PATTERN G062",
+      "summary": "Yokohama xác nhận G062 là pattern của Geolandar H/T4, lốp highway-terrain SUV cải thiện wet performance và comfort so với thế hệ trước.",
+      "points": [
+        "Mẫu thiết kế dual-sidewall cho phép chọn mặt hông hiển thị phù hợp về kiểu dáng.",
+        "Yokohama mô tả tread pattern hướng tới grip đường ướt, độ êm và hạn chế mòn không đều.",
+        "H/T4 được hãng giới thiệu là phát triển từ hiệu năng on-road của Geolandar H/T G056, với thiết kế phù hợp SUV đô thị.",
+        "Thông số M+S và giới hạn vận hành trong điều kiện tuyết phải đối chiếu size/market; M+S không tự động tương đương 3PMSF."
+      ],
+      "evidenceNote": "Nguồn Yokohama Nhật ghi rõ pattern number G062 cho Geolandar H/T4 và cảnh báo việc sử dụng theo điều kiện mùa đông. Không gán hiệu năng hoặc chứng nhận mùa đông vượt ngoài mô tả của hãng.",
+      "sources": [
+        {
+          "label": "Yokohama Japan — Geolandar H/T4, pattern G062 and product features",
+          "url": "https://www.y-yokohama.com/product/tire/geolandar_ht4/"
+        },
+        {
+          "label": "Yokohama Japan — Geolandar H/T4 size table and M+S usage note",
+          "url": "https://www.y-yokohama.com/product/tire/geolandar_ht4_size/"
+        }
+      ],
+      "cardHighlights": [
+        "Wet / comfort H/T pattern",
+        "Dual sidewall · uneven-wear control"
+      ]
     }
   ],
   "ratingReferences": [
