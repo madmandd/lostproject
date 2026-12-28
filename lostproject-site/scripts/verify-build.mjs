@@ -285,6 +285,10 @@ const tireSocialCardTechnicalValid = tireTechnicalGenerator.includes('TẢI ĐƠ
   tireTechnicalGenerator.includes('CÔNG NGHỆ / ĐẶC TRƯNG') &&
   tireTechnicalGenerator.includes('capacity_for_load_index') &&
   tireTechnicalGenerator.includes('speed_for_symbol');
+const tireTechnologyScopeValid = tireDetailSource.includes('profile.exactTireSizes.includes(normalizedTireSize)') &&
+  tireTechnicalGenerator.includes('tire_size not in profile["exactTireSizes"]') &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('EHL1') && profile.exactTireSizes?.includes('235/55R19'));
 const cssDir=path.join(root,'_astro');
 const cssFiles=fs.existsSync(cssDir)?fs.readdirSync(cssDir).filter(n=>n.endsWith('.css')):[];
 const css=cssFiles.map(n=>fs.readFileSync(path.join(cssDir,n),'utf8')).join('\n');
@@ -311,6 +315,7 @@ const checks=[
  ['Google Search Console HTML verification file is preserved unchanged',googleVerificationFileValid],
  ['BST000169 has a dedicated accessible 1200x630 product social JPEG',tireSocialFileValid&&tireSocialMetadataValid],
  ['BST000169 publishes verified 101 = 825 kg / V = 240 km/h, radial/Tubeless and qualified Ecopia family technology',tireTechnicalPageValid&&tireSocialCardTechnicalValid],
+ ['manufacturer technology claims are restricted to the exact size supported by the source evidence',tireTechnologyScopeValid],
  ['brand name',/LostProject/i.test(home)],
  ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
  ['reduced motion support',/prefers-reduced-motion/.test(css)],
