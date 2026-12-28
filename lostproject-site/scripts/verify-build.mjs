@@ -371,6 +371,27 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 10 &&
   tireDetailTemplateSource.includes('ts-tech-scope') &&
   tireDetailTemplateSource.includes('source.supports');
 
+const tireTestEvidenceProfiles = tireTechnicalReference.profiles.filter(profile =>
+  Array.isArray(profile.testEvidence) && profile.testEvidence.length > 0
+);
+const tireTestEvidenceValid = tireTestEvidenceProfiles.length >= 3 &&
+  tireTestEvidenceProfiles.every(profile =>
+    profile.testEvidence.every(test =>
+      test.evidenceType && test.organization && test.dimension &&
+      Array.isArray(test.findings) && test.findings.length > 0 &&
+      test.limitations && test.sourceLabel && /^https:\/\//.test(test.sourceUrl) &&
+      profile.sources.some(source => source.url === test.sourceUrl)
+    )
+  ) &&
+  tireTestEvidenceProfiles.some(profile => profile.tokens.includes('ECSTA HS51') &&
+    profile.testEvidence.some(test => test.organization.includes('ADAC'))) &&
+  tireTestEvidenceProfiles.some(profile => profile.tokens.includes('PRIMACY SUV') &&
+    profile.testEvidence.some(test => test.organization.includes('CATARC'))) &&
+  tireTestEvidenceProfiles.some(profile => profile.tokens.includes('TURANZA 6') &&
+    profile.testEvidence.some(test => test.organization.includes('Bridgestone'))) &&
+  tireDetailTemplateSource.includes('ts-tech-tests-grid') &&
+  tireDetailTemplateSource.includes('test.limitations') &&
+  tireDetailTemplateSource.includes('test.sourceUrl');
 const tireProductGeometryValid =
   tireDetailTemplateSource.includes('product.width * product.aspect_ratio / 100') &&
   tireDetailTemplateSource.includes('product.rim_diameter_in * 25.4') &&
@@ -423,6 +444,7 @@ const checks=[
  ['manufacturer technology library contains 20+ sourced model profiles and expected high-volume models',technologyProfilesValid],
  ['deep model research includes engineering mechanisms, practical meaning, limitations, fitment checks and variant gates',deepTireResearchValid],
  ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
+ ['model dossiers separate third-party tests from manufacturer benchmarks with exact test size and limitations',tireTestEvidenceValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
  ['audited cross-model and brand-ambiguous product galleries use safe fallback illustrations',tireSocialImageSafetyValid],
  ['brand name',/LostProject/i.test(home)],
