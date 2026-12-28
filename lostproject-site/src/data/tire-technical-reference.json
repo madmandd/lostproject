@@ -2792,6 +2792,280 @@
         "Asymmetric 3-rib · 4 wide grooves",
         "2D/3D sipes · silica end-locked polymer"
       ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "SOLUS TA51A",
+        "TA51A"
+      ],
+      "title": "Kumho Solus TA51a · grand touring all-season",
+      "badge": "SOLUS TA51a · GRAND TOURING",
+      "segment": "Lốp grand touring all-season cho sedan, coupe, crossover và SUV",
+      "summary": "Kumho phát triển TA51a riêng cho thị trường Bắc Mỹ, cân bằng độ êm, giảm tiếng ồn, wet grip và traction trong điều kiện mùa đông nhẹ. Không mặc định lốp này có chuẩn 3PMSF hoặc phù hợp tuyết/băng nặng.",
+      "designIntent": "TA51a là lốp grand touring all-season cho xe du lịch và crossover, tiếp nối một số dòng Solus cũ tại Bắc Mỹ. Thiết kế phải đồng thời giảm ồn khoang gai, thoát nước, giữ block rigidity khi phanh/đánh lái và duy trì traction khi nhiệt độ thấp hơn điều kiện lốp summer.",
+      "points": [
+        "Ribs bên trong các rãnh chính phá vỡ và phân tán cộng hưởng khí để giảm tiếng ồn mẫu gai.",
+        "Bốn rãnh dọc rộng tăng thể tích thoát nước, hỗ trợ giảm nguy cơ hydroplaning.",
+        "Multi-functionalized polymers và high-dispersion silica được Kumho gắn với độ bền gai và grip mùa lạnh.",
+        "3D interlocking sipes và cạnh block vát giúp khối gai cứng hơn khi phanh và vào cua.",
+        "Vai gai chamfer 3D kết hợp hình học block để điều chỉnh tiếng ồn và biến dạng khi chịu tải."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Âm thanh mẫu gai",
+          "title": "Noise-cancelling ribs in main grooves",
+          "mechanism": "Các gờ nhỏ bên trong rãnh chính làm gián đoạn đường cộng hưởng và phân tán âm thanh do không khí bị nén rồi thoát ra giữa khối gai và mặt đường.",
+          "practicalMeaning": "Đây là xử lý tiếng ồn bằng hình học rãnh; không phải foam polyurethane dán bên trong lòng lốp. Không gán một mức dB cho mọi size."
+        },
+        {
+          "system": "Thoát nước",
+          "title": "Four wide linear grooves",
+          "mechanism": "Bốn rãnh dọc chính tạo tiết diện dẫn nước ra khỏi footprint, giúp hạn chế nước bị giữ giữa gai và mặt đường.",
+          "practicalMeaning": "Cấu trúc rãnh làm giảm rủi ro nhưng không loại bỏ hydroplaning. Tốc độ, độ sâu nước, áp suất và độ sâu gai vẫn quyết định."
+        },
+        {
+          "system": "Hợp chất đa mùa",
+          "title": "Multi-functionalized polymers + high-dispersion silica",
+          "mechanism": "Kumho mô tả polymer chức năng kết hợp silica phân tán cao nhằm nâng wear performance và winter traction. Trang công khai không nêu công thức polymer, tỷ lệ silica hay loại coupling agent.",
+          "practicalMeaning": "Không được tự điền công thức compound hoặc biến cụm all-season thành chứng nhận winter. Muốn xác nhận tuyết nặng cần xem biểu tượng 3PMSF trên chính sidewall."
+        },
+        {
+          "system": "Độ cứng khối gai",
+          "title": "3D interlocking sipes",
+          "mechanism": "Các bề mặt sipe có hình học 3D tự khóa khi block biến dạng, giảm block squirm và giúp duy trì độ cứng khi chịu lực phanh/đổi hướng.",
+          "practicalMeaning": "Tăng cạnh bám trong khi hạn chế khối gai mềm quá mức; hiệu quả vẫn phụ thuộc độ sâu gai và độ mòn."
+        },
+        {
+          "system": "Vai gai / độ ồn",
+          "title": "3D chamfered shoulder blocks",
+          "mechanism": "Cạnh vai được vát 3D để điều chỉnh biến dạng và diện tích tiếp xúc của block, đồng thời phối hợp với sipe nhằm cải thiện handling và acoustic comfort.",
+          "practicalMeaning": "Không phải lớp bảo vệ hông hoặc công nghệ run-flat; không được suy ra cấu trúc casing từ mô tả vai gai."
+        }
+      ],
+      "useProfile": [
+        "Sedan, coupe, crossover và SUV chạy đường nhựa trong điều kiện khí hậu ôn hòa/Bắc Mỹ.",
+        "Người dùng muốn cân bằng tiện nghi, ồn thấp và khả năng vận hành đa mùa thay vì hiệu năng track hoặc off-road."
+      ],
+      "tradeoffsAndLimits": [
+        "Kumho nêu TA51a được phát triển riêng cho thị trường Bắc Mỹ; bảo hành 65.000/75.000 mile phụ thuộc speed rating, size và điều khoản tại Mỹ. Không mặc định áp dụng cho SKU nhập về Việt Nam.",
+        "Kumho performance ratings trên trang sản phẩm là so sánh nội bộ với lốp Kumho cùng loại, không phải thử nghiệm ADAC/TÜV độc lập.",
+        "Không thấy tài liệu nguồn hiện tại xác nhận 3PMSF cho từng SKU TA51a; all-season không đồng nghĩa winter tyre.",
+        "Cấu trúc carcass/ply có thể khác theo size; không lấy thông số Tire Rack của một biến thể 205/55R16 để gắn cho toàn bộ model."
+      ],
+      "fitmentChecks": [
+        "Xác minh đúng TA51a, size, LI/SI, XL/SL và thị trường phân phối; không nhầm với Solus TA51/TA71.",
+        "Nếu khách yêu cầu đi tuyết/băng, kiểm tra 3PMSF trên sidewall thực tế; không chỉ dựa vào chữ all-season.",
+        "Điều khoản bảo hành mileage của Kumho USA không tự chuyển thành bảo hành tại Việt Nam."
+      ],
+      "variantScope": "Áp dụng riêng Solus TA51a. Không gộp Solus TA51, TA71, TA31, TA11 hoặc các dòng Solus khác. Hồ sơ mô tả định vị Bắc Mỹ; thông số và warranty phải đối chiếu SKU/thị trường.",
+      "evidenceNote": "Nguồn chính là Kumho Tire USA và thông cáo ra mắt ngày 01/02/2023. Các claim all-season/winter traction là định vị nhà sản xuất; không dùng thay cho marking 3PMSF hay bài thử mùa đông độc lập.",
+      "sources": [
+        {
+          "label": "Kumho Tire USA — Solus TA51a product technology and size range",
+          "url": "https://kumhotireusa.com/tires/solus-ta51a",
+          "supports": "Nguồn sản phẩm chính cho 4 rãnh dọc, sipe 3D, vai vát, handling/comfort và dữ liệu size/warranty tại Mỹ."
+        },
+        {
+          "label": "Kumho Tire USA — TA51a launch release, 1 February 2023",
+          "url": "https://kumhotireusa.com/press-room/2751",
+          "supports": "Nguồn chính cho thiết kế North America, noise-cancelling ribs, 4 main grooves, functionalized polymers/high-dispersion silica và mức warranty theo speed rating."
+        },
+        {
+          "label": "Kumho Audi regional product page — TA51a technical feature summary",
+          "url": "https://www.kumhosaudi.com/en/product-detail-api/ta51a",
+          "supports": "Đối chiếu mô tả all-season, noise canceller, interlocking sipes, 3D chamfered shoulder, 4 wide linear grooves và silica/polymer."
+        },
+        {
+          "label": "Tire Rack — Solus TA51a construction data for selected SKU",
+          "url": "https://www.tirerack.com/tires/tires.jsp?partnum=065HR5TA51A&tireMake=Kumho&tireModel=Solus+TA51a",
+          "supports": "Nguồn thứ cấp cho cấu trúc một biến thể 205/55R16; được dùng để minh họa sự cần thiết của kiểm tra theo size, không suy rộng sang mọi SKU."
+        }
+      ],
+      "cardHighlights": [
+        "4 wide grooves · 3D interlocking sipes",
+        "Noise ribs · silica/polymer compound"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ROAD VENTURE MT71",
+        "MT71"
+      ],
+      "title": "Kumho Road Venture MT71 · mud-terrain",
+      "badge": "ROAD VENTURE MT71 · MUD TERRAIN",
+      "segment": "Lốp mud-terrain LT/SUV cho bùn, đá và địa hình khó",
+      "summary": "MT71 là lốp mud-terrain high-void hướng tới traction địa hình, tự làm sạch rãnh và chống cut/chip. Kumho vẫn quảng bá on-road handling, nhưng mẫu gai này không thuộc nhóm touring hoặc highway comfort.",
+      "designIntent": "Thiết kế cho pickup, Jeep và SUV 4x4 thường xuyên đi đất, bùn, đá và địa hình gồ ghề. Người dùng đánh đổi một phần độ êm, tiếng ồn và sự mượt mà trên nhựa để đổi lấy khoảng trống rãnh lớn và cạnh bám off-road.",
+      "points": [
+        "High-void zig-zag tread và dual-pitch center blocks tăng số cạnh bám trên bùn/đất rời.",
+        "Mud/stone ejector bars giữa shoulder lugs giảm sỏi kẹt sâu và hỗ trợ self-cleaning.",
+        "Cấu trúc bên trong tăng block strength, giúp giữ hình dạng khối gai khi chịu lực on/off-road.",
+        "Compound class-specific hướng tới wear performance trên nhựa và cut/chip resistance ngoài đường."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Lực kéo địa hình",
+          "title": "High-void zig-zag tread · dual-pitch center blocks",
+          "mechanism": "Tỷ lệ rỗng cao tạo không gian để bùn/đất thoát khỏi gai; các rãnh zig-zag và pitch biến thiên tạo nhiều cạnh tiếp xúc và phân bố lực trên các bề mặt không phẳng.",
+          "practicalMeaning": "Tối ưu lực kéo trên địa hình mềm, nhưng diện tích cao su tiếp xúc liên tục trên nhựa thấp hơn lốp highway cùng kích thước, thường đi kèm noise và comfort trade-off."
+        },
+        {
+          "system": "Độ cứng khối gai",
+          "title": "Reinforced internal tread-block construction",
+          "mechanism": "Kumho mô tả cấu trúc bên trong tăng độ bền và độ cứng block nhằm cải thiện khả năng điều khiển khi đi trên đường nhựa lẫn địa hình.",
+          "practicalMeaning": "Giữ block không biến dạng quá mức khi chịu lực ngang; không phải run-flat và không cho phép vận hành khi mất áp."
+        },
+        {
+          "system": "Tự làm sạch và chống đá găm",
+          "title": "Mud / stone ejector bars",
+          "mechanism": "Gờ đẩy bùn/đá nằm giữa shoulder lugs thay đổi hình học vùng rãnh, giảm khả năng sỏi bị chèn sâu và hỗ trợ tống bùn ra khi bánh quay.",
+          "practicalMeaning": "Giảm nguy cơ stone drilling, không đồng nghĩa chống đâm thủng hoặc bảo vệ hông trước vật sắc."
+        },
+        {
+          "system": "Compound địa hình",
+          "title": "Cut-and-chip resistant tread compound",
+          "mechanism": "Kumho phát triển compound cho nhóm MT nhằm duy trì wear performance trên nhựa trong khi tăng khả năng chống cắt/mẻ gai khi tiếp xúc đá sắc.",
+          "practicalMeaning": "Nguồn công khai không nêu tỷ lệ polymer/silica hay recipe cụ thể; cut/chip vẫn phụ thuộc áp suất, tải, nhiệt và cách lái."
+        },
+        {
+          "system": "Cấu hình tải LT",
+          "title": "Load Range / ply rating by size",
+          "mechanism": "Catalogue Kumho ghi cấu hình tải khác nhau theo size; ví dụ 31×10.50R15LT 109Q LRC/6-Ply là một biến thể cụ thể, trong khi các size khác có thể có LI và load range khác.",
+          "practicalMeaning": "Ply rating không phải số lớp bố thực tế có thể suy rộng cho toàn model. Phải đọc đúng SKU và sidewall, đặc biệt tải đơn/kép."
+        }
+      ],
+      "useProfile": [
+        "Pickup, Jeep và SUV 4x4 đi bùn, đất, đá, rock trail; người dùng chấp nhận tiếng ồn và độ rung cao hơn lốp road.",
+        "Không phải lựa chọn tối ưu cho xe gần như chỉ đi đô thị/cao tốc nếu ưu tiên phanh ướt, comfort và rolling resistance."
+      ],
+      "tradeoffsAndLimits": [
+        "Kumho phân loại MT71 là Mud Terrain; các rating trên website Kumho USA chỉ so sánh với lốp Kumho cùng loại, không phải kết quả so sánh độc lập với đối thủ.",
+        "M+S không đồng nghĩa đạt 3PMSF hoặc có năng lực winter chuyên dụng.",
+        "Load Range, LI/SI và ply rating thay đổi theo size. Ví dụ 6-Ply 31×10.50R15LT 109Q chỉ áp dụng cho đúng cấu hình đó.",
+        "Chưa có bài thử độc lập đúng MT71 được thêm vào hồ sơ này; không tạo điểm số phanh, mileage hoặc noise giả định."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu LT size, Load Range/PR, LI đơn/kép, SI và áp suất theo tải thực tế.",
+        "Trước khi tăng size, kiểm tra rim width, overall diameter, offset, khoảng hở vòm bánh và khả năng cạ khi đánh lái/nén treo.",
+        "Sau off-road, kiểm tra stone drilling, cut/chip, mất áp và hư hỏng hông trước khi chạy lại tốc độ cao."
+      ],
+      "variantScope": "Áp dụng riêng Road Venture MT71. Không gộp MT51, AT51, AT52, KL51 hoặc các Road Venture khác. Cấu hình LT/Load Range/LI/SI phải giữ theo từng size.",
+      "evidenceNote": "Nguồn chính từ Kumho Global/USA/Australia/NZ. Claim 3-ply chỉ xuất hiện ở một số trang/market; không suy ra tất cả size MT71 có cùng cấu trúc carcass.",
+      "sources": [
+        {
+          "label": "Kumho Tire USA — Road Venture MT71 product and specifications",
+          "url": "https://kumhotireusa.com/tires/road-venture-mt71",
+          "supports": "Nguồn chính cho mud-terrain, high-void, block strength, stone ejectors, wear compound và cut/chip resistance."
+        },
+        {
+          "label": "Kumho Australia — Road Venture MT71",
+          "url": "https://www.kumho.com.au/tyres/4x4/road-venture-mt71/",
+          "supports": "Giải thích zig-zag/dual-pitch blocks, vertical/lateral block rigidity, stone ejector bars và cut/chip compound."
+        },
+        {
+          "label": "Kumho Global — Road Venture MT71 regional product page",
+          "url": "https://www.kumhotire.com/en/tire/view.do?seq=858",
+          "supports": "Đối chiếu mud-terrain classification, symmetric tread, regional 3-ply claims and specification table."
+        },
+        {
+          "label": "Kumho New Zealand — Road Venture MT71 extreme off-road description",
+          "url": "https://www.kumhotyres.co.nz/tyres/4x4/mt71",
+          "supports": "Xác nhận định vị extreme off-road, mud/rock traction, high void, self-cleaning và cut/chip resistance."
+        }
+      ],
+      "cardHighlights": [
+        "High-void zig-zag · dual pitch",
+        "Stone/mud ejectors · cut/chip resistance"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "PORTRAN KC55",
+        "KC55"
+      ],
+      "title": "Kumho PorTran KC55 · light commercial",
+      "badge": "PORTRAN KC55 · LIGHT COMMERCIAL",
+      "segment": "Lốp radial thương mại nhẹ cho van và xe tải nhỏ",
+      "summary": "KC55 được Kumho định vị cho van/light truck chở hàng, ưu tiên traction, mileage, handling và durability khi xe hoạt động liên tục. Thiết kế block lớn và rãnh ziczac khác KC53 vốn thiên rib pattern.",
+      "designIntent": "Dành cho xe thương mại nhẹ chạy đô thị và đường hỗn hợp nhẹ, nơi tải và chu kỳ chạy kéo dài làm tăng nhiệt ở lốp. Mục tiêu của KC55 là giữ ổn định khối gai, thoát nước/đá và giảm sinh nhiệt trong vận hành liên tục.",
+      "points": [
+        "Large irregular tread blocks và bản gai rộng tạo diện tích tiếp xúc/cạnh bám cho van và light truck.",
+        "Wide zig-zag grooves hỗ trợ traction trên đường hỗn hợp và thoát nước/đá khỏi rãnh.",
+        "Cấu trúc được Kumho mô tả nhằm giảm heat generation để tăng durability khi vận chuyển hàng liên tục.",
+        "Pattern digest của Kumho nêu bead endurance là một mục tiêu tăng độ bền khi chịu tải/mileage."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Traction xe thương mại nhẹ",
+          "title": "Wide tread · large irregular blocks",
+          "mechanism": "Bề rộng gai và các block lớn không đều tạo nhiều cạnh tiếp xúc, giữ ổn định footprint khi van/light truck tăng tốc hoặc di chuyển trên đường đô thị/đường đất nhẹ.",
+          "practicalMeaning": "Đây vẫn là lốp LCV, không phải lốp A/T hay M/T chuyên dụng. Không suy diễn khả năng off-road từ block lớn."
+        },
+        {
+          "system": "Thoát nước và đá",
+          "title": "Wide zig-zag grooves",
+          "mechanism": "Rãnh ziczac rộng tạo đường thoát nước và khoảng trống để sỏi/đá nhỏ rời khỏi pattern khi lốp quay.",
+          "practicalMeaning": "Rãnh chỉ hỗ trợ thoát nước/đá; không đảm bảo chống hydroplaning hoặc chống thủng trong mọi điều kiện."
+        },
+        {
+          "system": "Quản lý nhiệt",
+          "title": "Heat-generation reduction structure",
+          "mechanism": "Kumho Brazil mô tả cấu trúc KC55 được phát triển để giảm phát sinh nhiệt trong khi xe chạy liên tục, qua đó hỗ trợ độ bền và tuổi thọ khi chở hàng.",
+          "practicalMeaning": "Đây là mục tiêu thiết kế, không phải con số nhiệt/rolling resistance đo được. Nhiệt bất thường cần kiểm tra áp suất, quá tải, bearing và alignment."
+        },
+        {
+          "system": "Bead endurance",
+          "title": "Bead-seat endurance under sustained load",
+          "mechanism": "Pattern Digest 2024–2025 của Kumho đề cập cải thiện bead endurance và giảm bead heating trong điều kiện vận hành tải/mileage của light truck.",
+          "practicalMeaning": "Không dùng claim này để kết luận lốp chịu quá tải hoặc non-pressure. Giới hạn tải vẫn theo LI/PR và áp suất đúng SKU."
+        }
+      ],
+      "useProfile": [
+        "Van và light truck chở hàng, chạy đô thị hoặc một phần đường đất nhẹ.",
+        "Xe có chu kỳ chạy kéo dài cần theo dõi nhiệt, áp suất và tình trạng bead/sidewall."
+      ],
+      "tradeoffsAndLimits": [
+        "KC55 là LCV, không thay cho passenger tyre hoặc tải nặng vượt mức ghi trên lốp.",
+        "Các size 5R12, 5.50R13LT và các SKU khác có LI/PR khác nhau; không chuyển thông số giữa các size.",
+        "Nguồn đã khảo sát không công bố compound formula, cấu trúc bố/đai chi tiết theo toàn dải size hoặc kết quả phanh độc lập.",
+        "KC55 không được gộp với KC53; KC53 có thiết kế rib/multi-pitch, còn KC55 được mô tả với block lớn/irregular và wider zig-zag grooves."
+      ],
+      "fitmentChecks": [
+        "Đọc đúng C/LT, PR/load range, LI đơn/kép, SI và áp suất nguội theo tải.",
+        "Kiểm tra rim width, tải trục và khoảng hở; không thay bằng passenger tyre có cùng đường kính mâm nhưng chỉ số tải thấp hơn.",
+        "Khi vận hành liên tục, theo dõi nhiệt, bead, mòn vai và áp suất; kiểm tra cơ khí trước khi quy nguyên nhân cho compound."
+      ],
+      "variantScope": "Áp dụng riêng PorTran KC55. Không gộp với KC53, CX11/CW11/CW51 hoặc Marshal branded patterns. Giữ nguyên size, PR, LI/SI và xuất xứ ở cấp SKU.",
+      "evidenceNote": "Nguồn Kumho Australia/Brazil và Pattern Digest chính thức. Nội dung heat/bead endurance là claim thiết kế của hãng, không phải phép đo độc lập trong LOSTPROJECT.",
+      "sources": [
+        {
+          "label": "Kumho Australia — PorTran KC55",
+          "url": "https://www.kumho.com.au/tyres/light-commercial/protran-kc55/",
+          "supports": "Nguồn sản phẩm cho phân khúc LCV, high mileage/handling và size R12."
+        },
+        {
+          "label": "Kumho Tire Brazil — PorTran KC55 technical description",
+          "url": "https://kumhopneus.com.br/produto/kc55",
+          "supports": "Nguồn nhà sản xuất cho block lớn không đều, bản gai rộng, rãnh zig-zag, thoát nước/đá và cấu trúc giảm sinh nhiệt."
+        },
+        {
+          "label": "Kumho 2024–2025 Pattern Digest — KC55",
+          "url": "https://kumhoargentina.com.ar/assets/pdf-patter/utilitarios/kc55.pdf",
+          "supports": "Nguồn theo pattern về LCV/drive position, bead endurance, giảm nhiệt, tải và mileage durability."
+        },
+        {
+          "label": "Kumho Vietnam — light commercial tyre category",
+          "url": "https://www.kumhotire.com/vn/tire/list.do?menuCd=MN000954",
+          "supports": "Xác nhận KC55 thuộc danh mục lốp thương mại nhẹ tại Việt Nam; không dùng để suy diễn cấu trúc chi tiết."
+        }
+      ],
+      "cardHighlights": [
+        "Wide tread · zig-zag grooves",
+        "Heat management · bead endurance"
+      ]
     }
   ],
   "ratingReferences": [
@@ -2818,8 +3092,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 11,
-    "researchBatch": "Model-level research batches 1–3",
-    "note": "G057B/G057M and V61A/V61F are explicit code aliases with SKU-specific fitment/homologation limitations."
+    "expandedModelProfiles": 14,
+    "researchBatch": "Model-level research batches 1–4",
+    "note": "Added Kumho Solus TA51a, Road Venture MT71 and PorTran KC55 as separate source-scoped dossiers; exact market, SKU and load-range limits are documented."
   }
 }
