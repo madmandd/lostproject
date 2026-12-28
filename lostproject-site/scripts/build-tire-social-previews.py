@@ -160,8 +160,10 @@ def speed_for_symbol(value: Any, reference: dict[str, Any]) -> int | str | None:
     symbol = str(value or "").strip().upper()
     if symbol == "(Y)":
         return "trên 300"
-    if symbol == "ZR":
-        return "trên 240"
+    if symbol == "(W)":
+        return "trên 270"
+    if symbol in {"Z", "ZR"}:
+        return "trên 240*"
     result = reference["speedSymbolKmh"].get(symbol)
     return int(result) if result is not None else None
 
@@ -414,7 +416,7 @@ def create_card(
     draw.text((x, 551), "SKU / MÃ THAM CHIẾU", font=load_font(9, bold=True), fill=SUBTLE)
     draw.text((x, 568), sku, font=load_font(15, bold=True), fill=WHITE)
 
-    footer = "LI = TẢI TỐI ĐA  •  SI = CẤP TỐC ĐỘ TIÊU CHUẨN"
+    footer = "LI/SI THEO ĐIỀU KIỆN HÃNG  •  TẢI CÓ THỂ GIẢM Ở TỐC ĐỘ CAO"
     footer_font = load_font(8, bold=True)
     draw.text((x, 606), footer, font=footer_font, fill=MUTED)
 
