@@ -1,0 +1,362 @@
+---
+import TireProductCard from './TireProductCard.astro';
+import {
+  getTireImageUrl,
+  getTirePriceLookupHref,
+  getTireProductPath,
+  getTireLibrary,
+} from '../data/tire-library';
+
+interface Props {
+  base: string;
+}
+
+const { base } = Astro.props;
+const library = await getTireLibrary();
+const products = [...library.products].sort((a, b) =>
+  a.brand_name.localeCompare(b.brand_name, 'vi') || a.name.localeCompare(b.name, 'vi')
+);
+const coveredBrands = library.price_lookup_sources[0]?.brands_covered ?? [];
+const index = products.map((product) => {
+  const primary = product.images.find((image) => image.display_order === 1) ?? product.images[0];
+  const loadIndex = [product.load_index, product.secondary_load_index]
+    .filter((value) => value !== null && value !== undefined && value !== '');
+  const loadSpeed = loadIndex.length
+    ? 'LI ' + loadIndex.join('/') + (product.speed_symbol || '')
+    : product.speed_symbol ? 'SI ' + product.speed_symbol : '';
+  const lookupHref = getTirePriceLookupHref(product, base, coveredBrands);
+  return {
+    id: product.id,
+    slug: product.name ? product.id : product.id,
+    name: product.name,
+    brandName: product.brand_name,
+    brandId: product.brand_id,
+    sku: product.sku ?? '',
+    tireSize: product.tire_size ?? '',
+    width: product.width ?? '',
+    aspectRatio: product.aspect_ratio ?? '',
+    rimDiameter: product.rim_diameter_in ?? '',
+    loadSpeed,
+    xl: Boolean(product.xl),
+    runFlat: Boolean(product.run_flat),
+    imageCount: product.image_count,
+    reviewRequired: Boolean(product.review_required),
+    imageUrl: getTireImageUrl(library.asset_base_url, primary),
+    href: base + getTireProductPath(product),
+    lookupHref,
+    searchText: [
+      product.name, product.brand_name, product.sku, product.id, product.tire_size,
+      product.tire_size_raw, product.width, product.aspect_ratio, product.rim_diameter_in,
+      product.load_index, product.secondary_load_index, product.speed_symbol,
+    ].join(' '),
+  };
+});
+const indexJson = JSON.stringify(index).replace(/</g, '\\u003c');
+const initialProducts = products.slice(0, 24);
+const widths = [...new Set(products.map((product) => product.width).filter(Boolean))].sort((a, b) => Number(a) - Number(b));
+const rims = [...new Set(products.map((product) => product.rim_diameter_in).filter(Boolean))].sort((a, b) => Number(a) - Number(b));
+const summary = library.summary;
+---
+<section
+  class="content-panel ts-store"
+  id="danh-muc-lop"
+  data-tire-store
+  data-page-size="24"
+  data-product-count={summary.product_count}
+  aria-labelledby="ts-store-title"
+>
+  <header class="ts-store-heading">
+    <div>
+      <p class="eyebrow">LOSTPROJECT / TIRE PRODUCT LIBRARY</p>
+      <h2 id="ts-store-title">Danh mục lốp ô tô.<br /><em>Tìm theo đúng thông số.</em></h2>
+      <p>Khám phá bộ sưu tập sản phẩm theo thương hiệu, kích thước, chỉ số tải và tốc độ. Mỗi hồ sơ có trang chi tiết cùng bộ ảnh riêng để đối chiếu.</p>
+    </div>
+    <span class="ts-store-source">R2 CATALOG · DATASET V2</span>
+  </header>
+
+  <div class="ts-store-summary" aria-label="Tổng quan bộ dữ liệu">
+    <article><span>HỒ SƠ SẢN PHẨM</span><strong>{summary.product_count.toLocaleString('vi-VN')}</strong><small>Danh mục tham chiếu</small></article>
+    <article><span>THƯƠNG HIỆU</span><strong>{summary.brand_count}</strong><small>Đã có trong bộ dữ liệu</small></article>
+    <article><span>ẢNH SẢN PHẨM</span><strong>{summary.image_count.toLocaleString('vi-VN')}</strong><small>WebP phân phối qua R2</small></article>
+    <article><span>CẦN RÀ SOÁT</span><strong>{summary.review_required_product_count}</strong><small>Hồ sơ được gắn cờ</small></article>
+  </div>
+
+  <div class="ts-brand-strip" aria-label="Lọc theo thương hiệu">
+    <button type="button" class="is-active" data-store-brand="all" aria-pressed="true">Tất cả hãng</button>
+    {library.brands.map((brand) => (
+      <button type="button" data-store-brand={brand.brand_id} aria-pressed="false">
+        {brand.name}<span>{brand.product_count}</span>
+      </button>
+    ))}
+  </div>
+
+  <div class="ts-store-controls" aria-label="Bộ lọc danh mục lốp">
+    <label class="ts-store-search">
+      <span>Tìm tên lốp, SKU hoặc kích thước</span>
+      <input type="search" data-store-query placeholder="Ví dụ: Primacy 5, 205/55 R16, KUH..." autocomplete="off" />
+    </label>
+    <label>
+      <span>Thương hiệu</span>
+      <select data-store-brand-select>
+        <option value="">Tất cả thương hiệu</option>
+        {library.brands.map((brand) => <option value={brand.brand_id}>{brand.name}</option>)}
+      </select>
+    </label>
+    <label>
+      <span>Bề rộng</span>
+      <select data-store-width><option value="">Tất cả</option>{widths.map((value) => <option value={value}>{value} mm</option>)}</select>
+    </label>
+    <label>
+      <span>Đường kính mâm</span>
+      <select data-store-rim><option value="">Tất cả</option>{rims.map((value) => <option value={value}>R{value}</option>)}</select>
+    </label>
+    <label>
+      <span>Sắp xếp</span>
+      <select data-store-sort>
+        <option value="brand">Thương hiệu A–Z</option>
+        <option value="name">Tên sản phẩm A–Z</option>
+        <option value="photos">Nhiều ảnh nhất</option>
+        <option value="size">Kích thước</option>
+      </select>
+    </label>
+    <button type="button" class="ts-reset" data-store-reset>ĐẶT LẠI</button>
+  </div>
+
+  <div class="ts-store-results-head">
+    <p data-store-status aria-live="polite">{summary.product_count.toLocaleString('vi-VN')} sản phẩm tham chiếu</p>
+    <span>GIÁ VÀ TỒN KHO CHƯA ĐƯỢC XÁC MINH</span>
+  </div>
+
+  <div class="ts-store-grid" data-store-grid aria-live="polite">
+    {initialProducts.map((product, itemIndex) => (
+      <TireProductCard
+        product={product}
+        assetBaseUrl={library.asset_base_url}
+        base={base}
+        coveredBrands={coveredBrands}
+        index={itemIndex}
+      />
+    ))}
+  </div>
+
+  <div class="ts-store-empty" data-store-empty hidden>
+    <strong>Không tìm thấy hồ sơ phù hợp.</strong>
+    <span>Hãy thử bỏ bớt bộ lọc hoặc tìm bằng một phần tên, SKU hay kích thước.</span>
+  </div>
+
+  <nav class="ts-store-pagination" data-store-pagination aria-label="Phân trang danh mục">
+    <button type="button" data-store-prev disabled>← Trước</button>
+    <span data-store-page>Trang 1</span>
+    <button type="button" data-store-next>Tiếp →</button>
+  </nav>
+
+  <aside class="ts-store-data-note" role="note">
+    <strong>Minh bạch dữ liệu</strong>
+    <p>924/924 hồ sơ nhập hiện chưa có giá bán được xác minh; số lượng tồn kho cũng chưa được cung cấp. Nguồn OTOTA độc lập có 767 mẫu, 760 mẫu hiển thị giá và chỉ bao phủ Bridgestone, Kumho, Michelin. Không có SKU để ghép tự động. Hãy mở phần <a href={base + 'tires/?q=Michelin#san-pham'}>giá tham khảo từ OTOTA</a> và đối chiếu đúng model, cỡ lốp, LI/SI trước khi sử dụng giá nguồn.</p>
+  </aside>
+  <p class="ts-store-disclaimer">Đây là thư viện sản phẩm và hình ảnh tham chiếu, chưa phải hệ thống tồn kho hoặc gian hàng có chức năng đặt mua. Thông số trích xuất từ thư mục nguồn cần được kiểm tra lại trên thành lốp và theo yêu cầu của nhà sản xuất xe.</p>
+
+  <script type="application/json" id="tire-store-product-index" set:html={indexJson}></script>
+</section>
+
+<script>
+  const normalizeStoreText = (value) => String(value ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .toLowerCase()
+    .trim();
+
+  const initTireStore = () => {
+    const root = document.querySelector('[data-tire-store]');
+    if (!root || root.dataset.ready === 'yes') return;
+    root.dataset.ready = 'yes';
+
+    const indexNode = root.querySelector('#tire-store-product-index');
+    const products = JSON.parse(indexNode?.textContent || '[]');
+    const query = root.querySelector('[data-store-query]');
+    const brand = root.querySelector('[data-store-brand-select]');
+    const width = root.querySelector('[data-store-width]');
+    const rim = root.querySelector('[data-store-rim]');
+    const sort = root.querySelector('[data-store-sort]');
+    const grid = root.querySelector('[data-store-grid]');
+    const status = root.querySelector('[data-store-status]');
+    const empty = root.querySelector('[data-store-empty]');
+    const pagination = root.querySelector('[data-store-pagination]');
+    const previous = root.querySelector('[data-store-prev]');
+    const next = root.querySelector('[data-store-next]');
+    const pageLabel = root.querySelector('[data-store-page]');
+    const pageSize = Math.max(1, Number(root.dataset.pageSize || 24));
+    const brandButtons = [...root.querySelectorAll('[data-store-brand]')];
+    let page = 1;
+
+    const fmt = (value) => new Intl.NumberFormat('vi-VN').format(Number(value || 0));
+    const el = (tag, className, value) => {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (value !== undefined && value !== null) node.textContent = String(value);
+      return node;
+    };
+
+    const cardFor = (product) => {
+      const card = el('article', 'ts-product-card');
+      card.dataset.productId = product.id;
+
+      const media = el('a', 'ts-product-media');
+      media.href = product.href;
+      media.setAttribute('aria-label', 'Xem chi tiết ' + product.name);
+      if (product.imageUrl) {
+        const image = el('img');
+        image.src = product.imageUrl;
+        image.alt = product.name + ' – ảnh lốp tham chiếu';
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        media.append(image);
+      }
+      media.append(el('span', 'ts-photo-count', product.imageCount + ' ẢNH'));
+      if (product.reviewRequired) media.append(el('span', 'ts-review-flag', 'CẦN RÀ SOÁT'));
+
+      const body = el('div', 'ts-product-body');
+      const brandRow = el('div', 'ts-product-brand-row');
+      brandRow.append(el('span', 'ts-brand-badge ts-brand-' + product.brandId, product.brandName));
+      brandRow.append(el('span', 'ts-product-reference', 'MẪU THAM CHIẾU'));
+      body.append(brandRow);
+
+      const heading = el('h3');
+      const headingLink = el('a', '', product.name);
+      headingLink.href = product.href;
+      heading.append(headingLink);
+      body.append(heading);
+
+      const specs = el('div', 'ts-product-specs');
+      specs.append(el('strong', '', product.tireSize || 'Chưa xác định cỡ lốp'));
+      if (product.loadSpeed) specs.append(el('span', '', product.loadSpeed));
+      if (product.rimDiameter) specs.append(el('span', '', 'Mâm R' + product.rimDiameter));
+      if (product.xl) specs.append(el('span', '', 'XL'));
+      if (product.runFlat) specs.append(el('span', '', 'Run-flat'));
+      body.append(specs);
+
+      const commerce = el('div', 'ts-product-commerce');
+      const price = el('div');
+      price.append(el('strong', '', 'Chưa có giá xác minh'));
+      price.append(el('small', '', 'Giá và tồn kho chưa được cung cấp'));
+      commerce.append(price);
+      commerce.append(el('span', 'ts-image-count-label', product.imageCount + ' ảnh'));
+      body.append(commerce);
+
+      const actions = el('div', 'ts-product-actions');
+      const detail = el('a', 'ts-detail-link', 'XEM CHI TIẾT ↗');
+      detail.href = product.href;
+      actions.append(detail);
+      if (product.lookupHref) {
+        const lookup = el('a', 'ts-price-link', 'TRA GIÁ THAM KHẢO');
+        lookup.href = product.lookupHref;
+        actions.append(lookup);
+      } else {
+        actions.append(el('span', 'ts-no-price-link', 'CHƯA CÓ NGUỒN GIÁ'));
+      }
+      body.append(actions);
+      if (product.sku) body.append(el('p', 'ts-product-sku', 'SKU THAM CHIẾU · ' + product.sku));
+      card.append(media, body);
+      return card;
+    };
+
+    const filtered = () => {
+      const tokens = normalizeStoreText(query.value).split(/\s+/).filter(Boolean);
+      const found = products.filter((product) => {
+        const text = normalizeStoreText(product.searchText);
+        if (tokens.some((token) => !text.includes(token))) return false;
+        if (brand.value && product.brandId !== brand.value) return false;
+        if (width.value && String(product.width) !== width.value) return false;
+        if (rim.value && String(product.rimDiameter) !== rim.value) return false;
+        return true;
+      });
+      if (sort.value === 'name') found.sort((a, b) => a.name.localeCompare(b.name, 'vi'));
+      else if (sort.value === 'photos') found.sort((a, b) => Number(b.imageCount) - Number(a.imageCount));
+      else if (sort.value === 'size') found.sort((a, b) =>
+        (Number(a.width) || 0) - (Number(b.width) || 0) ||
+        (Number(a.rimDiameter) || 0) - (Number(b.rimDiameter) || 0) ||
+        a.brandName.localeCompare(b.brandName, 'vi')
+      );
+      else found.sort((a, b) =>
+        a.brandName.localeCompare(b.brandName, 'vi') || a.name.localeCompare(b.name, 'vi')
+      );
+      return found;
+    };
+
+    const writeState = () => {
+      const url = new URL(window.location.href);
+      ['q', 'brand', 'width', 'rim', 'sort', 'page'].forEach((key) => url.searchParams.delete(key));
+      if (query.value.trim()) url.searchParams.set('q', query.value.trim());
+      if (brand.value) url.searchParams.set('brand', brand.value);
+      if (width.value) url.searchParams.set('width', width.value);
+      if (rim.value) url.searchParams.set('rim', rim.value);
+      if (sort.value !== 'brand') url.searchParams.set('sort', sort.value);
+      if (page > 1) url.searchParams.set('page', String(page));
+      window.history.replaceState(window.history.state, '', url.toString());
+    };
+
+    const syncBrandButtons = () => brandButtons.forEach((button) => {
+      const selected = (button.getAttribute('data-store-brand') || 'all') === (brand.value || 'all');
+      button.classList.toggle('is-active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    });
+
+    const render = (syncUrl = true) => {
+      const list = filtered();
+      const pages = Math.max(1, Math.ceil(list.length / pageSize));
+      page = Math.min(page, pages);
+      grid.replaceChildren(...list.slice((page - 1) * pageSize, page * pageSize).map(cardFor));
+      status.textContent = fmt(list.length) + ' / ' + fmt(products.length) + ' sản phẩm phù hợp';
+      empty.hidden = list.length > 0;
+      pagination.hidden = list.length <= pageSize;
+      previous.disabled = page <= 1;
+      next.disabled = page >= pages;
+      pageLabel.textContent = 'Trang ' + fmt(page) + ' / ' + fmt(pages);
+      syncBrandButtons();
+      if (syncUrl) writeState();
+    };
+
+    const readState = () => {
+      const params = new URLSearchParams(window.location.search);
+      query.value = params.get('q') || '';
+      brand.value = params.get('brand') || '';
+      width.value = params.get('width') || '';
+      rim.value = params.get('rim') || '';
+      const requestedSort = params.get('sort') || 'brand';
+      sort.value = ['brand', 'name', 'photos', 'size'].includes(requestedSort) ? requestedSort : 'brand';
+      page = Math.max(1, Number.parseInt(params.get('page') || '1', 10) || 1);
+    };
+
+    [query, brand, width, rim, sort].forEach((control) => {
+      control.addEventListener(control === query ? 'input' : 'change', () => {
+        page = 1;
+        render();
+      });
+    });
+    brandButtons.forEach((button) => button.addEventListener('click', () => {
+      const value = button.getAttribute('data-store-brand') || 'all';
+      brand.value = value === 'all' ? '' : value;
+      page = 1;
+      render();
+    }));
+    root.querySelector('[data-store-reset]')?.addEventListener('click', () => {
+      query.value = '';
+      brand.value = '';
+      width.value = '';
+      rim.value = '';
+      sort.value = 'brand';
+      page = 1;
+      render();
+    });
+    previous.addEventListener('click', () => { page = Math.max(1, page - 1); render(); });
+    next.addEventListener('click', () => { page += 1; render(); });
+    window.addEventListener('popstate', () => { readState(); render(false); });
+
+    readState();
+    render(false);
+  };
+
+  initTireStore();
+  document.addEventListener('astro:page-load', initTireStore);
+</script>

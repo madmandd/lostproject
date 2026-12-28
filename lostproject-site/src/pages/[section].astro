@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import '../styles/tires.css';
+import '../styles/tires-commerce.css';
+import TireProductGrid from '../components/TireProductGrid.astro';
 import SectionIntro from '../components/SectionIntro.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
@@ -151,7 +153,7 @@ const getTireCardProps = (post) => ({
   ...getArticleCardMeta(post),
 });
 const tirePageUrl = 'https://madmandd.github.io/lostproject/tires/';
-const tirePageDescription = 'Tra cứu cách chọn lốp ô tô theo đúng kích thước, chỉ số tải và tốc độ; tìm hiểu thương hiệu, so sánh dòng lốp và kiểm tra chi phí trước khi thay.';
+const tirePageDescription = 'Duyệt danh mục lốp ô tô theo thương hiệu, kích thước, chỉ số tải và tốc độ; xem bộ ảnh tham chiếu riêng cho từng hồ sơ, sau đó đối chiếu giá và khả năng cung cấp từ nguồn bán hàng.';
 const tirePageSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
@@ -189,18 +191,21 @@ const tirePageSchema = {
 >
   <div class={section === 'tires' ? 'page-wrap tire-page' : 'page-wrap'}>
     {section === 'tires'
-      ? <SectionIntro eyebrow="01 / TIRES" title="Lốp ô tô.<br/><em>Chọn đúng trước khi thay.</em>" description="Tìm hiểu kích thước, chỉ số tải và tốc độ, đặc tính từng dòng lốp và các bước cần kiểm tra trước khi thay. Nội dung được xây dựng theo tài liệu có thể đối chiếu, không chọn sản phẩm chỉ theo logo hoặc lời quảng cáo." image="assets/images/tires/tires-tread.webp" imageAlt="Cận cảnh các rãnh và khối gai trên mặt lốp ô tô" />
+      ? <SectionIntro eyebrow="01 / TIRES" title="Tìm đúng bộ lốp.<br/><em>Đối chiếu trước khi chọn.</em>" description="Duyệt hồ sơ sản phẩm theo thương hiệu và thông số, xem nhiều ảnh ở từng trang chi tiết, sau đó kiểm tra giá và tình trạng cung cấp từ nguồn độc lập. Dữ liệu tham chiếu không thay thế marking thực tế hoặc khuyến nghị của nhà sản xuất xe." image="assets/images/tires/tires-tread.webp" imageAlt="Cận cảnh các rãnh và khối gai trên mặt lốp ô tô" />
       : <SectionIntro {...page} />}
     {section === 'tires' && <>
       <script type="application/ld+json" set:html={JSON.stringify(tirePageSchema)}></script>
 
       <nav class="tire-quick-nav" aria-label="Đi nhanh đến nội dung lốp">
-        <a href="/lostproject/tires/catalog/" aria-label="Mở thư viện ảnh lốp theo thương hiệu và kích thước">Thư viện sản phẩm <span>01</span></a>
-        <a href="#san-pham" aria-label="Đến danh mục tra cứu lốp">Tra cứu sản phẩm <span>02</span></a>
-        <a href="#thuong-hieu">Thương hiệu <span>02</span></a>
+        <a href="#danh-muc-lop" aria-label="Duyệt danh mục và trang chi tiết sản phẩm">Danh mục sản phẩm <span>01</span></a>
+        <a href="#san-pham" aria-label="Đến nguồn giá tham khảo OTOTA">Giá tham khảo <span>02</span></a>
+        <a href="/lostproject/tires/catalog/" aria-label="Mở thư viện ảnh gốc và đường dẫn nguồn">Kho ảnh sản phẩm <span>03</span></a>
+        <a href="#thuong-hieu">Thương hiệu <span>04</span></a>
         <a href="#chon-lop">Hướng dẫn chọn lốp <span>03</span></a>
         <a href="#cau-hoi-thuong-gap">Câu hỏi thường gặp <span>04</span></a>
       </nav>
+
+      <TireProductGrid base={base} />
 
       <section class="tire-catalog-panel content-panel" id="san-pham" data-tire-catalog data-catalog-url={base + 'assets/data/otota-tires.json'} data-page-size="12" data-brand-metadata={JSON.stringify(brandData.map((item) => ({ name: item.name, country: item.country, slug: item.slug })))} data-reveal aria-labelledby="tire-catalog-title">
         <div class="tire-section-heading">

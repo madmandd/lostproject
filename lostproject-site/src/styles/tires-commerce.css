@@ -1,0 +1,730 @@
+/* Ecommerce-style tire catalogue and product detail routes. Scoped to LOSTPROJECT tire pages. */
+.tire-page .ts-store {
+  max-width: 1320px;
+  margin: 26px auto 30px;
+  padding: clamp(20px, 2.8vw, 34px);
+  border: 1px solid #dce3e8;
+  border-radius: 16px;
+  background: #fff;
+  color: #17232e;
+  box-shadow: 0 8px 26px rgba(19, 34, 48, .045);
+}
+.tire-page .ts-store-heading,
+.tire-page .ts-detail-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+}
+.tire-page .ts-store-heading h2 {
+  margin: 7px 0 10px;
+  color: #17232e;
+  font-size: clamp(30px, 3.4vw, 45px);
+  line-height: 1.02;
+  letter-spacing: -.7px;
+  text-transform: none;
+}
+.tire-page .ts-store-heading h2 em {
+  color: #b52232;
+  font-style: normal;
+}
+.tire-page .ts-store-heading p:not(.eyebrow) {
+  max-width: 680px;
+  color: #566572;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.tire-page .ts-store-source {
+  flex: 0 0 auto;
+  padding: 9px 11px;
+  border: 1px solid #e0e5e9;
+  border-radius: 6px;
+  background: #f4f6f8;
+  color: #53616d;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+.tire-page .ts-store-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0;
+}
+.tire-page .ts-store-summary article {
+  display: flex;
+  min-height: 92px;
+  flex-direction: column;
+  justify-content: center;
+  padding: 14px 16px;
+  border: 1px solid #e2e8ec;
+  border-radius: 9px;
+  background: #f8fafb;
+}
+.tire-page .ts-store-summary article span {
+  color: #65737f;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+.tire-page .ts-store-summary article strong {
+  margin: 4px 0 2px;
+  color: #17232e;
+  font: 800 28px/1 "Barlow Condensed", sans-serif;
+}
+.tire-page .ts-store-summary article small {
+  color: #778590;
+  font-size: 9px;
+}
+.tire-page .ts-brand-strip {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  overflow-x: auto;
+  margin: 0 0 16px;
+  padding: 0 0 7px;
+  scrollbar-width: thin;
+}
+.tire-page .ts-brand-strip button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  min-height: 35px;
+  padding: 7px 11px;
+  border: 1px solid #dce3e8;
+  border-radius: 6px;
+  background: #fff;
+  color: #45535f;
+  font-size: 9px;
+  font-weight: 800;
+  transition: background .18s, color .18s, border-color .18s;
+}
+.tire-page .ts-brand-strip button span {
+  color: #87939d;
+  font-size: 8px;
+}
+.tire-page .ts-brand-strip button:hover,
+.tire-page .ts-brand-strip button.is-active,
+.tire-page .ts-brand-strip button[aria-pressed="true"] {
+  border-color: #b52232;
+  background: #b52232;
+  color: #fff;
+}
+.tire-page .ts-brand-strip button.is-active span,
+.tire-page .ts-brand-strip button[aria-pressed="true"] span {
+  color: rgba(255,255,255,.78);
+}
+.tire-page .ts-store-controls {
+  display: grid;
+  grid-template-columns: minmax(240px, 2fr) repeat(4, minmax(120px, 1fr)) auto;
+  align-items: end;
+  gap: 9px;
+  margin: 0 0 14px;
+  padding: 15px;
+  border: 1px solid #e2e8ec;
+  border-radius: 10px;
+  background: #f7f9fa;
+}
+.tire-page .ts-store-controls label {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+  color: #53616d;
+  font-size: 9px;
+  font-weight: 800;
+}
+.tire-page .ts-store-controls label span {
+  color: #566572;
+  font-size: 9px;
+}
+.tire-page .ts-store-controls input,
+.tire-page .ts-store-controls select {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  padding: 0 10px;
+  border: 1px solid #d4dde4;
+  border-radius: 6px;
+  outline: none;
+  background: #fff;
+  color: #17232e;
+  font: 500 10px "Be Vietnam Pro", sans-serif;
+}
+.tire-page .ts-store-controls input:focus,
+.tire-page .ts-store-controls select:focus {
+  border-color: #b52232;
+  box-shadow: 0 0 0 3px rgba(181,34,50,.1);
+}
+.tire-page .ts-store-controls input::placeholder { color: #8b969f; }
+.tire-page .ts-store-controls .ts-reset {
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #d6dee4;
+  border-radius: 6px;
+  background: #fff;
+  color: #495863;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .4px;
+}
+.tire-page .ts-store-controls .ts-reset:hover {
+  border-color: #b52232;
+  color: #a11f2e;
+}
+.tire-page .ts-store-results-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 0 0 13px;
+  padding: 12px 0;
+  border-top: 1px solid #e1e7eb;
+  border-bottom: 1px solid #e1e7eb;
+}
+.tire-page .ts-store-results-head p {
+  color: #263541;
+  font-size: 10px;
+  font-weight: 800;
+}
+.tire-page .ts-store-results-head span {
+  color: #7b8791;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .6px;
+}
+.tire-page .ts-store-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+}
+.tire-page .ts-product-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #dfe5ea;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 3px 13px rgba(18,32,45,.035);
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.tire-page .ts-product-card:hover {
+  transform: translateY(-3px);
+  border-color: #d6a2a9;
+  box-shadow: 0 11px 23px rgba(18,32,45,.085);
+}
+.tire-page .ts-product-media {
+  position: relative;
+  display: flex;
+  aspect-ratio: 1.42 / 1;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #f3f5f7;
+}
+.tire-page .ts-product-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform .3s ease;
+}
+.tire-page .ts-product-card:hover .ts-product-media img { transform: scale(1.035); }
+.tire-page .ts-photo-count,
+.tire-page .ts-review-flag {
+  position: absolute;
+  top: 9px;
+  z-index: 1;
+  padding: 5px 7px;
+  border-radius: 4px;
+  background: rgba(18,29,39,.88);
+  color: #fff;
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: .5px;
+}
+.tire-page .ts-photo-count { right: 9px; }
+.tire-page .ts-review-flag { left: 9px; background: #fff0f1; color: #a11f2e; }
+.tire-page .ts-product-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 12px;
+}
+.tire-page .ts-product-brand-row {
+  display: flex;
+  min-height: 22px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 7px;
+}
+.tire-page .ts-brand-badge {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 5px 8px;
+  border: 1px solid #e3d0d3;
+  border-radius: 4px;
+  background: #fff5f6;
+  color: #a11f2e;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+}
+.tire-page .ts-brand-bridgestone { border-color: #ead0d2; background: #fff4f4; color: #a51e2e; }
+.tire-page .ts-brand-michelin { border-color: #d4ddea; background: #f2f6fb; color: #174a83; }
+.tire-page .ts-brand-kumho { border-color: #d8dfe8; background: #f2f5f8; color: #263f66; }
+.tire-page .ts-brand-yokohama { border-color: #e6d4d0; background: #fff6f2; color: #9a3825; }
+.tire-page .ts-brand-goodyear { border-color: #ded9be; background: #faf8e9; color: #6f5c16; }
+.tire-page .ts-brand-bfgoodrich { border-color: #d1d8dc; background: #f2f5f6; color: #2d3c46; }
+.tire-page .ts-brand-marshal { border-color: #ded7ca; background: #f8f5ee; color: #6b5737; }
+.tire-page .ts-product-reference {
+  color: #8a959e;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: .35px;
+}
+.tire-page .ts-product-card h3 {
+  min-height: 44px;
+  margin: 0 0 8px;
+  color: #17232e;
+  font: 700 12px/1.55 "Be Vietnam Pro", sans-serif;
+  text-transform: none;
+}
+.tire-page .ts-product-card h3 a { color: inherit; }
+.tire-page .ts-product-card h3 a:hover { color: #a11f2e; }
+.tire-page .ts-product-specs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin: 0 0 11px;
+}
+.tire-page .ts-product-specs strong {
+  padding: 5px 7px;
+  border-radius: 4px;
+  background: #17232e;
+  color: #fff;
+  font-size: 9px;
+  letter-spacing: .15px;
+}
+.tire-page .ts-product-specs span {
+  padding: 4px 6px;
+  border: 1px solid #e2e7eb;
+  border-radius: 4px;
+  background: #f7f9fa;
+  color: #52616d;
+  font-size: 8px;
+}
+.tire-page .ts-product-commerce {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding: 10px 0;
+  border-top: 1px solid #edf0f2;
+}
+.tire-page .ts-product-commerce>div { display: flex; flex-direction: column; gap: 3px; }
+.tire-page .ts-product-commerce strong {
+  color: #a11f2e;
+  font: 800 15px/1.15 "Barlow Condensed", sans-serif;
+}
+.tire-page .ts-product-commerce small {
+  color: #7b8791;
+  font-size: 7px;
+}
+.tire-page .ts-image-count-label {
+  flex: 0 0 auto;
+  padding: 5px 6px;
+  border: 1px solid #e3e8ec;
+  border-radius: 4px;
+  color: #66747f;
+  font-size: 7px;
+  font-weight: 800;
+}
+.tire-page .ts-product-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: 9px;
+  border-top: 1px solid #e6ebee;
+}
+.tire-page .ts-detail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 33px;
+  padding: 0 9px;
+  border-radius: 5px;
+  background: #b52232;
+  color: #fff;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .4px;
+}
+.tire-page .ts-detail-link:hover { background: #8e1c29; }
+.tire-page .ts-detail-link span { font-size: 11px; }
+.tire-page .ts-price-link,
+.tire-page .ts-no-price-link {
+  color: #65737e;
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: .25px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tire-page .ts-price-link:hover { color: #a11f2e; }
+.tire-page .ts-product-sku {
+  margin-top: 8px;
+  color: #929ca4;
+  font-size: 7px;
+  letter-spacing: .35px;
+}
+.tire-page .ts-store-empty {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 36px 20px;
+  border: 1px dashed #cfd8df;
+  border-radius: 8px;
+  text-align: center;
+}
+.tire-page .ts-store-empty[hidden] { display: none; }
+.tire-page .ts-store-empty strong { color: #253440; font-size: 13px; }
+.tire-page .ts-store-empty span { color: #6d7a84; font-size: 10px; }
+.tire-page .ts-store-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+.tire-page .ts-store-pagination[hidden] { display: none; }
+.tire-page .ts-store-pagination button {
+  min-height: 37px;
+  padding: 0 12px;
+  border: 1px solid #d8e0e5;
+  border-radius: 5px;
+  background: #fff;
+  color: #31414e;
+  font-size: 9px;
+  font-weight: 800;
+}
+.tire-page .ts-store-pagination button:disabled { opacity: .4; cursor: not-allowed; }
+.tire-page .ts-store-pagination span { color: #566572; font-size: 9px; font-weight: 800; }
+.tire-page .ts-store-data-note {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-left: 3px solid #b52232;
+  background: #f7f8f9;
+}
+.tire-page .ts-store-data-note strong { color: #263541; font-size: 10px; }
+.tire-page .ts-store-data-note p {
+  margin: 5px 0 0;
+  color: #65737e;
+  font-size: 9px;
+  line-height: 1.8;
+}
+.tire-page .ts-store-data-note a { color: #a11f2e; font-weight: 800; text-decoration: underline; }
+.tire-page .ts-store-disclaimer,
+.tire-page .ts-detail-disclaimer {
+  margin-top: 12px;
+  color: #7b8791;
+  font-size: 8px;
+  line-height: 1.8;
+}
+.tire-page .ts-detail-page {
+  max-width: 1320px;
+}
+.tire-page.ts-detail-page {
+  max-width: none;
+  padding-top: 25px;
+}
+.tire-page .ts-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  max-width: 1320px;
+  margin: 0 auto 18px;
+  color: #7b8791;
+  font-size: 9px;
+}
+.tire-page .ts-breadcrumbs a { color: #55636e; }
+.tire-page .ts-breadcrumbs a:hover { color: #a11f2e; }
+.tire-page .ts-detail-heading {
+  max-width: 1320px;
+  align-items: flex-start;
+  margin: 0 auto 23px;
+  padding: 20px 0 18px;
+  border-bottom: 1px solid #dce3e8;
+}
+.tire-page .ts-detail-heading h1 {
+  max-width: 870px;
+  margin: 9px 0;
+  color: #17232e;
+  font-size: clamp(29px, 3.5vw, 44px);
+  line-height: 1.08;
+  letter-spacing: -.5px;
+  text-transform: none;
+}
+.tire-page .ts-detail-subtitle { color: #64727d; font-size: 10px; line-height: 1.7; }
+.tire-page .ts-detail-id {
+  display: flex;
+  min-width: 170px;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 14px;
+  border: 1px solid #dce3e8;
+  border-radius: 7px;
+  background: #fff;
+}
+.tire-page .ts-detail-id span { color: #85919b; font-size: 7px; font-weight: 900; letter-spacing: .7px; }
+.tire-page .ts-detail-id strong { color: #263541; font-size: 11px; overflow-wrap: anywhere; }
+.tire-page .ts-detail-id em { color: #a11f2e; font-size: 7px; font-style: normal; font-weight: 900; }
+.tire-page .ts-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, .8fr);
+  gap: 22px;
+  max-width: 1320px;
+  margin: 0 auto 25px;
+  align-items: start;
+}
+.tire-page .ts-detail-gallery-panel {
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid #dce3e8;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 7px 23px rgba(18,32,45,.035);
+}
+.tire-page .ts-gallery-main {
+  position: relative;
+  display: flex;
+  min-height: 390px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #f2f4f6;
+}
+.tire-page .ts-gallery-main>a { position: relative; display: flex; width: 100%; height: 100%; min-height: 390px; align-items: center; justify-content: center; }
+.tire-page .ts-gallery-main img { width: 100%; height: 100%; max-height: 570px; object-fit: contain; mix-blend-mode: multiply; }
+.tire-page .ts-gallery-main>a>span {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 7px 9px;
+  border-radius: 4px;
+  background: rgba(17,27,36,.82);
+  color: #fff;
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: .5px;
+}
+.tire-page .ts-gallery-total {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  background: rgba(17,27,36,.86);
+  color: #fff;
+  font-size: 8px;
+  font-weight: 900;
+}
+.tire-page .ts-gallery-thumbs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.tire-page .ts-gallery-thumb {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  padding: 3px;
+  border: 1px solid #dce3e8;
+  border-radius: 5px;
+  background: #f3f5f7;
+}
+.tire-page .ts-gallery-thumb img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
+.tire-page .ts-gallery-thumb span {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  padding: 2px 4px;
+  border-radius: 3px;
+  background: rgba(17,27,36,.75);
+  color: #fff;
+  font-size: 7px;
+}
+.tire-page .ts-gallery-thumb.is-active,
+.tire-page .ts-gallery-thumb[aria-pressed="true"] { border: 2px solid #b52232; padding: 2px; }
+.tire-page .ts-gallery-note { margin: 12px 0 0; color: #778590; font-size: 8px; line-height: 1.8; }
+.tire-page .ts-detail-purchase {
+  position: sticky;
+  top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.tire-page .ts-price-box,
+.tire-page .ts-price-source-box,
+.tire-page .ts-fitment-warning {
+  padding: 19px;
+  border: 1px solid #dce3e8;
+  border-radius: 9px;
+  background: #fff;
+}
+.tire-page .ts-price-box>strong {
+  display: block;
+  margin: 9px 0 6px;
+  color: #a11f2e;
+  font: 800 27px/1.15 "Barlow Condensed", sans-serif;
+}
+.tire-page .ts-price-box>p,
+.tire-page .ts-price-source-box>p,
+.tire-page .ts-fitment-warning>p {
+  color: #64727d;
+  font-size: 9px;
+  line-height: 1.8;
+}
+.tire-page .ts-stock-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 11px;
+  padding: 7px 9px;
+  border-radius: 4px;
+  background: #f0f2f4;
+  color: #5d6b76;
+  font-size: 8px;
+  font-weight: 800;
+}
+.tire-page .ts-stock-state span { width: 6px; height: 6px; border-radius: 50%; background: #9aa4ac; }
+.tire-page .ts-price-source-box { border-color: #e6d1d4; background: #fffafb; }
+.tire-page .ts-price-source-box.is-unavailable { border-color: #dce3e8; background: #f8fafb; }
+.tire-page .ts-price-source-box>strong { display: block; margin-bottom: 6px; color: #263541; font-size: 11px; }
+.tire-page .ts-price-source-box>a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  margin: 12px 0 8px;
+  border-radius: 5px;
+  background: #b52232;
+  color: #fff;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .45px;
+}
+.tire-page .ts-price-source-box>a:hover { background: #8e1c29; }
+.tire-page .ts-price-source-box>small { color: #818d97; font-size: 7px; line-height: 1.6; }
+.tire-page .ts-fitment-warning { border-color: #eadfca; background: #fffdf8; }
+.tire-page .ts-fitment-warning strong { color: #72531d; font-size: 10px; }
+.tire-page .ts-back-to-store {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  border: 1px solid #cfd8df;
+  border-radius: 5px;
+  background: #fff;
+  color: #253440;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .4px;
+}
+.tire-page .ts-brand-official { color: #64727d; font-size: 8px; text-align: center; text-decoration: underline; }
+.tire-page .ts-detail-specs {
+  max-width: 1320px;
+  margin: 26px auto;
+  padding: clamp(20px, 2.6vw, 32px);
+}
+.tire-page .ts-detail-specs header { margin-bottom: 17px; }
+.tire-page .ts-detail-specs h2,
+.tire-page .ts-related h2 { margin: 6px 0; color: #17232e; font-size: clamp(24px, 2.4vw, 33px); text-transform: none; }
+.tire-page .ts-detail-specs header>p:last-child,
+.tire-page .ts-related header>p:last-child { color: #66747f; font-size: 9px; line-height: 1.7; }
+.tire-page .ts-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.tire-page .ts-spec-grid article {
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #e1e7eb;
+  border-radius: 6px;
+  background: #f8fafb;
+}
+.tire-page .ts-spec-grid article span { display: block; margin-bottom: 6px; color: #7d8993; font-size: 7px; font-weight: 900; letter-spacing: .45px; }
+.tire-page .ts-spec-grid article strong { display: block; color: #263541; font-size: 11px; overflow-wrap: anywhere; }
+.tire-page .ts-review-notes { margin-top: 15px; padding: 13px 15px; border-left: 3px solid #b52232; background: #fff7f8; color: #75515a; }
+.tire-page .ts-review-notes strong { font-size: 10px; }
+.tire-page .ts-review-notes ul { margin: 7px 0 0 16px; padding: 0; font-size: 8px; line-height: 1.8; }
+.tire-page .ts-related { max-width: 1320px; margin: 32px auto; }
+.tire-page .ts-related>header { margin-bottom: 15px; }
+.tire-page .ts-related-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tire-page .ts-detail-disclaimer { max-width: 1320px; margin: 26px auto; padding-top: 14px; border-top: 1px solid #dce3e8; }
+
+@media (max-width: 1180px) {
+  .tire-page .ts-store-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tire-page .ts-store-controls .ts-store-search { grid-column: span 2; }
+  .tire-page .ts-store-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tire-page .ts-related-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 850px) {
+  .tire-page .ts-store-heading,
+  .tire-page .ts-detail-heading { align-items: flex-start; flex-direction: column; }
+  .tire-page .ts-detail-layout { grid-template-columns: minmax(0, 1fr); }
+  .tire-page .ts-detail-purchase { position: static; }
+  .tire-page .ts-store-grid,
+  .tire-page .ts-related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tire-page .ts-detail-id { min-width: 0; }
+  .tire-page .ts-gallery-main,
+  .tire-page .ts-gallery-main>a { min-height: 330px; }
+}
+@media (max-width: 620px) {
+  .tire-page .ts-store { padding: 18px 13px; }
+  .tire-page .ts-store-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+  .tire-page .ts-store-summary article { min-height: 78px; padding: 10px 11px; }
+  .tire-page .ts-store-summary article strong { font-size: 25px; }
+  .tire-page .ts-store-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 11px; }
+  .tire-page .ts-store-controls .ts-store-search { grid-column: span 2; }
+  .tire-page .ts-store-controls .ts-reset { grid-column: span 2; }
+  .tire-page .ts-store-results-head { align-items: flex-start; flex-direction: column; gap: 5px; }
+  .tire-page .ts-store-grid,
+  .tire-page .ts-related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .tire-page .ts-product-body { padding: 9px; }
+  .tire-page .ts-product-reference { display: none; }
+  .tire-page .ts-product-card h3 { min-height: 55px; font-size: 10px; line-height: 1.45; }
+  .tire-page .ts-product-specs { gap: 4px; }
+  .tire-page .ts-product-specs strong { font-size: 8px; }
+  .tire-page .ts-product-specs span { padding: 4px; font-size: 7px; }
+  .tire-page .ts-product-commerce strong { font-size: 13px; }
+  .tire-page .ts-product-commerce small { font-size: 6px; }
+  .tire-page .ts-image-count-label { display: none; }
+  .tire-page .ts-product-actions { gap: 6px; }
+  .tire-page .ts-detail-link { min-height: 31px; padding: 0 7px; font-size: 7px; }
+  .tire-page .ts-price-link,
+  .tire-page .ts-no-price-link { font-size: 6px; }
+  .tire-page .ts-breadcrumbs { font-size: 8px; }
+  .tire-page .ts-detail-heading h1 { font-size: 29px; }
+  .tire-page .ts-gallery-main,
+  .tire-page .ts-gallery-main>a { min-height: 250px; }
+  .tire-page .ts-gallery-thumbs { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .tire-page .ts-detail-gallery-panel { padding: 10px; }
+  .tire-page .ts-price-box,
+  .tire-page .ts-price-source-box,
+  .tire-page .ts-fitment-warning { padding: 15px; }
+  .tire-page .ts-spec-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
