@@ -277,20 +277,27 @@ const tireRatingTablesValid = tireTechnicalReference.loadIndexKg['0'] === 45 &&
   tireTechnicalReference.loadIndexKg['126'] === 1700 &&
   tireTechnicalReference.speedSymbolKmh['V'] === 240 &&
   tireTechnicalReference.speedSymbolKmh['Y'] === 300;
-const tireTechnicalPageValid = tireSocialPage.includes('825 kg/lốp') &&
-  tireSocialPage.includes('V · 240 km/h') &&
-  tireSocialPage.includes('Radial (bố tỏa tròn)') &&
-  tireSocialPage.includes('Tubeless') &&
-  tireSocialPage.includes('Công nghệ được công bố cho Bridgestone Ecopia H/L001') &&
-  tireSocialPage.includes('Nano Pro-Tech') &&
-  tireTechnicalReference.loadIndexKg['101'] === 825 &&
-  tireTechnicalReference.speedSymbolKmh['V'] === 240;
+const tireTechnicalPageChecks = {
+  load: tireSocialPage.includes('825 kg/lốp'),
+  speed: tireSocialPage.includes('V · 240 km/h'),
+  radial: tireSocialPage.includes('Radial (bố tỏa tròn)'),
+  tubeless: tireSocialPage.includes('Tubeless'),
+  technologyTitle: tireSocialPage.includes('Công nghệ được công bố cho Bridgestone Ecopia H/L001'),
+  nanoProTech: tireSocialPage.includes('Nano Pro-Tech'),
+  liTable: tireTechnicalReference.loadIndexKg['101'] === 825,
+  siTable: tireTechnicalReference.speedSymbolKmh['V'] === 240,
+};
+const tireTechnicalPageValid = Object.values(tireTechnicalPageChecks).every(Boolean);
 const tireTechnicalGenerator = fs.readFileSync(path.resolve('scripts/build-tire-social-previews.py'), 'utf8');
-const tireSocialCardTechnicalValid = tireTechnicalGenerator.includes('TẢI ĐƠN') &&
-  tireTechnicalGenerator.includes('CẤP TỐC ĐỘ (SI)') &&
-  tireTechnicalGenerator.includes('CÔNG NGHỆ / ĐẶC TRƯNG') &&
-  tireTechnicalGenerator.includes('capacity_for_load_index') &&
-  tireTechnicalGenerator.includes('speed_for_symbol');
+const tireSocialCardChecks = {
+  load: tireTechnicalGenerator.includes('TẢI ĐƠN'),
+  speed: tireTechnicalGenerator.includes('CẤP TỐC ĐỘ (SI)'),
+  technology: tireTechnicalGenerator.includes('CÔNG NGHỆ / ĐẶC TRƯNG'),
+  loadLookup: tireTechnicalGenerator.includes('capacity_for_load_index'),
+  speedLookup: tireTechnicalGenerator.includes('speed_for_symbol'),
+  highlightField: tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' && profile.tokens.includes('EHL1') && profile.cardHighlights?.length > 0),
+};
+const tireSocialCardTechnicalValid = Object.values(tireSocialCardChecks).every(Boolean);
 const auditedGalleryBlocks = [
   'kumho-kuh2267913-c9fe82bc',
   'michelin-mcl384716-eff085af',
@@ -393,5 +400,16 @@ const checks=[
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
 const failed=checks.filter(([,passed])=>!passed);
-if(failed.length){console.error('Build checks failed:',failed.map(([name])=>name));if(canonicalMissing.length)console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));console.error('Sitemap URLs:',sitemapCount);process.exit(1);}
+if(failed.length){
+  console.error('Build checks failed:',failed.map(([name])=>name));
+  if(!tireTechnicalPageValid) console.error('BST000169 technical page subchecks:', tireTechnicalPageChecks);
+  if(!tireSocialCardTechnicalValid) console.error('Tire social card technical subchecks:', tireSocialCardChecks);
+  if(!tireTechnologyScopeValid) console.error('Technology scope subchecks: inspect exact-size gate and source profile.');
+  if(!tireTechnologyScopeValid) console.error('Technology profile count:', tireTechnicalReference.profiles.length);
+  if(!tireStructuredDataValid) console.error('BST000169 Product JSON-LD properties:', Object.fromEntries(tireJsonLdProperties));
+  if(!technologyProfilesValid) console.error('Manufacturer technology profile library failed structure/source/token validation.');
+  if(canonicalMissing.length) console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));
+  console.error('Sitemap URLs:',sitemapCount);
+  process.exit(1);
+}
 console.log(`Build verification passed: ${required.length} required files, ${publishedSourceCount} published articles with unique photographic collages and social previews, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs, ${checks.length} checks and zero broken internal links.`);
