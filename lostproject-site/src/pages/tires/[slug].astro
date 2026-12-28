@@ -116,6 +116,8 @@ const productIdentity = [product.name, product.sku, product.id].filter(Boolean).
 const technologyProfile = technicalReference.profiles.find((profile) =>
   profile.brandId === product.brand_id && profile.tokens.some((token) => productIdentity.includes(token))
 );
+const verifiedSkuFacts = technologyProfile?.verifiedSkus?.[String(product.sku || '').toUpperCase()] ?? {};
+const tubelessConfirmed = product.tubeless === true || (product.tubeless == null && verifiedSkuFacts.tubeless === true);
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
 const productSocialImage = base + 'assets/images/tires/social/' + product.id + '.jpg';
 const specSummary = [
@@ -124,7 +126,7 @@ const specSummary = [
   primaryLoadCapacityKg ? 'Tải tối đa ' + loadCapacityLabel : '',
   speedLabel !== 'Chưa quy đổi được từ SI' ? 'Cấp tốc độ ' + speedLabel : '',
   constructionLabel !== 'Chưa xác định' ? constructionLabel : '',
-  product.tubeless === true ? 'Tubeless' : '',
+  tubelessConfirmed ? 'Tubeless' : '',
   product.xl === true ? 'XL / Extra Load' : '',
   product.run_flat === true ? 'Run-flat' : '',
   technologyProfile?.badge || '',
@@ -140,7 +142,7 @@ const additionalProperties = [
   { '@type': 'PropertyValue', name: 'Ký hiệu tốc độ', value: speedLabel !== 'Chưa quy đổi được từ SI' ? speedLabel : undefined },
   { '@type': 'PropertyValue', name: 'Kết cấu lốp', value: constructionLabel },
   { '@type': 'PropertyValue', name: 'Đường kính mâm', value: product.rim_diameter_in ? 'R' + product.rim_diameter_in : 'Chưa xác định' },
-  { '@type': 'PropertyValue', name: 'Không săm', value: product.tubeless === true ? 'Tubeless' : undefined },
+  { '@type': 'PropertyValue', name: 'Không săm', value: tubelessConfirmed ? 'Tubeless' : undefined },
   { '@type': 'PropertyValue', name: 'Công nghệ dòng sản phẩm', value: technologyProfile?.summary },
 ].filter((property) => property.value && property.value !== 'Chưa xác định');
 const jsonLd = {
@@ -265,7 +267,7 @@ const jsonLd = {
         <article><span>ĐƯỜNG KÍNH MÂM</span><strong>{product.rim_diameter_in ? 'R' + product.rim_diameter_in : 'Chưa xác định'}</strong></article>
         <article><span>XL / EXTRA LOAD</span><strong>{product.xl === true ? 'Có ghi nhận' : product.xl === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
         <article><span>RUN-FLAT</span><strong>{product.run_flat === true ? 'Có ghi nhận' : product.run_flat === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
-        <article><span>TUBELESS</span><strong>{product.tubeless === true ? 'Có ghi nhận' : product.tubeless === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
+        <article><span>TUBELESS</span><strong>{tubelessConfirmed ? 'Có xác nhận' : product.tubeless === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
         <article><span>PLY RATING</span><strong>{product.ply_rating || 'Chưa xác định'}</strong></article>
         <article><span>SKU</span><strong>{product.sku || 'Chưa có mã SKU'}</strong></article>
         <article><span>SỐ ẢNH</span><strong>{images.length} ảnh WebP</strong></article>
