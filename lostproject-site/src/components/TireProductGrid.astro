@@ -259,7 +259,7 @@ const summary = library.summary;
           : product.priceMatched
             ? 'Nguồn chưa nêu tồn kho'
             : 'Chưa ghép được nguồn giá';
-      commerce.append(el('span', 'ts-image-count-label', stockLabel));
+      commerce.append(el('span', 'ts-price-stock-label', stockLabel));
       body.append(commerce);
 
       const actions = el('div', 'ts-product-actions');
