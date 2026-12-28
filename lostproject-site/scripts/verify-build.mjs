@@ -329,13 +329,17 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
     tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
   ) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
-    profile.tokens.includes('PRIMACY SUV') && profile.requiredIdentityStrings?.includes('SUV+')) &&
+    profile.tokens.includes('PRIMACY SUV+') && profile.requiredIdentityStrings?.includes('SUV+')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('PRIMACY SUV') && !profile.requiredIdentityStrings?.includes('SUV+') &&
+    profile.engineeringBreakdown?.some(item => item.title.includes('FlexMax 2.0')) &&
+    profile.testEvidence?.some(test => test.organization.includes('CATARC') && test.year === 2015)) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('D400 RUNFLAT') && profile.requiredIdentityStrings?.includes('RUNFLAT'));
 const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
 );
-const deepTireResearchValid = deepTireResearchProfiles.length >= 29 &&
+const deepTireResearchValid = deepTireResearchProfiles.length >= 30 &&
   deepTireResearchProfiles.every(profile =>
     profile.designIntent && profile.segment &&
     Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
