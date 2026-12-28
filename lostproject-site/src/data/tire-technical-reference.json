@@ -4388,11 +4388,6 @@
           "supports": "Brochure của Michelin nêu rõ FlexMax 2.0, StabiliGrip, EvenPeak, CushionGuard và các kết quả so sánh của Primacy SUV đời đầu."
         },
         {
-          "label": "Michelin Cambodia — 2018 product lineup leaflet, Primacy SUV (page 14)",
-          "url": "https://dgaddcosprod.blob.core.windows.net/b2c-experience-production/attachments/cjes66f550puy0hpes7sxrix4-michelin-cambodia-products-2018.pdf#page=14",
-          "supports": "Tài liệu khu vực Michelin tái xác nhận SUV on-road positioning, FlexMax 2.0, StabiliGrip, CushionGuard, EvenPeak và claims 2.3 m wet/3.8 m dry/10% wet holding."
-        },
-        {
           "label": "AutoPro — Michelin Việt Nam launches Primacy SUV (6 January 2016)",
           "url": "https://autopro.com.vn/trong-nuoc/michelin-ra-mat-lop-danh-rieng-cho-xe-suv-20160106112913347.chn",
           "supports": "Nguồn báo chí Việt Nam ghi nhận buổi ra mắt sản phẩm, 4 technology names and explanations in Vietnamese; used as regional launch corroboration, not as an independent test."
@@ -4401,6 +4396,16 @@
           "label": "Michelin / authorized tyre dealer — Primacy SUV specifications and CATARC test details",
           "url": "https://lopxe.net/primacy-suv",
           "supports": "Đối chiếu size tables and CATARC setup for the legacy model; used as secondary catalogue reference, not as an independent laboratory report."
+        },
+        {
+          "label": "AutoXemay — Michelin Việt Nam ra mắt lốp Primacy SUV",
+          "url": "https://www.otoxemay.vn/tin-moi/michelin-viet-nam-ra-mat-lop-dac-tri-cho-xe-suv",
+          "supports": "Nguồn báo chí Việt Nam giải thích FlexMax 2.0, StabiliGrip, high sipe density và EvenPeak từ buổi ra mắt; dùng làm corroboration, không là nguồn test độc lập."
+        },
+        {
+          "label": "AutoBuzz Malaysia — Michelin Primacy SUV launch and four technologies",
+          "url": "https://autobuzz.my/2015/10/06/michelin-malaysia-launches-primacy-suv-tyres-prices-start-from-rm440/",
+          "supports": "Nguồn báo chí khu vực ghi nhận FlexMax 2.0, StabiliGrip, EvenPeak, CushionGuard và mục tiêu on-road; các claims thử nghiệm được coi là hãng công bố."
         }
       ],
       "testEvidence": [
