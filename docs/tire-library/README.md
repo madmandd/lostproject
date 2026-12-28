@@ -60,12 +60,19 @@ Do not put R2 API keys or secrets into this repository. The website only fetches
 
 The bucket CORS rule permits GET/HEAD from `https://madmandd.github.io`. The current `r2.dev` public URL is suitable for development; use a custom domain before production hardening.
 
-## Price lookup: what is and is not known
+## Supplier price enrichment
 
-- The 924 imported records have **0 verified selling prices** and no supplied stock quantities. Their product-level `price` remains `null`; stock remains `not_provided`.
-- The separate OTOTA snapshot currently in LOSTPROJECT contains 767 listings, 760 with a published price, covering Bridgestone, Kumho and Michelin. That feed has no SKU field and has not been automatically joined to these 924 imported records.
-- The new page provides a prefilled OTOTA search by brand and full tyre size for those three brands. The user must compare exact model, load index and speed symbol, then open the OTOTA product page to verify the price. This is a candidate lookup, not an automatic match.
-- The present OTOTA snapshot contains no price listings for BFGoodrich, Goodyear, Marshal or Yokohama. Do not imply price coverage for those brands.
+The R2 library remains the authoritative source for product identity, source-folder provenance and the multi-image gallery. The OTOTA snapshot is a separate supplier-data source used to enrich those R2 product records at build time; the source records are not overwritten and no supplier values are fabricated.
+
+- The 924 imported R2 records still have **0 source-provided prices** in their raw dataset; their original `price` fields remain `null` and raw stock fields remain `not_provided`.
+- The OTOTA snapshot contains 767 listings, 760 with a published price, covering Bridgestone, Kumho and Michelin. The snapshot has no SKU field.
+- Price matching is performed by `lostproject-site/src/data/otota-price-lookup.ts` using exact normalized brand, model/name, tyre size (including construction and rim diameter), load index and speed symbol.
+- A supplier record is attached only when the complete key resolves to **exactly one** OTOTA listing. Missing model/LI/SI data, no candidate, or multiple candidates result in no price assignment. Matching by size alone is explicitly prohibited.
+- Product cards on `/tires/` and their R2-backed detail pages show the matched supplier price, source link, source stock label and snapshot date. Unmatched products remain visible with their image set but without a supplier price.
+- The OTOTA snapshot currently contains no listings for BFGoodrich, Goodyear, Marshal or Yokohama. Those brands must remain unpriced unless a new supplier source is added.
+- The visible standalone OTOTA price catalogue was removed from `/tires/`; its JSON snapshot remains in `lostproject-site/public/assets/data/otota-tires.json` as an input to the matching layer.
+
+The displayed price and stock state are a dated supplier snapshot, not live inventory. Readers must confirm current price, availability and product variant with the supplier before purchase.
 
 ## Data quality and limitations
 
@@ -76,6 +83,9 @@ The bucket CORS rule permits GET/HEAD from `https://madmandd.github.io`. The cur
 - The first image in each product folder is a deterministic display candidate, not a visually approved cover.
 - Do not present this reference dataset as an offer for sale, live inventory, fitment guarantee or ranking of tyre brands.
 
-## Separation from OTOTA
+## Dataset separation and route responsibilities
 
-The existing OTOTA dataset and catalogue on `/tires/` remain unchanged. This library is an independent reference dataset at `/tires/catalog/`. OTOTA prices are not merged into import records unless an exact product match is verified.
+- `/tires/` is the primary product discovery page: R2 product identities and galleries are the visible product cards; a unique exact match may enrich each card/detail page with OTOTA supplier data.
+- `/tires/catalog/` remains a technical/reference view of the R2 image library and its provenance.
+- OTOTA is not rendered as a separate competing product grid on `/tires/`. Its snapshot is retained as a price/stock lookup input only.
+- Supplier fields are kept distinct from R2 source fields. Do not write OTOTA prices into the imported R2 JSON unless a separately versioned enrichment artifact and provenance contract are introduced.
