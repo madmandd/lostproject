@@ -13,11 +13,24 @@ interface Props {
 
 const { base } = Astro.props;
 const library = await getTireLibrary();
+const brandMarks: Record<string, string> = {
+  michelin: 'M',
+  bridgestone: 'B',
+  kumho: 'K',
+  yokohama: 'Y',
+  goodyear: 'G',
+  bfgoodrich: 'BF',
+  marshal: 'MS',
+};
+const priceMatches = new Map(library.products.map((product) => [product.id, getOtotaPriceMatch(product)]));
+const hasSupplierPrice = (product: (typeof library.products)[number]) =>
+  Number(priceMatches.get(product.id)?.priceVnd ?? 0) > 0;
 const products = [...library.products].sort((a, b) =>
-  a.brand_name.localeCompare(b.brand_name, 'vi') || a.name.localeCompare(b.name, 'vi')
+  Number(hasSupplierPrice(b)) - Number(hasSupplierPrice(a)) ||
+  a.brand_name.localeCompare(b.brand_name, 'vi') ||
+  a.name.localeCompare(b.name, 'vi')
 );
-const priceMatches = new Map(products.map((product) => [product.id, getOtotaPriceMatch(product)]));
-const matchedPriceCount = [...priceMatches.values()].filter((match) => match?.priceVnd).length;
+const matchedPriceCount = [...priceMatches.values()].filter((match) => Number(match?.priceVnd ?? 0) > 0).length;
 const matchedRecordCount = [...priceMatches.values()].filter(Boolean).length;
 const index = products.map((product) => {
   const primary = product.images.find((image) => image.display_order === 1) ?? product.images[0];
@@ -33,6 +46,7 @@ const index = products.map((product) => {
     name: product.name,
     brandName: product.brand_name,
     brandId: product.brand_id,
+    brandMark: brandMarks[product.brand_id] ?? product.brand_name.slice(0, 2).toUpperCase(),
     sku: product.sku ?? '',
     tireSize: product.tire_size ?? '',
     width: product.width ?? '',
@@ -76,23 +90,25 @@ const summary = library.summary;
     <div>
       <p class="eyebrow">LOSTPROJECT / TIRE PRODUCT LIBRARY</p>
       <h2 id="ts-store-title">Danh mục lốp ô tô.<br /><em>Tìm theo đúng thông số.</em></h2>
-      <p>Khám phá bộ sưu tập sản phẩm theo thương hiệu, kích thước, chỉ số tải và tốc độ. Mỗi hồ sơ có trang chi tiết cùng bộ ảnh riêng để đối chiếu.</p>
+      <p>Tìm theo thương hiệu và thông số, xem bộ ảnh riêng của từng hồ sơ. Sản phẩm có giá nhà cung cấp được ưu tiên lên trước; hồ sơ chưa có giá nằm phía sau để bạn dễ phân biệt.</p>
     </div>
-    <span class="ts-store-source">R2 PRODUCT IMAGES · OTOTA PRICE SNAPSHOT</span>
+    <span class="ts-store-source"><span aria-hidden="true"></span> R2 IMAGE LIBRARY <i>+</i> SUPPLIER PRICES</span>
   </header>
 
   <div class="ts-store-summary" aria-label="Tổng quan bộ dữ liệu">
     <article><span>HỒ SƠ SẢN PHẨM</span><strong>{summary.product_count.toLocaleString('vi-VN')}</strong><small>Danh mục tham chiếu</small></article>
     <article><span>THƯƠNG HIỆU</span><strong>{summary.brand_count}</strong><small>Đã có trong bộ dữ liệu</small></article>
     <article><span>ẢNH SẢN PHẨM</span><strong>{summary.image_count.toLocaleString('vi-VN')}</strong><small>WebP phân phối qua R2</small></article>
-    <article><span>ĐÃ GHÉP GIÁ</span><strong>{matchedPriceCount}</strong><small>{matchedRecordCount} hồ sơ có đối chiếu duy nhất</small></article>
+    <article class="is-price-coverage"><span>SẢN PHẨM CÓ GIÁ</span><strong>{matchedPriceCount.toLocaleString('vi-VN')}</strong><small>{matchedRecordCount.toLocaleString('vi-VN')} hồ sơ đã ghép nguồn duy nhất</small></article>
   </div>
 
   <div class="ts-brand-strip" aria-label="Lọc theo thương hiệu">
     <button type="button" class="is-active" data-store-brand="all" aria-pressed="true">Tất cả hãng</button>
     {library.brands.map((brand) => (
       <button type="button" data-store-brand={brand.brand_id} aria-pressed="false">
-        {brand.name}<span>{brand.product_count}</span>
+        <span class="ts-brand-strip-mark" aria-hidden="true">{brandMarks[brand.brand_id] ?? brand.name.slice(0, 2).toUpperCase()}</span>
+        <span class="ts-brand-strip-name">{brand.name}</span>
+        <span class="ts-brand-strip-count">{brand.product_count}</span>
       </button>
     ))}
   </div>
@@ -120,6 +136,9 @@ const summary = library.summary;
     <label>
       <span>Sắp xếp</span>
       <select data-store-sort>
+        <option value="price-first" selected>Có giá nhà cung cấp trước</option>
+        <option value="price-asc">Giá thấp đến cao</option>
+        <option value="price-desc">Giá cao đến thấp</option>
         <option value="brand">Thương hiệu A–Z</option>
         <option value="name">Tên sản phẩm A–Z</option>
         <option value="photos">Nhiều ảnh nhất</option>
@@ -131,7 +150,7 @@ const summary = library.summary;
 
   <div class="ts-store-results-head">
     <p data-store-status aria-live="polite">{summary.product_count.toLocaleString('vi-VN')} sản phẩm tham chiếu</p>
-    <span>GIÁ NGUỒN THEO SNAPSHOT · KHÔNG PHẢI TỒN KHO REAL-TIME</span>
+    <span><b>{matchedPriceCount.toLocaleString('vi-VN')} SẢN PHẨM CÓ GIÁ</b> · ĐƯỢC ƯU TIÊN HIỂN THỊ</span>
   </div>
 
   <div class="ts-store-grid" data-store-grid aria-live="polite">
@@ -158,8 +177,8 @@ const summary = library.summary;
   </nav>
 
   <aside class="ts-store-data-note" role="note">
-    <strong>Giá và nguồn cung được ghép theo từng sản phẩm</strong>
-    <p>Giá chỉ được đưa vào hồ sơ ảnh khi thương hiệu, tên dòng/model, kích thước, chỉ số tải và ký hiệu tốc độ khớp duy nhất với một bản ghi OTOTA. Không ghép chỉ bằng kích thước; trường hợp thiếu hoặc mơ hồ sẽ không được tự gán giá. Giá và trạng thái nguồn phản ánh snapshot OTOTA ngày {new Date(library.price_lookup_sources[0]?.snapshot_at || '').toLocaleDateString('vi-VN')} và cần được nhà cung cấp xác nhận trước giao dịch.</p>
+    <strong>Danh mục được sắp xếp theo khả năng tra giá</strong>
+    <p>Sản phẩm có giá nhà cung cấp được xếp trước; các hồ sơ chưa có giá hoặc chưa thể ghép chính xác nằm phía sau. Mọi thay đổi bộ lọc và tiêu chí sắp xếp vẫn giữ quy tắc ưu tiên này. Giá và trạng thái nguồn phản ánh snapshot OTOTA ngày {new Date(library.price_lookup_sources[0]?.snapshot_at || '').toLocaleDateString('vi-VN')}, không phải tồn kho real-time.</p>
   </aside>
   <p class="ts-store-disclaimer">Đây là danh mục hồ sơ sản phẩm có bộ ảnh riêng. Giá và tình trạng cung cấp được dẫn từ nguồn OTOTA khi ghép chính xác; đây không phải tồn kho real-time và LOSTPROJECT không xử lý đơn hàng hoặc thanh toán.</p>
 
@@ -208,6 +227,7 @@ const summary = library.summary;
     const cardFor = (product) => {
       const card = el('article', 'ts-product-card');
       card.dataset.productId = product.id;
+      card.dataset.hasPrice = String(Number(product.priceVnd ?? 0) > 0);
 
       const media = el('a', 'ts-product-media');
       media.href = product.href;
@@ -221,12 +241,21 @@ const summary = library.summary;
         media.append(image);
       }
       media.append(el('span', 'ts-photo-count', product.imageCount + ' ẢNH'));
+      if (Number(product.priceVnd ?? 0) > 0) media.append(el('span', 'ts-price-flag', 'CÓ GIÁ NGUỒN'));
       if (product.reviewRequired) media.append(el('span', 'ts-review-flag', 'CẦN RÀ SOÁT'));
 
       const body = el('div', 'ts-product-body');
       const brandRow = el('div', 'ts-product-brand-row');
-      brandRow.append(el('span', 'ts-brand-badge ts-brand-' + product.brandId, product.brandName));
-      brandRow.append(el('span', 'ts-product-reference', product.priceMatched ? 'ĐÃ ĐỐI CHIẾU NGUỒN' : 'MẪU THAM CHIẾU'));
+      const brandBadge = el('span', 'ts-brand-badge ts-brand-' + product.brandId, product.brandName);
+      brandBadge.dataset.mark = product.brandMark;
+      brandRow.append(brandBadge);
+      const referenceLabel = product.priceVnd
+        ? 'CÓ GIÁ NGUỒN'
+        : product.priceMatched
+          ? 'KHỚP · CHƯA CÓ GIÁ'
+          : 'MẪU THAM CHIẾU';
+      const reference = el('span', 'ts-product-reference' + (product.priceVnd ? ' is-priced' : ''), referenceLabel);
+      brandRow.append(reference);
       body.append(brandRow);
 
       const heading = el('h3');
@@ -248,9 +277,9 @@ const summary = library.summary;
       price.append(el('strong', '', product.priceVnd
         ? new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND', maximumFractionDigits: 0 }).format(product.priceVnd)
         : product.priceMatched ? 'Nguồn chưa công bố giá' : 'Chưa có giá ghép chính xác'));
-      price.append(el('small', '', product.priceMatched
+      price.append(el('small', '', product.priceVnd
         ? 'Nguồn OTOTA · snapshot ' + new Date(product.priceSnapshotAt).toLocaleDateString('vi-VN')
-        : 'Không gán giá theo kích thước đơn thuần'));
+        : product.priceMatched ? 'Nguồn chưa công bố giá' : 'Không gán giá theo kích thước đơn thuần'));
       commerce.append(price);
       const stockLabel = product.priceStockStatus === 'in_stock'
         ? 'Nguồn ghi nhận còn hàng'
@@ -259,7 +288,12 @@ const summary = library.summary;
           : product.priceMatched
             ? 'Nguồn chưa nêu tồn kho'
             : 'Chưa ghép được nguồn giá';
-      commerce.append(el('span', 'ts-price-stock-label', stockLabel));
+      const stockClass = product.priceStockStatus === 'in_stock'
+        ? ' is-in-stock'
+        : product.priceStockStatus === 'out_of_stock'
+          ? ' is-out-of-stock'
+          : '';
+      commerce.append(el('span', 'ts-price-stock-label' + stockClass, stockLabel));
       body.append(commerce);
 
       const actions = el('div', 'ts-product-actions');
@@ -291,16 +325,22 @@ const summary = library.summary;
         if (rim.value && String(product.rimDiameter) !== rim.value) return false;
         return true;
       });
-      if (sort.value === 'name') found.sort((a, b) => a.name.localeCompare(b.name, 'vi'));
-      else if (sort.value === 'photos') found.sort((a, b) => Number(b.imageCount) - Number(a.imageCount));
-      else if (sort.value === 'size') found.sort((a, b) =>
-        (Number(a.width) || 0) - (Number(b.width) || 0) ||
-        (Number(a.rimDiameter) || 0) - (Number(b.rimDiameter) || 0) ||
-        a.brandName.localeCompare(b.brandName, 'vi')
-      );
-      else found.sort((a, b) =>
-        a.brandName.localeCompare(b.brandName, 'vi') || a.name.localeCompare(b.name, 'vi')
-      );
+      const hasPrice = (product) => Number(product.priceVnd ?? 0) > 0;
+      const byBrand = (a, b) => a.brandName.localeCompare(b.brandName, 'vi') || a.name.localeCompare(b.name, 'vi');
+      const bySelectedSort = (a, b) => {
+        if (sort.value === 'price-asc' && hasPrice(a) && hasPrice(b)) return Number(a.priceVnd) - Number(b.priceVnd) || byBrand(a, b);
+        if (sort.value === 'price-desc' && hasPrice(a) && hasPrice(b)) return Number(b.priceVnd) - Number(a.priceVnd) || byBrand(a, b);
+        if (sort.value === 'name') return a.name.localeCompare(b.name, 'vi');
+        if (sort.value === 'photos') return Number(b.imageCount) - Number(a.imageCount) || byBrand(a, b);
+        if (sort.value === 'size') {
+          return (Number(a.width) || 0) - (Number(b.width) || 0) ||
+            (Number(a.rimDiameter) || 0) - (Number(b.rimDiameter) || 0) ||
+            byBrand(a, b);
+        }
+        return byBrand(a, b);
+      };
+      // Price availability is always the primary sort, regardless of the selected secondary order.
+      found.sort((a, b) => Number(hasPrice(b)) - Number(hasPrice(a)) || bySelectedSort(a, b));
       return found;
     };
 
@@ -311,7 +351,7 @@ const summary = library.summary;
       if (brand.value) url.searchParams.set('brand', brand.value);
       if (width.value) url.searchParams.set('width', width.value);
       if (rim.value) url.searchParams.set('rim', rim.value);
-      if (sort.value !== 'brand') url.searchParams.set('sort', sort.value);
+      if (sort.value !== 'price-first') url.searchParams.set('sort', sort.value);
       if (page > 1) url.searchParams.set('page', String(page));
       window.history.replaceState(window.history.state, '', url.toString());
     };
@@ -327,7 +367,8 @@ const summary = library.summary;
       const pages = Math.max(1, Math.ceil(list.length / pageSize));
       page = Math.min(page, pages);
       grid.replaceChildren(...list.slice((page - 1) * pageSize, page * pageSize).map(cardFor));
-      status.textContent = fmt(list.length) + ' / ' + fmt(products.length) + ' sản phẩm phù hợp';
+      const pricedCount = list.filter((product) => Number(product.priceVnd ?? 0) > 0).length;
+      status.textContent = fmt(list.length) + ' / ' + fmt(products.length) + ' sản phẩm phù hợp · ' + fmt(pricedCount) + ' sản phẩm có giá';
       empty.hidden = list.length > 0;
       pagination.hidden = list.length <= pageSize;
       previous.disabled = page <= 1;
@@ -343,8 +384,8 @@ const summary = library.summary;
       brand.value = params.get('brand') || '';
       width.value = params.get('width') || '';
       rim.value = params.get('rim') || '';
-      const requestedSort = params.get('sort') || 'brand';
-      sort.value = ['brand', 'name', 'photos', 'size'].includes(requestedSort) ? requestedSort : 'brand';
+      const requestedSort = params.get('sort') || 'price-first';
+      sort.value = ['price-first', 'price-asc', 'price-desc', 'brand', 'name', 'photos', 'size'].includes(requestedSort) ? requestedSort : 'price-first';
       page = Math.max(1, Number.parseInt(params.get('page') || '1', 10) || 1);
     };
 
@@ -365,7 +406,7 @@ const summary = library.summary;
       brand.value = '';
       width.value = '';
       rim.value = '';
-      sort.value = 'brand';
+      sort.value = 'price-first';
       page = 1;
       render();
     });

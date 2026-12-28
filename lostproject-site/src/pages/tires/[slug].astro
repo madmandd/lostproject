@@ -65,6 +65,16 @@ const stockLabel = priceMatch?.stockStatus === 'in_stock'
     : priceMatch
       ? 'Nguồn chưa nêu tồn kho'
       : 'Chưa ghép được nguồn giá';
+const stockTone = priceMatch?.stockStatus === 'in_stock'
+  ? 'is-in-stock'
+  : priceMatch?.stockStatus === 'out_of_stock'
+    ? 'is-out-of-stock'
+    : '';
+const brandMarks: Record<string, string> = {
+  michelin: 'M', bridgestone: 'B', kumho: 'K', yokohama: 'Y',
+  goodyear: 'G', bfgoodrich: 'BF', marshal: 'MS',
+};
+const brandMark = brandMarks[product.brand_id] ?? product.brand_name.slice(0, 2).toUpperCase();
 const brandRecord = brands.find((item) => item.brand_id === product.brand_id);
 const loadIndex = [product.load_index, product.secondary_load_index]
   .filter((value) => value !== null && value !== undefined && value !== '');
@@ -108,7 +118,7 @@ const jsonLd = {
     <div class="ts-detail-heading">
       <div>
         <p class="eyebrow">TIRES / PRODUCT REFERENCE</p>
-        <span class={'ts-brand-badge ts-brand-' + product.brand_id}>{product.brand_name}</span>
+        <span class={'ts-brand-badge ts-brand-' + product.brand_id} data-mark={brandMark}>{product.brand_name}</span>
         <h1>{product.name}</h1>
         <p class="ts-detail-subtitle">Hồ sơ sản phẩm và bộ ảnh tham chiếu · {product.tire_size || 'Chưa xác định kích thước'}</p>
       </div>
@@ -157,7 +167,7 @@ const jsonLd = {
           <span class="eyebrow">GIÁ TỪ NHÀ CUNG CẤP</span>
           <strong>{priceMatch?.priceVnd ? formatPrice(priceMatch.priceVnd) : 'Chưa có giá ghép chính xác'}</strong>
           <p>{priceMatch ? 'Giá nhà cung cấp được ghép từ bản ghi OTOTA có cùng thương hiệu, model, kích thước, chỉ số tải và ký hiệu tốc độ.' : 'Chưa có bản ghi nguồn giá khớp duy nhất với đầy đủ thông tin sản phẩm. LOSTPROJECT không gán giá theo kích thước đơn thuần.'}</p>
-          <div class="ts-stock-state"><span></span> {stockLabel}</div>
+          <div class:list={['ts-stock-state', stockTone]}><span></span> {stockLabel}</div>
           {priceMatch?.productUrl && <a class="ts-detail-source-link" href={priceMatch.productUrl} target="_blank" rel="noopener noreferrer">MỞ SẢN PHẨM NGUỒN OTOTA ↗</a>}
           {priceMatch?.snapshotAt && <small>Snapshot giá: {new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN')}</small>}
         </div>

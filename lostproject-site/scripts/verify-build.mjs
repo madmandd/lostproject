@@ -263,6 +263,9 @@ const tireStoreSource=fs.readFileSync(path.resolve('src/components/TireProductGr
 const tireDetailSource=fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'),'utf8');
 const tirePriceLookupSource=fs.readFileSync(path.resolve('src/data/otota-price-lookup.ts'),'utf8');
 const tireStorePage=fs.readFileSync(path.join(root,'tires/index.html'),'utf8');
+const initialTirePriceFlags=[...tireStorePage.matchAll(/<article class="ts-product-card"[^>]*data-has-price="(true|false)"/g)].map((match)=>match[1]);
+const initialTirePriceOrderValid=initialTirePriceFlags.length>0&&!initialTirePriceFlags.some((flag,index)=>flag==='true'&&initialTirePriceFlags.slice(index+1).includes('false'));
+const tireCommerceCss=fs.readFileSync(path.resolve('src/styles/tires-commerce.css'),'utf8');
 const tireProductDirs=fs.readdirSync(path.join(root,'tires'),{withFileTypes:true}).filter((entry)=>entry.isDirectory()&&!['brands','catalog'].includes(entry.name));
 const tireSampleDetail=fs.readFileSync(path.join(root,'tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html'),'utf8');
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
@@ -291,6 +294,10 @@ const checks=[
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
  ['separate tire reference library page references v2 R2 data and remains non-commercial',tireLibraryPage.includes('data-tire-library')&&tireLibraryPage.includes('lostproject-tire-library-v2.json.gz')&&tireLibraryPage.includes('REFERENCE DATA')&&tireLibraryPage.includes('760 bản ghi có giá')],
  ['tire ecommerce catalogue joins OTOTA prices to R2 image products without rendering a second OTOTA grid',tireStoreSource.includes('data-tire-store')&&tireStoreSource.includes('getOtotaPriceMatch')&&tireStoreSource.includes('priceVnd')&&tireStoreSource.includes('Danh mục lốp ô tô')&&!tireStorePage.includes('data-tire-catalog')],
+ ['server-rendered tire product cards place priced products before unpriced products',initialTirePriceOrderValid],
+ ['browser sorting always keeps supplier-priced products ahead of unpriced products',tireStoreSource.includes("found.sort((a, b) => Number(hasPrice(b)) - Number(hasPrice(a)) || bySelectedSort(a, b))")&&tireStoreSource.includes('price-first')&&tireStoreSource.includes('price-asc')&&tireStoreSource.includes('price-desc')],
+ ['tire brand badges render monograms with distinct maker color systems',tireStoreSource.includes('brandMark')&&tireStorePage.includes('data-mark=')&&tireCommerceCss.includes('content: attr(data-mark)')&&['michelin','bridgestone','kumho','yokohama','goodyear','bfgoodrich','marshal'].every(brand=>tireCommerceCss.includes('.ts-brand-'+brand))],
+ ['tire catalogue keeps responsive storefront styling and reduced-motion support',tireCommerceCss.includes('@media (max-width: 620px)')&&tireCommerceCss.includes('@media (prefers-reduced-motion: reduce)')&&tireCommerceCss.includes('.ts-price-flag')],
  ['924 individual static tire detail pages render multi-image galleries and Product structured data',tireProductDirs.length===924&&tireSampleDetail.includes('data-tire-product-detail')&&tireSampleDetail.includes('data-gallery-thumb')&&tireSampleDetail.includes('"@type":"Product"')&&tireDetailSource.includes('getStaticPaths')],
  ['tire product details show supplier data only when matched and do not invent purchase or inventory claims',tireDetailSource.includes('getOtotaPriceMatch')&&tireDetailSource.includes('priceMatch?.priceVnd')&&tireSampleDetail.includes('Chưa có giá ghép chính xác')&&tireSampleDetail.includes('Chưa ghép được nguồn giá')&&!tireSampleDetail.includes('MUA NGAY')&&!tireSampleDetail.includes('Add to cart')],
  ['tire library preserves source folder, original image paths and exact R2 object keys',tireLibrarySource.includes('source_folder_path')&&tireLibrarySource.includes('source_original_relative_path')&&tireLibrarySource.includes('target_public_path')&&tireLibrarySource.includes('schema_version) !== 2')],
