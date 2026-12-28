@@ -63,7 +63,7 @@ const snapshotLabel = priceMatch?.snapshotAt
     </div>
     <div class="ts-product-commerce">
       <div>
-        <strong>{priceMatch?.priceVnd ? formatPrice(priceMatch.priceVnd) : 'Chưa có giá ghép chính xác'}</strong>
+        <strong>{priceMatch?.priceVnd ? formatPrice(priceMatch.priceVnd) : priceMatch ? 'Nguồn chưa công bố giá' : 'Chưa có giá ghép chính xác'}</strong>
         <small>{priceMatch ? 'Giá nguồn OTOTA · snapshot ' + snapshotLabel : 'Không gán giá theo kích thước đơn thuần'}</small>
       </div>
       <span class="ts-image-count-label">{stockLabel}</span>
