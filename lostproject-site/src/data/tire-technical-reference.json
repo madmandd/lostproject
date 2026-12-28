@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "loadIndexKg": {
+    "61": 257,
     "62": 265,
     "63": 272,
     "64": 280,
@@ -68,6 +69,17 @@
     "126": 1700
   },
   "speedSymbolKmh": {
+    "A1": 5,
+    "A2": 10,
+    "A3": 15,
+    "A4": 20,
+    "A5": 25,
+    "A6": 30,
+    "A7": 35,
+    "A8": 40,
+    "B": 50,
+    "C": 60,
+    "D": 65,
     "E": 70,
     "F": 80,
     "G": 90,
@@ -120,7 +132,15 @@
   ],
   "ratingReferences": [
     {
-      "label": "European Commission — cách đọc chỉ số tải và ký hiệu tốc độ lốp",
+      "label": "Hankook Tire Việt Nam — bảng chỉ số tải và ký hiệu tốc độ",
+      "url": "https://www.hankooktire.com/vn/vi/help-support/tire-guide/load-speed.html"
+    },
+    {
+      "label": "Goodyear — bảng ký hiệu tốc độ, điều kiện tải và áp suất vận hành",
+      "url": "https://comercial.goodyearca.com/en/Simbolo-de-Velocidad"
+    },
+    {
+      "label": "European Commission — cách đọc thông số lốp",
       "url": "https://energy-efficient-products.ec.europa.eu/product-list/tyres/how-read-tyre-parameters_en"
     },
     {
