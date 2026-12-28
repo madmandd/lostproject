@@ -139,7 +139,10 @@
           "sourceIndex": 1,
           "evidence": "SKU 235/55R19-EHL1-TL-T in the Bridgestone Vietnam retail catalogue; TL denotes tubeless."
         }
-      }
+      },
+      "exactTireSizes": [
+        "235/55R19"
+      ]
     }
   ],
   "ratingReferences": [
