@@ -41,8 +41,15 @@ SUBTLE = (115, 126, 138)
 # Known cross-SKU or wrong-size galleries from the 2026-12-28 source audit.
 # These IDs deliberately receive no product photo until their galleries are fixed.
 BLOCKED_PRODUCT_PHOTOS = {
+    # Confirmed high-confidence gallery mismatches from the 2026-12-28 audit.
     "kumho-kuh2267913-c9fe82bc",
     "michelin-mcl384716-eff085af",
+    # Suspected swapped TA51a / Solus gallery assignments; isolate pending review.
+    "kumho-kuh2285693-9dee48ca",
+    "kumho-kuh2285693-0ef011d6",
+    # Firestone records are ambiguously classified under the Bridgestone brand tree.
+    "bridgestone-bst000010-9f22f853",
+    "bridgestone-bst000040-67a4d25c",
 }
 FONT_BOLD = (
     "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
