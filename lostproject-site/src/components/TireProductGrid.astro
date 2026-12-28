@@ -226,7 +226,7 @@ const summary = library.summary;
       const body = el('div', 'ts-product-body');
       const brandRow = el('div', 'ts-product-brand-row');
       brandRow.append(el('span', 'ts-brand-badge ts-brand-' + product.brandId, product.brandName));
-      brandRow.append(el('span', 'ts-product-reference', 'MẪU THAM CHIẾU'));
+      brandRow.append(el('span', 'ts-product-reference', product.priceMatched ? 'ĐÃ ĐỐI CHIẾU NGUỒN' : 'MẪU THAM CHIẾU'));
       body.append(brandRow);
 
       const heading = el('h3');
@@ -247,7 +247,7 @@ const summary = library.summary;
       const price = el('div');
       price.append(el('strong', '', product.priceVnd
         ? new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND', maximumFractionDigits: 0 }).format(product.priceVnd)
-        : 'Chưa có giá ghép chính xác'));
+        : product.priceMatched ? 'Nguồn chưa công bố giá' : 'Chưa có giá ghép chính xác'));
       price.append(el('small', '', product.priceMatched
         ? 'Nguồn OTOTA · snapshot ' + new Date(product.priceSnapshotAt).toLocaleDateString('vi-VN')
         : 'Không gán giá theo kích thước đơn thuần'));
