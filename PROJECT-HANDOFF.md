@@ -543,3 +543,25 @@ Key safety rule for workshop content: exact torque, pressure, fill quantity, ser
 - Batch 6 PR #17 merged and deployed on `3f4f30d890d82d2094124d336bcd74dc486d4dc1`; PR CI [51832148241](https://github.com/madmandd/lostproject/actions/runs/51832148241), post-merge LOSTPROJECT CI [51832298808](https://github.com/madmandd/lostproject/actions/runs/51832298808), combined deployment [51832298869](https://github.com/madmandd/lostproject/actions/runs/51832298869) and GitHub Pages [51832297235](https://github.com/madmandd/lostproject/actions/runs/51832297235) all passed. Next working branch: `content/technical-depth-batch-7`.
 
 Use source-specific limits: Michelin, Continental and NHTSA rotation-mileage examples are not a universal Vietnam interval; AWD mismatch limits are vehicle-specific; EU external noise label is not cabin noise; acoustic-foam puncture repair is manufacturer/model-specific.
+
+
+## Operational update · 28 December 2026 — Google ownership verification and tire social previews
+
+A separate feature branch `feature/google-verification-product-social-preview` prepares LOSTPROJECT for Google Search Console URL-prefix verification and improves product-link sharing previews. Production `main` is not changed until PR review, CI and Pages deployment pass.
+
+### Google Search Console
+- `lostproject-site/src/layouts/SiteLayout.astro` includes the supplied HTML verification tag in the shared `<head>`: `zPqkdtQAnCudNmKTeI7jyfAGJVuhfWmzO4_Mu-qHxdc`.
+- The uploaded HTML verification file is copied unchanged to `lostproject-site/public/googlea6080f35eff25b09.html`; after deployment it must be reachable at `https://madmandd.github.io/lostproject/googlea6080f35eff25b09.html`.
+- The separate `google-site-verification=QY3CToziC7zsJepq-9yzF29T6v-9qPq9GyVnmK3_Ixw` string is DNS TXT format. It cannot be published from a GitHub repository; add it at the DNS provider only if Search Console is verifying a Domain property. Setup is documented in `docs/seo/google-search-console-verification.md`.
+
+### Product social preview
+- `lostproject-site/scripts/build-tire-social-previews.py` fetches the v2 R2 product metadata and creates 924 product-specific 1200×630 JPEG files under `public/assets/images/tires/social/{product-id}.jpg`.
+- Cards display brand/model, tire size, load index, speed symbol, rim diameter, SKU and available construction flags. The page's Open Graph description carries the full size/load/speed/SKU summary; a price is included only when `getOtotaPriceMatch` has an exact priced match.
+- The generator prefers filenames carrying the product's own SKU. Records already marked for review, plus the known Kumho KUH2267913 and Michelin MCL384716 cross-SKU galleries, receive a neutral tire illustration with an explicit image-review label instead of a potentially wrong product photo.
+- Product detail routes point `og:image` and `twitter:image` to the dedicated JPEG, with `image/jpeg`, 1200×630 and descriptive alt text. The public gallery and Product JSON-LD image list remain unchanged.
+- Both `.github/workflows/lostproject-ci.yml` and `.github/workflows/pages.yml` run the generator before Astro build. `verify-build.mjs` checks the supplied Google tag/file and the BST000169 product preview route/image metadata.
+
+The requested product record is `bridgestone-bst000169-e07af406`: Bridgestone Ecopia EHL1, 235/55 R19, 101V, SKU BST000169, seven reference images. Use its dedicated card for Facebook/LinkedIn sharing once this branch is deployed. After deployment, run the URL through Meta Sharing Debugger and use “Scrape Again” to refresh cached metadata. Existing Facebook posts may retain their old attachment preview.
+
+### Validation gate
+Do not claim Google ownership verified until the user clicks Verify in Search Console for the exact property. Do not claim the Facebook preview is live until PR CI, Pages deployment and a fresh Meta Sharing Debugger scrape are successful.
