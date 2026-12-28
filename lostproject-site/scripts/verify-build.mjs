@@ -335,7 +335,7 @@ const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
 const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
 );
-const deepTireResearchValid = deepTireResearchProfiles.length >= 10 &&
+const deepTireResearchValid = deepTireResearchProfiles.length >= 18 &&
   deepTireResearchProfiles.every(profile =>
     profile.designIntent && profile.segment &&
     Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
@@ -374,6 +374,24 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 10 &&
     profile.tokens.includes('TURANZA T005A') && profile.tokens.includes('T05A')) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
     profile.tokens.includes('ADVAN SPORT V107') && profile.tokens.includes('ADVAN V107')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('SOLUS TA51A') && profile.tokens.includes('TA51A') &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ROAD VENTURE MT71') && profile.tokens.includes('MT71') &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('PORTRAN KC55') && profile.tokens.includes('KC55') &&
+    profile.engineeringBreakdown?.length >= 3) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'marshal' &&
+    profile.tokens.includes('ROAD VENTURE AT51') && profile.tokens.includes('AT51') &&
+    profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'marshal' &&
+    profile.tokens.includes('ROAD VENTURE KL51') && profile.tokens.includes('KL51') &&
+    profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'marshal' &&
+    profile.tokens.includes('MU12') && profile.brandId !== 'kumho' &&
+    profile.engineeringBreakdown?.length >= 4) &&
   tireDetailTemplateSource.includes('ts-tech-engineering-grid') &&
   tireDetailTemplateSource.includes('ts-tech-lists') &&
   tireDetailTemplateSource.includes('ts-tech-scope') &&
