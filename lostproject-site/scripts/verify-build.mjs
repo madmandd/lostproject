@@ -357,6 +357,14 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 10 &&
     profile.tokens.includes('DURAVIS R623')) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
     profile.tokens.includes('TURANZA 6') && profile.tokens.includes('TURANZA T06')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
+    profile.tokens.includes('GEOLANDAR X-CV G057') &&
+    ['G057B','G057M'].every(token => profile.tokens.includes(token)) &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
+    profile.tokens.includes('ADVAN V61') &&
+    ['V61A','V61F'].every(token => profile.tokens.includes(token)) &&
+    profile.engineeringBreakdown?.length >= 5) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
     profile.tokens.includes('ECSTA HS51') && profile.tokens.includes('HS51')) &&
   tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
