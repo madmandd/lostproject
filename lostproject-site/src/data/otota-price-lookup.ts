@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { TireProduct } from './tire-library';
 
@@ -34,8 +34,18 @@ export type OtotaPriceMatch = {
   matchMethod: 'brand+model+size+LI/SI';
 };
 
-const snapshotPath = resolve(process.cwd(), 'public/assets/data/otota-tires.json');
+const snapshotCandidates = [
+  resolve(process.cwd(), 'public/assets/data/otota-tires.json'),
+  resolve(process.cwd(), 'lostproject-site/public/assets/data/otota-tires.json'),
+];
+const snapshotPath = snapshotCandidates.find((candidate) => existsSync(candidate));
+if (!snapshotPath) {
+  throw new Error('OTOTA price snapshot was not found under the current Astro project or repository root.');
+}
 const snapshot = JSON.parse(readFileSync(snapshotPath, 'utf8')) as OtotaSnapshot;
+if (!Array.isArray(snapshot.products) || snapshot.products.length !== Number(snapshot.record_count)) {
+  throw new Error('OTOTA price snapshot is incomplete or does not match its record count.');
+}
 
 const normalizeText = (value: unknown) => String(value ?? '')
   .normalize('NFD')
