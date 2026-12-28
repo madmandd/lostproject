@@ -1062,21 +1062,72 @@
         "Rãnh chữ U và full-depth sipes tiếp tục phá vỡ màng nước khi gai mòn theo mô tả của Michelin.",
         "Michelin công bố các kết quả phanh ướt/mòn trên cỡ và xe thử cụ thể; không chuyển số liệu đó cho kích cỡ sản phẩm khác."
       ],
-      "evidenceNote": "Profile này bắt buộc có chuỗi `SUV+` trên định danh sản phẩm để không ghép nhầm Primacy SUV đời cũ. Các kết quả CATARC công bố trên 225/65 R17 106H, Honda CR-V, không áp dụng cho mọi size.",
+      "evidenceNote": "Nguồn kỹ thuật ở đây là tài liệu sản phẩm của Michelin. Các số liệu phanh/tuổi thọ CATARC được Michelin công bố riêng cho 225/65 R17 106H trên Honda CR-V, không đại diện cho mọi size/xe.",
       "sources": [
         {
-          "label": "Michelin Middle East — Primacy SUV+, EverGrip, rãnh chữ U và full-depth sipes",
-          "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-primacy-suv-plus"
+          "label": "Michelin Middle East — Primacy SUV+: EverGrip, U-grooves và StabiliGrip",
+          "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-primacy-suv-plus",
+          "supports": "Nguồn chính cho định vị lốp mùa hè SUV, hợp chất EverGrip, rãnh U, sipe full-depth, chamfer blocks, StabiliGrip và các điều kiện thử CATARC."
         },
         {
-          "label": "Michelin South Africa — Primacy SUV+ and test conditions",
-          "url": "https://africa.michelin.com/en/auto/tyres/michelin-primacy-suv-plus"
+          "label": "Michelin Middle East — Primacy SUV+ sizes and CATARC test conditions",
+          "url": "https://middle-east.michelin.com/en/auto/tyres/michelin-primacy-suv-plus?sku=true",
+          "supports": "Liệt kê 23 size trong danh mục thị trường và công bố cỡ 225/65 R17 106H trên Honda CR-V cho kết quả phanh/tuổi thọ."
+        },
+        {
+          "label": "Michelin South Africa — Primacy SUV+ product and legal mentions",
+          "url": "https://africa.michelin.com/en/auto/tyres/michelin-primacy-suv-plus",
+          "supports": "Đối chiếu nội dung EverGrip và điều kiện CATARC; nguồn thị trường khu vực khác."
         }
       ],
       "cardHighlights": [
         "EverGrip wet compound",
         "U-grooves · full-depth sipes"
-      ]
+      ],
+      "segment": "Lốp mùa hè premium cho SUV / crossover",
+      "designIntent": "Michelin định vị Primacy SUV+ là lốp mùa hè cho SUV, tập trung phanh ướt khi lốp mới và khi gai đã mòn, khả năng phanh khô và tuổi thọ. Profile này chỉ áp dụng cho biến thể có ký hiệu SUV+; không được gộp với Primacy SUV đời cũ.",
+      "engineeringBreakdown": [
+        {
+          "system": "Bám và phanh ướt",
+          "title": "EverGrip · compound integrated with tread",
+          "mechanism": "Michelin mô tả hợp chất cao su thế hệ mới được tích hợp cùng thiết kế gai để tăng khả năng thoát nước và duy trì wet grip. Hãng không công bố công thức polymer/silica chi tiết trên trang sản phẩm.",
+          "practicalMeaning": "Hợp chất và hình học gai hoạt động cùng nhau; không thể tách riêng hiệu quả của compound để gán một chỉ số phanh nếu không có đúng phép thử."
+        },
+        {
+          "system": "Khả năng sử dụng khi gai mòn",
+          "title": "U-shaped grooves · full-depth sipes",
+          "mechanism": "Rãnh chữ U và sipe có chiều sâu toàn phần tiếp tục tạo cạnh phá màng nước khi mặt gai giảm chiều sâu; Michelin mô tả đây là nền tảng duy trì phanh ướt ở trạng thái mòn.",
+          "practicalMeaning": "Không có nghĩa lốp an toàn bất kể độ mòn. Mốc thử công bố ở 2 mm còn lại là điều kiện thử, không phải khuyến cáo tiếp tục dùng đến 2 mm."
+        },
+        {
+          "system": "Phanh và ổn định khô",
+          "title": "Chamfer blocks · StabiliGrip sipes",
+          "mechanism": "Cạnh khối gai vát và sipe StabiliGrip được Michelin mô tả giúp ổn định khối gai, duy trì tiếp xúc với mặt đường và hỗ trợ phanh khô.",
+          "practicalMeaning": "Thiết kế giảm biến dạng khối gai; hiệu quả thực tế còn phụ thuộc xe, tải, áp suất, nhiệt độ và độ mòn."
+        },
+        {
+          "system": "Hoàn thiện hông lốp",
+          "title": "Premium Touch velvet finish",
+          "mechanism": "Lớp hoàn thiện nhung trên thành lốp là yếu tố thẩm mỹ; Michelin ghi rõ chỉ có ở kích thước từ 18 inch trở lên.",
+          "practicalMeaning": "Không phải lớp tăng độ bám hoặc bảo vệ hông; không suy ra sự hiện diện từ tên model mà phải kiểm tra đúng kích thước."
+        }
+      ],
+      "useProfile": [
+        "SUV/crossover sử dụng đường nhựa, ưu tiên phanh ướt và độ bền theo định hướng của Michelin.",
+        "Người mua cần đúng phiên bản Primacy SUV+ và size được nhà sản xuất xe chấp thuận."
+      ],
+      "tradeoffsAndLimits": [
+        "Michelin công bố CATARC thử 225/65 R17 106H trên Honda CR-V: phanh ướt lốp mới ngắn hơn 3,78 m (13,3%), phanh ướt khi còn 2 mm ngắn hơn 5,26 m (12%), phanh khô ngắn hơn 3,67 m (9,0%) và ước tính tuổi thọ tăng 10% so với nhóm đối thủ premium. Đây là kết quả/claim cho đúng xe, size và điều kiện thử, không áp cho mọi kích thước.",
+        "Michelin ghi thử nghiệm CATARC được tiến hành theo yêu cầu của Michelin; đây là phép thử bên thứ ba được hãng trích dẫn, không nên mô tả như thử nghiệm hoàn toàn độc lập do LOSTPROJECT thực hiện.",
+        "Primacy SUV+ được Michelin định danh là lốp mùa hè. Nội dung 'Suitable for EV' ở một số thị trường không làm nó thành lốp EV chuyên dụng, cũng không thay thế việc kiểm tra LI/SI và phê duyệt của xe.",
+        "Premium Touch chỉ có ở size 18 inch trở lên; không được mặc định trên size 16/17 inch."
+      ],
+      "fitmentChecks": [
+        "Xác nhận đúng chuỗi SUV+ trên hông lốp hoặc catalogue SKU; không gắn profile này cho Primacy SUV đời cũ.",
+        "Đối chiếu size, LI/SI, XL và áp suất theo nhãn xe; danh mục size thay đổi theo thị trường.",
+        "Kiểm tra gai ở nhiều vị trí và tình trạng hông lốp; kết quả CATARC ở 2 mm không phải ngưỡng khuyến nghị khai thác."
+      ],
+      "variantScope": "Cổng nhận dạng bắt buộc `SUV+`. Không áp dụng cho Primacy SUV đời cũ, Primacy 3 ST, Primacy 4 SUV Acoustic hoặc Primacy 5."
     },
     {
       "brandId": "kumho",
@@ -2316,6 +2367,187 @@
         "ZP · reinforced run-flat sidewall",
         "MOE · Mercedes OE approval"
       ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "TURANZA 6",
+        "TURANZA T06"
+      ],
+      "title": "Bridgestone Turanza 6 · premium touring / ENLITEN",
+      "badge": "TURANZA 6 · QUIET COMFORT / EV-READY",
+      "segment": "Lốp touring premium cho sedan, MPV và một số ứng dụng EV",
+      "summary": "Turanza 6 là thế hệ touring premium tiếp nối T005A, hướng đến độ êm, giảm ồn, phanh/bám ướt và lực cản lăn thấp. Bridgestone phát triển sản phẩm với ENLITEN và NanoPro-Tech; hãng tự mô tả Turanza 6 là EV-ready, không phải lốp chỉ dành riêng cho xe điện.",
+      "designIntent": "Tập trung trải nghiệm đường nhựa đô thị và hành trình dài: giảm rung và âm thanh truyền từ mặt đường, duy trì tiếp xúc trong điều kiện ướt, tối ưu lực cản lăn và độ bền gai. Khả năng tương thích EV vẫn phải xét đúng size, tải trọng, tốc độ và homologation của xe.",
+      "points": [
+        "ENLITEN kết hợp điều chỉnh cấu trúc, hình dáng lốp, compound và gai để cân bằng comfort, noise, wet grip và rolling resistance.",
+        "NanoPro-Tech silica/polymer được Bridgestone gắn với giảm tích tụ nhiệt và giảm rolling resistance.",
+        "S-shape sipes, slit silencers và phân bố chiều dài khối gai giúp giảm rung xung lực, cộng hưởng rãnh và tiếng ồn theo dải tần.",
+        "Bề mặt tiếp xúc và lực căng lớp bố được tối ưu để phân bố tải/áp lực đều hơn; hãng liên hệ điều này với độ bám ướt, độ êm và chống mòn tập trung."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Cấu trúc và vùng tiếp xúc",
+          "title": "New Tyre Shape · optimised ply tension",
+          "mechanism": "Bridgestone mô tả lực căng lớp bố được tối ưu để lốp biến dạng linh hoạt hơn và tạo vùng tiếp xúc hợp lý. Tài liệu Việt Nam bổ sung mục tiêu phân bố tải đều trên mặt gai, hạn chế mòn tập trung ở giữa hoặc hai vai.",
+          "practicalMeaning": "Vùng tiếp xúc và biến dạng đồng đều có thể hỗ trợ độ ổn định, êm và mòn đều; không khắc phục được áp suất sai, lệch góc đặt bánh hoặc quá tải."
+        },
+        {
+          "system": "Hợp chất mặt gai",
+          "title": "NanoPro-Tech · silica / polymer",
+          "mechanism": "Bridgestone mô tả cấu trúc silica và polymer được điều chỉnh ở cấp độ nano nhằm hạn chế tích tụ nhiệt; điều này giúp giảm tổn hao năng lượng/rolling resistance và góp phần cải thiện wet performance.",
+          "practicalMeaning": "Nguồn không công bố tỷ lệ silica hay công thức compound theo SKU; không được tự suy diễn thành hàm lượng hoặc thành phần hóa học cụ thể."
+        },
+        {
+          "system": "Giảm ồn do khối gai",
+          "title": "S-shape sipes",
+          "mechanism": "Rãnh sipe hình chữ S làm thay đổi tiến trình va chạm của khối gai với mặt đường và giảm rung động/xung lực phát sinh khi khối gai tiếp xúc.",
+          "practicalMeaning": "Mục tiêu là giảm pattern noise và rung truyền lên cabin; hiệu quả cảm nhận phụ thuộc mặt đường, kích thước, độ mòn và cách âm xe."
+        },
+        {
+          "system": "Cộng hưởng trong rãnh",
+          "title": "Slit silencer",
+          "mechanism": "Thiết kế rãnh giảm ồn cho phép điều tiết luồng khí và phân tán cộng hưởng âm tần số thấp bên trong rãnh gai theo giải thích của Bridgestone.",
+          "practicalMeaning": "Không phải foam tiêu âm dán trong lòng lốp; không được nhầm slit silencer với vật liệu acoustic foam."
+        },
+        {
+          "system": "Phân tán tiếng ồn mẫu gai",
+          "title": "Block-length / variable-pitch optimisation",
+          "mechanism": "Chiều dài và nhịp khối gai được phân bố để tiếng ồn không lặp lại tập trung ở một tần số/pattern giống nhau.",
+          "practicalMeaning": "Đây là cách quản lý phổ tiếng ồn, không đảm bảo một trị số dB cố định cho mọi cỡ."
+        },
+        {
+          "system": "Phanh và đường ướt",
+          "title": "Chamfered sipes · rounded rib edges · optimised lug",
+          "mechanism": "Cạnh gân bo tròn và sipe vát nhằm hạn chế biến dạng khối gai khi chịu lực ngang/phanh; thiết kế lug tối ưu hỗ trợ thoát nước khỏi vùng tiếp xúc.",
+          "practicalMeaning": "Mục tiêu là giữ hình dạng footprint và hỗ trợ wet braking/drainage. Không suy ra tốc độ chống aquaplaning hoặc quãng phanh ở một size khác."
+        }
+      ],
+      "useProfile": [
+        "Sedan/MPV và xe du lịch sử dụng chủ yếu trên đường nhựa, cần cân bằng êm ái, yên tĩnh và wet handling.",
+        "Một số xe điện có thể sử dụng nếu đúng size/LI/SI và cấu hình được nhà sản xuất xe chấp thuận; EV-ready không đồng nghĩa EV-exclusive."
+      ],
+      "tradeoffsAndLimits": [
+        "Bridgestone công bố cải thiện noise 8%, ride comfort 8% và wet grip 14%; phép thử wet grip được ghi chú thực hiện trên Toyota Camry 2.5G Sport AT 2022, size 215/55 R17, áp suất 240 kPa, mâm 17x7.0J và điều kiện thử tại Thai Bridgestone Proving Ground. Không áp các phần trăm này cho mọi xe hoặc size.",
+        "Bridgestone Việt Nam giải thích EV-ready không phải lốp chuyên dụng chỉ dành cho xe điện và không có ký hiệu BEV riêng; vì vậy không được quảng cáo là EV-specific.",
+        "Không đồng nhất Turanza 6 với Turanza T005A/T005B/T006 chỉ vì cùng họ Turanza; T005A là thế hệ trước và có hồ sơ công nghệ riêng.",
+        "Nguồn hãng không công bố ở đây công thức polymer/silica, cấu trúc bố-đai chi tiết theo SKU hoặc kết quả thử nghiệm đối đầu độc lập."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu size, LI/SI, XL nếu có và phê duyệt OE trên xe; không chọn theo chữ EV-ready.",
+        "Kiểm tra áp suất nguội và tải trục theo nhãn xe. Lốp không tự tăng khả năng chịu tải vượt LI ghi trên hông.",
+        "Khi so sánh độ ồn/êm, phải giữ cùng xe, size, áp suất, tải, mặt đường và tình trạng gai."
+      ],
+      "variantScope": "Áp dụng cho Turanza 6/T06 được nhận dạng rõ. Không gán sang Turanza T005A, T005B, T006 hoặc ER-series chỉ vì cùng họ tên Turanza.",
+      "evidenceNote": "Tài liệu Bridgestone Việt Nam là nguồn nhà sản xuất. Các phần trăm hiệu suất là kết quả hãng công bố với điều kiện thử cụ thể; không phải kiểm nghiệm độc lập của LOSTPROJECT.",
+      "sources": [
+        {
+          "label": "Bridgestone Vietnam — Turanza 6, product technologies and size listing",
+          "url": "https://www.bridgestone.com.vn/vi/tire/turanza-6",
+          "supports": "Nguồn sản phẩm cho New Tyre Shape, new pattern, New Top Compound, S-shape sipe, slit silencer, chamfered sipe, rounded rib edges và optimised lug design."
+        },
+        {
+          "label": "Bridgestone Vietnam — TURANZA 6 press release, 24 July 2025",
+          "url": "https://www.bridgestone.com.vn/en/about/news/press-release/2025/the-new-bridgestone-turanza-6",
+          "supports": "Nguồn chính cho định vị premium touring, ENLITEN, phần trăm hiệu suất và điều kiện thử Toyota Camry/215-55R17."
+        },
+        {
+          "label": "Bridgestone Vietnam — Turanza 6 EV-ready explainer, 29 May 2026",
+          "url": "https://www.bridgestone.com.vn/vi/thong-tin-huu-ich/chia-se-ve-lop/turanza-6-dong-lop-dat-chuan-ev-ready",
+          "supports": "Giải thích EV-ready khác EV-specific, NanoPro-Tech, phân bố tải/tiếp xúc, cấu trúc nhẹ và các tính năng giảm ồn."
+        }
+      ],
+      "cardHighlights": [
+        "ENLITEN · NanoPro-Tech",
+        "S-sipes · slit silencers · wet grip"
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
+        "ECSTA HS51",
+        "HS51"
+      ],
+      "title": "Kumho Ecsta HS51 · high-performance touring",
+      "badge": "ECSTA HS51 · SPORT / COMFORT",
+      "segment": "Lốp passenger high-performance, gai bất đối xứng",
+      "summary": "Kumho định vị HS51 để cân bằng handling/phanh với độ êm và yên tĩnh. Thiết kế tập trung gân giữa tăng độ cứng khối gai, rãnh thoát nước và vai khép/notched hỗ trợ kiểm soát khi vào cua ướt.",
+      "designIntent": "Dòng lốp passenger hiệu năng cao thiên đường phố, kết hợp phản hồi lái với comfort. Không nên xem HS51 là lốp bán slick hoặc lốp track chuyên dụng.",
+      "points": [
+        "Mẫu gai bất đối xứng kết hợp các vùng gân/rãnh khác nhau để cân bằng ổn định, wet handling và comfort.",
+        "Solid centre rib tăng độ cứng khối gai và được Kumho mô tả hỗ trợ phanh ướt.",
+        "Bốn rãnh chính rộng cùng lateral grooves hỗ trợ thoát nước khi xe đi thẳng và khi đánh lái.",
+        "Closed/notched shoulder gia cường khối vai; rãnh notch bổ sung cạnh và khả năng xử lý cua ướt theo mô tả hãng."
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Gân trung tâm",
+          "title": "Solid centre rib",
+          "mechanism": "Gân trung tâm liên tục giảm mức biến dạng của vùng giữa gai; Kumho mô tả nó tăng block stiffness và hỗ trợ wet braking.",
+          "practicalMeaning": "Gân cứng hơn nhằm giữ ổn định hướng và phản hồi khi phanh; không phải bằng chứng cho một quãng phanh cụ thể."
+        },
+        {
+          "system": "Thoát nước theo chu vi",
+          "title": "Four wide main channels",
+          "mechanism": "Bốn rãnh dọc chính có tiết diện rộng tạo thể tích cho nước thoát khỏi vùng tiếp xúc, giúp giảm lượng nước bị giữ giữa gai và mặt đường.",
+          "practicalMeaning": "Rãnh thoát nước không loại bỏ hydroplaning. Tốc độ, độ sâu nước, áp suất và độ sâu gai vẫn là yếu tố then chốt."
+        },
+        {
+          "system": "Thoát nước khi đánh lái",
+          "title": "Wide lateral grooves",
+          "mechanism": "Rãnh ngang/lateral grooves tạo đường đẩy nước theo hướng ngang khi lốp chịu lực đổi hướng.",
+          "practicalMeaning": "Đây là mục tiêu wet cornering; không được suy ra khả năng bám ướt ở mọi mặt đường hoặc mọi tốc độ."
+        },
+        {
+          "system": "Độ cứng vai và cua ướt",
+          "title": "Closed & notched shoulder",
+          "mechanism": "Vai khép có khối gai được gia cường, trong khi notch bổ sung rãnh nhỏ ở vùng vai nhằm cải thiện cornering trên đường ướt theo mô tả Kumho.",
+          "practicalMeaning": "Cần theo dõi mòn vai và áp suất; nếu vai mòn bất thường phải kiểm tra hình học treo, toe/camber và tải trục."
+        },
+        {
+          "system": "Vật liệu",
+          "title": "High-technology compound",
+          "mechanism": "Kumho mô tả sử dụng vật liệu/hợp chất công nghệ cao nhằm hỗ trợ hiệu năng lái, nhưng trang sản phẩm không tiết lộ công thức hoặc tỷ lệ thành phần.",
+          "practicalMeaning": "Không gán silica, resin, polymer hay tỷ lệ cao su cụ thể khi không có tài liệu đúng HS51."
+        }
+      ],
+      "useProfile": [
+        "Xe passenger sử dụng đường nhựa, người lái muốn cân bằng phản hồi lái và sự êm ái.",
+        "Kích thước 15–18 inch xuất hiện trong danh mục Kumho Australia; phải tra đúng SKU theo thị trường và thời điểm."
+      ],
+      "tradeoffsAndLimits": [
+        "Các nội dung về cải thiện phanh ướt, block stiffness và drainage là mô tả của Kumho, không phải phép thử độc lập hoặc số liệu quãng phanh cho từng kích thước.",
+        "Danh mục và EU label có thể khác nhau theo thị trường; không lấy nhãn của một size để gắn sang size khác.",
+        "HS51 là model riêng; không gộp với HS52 (thế hệ thay thế), HS63, HS81 hoặc các dòng Ecsta khác."
+      ],
+      "fitmentChecks": [
+        "Xác minh size, LI/SI, XL nếu có và đúng marking trên hông lốp; catalogue thị trường khác nhau.",
+        "Lắp theo chỉ dẫn INSIDE/OUTSIDE nếu hông lốp đánh dấu asymmetric; không tự suy đoán chiều ROTATION khi không có marking.",
+        "Khi có rung, kéo lái hoặc mòn vai, kiểm tra áp suất, cân bằng, toe/camber và tình trạng treo thay vì quy lỗi cho mẫu gai."
+      ],
+      "variantScope": "Áp dụng riêng cho Ecsta HS51. Không áp sang HS52, HS63, HS81, PA51 hoặc PS71.",
+      "evidenceNote": "Các mô tả cấu trúc gai là tuyên bố của Kumho. Nguồn được dùng không công bố công thức compound, cấu trúc lớp bố/đai hoặc phép thử hiệu năng độc lập cho toàn bộ dải HS51.",
+      "sources": [
+        {
+          "label": "Kumho Australia — Ecsta HS51 product features",
+          "url": "https://www.kumho.com.au/tyres/passenger/ecsta-hs51/",
+          "supports": "Nguồn chi tiết cho solid rib, wide lateral grooves, four main channels, closed/notch shoulder và định vị comfort/performance."
+        },
+        {
+          "label": "Kumho Global — ECSTA HS51 product and size specifications",
+          "url": "https://www.kumhotire.com/en/tire/view.do?cate1=MC000793&langCd=LN000002&menuCd=MN000014&ord=0001-0002-0001-0001&returnType=L&seq=780&winter=N",
+          "supports": "Xác nhận phân khúc high-performance passenger và bảng kích thước/approved rim/LI/SI theo danh mục Kumho Global."
+        },
+        {
+          "label": "Kumho EU — HS51 size and EPREL label list",
+          "url": "https://www.kumhotire.com/it/eu/tire/view.do?idcate=MC000532&iditem=504&langCd=LN000013&menuCd=MN000382&ord=0001-0002-0001-0001-0006&returnType=L",
+          "supports": "Đối chiếu các SKU, kích thước và EU label theo đúng mã; không xác nhận công nghệ gai chi tiết."
+        }
+      ],
+      "cardHighlights": [
+        "Solid centre rib · 4 main channels",
+        "Notched shoulder · asymmetric tread"
+      ]
     }
   ],
   "ratingReferences": [
@@ -2342,8 +2574,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 6,
-    "researchBatch": "Model-level research batch 1",
-    "note": "Deep model analysis is published only where sources support mechanism and scope. OE/EV/run-flat variants use explicit identity gates."
+    "expandedModelProfiles": 9,
+    "researchBatch": "Model-level research batches 1–2",
+    "note": "Deep dossiers separate manufacturer evidence, technical interpretation, variant gates, test scope and fitment checks."
   }
 }
