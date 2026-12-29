@@ -15,12 +15,12 @@ tags: ["Michelin Primacy 5", "Bridgestone Turanza 6", "touring", "đường ư�
 featured: false
 facebookCopy: |
   Michelin Primacy 5 hay Bridgestone Turanza 6?
-
-  ADAC 2026 cỡ 225/50 R17 cho thấy Turanza 6 nhỉnh hơn nhẹ về điểm tổng thể, Primacy 5 nhỉnh hơn về môi trường và abrasion. Chín chương trình thử chung được Tyre Reviews tổng hợp lại cho kết quả 6–3 nghiêng về Michelin, nhưng không có mẫu thắng mọi phép đo.
-
-  Hãy xem đúng cỡ, đúng phép thử và đúng ưu tiên sử dụng trước khi chốt.
-
-  #LostProject #Primacy5 #Turanza6
+  
+  Bài thử ADAC 2026 ở kích thước 225/50 R17 cho thấy Turanza 6 nhỉnh hơn nhẹ về điểm tổng thể; Primacy 5 có kết quả tốt hơn ở nhóm môi trường và lượng cao su mài mòn. Chín chương trình thử chung do Tyre Reviews tổng hợp cho kết quả 6–3 nghiêng về Michelin, nhưng không có mẫu nào thắng mọi phép đo.
+  
+  Hãy xem đúng kích thước, đúng phương pháp thử và đúng ưu tiên sử dụng trước khi chọn.
+  
+  #LOSTPROJECT #Michelin #Bridgestone #Primacy5 #Turanza6
 sources:
   - title: "ADAC – Summer Tyre Test 2026, 225/50 R17"
     url: "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/225-50-r17-2026/"
