@@ -1,7 +1,7 @@
 ---
 title: "Michelin Primacy 5 hay Bridgestone Turanza 6: chọn theo tiêu chí nào?"
 slug: "michelin-primacy-5-vs-bridgestone-turanza-6"
-description: "Đối chiếu ADAC 2026 cùng cỡ 225/50 R17 và chín chương trình thử chung; tách biệt phanh, aquaplaning, độ mòn, hiệu quả và phạm vi kết luận."
+description: "Đối chiếu bài thử ADAC 2026 ở cùng cỡ 225/50 R17 và chín chương trình thử chung; tách biệt kết quả phanh, chống trượt nước, độ mòn, hiệu quả sử dụng và phạm vi kết luận."
 category: tires
 topicGroup: selection
 status: published
