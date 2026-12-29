@@ -4,6 +4,7 @@ import path from 'node:path';
 const root = path.resolve('dist');
 const required = [
   'index.html',
+  'admin/analytics/index.html',
   'lop-xe/index.html','lop-xe/thu-vien-san-pham/index.html','lop-xe/thuong-hieu/index.html','lop-xe/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
   'lop-xe/thuong-hieu/michelin/index.html','lop-xe/thuong-hieu/bridgestone/index.html','lop-xe/thuong-hieu/continental/index.html','lop-xe/thuong-hieu/goodyear/index.html','lop-xe/thuong-hieu/pirelli/index.html','lop-xe/thuong-hieu/hankook/index.html','lop-xe/thuong-hieu/kumho/index.html','lop-xe/thuong-hieu/yokohama/index.html',
   'cham-soc-xe/dich-vu/rua-xe-chi-tiet/index.html','cham-soc-xe/dich-vu/ve-sinh-noi-that/index.html','cham-soc-xe/dich-vu/hieu-chinh-son/index.html','cham-soc-xe/dich-vu/bao-ve-son/index.html','cham-soc-xe/dich-vu/cham-soc-mam-va-lop/index.html',
@@ -285,6 +286,7 @@ const analyticsWorkerSource=fs.readFileSync(path.resolve('..','infra/cloudflare/
 const analyticsSchemaSource=fs.readFileSync(path.resolve('..','infra/cloudflare/lostproject-analytics/schema.sql'),'utf8');
 const analyticsReadmeSource=fs.readFileSync(path.resolve('..','infra/cloudflare/lostproject-analytics/README.md'),'utf8');
 const privacyPolicyHtml=fs.readFileSync(path.join(root,'chinh-sach-bao-mat/index.html'),'utf8');
+const analyticsDashboardHtml=fs.readFileSync(path.join(root,'admin/analytics/index.html'),'utf8');
 const allHtmlPagesHaveAnalyticsConsent=htmlFiles.every(file=>{
  const html=fs.readFileSync(file,'utf8');
  return html.includes('name="lp-analytics-endpoint"')&&
@@ -416,6 +418,7 @@ const checks=[
  ['all product social previews use the orange technical/JDM palette and display the supplied hotline',productSocialPreviewRenderer.includes('ORANGE = (255, 143, 38)')&&productSocialPreviewRenderer.includes('CONTACT_PHONE = "0877 950 877"')&&productSocialPreviewRenderer.includes('HOTLINE  /  TƯ VẤN LỐP')],
  ['every generated HTML page has the shared analytics endpoint, explicit opt-in/opt-out controls and footer settings action',htmlFiles.length>0&&allHtmlPagesHaveAnalyticsConsent&&siteLayoutSource.includes("document.addEventListener('astro:page-load', boot)")&&siteLayoutSource.includes('initAnalyticsConsent()')],
  ['footer analytics settings control visually matches neighbouring footer links instead of browser-default button styling',css.includes('.footer-links .footer-privacy-settings')&&css.includes('font-size:10px')&&css.includes('#d3d8de')],
+ ['admin analytics route is noindex and the dashboard uses a password field with a protected, read-only Worker endpoint',analyticsDashboardHtml.includes('name="robots" content="noindex,nofollow"')&&analyticsDashboardHtml.includes('data-lp-analytics-dashboard')&&analyticsDashboardHtml.includes('data-analytics-auth')&&analyticsDashboardHtml.includes('type="password"')&&analyticsDashboardHtml.includes('data-analytics-range')&&analyticsDashboardHtml.includes('data-analytics-chart')&&analyticsDashboardHtml.includes('data-analytics-top-pages')&&analyticsDashboardHtml.includes('data-analytics-referrers')&&siteLayoutSource.includes("path === '/admin/analytics/'")&&analyticsWorkerSource.includes('/v1/admin/summary')&&analyticsWorkerSource.includes('ANALYTICS_ADMIN_TOKEN')&&analyticsWorkerSource.includes('Authorization')&&analyticsWorkerSource.includes('constantTimeEqual')&&!analyticsDashboardHtml.includes('Bearer ')],
  ['page-view client tracking strips deployment base, ignores query strings and deduplicates repeated boot calls',siteLayoutSource.includes("const prefix = '/lostproject'")&&siteLayoutSource.includes("document.querySelector('meta[http-equiv=\"refresh\"]')")&&siteLayoutSource.includes('analyticsLastTrackedPath')&&siteLayoutSource.includes('navigator.sendBeacon')&&siteLayoutSource.includes('referrerHost: analyticsReferrerHost()')],
  ['privacy notice describes opt-in page-view aggregation, stored fields and visitor choice controls',privacyPolicyHtml.includes('Cho phép thống kê')&&privacyPolicyHtml.includes('Không tham gia')&&privacyPolicyHtml.includes('không phải số người dùng duy nhất')&&privacyPolicyHtml.includes('Tùy chọn thống kê')],
  ['page-view Worker restricts browser origin, validates route payload, uses Vietnam day buckets and aggregates with prepared D1 statements',analyticsWorkerSource.includes('https://madmandd.github.io')&&analyticsWorkerSource.includes('validOrigin(request)')&&analyticsWorkerSource.includes('Asia/Ho_Chi_Minh')&&analyticsWorkerSource.includes('INSERT INTO page_view_daily')&&analyticsWorkerSource.includes('.bind(day, pagePath, pageTitle, referrerHost, lastSeenAt)')&&!analyticsWorkerSource.includes('CF-Connecting-IP')],

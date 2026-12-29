@@ -1338,7 +1338,7 @@ const resolvedSocialDescription = socialDescription ?? description;
         if (analyticsChoice !== 'granted') return;
         if (document.querySelector('meta[http-equiv="refresh"]')) return;
         const path = currentAnalyticsPath();
-        if (!path || path === analyticsLastTrackedPath) return;
+        if (!path || path === '/admin/analytics/' || path === analyticsLastTrackedPath) return;
         const endpoint = document.querySelector('meta[name="lp-analytics-endpoint"]')?.content;
         if (!endpoint) return;
         const payload = JSON.stringify({

@@ -1,0 +1,313 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import '../../../styles/analytics-dashboard.css';
+
+const analyticsEndpoint = 'https://lostproject-analytics.madmandtt.workers.dev/v1/admin/summary';
+---
+
+<SiteLayout
+  title="LOSTPROJECT — Thống kê truy cập"
+  description="Bảng điều khiển thống kê lượt xem tổng hợp của LOSTPROJECT."
+  robots="noindex,nofollow"
+>
+  <section class="lp-admin-analytics" data-lp-analytics-dashboard data-endpoint={analyticsEndpoint}>
+    <div class="lp-admin-analytics__heading">
+      <p class="lp-admin-analytics__eyebrow">LOSTPROJECT / DATA INTELLIGENCE</p>
+      <div class="lp-admin-analytics__title-row">
+        <div>
+          <h1>THỐNG KÊ <em>TRUY CẬP</em></h1>
+          <p class="lp-admin-analytics__intro">
+            Tổng hợp lượt xem theo ngày, nội dung được quan tâm và nguồn giới thiệu.
+            Dữ liệu chỉ ghi nhận từ những lượt truy cập đã đồng ý thống kê.
+          </p>
+        </div>
+        <span class="lp-admin-analytics__status"><i></i> PRIVATE REPORT</span>
+      </div>
+    </div>
+
+    <section class="lp-admin-analytics__access" data-analytics-access aria-labelledby="analytics-access-title">
+      <div class="lp-admin-analytics__access-mark" aria-hidden="true">LP<span>/</span></div>
+      <div class="lp-admin-analytics__access-copy">
+        <p class="lp-admin-analytics__eyebrow">ADMIN ACCESS / 01</p>
+        <h2 id="analytics-access-title">Xác thực quyền truy cập</h2>
+        <p>Nhập khóa truy cập quản trị đã cấu hình trong Cloudflare Worker. Khóa chỉ được giữ trong bộ nhớ của tab hiện tại, không ghi vào URL hoặc localStorage.</p>
+        <form class="lp-admin-analytics__login" data-analytics-auth>
+          <label for="analytics-admin-token">Khóa truy cập</label>
+          <div class="lp-admin-analytics__token-row">
+            <input id="analytics-admin-token" type="password" autocomplete="off" spellcheck="false" required placeholder="Nhập access key" />
+            <button type="submit" class="lp-admin-analytics__button lp-admin-analytics__button--primary" data-analytics-login>Đăng nhập</button>
+          </div>
+          <p class="lp-admin-analytics__error" data-analytics-login-error role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="lp-admin-analytics__report" data-analytics-report hidden aria-live="polite">
+      <div class="lp-admin-analytics__toolbar">
+        <div>
+          <p class="lp-admin-analytics__eyebrow">TRAFFIC OVERVIEW</p>
+          <h2>Tổng quan truy cập</h2>
+          <p class="lp-admin-analytics__range-note" data-analytics-range-note></p>
+        </div>
+        <div class="lp-admin-analytics__toolbar-actions">
+          <label class="lp-admin-analytics__range">
+            <span>Khoảng thời gian</span>
+            <select data-analytics-range>
+              <option value="7">7 ngày</option>
+              <option value="30" selected>30 ngày</option>
+              <option value="90">90 ngày</option>
+              <option value="365">365 ngày</option>
+            </select>
+          </label>
+          <button type="button" class="lp-admin-analytics__button" data-analytics-refresh>Làm mới</button>
+          <button type="button" class="lp-admin-analytics__button lp-admin-analytics__button--quiet" data-analytics-logout>Khóa lại</button>
+        </div>
+      </div>
+
+      <div class="lp-admin-analytics__metrics">
+        <article class="lp-admin-analytics__metric">
+          <span>TỔNG LƯỢT XEM</span>
+          <strong data-analytics-total-views>—</strong>
+          <small>Page views đã được đồng ý ghi nhận</small>
+        </article>
+        <article class="lp-admin-analytics__metric">
+          <span>SỐ TRANG CÓ LƯỢT XEM</span>
+          <strong data-analytics-pages>—</strong>
+          <small>Đường dẫn có ít nhất một lượt xem</small>
+        </article>
+        <article class="lp-admin-analytics__metric">
+          <span>NGÀY CÓ DỮ LIỆU</span>
+          <strong data-analytics-active-days>—</strong>
+          <small>Ngày theo múi giờ Asia/Ho_Chi_Minh</small>
+        </article>
+      </div>
+
+      <section class="lp-admin-analytics__panel lp-admin-analytics__trend">
+        <div class="lp-admin-analytics__panel-heading">
+          <div><p class="lp-admin-analytics__eyebrow">01 / DAILY TREND</p><h3>Lượt xem theo ngày</h3></div>
+          <span>PAGE VIEWS / DAY</span>
+        </div>
+        <div class="lp-admin-analytics__chart-wrap">
+          <svg data-analytics-chart role="img" aria-label="Biểu đồ lượt xem theo ngày" viewBox="0 0 920 230" preserveAspectRatio="none"></svg>
+        </div>
+        <div class="lp-admin-analytics__chart-axis"><span data-analytics-chart-from>—</span><span data-analytics-chart-to>—</span></div>
+        <p class="lp-admin-analytics__empty" data-analytics-empty hidden>Chưa có lượt xem được ghi nhận trong khoảng thời gian này. Người đọc cần chọn “Cho phép thống kê” thì lượt xem mới được gửi về hệ thống.</p>
+      </section>
+
+      <div class="lp-admin-analytics__lower-grid">
+        <section class="lp-admin-analytics__panel">
+          <div class="lp-admin-analytics__panel-heading">
+            <div><p class="lp-admin-analytics__eyebrow">02 / TOP CONTENT</p><h3>Trang được xem nhiều</h3></div>
+            <span>TOP 20</span>
+          </div>
+          <div class="lp-admin-analytics__table-wrap">
+            <table>
+              <thead><tr><th>Trang</th><th>Lượt xem</th></tr></thead>
+              <tbody data-analytics-top-pages><tr><td colspan="2">Đang tải…</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+        <section class="lp-admin-analytics__panel">
+          <div class="lp-admin-analytics__panel-heading">
+            <div><p class="lp-admin-analytics__eyebrow">03 / REFERRERS</p><h3>Nguồn giới thiệu</h3></div>
+            <span>TOP 20</span>
+          </div>
+          <div class="lp-admin-analytics__table-wrap">
+            <table>
+              <thead><tr><th>Nguồn</th><th>Lượt xem</th></tr></thead>
+              <tbody data-analytics-referrers><tr><td colspan="2">Đang tải…</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+      <p class="lp-admin-analytics__footnote">
+        Đây là số lượt xem tổng hợp, không phải số người dùng duy nhất hoặc số phiên. Lượt xem không được ghi nhận khi người đọc từ chối, trình duyệt chặn request hoặc chưa đưa ra lựa chọn đồng ý.
+      </p>
+    </section>
+  </section>
+</SiteLayout>
+
+<script>
+  const initAnalyticsDashboard = () => {
+    const root = document.querySelector('[data-lp-analytics-dashboard]');
+    if (!root || root.dataset.bound) return;
+    root.dataset.bound = 'true';
+
+    const endpoint = root.dataset.endpoint;
+    const accessPanel = root.querySelector('[data-analytics-access]');
+    const reportPanel = root.querySelector('[data-analytics-report]');
+    const loginForm = root.querySelector('[data-analytics-auth]');
+    const tokenInput = root.querySelector('#analytics-admin-token');
+    const loginButton = root.querySelector('[data-analytics-login]');
+    const loginError = root.querySelector('[data-analytics-login-error]');
+    const rangeSelect = root.querySelector('[data-analytics-range]');
+    const refreshButton = root.querySelector('[data-analytics-refresh]');
+    const logoutButton = root.querySelector('[data-analytics-logout]');
+    const emptyState = root.querySelector('[data-analytics-empty]');
+    let accessToken = '';
+
+    const formatNumber = (value) => new Intl.NumberFormat('vi-VN').format(Number(value || 0));
+    const formatDay = (value) => {
+      if (!value) return '—';
+      const parts = String(value).split('-');
+      return parts.length === 3 ? parts[2] + '/' + parts[1] : value;
+    };
+    const showError = (message) => {
+      loginError.textContent = message;
+      loginError.hidden = false;
+    };
+    const clearError = () => {
+      loginError.textContent = '';
+      loginError.hidden = true;
+    };
+    const makeCell = (text, className) => {
+      const cell = document.createElement('td');
+      cell.textContent = text;
+      if (className) cell.className = className;
+      return cell;
+    };
+    const renderTable = (target, rows, labelFor, emptyLabel) => {
+      target.replaceChildren();
+      if (!rows.length) {
+        const row = document.createElement('tr');
+        const cell = makeCell(emptyLabel, 'lp-admin-analytics__table-empty');
+        cell.colSpan = 2;
+        row.append(cell);
+        target.append(row);
+        return;
+      }
+      rows.forEach((item) => {
+        const row = document.createElement('tr');
+        row.append(makeCell(labelFor(item), 'lp-admin-analytics__table-label'));
+        row.append(makeCell(formatNumber(item.views), 'lp-admin-analytics__table-number'));
+        target.append(row);
+      });
+    };
+    const renderChart = (rows) => {
+      const svg = root.querySelector('[data-analytics-chart]');
+      const namespace = 'http://www.w3.org/2000/svg';
+      const width = 920;
+      const height = 230;
+      const padding = { left: 20, right: 20, top: 18, bottom: 24 };
+      const values = rows.map((item) => Number(item.views || 0));
+      const maximum = Math.max(1, ...values);
+      const usableWidth = width - padding.left - padding.right;
+      const usableHeight = height - padding.top - padding.bottom;
+      const points = values.map((value, index) => {
+        const x = padding.left + usableWidth * (values.length <= 1 ? .5 : index / (values.length - 1));
+        const y = height - padding.bottom - (value / maximum) * usableHeight;
+        return { x, y, value };
+      });
+      svg.replaceChildren();
+      [0, .5, 1].forEach((ratio) => {
+        const y = height - padding.bottom - ratio * usableHeight;
+        const line = document.createElementNS(namespace, 'line');
+        line.setAttribute('x1', String(padding.left));
+        line.setAttribute('x2', String(width - padding.right));
+        line.setAttribute('y1', String(y));
+        line.setAttribute('y2', String(y));
+        line.setAttribute('class', 'lp-admin-analytics__gridline');
+        svg.append(line);
+      });
+      if (points.length) {
+        const polyline = document.createElementNS(namespace, 'polyline');
+        polyline.setAttribute('points', points.map((point) => point.x + ',' + point.y).join(' '));
+        polyline.setAttribute('class', 'lp-admin-analytics__line');
+        svg.append(polyline);
+        points.forEach((point) => {
+          const circle = document.createElementNS(namespace, 'circle');
+          circle.setAttribute('cx', String(point.x));
+          circle.setAttribute('cy', String(point.y));
+          circle.setAttribute('r', rows.length > 90 ? '2.4' : '3.5');
+          circle.setAttribute('class', 'lp-admin-analytics__point');
+          circle.setAttribute('aria-label', formatNumber(point.value) + ' lượt xem');
+          svg.append(circle);
+        });
+      }
+      svg.setAttribute('aria-label', 'Biểu đồ lượt xem theo ngày. Tổng cộng ' + formatNumber(values.reduce((sum, value) => sum + value, 0)) + ' lượt xem.');
+      root.querySelector('[data-analytics-chart-from]').textContent = formatDay(rows[0]?.day);
+      root.querySelector('[data-analytics-chart-to]').textContent = formatDay(rows[rows.length - 1]?.day);
+    };
+    const loadReport = async () => {
+      if (!accessToken) return;
+      const days = rangeSelect.value;
+      refreshButton.disabled = true;
+      refreshButton.textContent = 'Đang tải…';
+      try {
+        const url = new URL(endpoint);
+        url.searchParams.set('days', days);
+        const response = await fetch(url, {
+          method: 'GET',
+          mode: 'cors',
+          credentials: 'omit',
+          cache: 'no-store',
+          headers: { Authorization: 'Bearer ' + accessToken },
+        });
+        const payload = await response.json().catch(() => ({}));
+        if (response.status === 401) throw new Error('Khóa truy cập không chính xác.');
+        if (response.status === 503 && payload.error === 'admin_auth_not_configured') {
+          throw new Error('Worker chưa được cấu hình khóa quản trị. Hãy kiểm tra ANALYTICS_ADMIN_TOKEN trong Cloudflare.');
+        }
+        if (!response.ok) throw new Error('Không đọc được dữ liệu thống kê. Kiểm tra kết nối và cấu hình Worker.');
+        const totals = payload.totals || {};
+        const daily = Array.isArray(payload.daily) ? payload.daily : [];
+        root.querySelector('[data-analytics-total-views]').textContent = formatNumber(totals.pageViews);
+        root.querySelector('[data-analytics-pages]').textContent = formatNumber(totals.pages);
+        root.querySelector('[data-analytics-active-days]').textContent = formatNumber(totals.activeDays);
+        root.querySelector('[data-analytics-range-note]').textContent = 'Từ ' + formatDay(payload.range?.from) + ' đến ' + formatDay(payload.range?.to) + ' · Giờ Việt Nam';
+        renderChart(daily);
+        emptyState.hidden = Number(totals.pageViews || 0) > 0;
+        renderTable(root.querySelector('[data-analytics-top-pages]'), payload.topPages || [], (item) => item.page_title || item.page_path, 'Chưa có dữ liệu trang.');
+        renderTable(root.querySelector('[data-analytics-referrers]'), payload.referrers || [], (item) => item.referrer_host, 'Chưa có dữ liệu nguồn.');
+        accessPanel.hidden = true;
+        reportPanel.hidden = false;
+        clearError();
+      } catch (error) {
+        accessPanel.hidden = false;
+        reportPanel.hidden = true;
+        showError(error instanceof Error ? error.message : 'Không thể xác thực. Thử lại sau.');
+      } finally {
+        refreshButton.disabled = false;
+        refreshButton.textContent = 'Làm mới';
+      }
+    };
+
+    loginForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const candidate = tokenInput.value.trim();
+      if (!candidate) {
+        showError('Nhập khóa truy cập trước khi đăng nhập.');
+        return;
+      }
+      accessToken = candidate;
+      loginButton.disabled = true;
+      loginButton.textContent = 'Đang xác thực…';
+      clearError();
+      try {
+        await loadReport();
+        if (reportPanel.hidden) accessToken = '';
+      } finally {
+        loginButton.disabled = false;
+        loginButton.textContent = 'Đăng nhập';
+        tokenInput.value = '';
+      }
+    });
+    rangeSelect.addEventListener('change', loadReport);
+    refreshButton.addEventListener('click', loadReport);
+    logoutButton.addEventListener('click', () => {
+      accessToken = '';
+      reportPanel.hidden = true;
+      accessPanel.hidden = false;
+      tokenInput.value = '';
+      clearError();
+      tokenInput.focus();
+    });
+    document.addEventListener('astro:before-swap', () => {
+      accessToken = '';
+      tokenInput.value = '';
+    });
+  };
+
+  document.addEventListener('astro:page-load', initAnalyticsDashboard);
+  initAnalyticsDashboard();
+</script>

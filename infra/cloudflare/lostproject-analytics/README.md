@@ -76,3 +76,12 @@ The schema is duplicated in `schema.sql` for review and future migrations.
 ## Consent preference
 
 The browser preference is stored locally under `lp.analytics.consent.v1` with version, choice and timestamp. It is used to remember the visitor's decision and is not a server-side, identity-verified consent receipt. The site uses explicit opt-in and offers a persistent footer control to change the choice. Obtain legal review before using these measurements for advertising, profiling, combining with identifiable data, or other regulated purposes; add a separately reviewed verifiable consent-record process if the intended use requires formal evidence of each subject's consent.
+
+
+## Admin analytics dashboard
+
+The static report is published at \`https://madmandd.github.io/lostproject/admin/analytics/\` and is marked \`noindex,nofollow\`. It reads only aggregate D1 data through \`GET /v1/admin/summary\`; it does not query the D1 API from the browser.
+
+Access control is enforced by the Worker, not by the hidden route name or GitHub Pages. Configure the Worker secret binding named \`ANALYTICS_ADMIN_TOKEN\` with a randomly generated value of at least 32 characters. Never place the key in Git, page source, a URL, or a public environment variable. The dashboard asks for the key at runtime and keeps it only in tab memory; it is not written to localStorage or sessionStorage. Rotate the Worker secret if the key is exposed.
+
+The read endpoint accepts \`days=7|30|90|365\`, requires the exact LOSTPROJECT browser Origin and an \`Authorization: Bearer\` token, returns no-store responses and only aggregate counts. The endpoint is read-only. The dashboard excludes its own route from page-view collection.
