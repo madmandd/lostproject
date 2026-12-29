@@ -12,7 +12,7 @@ const analyticsEndpoint = 'https://lostproject-analytics.madmandtt.workers.dev/v
 >
   <section class="lp-admin-analytics" data-lp-analytics-dashboard data-endpoint={analyticsEndpoint}>
     <div class="lp-admin-analytics__heading">
-      <p class="lp-admin-analytics__eyebrow">LOSTPROJECT / DATA INTELLIGENCE</p>
+      <p class="lp-admin-analytics__eyebrow">LOSTPROJECT / PHÂN TÍCH DỮ LIỆU</p>
       <div class="lp-admin-analytics__title-row">
         <div>
           <h1>THỐNG KÊ <em>TRUY CẬP</em></h1>
@@ -28,13 +28,13 @@ const analyticsEndpoint = 'https://lostproject-analytics.madmandtt.workers.dev/v
     <section class="lp-admin-analytics__access" data-analytics-access aria-labelledby="analytics-access-title">
       <div class="lp-admin-analytics__access-mark" aria-hidden="true">LP<span>/</span></div>
       <div class="lp-admin-analytics__access-copy">
-        <p class="lp-admin-analytics__eyebrow">ADMIN ACCESS / 01</p>
+        <p class="lp-admin-analytics__eyebrow">QUYỀN TRUY CẬP QUẢN TRỊ / 01</p>
         <h2 id="analytics-access-title">Xác thực quyền truy cập</h2>
         <p>Nhập khóa truy cập quản trị đã cấu hình trong Cloudflare Worker. Khóa chỉ được giữ trong bộ nhớ của tab hiện tại, không ghi vào URL hoặc localStorage.</p>
         <form class="lp-admin-analytics__login" data-analytics-auth>
           <label for="analytics-admin-token">Khóa truy cập</label>
           <div class="lp-admin-analytics__token-row">
-            <input id="analytics-admin-token" type="password" autocomplete="off" spellcheck="false" required placeholder="Nhập access key" />
+            <input id="analytics-admin-token" type="password" autocomplete="off" spellcheck="false" required placeholder="Nhập mã truy cập quản trị" />
             <button type="submit" class="lp-admin-analytics__button lp-admin-analytics__button--primary" data-analytics-login>Đăng nhập</button>
           </div>
           <p class="lp-admin-analytics__error" data-analytics-login-error role="alert" hidden></p>
@@ -45,7 +45,7 @@ const analyticsEndpoint = 'https://lostproject-analytics.madmandtt.workers.dev/v
     <section class="lp-admin-analytics__report" data-analytics-report hidden aria-live="polite">
       <div class="lp-admin-analytics__toolbar">
         <div>
-          <p class="lp-admin-analytics__eyebrow">TRAFFIC OVERVIEW</p>
+          <p class="lp-admin-analytics__eyebrow">TỔNG QUAN LƯỢT TRUY CẬP</p>
           <h2>Tổng quan truy cập</h2>
           <p class="lp-admin-analytics__range-note" data-analytics-range-note></p>
         </div>
@@ -68,7 +68,7 @@ const analyticsEndpoint = 'https://lostproject-analytics.madmandtt.workers.dev/v
         <article class="lp-admin-analytics__metric">
           <span>TỔNG LƯỢT XEM</span>
           <strong data-analytics-total-views>—</strong>
-          <small>Page views đã được đồng ý ghi nhận</small>
+          <small>Lượt xem trang được ghi nhận khi người đọc đồng ý</small>
         </article>
         <article class="lp-admin-analytics__metric">
           <span>SỐ TRANG CÓ LƯỢT XEM</span>
@@ -84,8 +84,8 @@ const analyticsEndpoint = 'https://lostproject-analytics.madmandtt.workers.dev/v
 
       <section class="lp-admin-analytics__panel lp-admin-analytics__trend">
         <div class="lp-admin-analytics__panel-heading">
-          <div><p class="lp-admin-analytics__eyebrow">01 / DAILY TREND</p><h3>Lượt xem theo ngày</h3></div>
-          <span>PAGE VIEWS / DAY</span>
+          <div><p class="lp-admin-analytics__eyebrow">01 / XU HƯỚNG THEO NGÀY</p><h3>Lượt xem theo ngày</h3></div>
+          <span>LƯỢT XEM TRANG / NGÀY</span>
         </div>
         <div class="lp-admin-analytics__chart-wrap">
           <svg data-analytics-chart role="img" aria-label="Biểu đồ lượt xem theo ngày" viewBox="0 0 920 230" preserveAspectRatio="none"></svg>
@@ -97,8 +97,8 @@ const analyticsEndpoint = 'https://lostproject-analytics.madmandtt.workers.dev/v
       <div class="lp-admin-analytics__lower-grid">
         <section class="lp-admin-analytics__panel">
           <div class="lp-admin-analytics__panel-heading">
-            <div><p class="lp-admin-analytics__eyebrow">02 / TOP CONTENT</p><h3>Trang được xem nhiều</h3></div>
-            <span>TOP 20</span>
+            <div><p class="lp-admin-analytics__eyebrow">02 / NỘI DUNG ĐƯỢC XEM NHIỀU</p><h3>Trang được xem nhiều</h3></div>
+            <span>20 TRANG ĐƯỢC XEM NHIỀU</span>
           </div>
           <div class="lp-admin-analytics__table-wrap">
             <table>
@@ -109,8 +109,8 @@ const analyticsEndpoint = 'https://lostproject-analytics.madmandtt.workers.dev/v
         </section>
         <section class="lp-admin-analytics__panel">
           <div class="lp-admin-analytics__panel-heading">
-            <div><p class="lp-admin-analytics__eyebrow">03 / REFERRERS</p><h3>Nguồn giới thiệu</h3></div>
-            <span>TOP 20</span>
+            <div><p class="lp-admin-analytics__eyebrow">03 / NGUỒN GIỚI THIỆU</p><h3>Nguồn giới thiệu</h3></div>
+            <span>20 NGUỒN GIỚI THIỆU HÀNG ĐẦU</span>
           </div>
           <div class="lp-admin-analytics__table-wrap">
             <table>

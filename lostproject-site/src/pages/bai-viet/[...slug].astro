@@ -18,10 +18,10 @@ const article = post.data;
 const topicGroupLabel = getTopicGroupLabel(article.category, article.topicGroup);
 const freshness = getKnowledgeFreshness(article.pubDate, article.updatedAt);
 const base = import.meta.env.BASE_URL;
-const canonical = new URL(`${base}bai-viet/${article.slug}/`, Astro.site ?? 'https://madmandd.github.io').toString();
-const imageUrl = new URL(`${base}${article.coverImage}`, Astro.site ?? 'https://madmandd.github.io').toString();
-const socialImageUrl = new URL(`${base}assets/images/social/${article.slug}.jpg`, Astro.site ?? 'https://madmandd.github.io').toString();
-const socialImageAlt = `Ảnh xem trước bài viết "${article.title}" của LOSTPROJECT, thiết kế trên ảnh tư liệu ô tô.`;
+const canonical = new URL(base + 'bai-viet/' + article.slug + '/', Astro.site ?? 'https://madmandd.github.io').toString();
+const imageUrl = new URL(base + article.coverImage, Astro.site ?? 'https://madmandd.github.io').toString();
+const socialImageUrl = new URL(base + 'assets/images/social/' + article.slug + '.jpg', Astro.site ?? 'https://madmandd.github.io').toString();
+const socialImageAlt = 'Ảnh xem trước bài viết "' + article.title + '" của LOSTPROJECT, thiết kế trên ảnh tư liệu ô tô.';
 const allPosts = await getCollection('articles', ({ data }) => data.status === 'published');
 const relatedPosts = allPosts
   .filter((item) => item.data.slug !== article.slug && item.data.category === article.category)
@@ -41,7 +41,7 @@ const schema = {
 };
 ---
 <SiteLayout
-  title={`${article.title} | LOSTPROJECT`}
+  title={article.title + ' | LOSTPROJECT'}
   description={article.description}
   canonical={canonical}
   image={socialImageUrl}
@@ -57,70 +57,74 @@ const schema = {
   knowledgeTags={article.tags}
 >
   <article class="article-detail page-wrap">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href={base}>Trang chủ</a><span>/</span><a href={`${base}kien-thuc/`}>Kiến thức</a><span>/</span><span>{articleCategoryLabels[article.category]}</span>
+    <nav class="breadcrumbs" aria-label="Điều hướng đường dẫn">
+      <a href={base}>Trang chủ</a><span>/</span><a href={base + 'kien-thuc/'}>Kiến thức</a><span>/</span><span>{articleCategoryLabels[article.category]}</span>
     </nav>
     <header class="article-header" data-reveal>
-      <p class="eyebrow">{articleCategoryLabels[article.category]} / FIELD NOTES</p>
+      <p class="eyebrow">{articleCategoryLabels[article.category]} / GHI CHÚ CHUYÊN MÔN</p>
       <h1>{article.title}</h1>
       <p class="article-deck">{article.description}</p>
       <div class="article-meta">
         <span class:list={{ 'article-detail-state': true, 'is-new': freshness.kind === 'new', 'is-updated': freshness.kind === 'updated', 'is-reference': freshness.kind === 'reference' }}>{freshness.label}</span>
         {article.featured && <span class="article-detail-featured">NỘI DUNG NỔI BẬT</span>}
         <span>{article.author}</span>
-        <span>Đăng {formatKnowledgeDate(article.pubDate)}</span>
+        <span>Đăng ngày {formatKnowledgeDate(article.pubDate)}</span>
         {article.updatedAt && article.updatedAt > article.pubDate && <span>Cập nhật {formatKnowledgeDate(article.updatedAt)}</span>}
         <span>{article.readingTime}</span>
       </div>
       <div class="article-taxonomy">
-        <a class="article-taxonomy-category" href={`${base}${knowledgeCategoryPath(article.category)}`}>{articleCategoryLabels[article.category]}</a>
+        <a class="article-taxonomy-category" href={base + knowledgeCategoryPath(article.category)}>{articleCategoryLabels[article.category]}</a>
         <span class="article-taxonomy-topic">{topicGroupLabel}</span>
         {article.tags.length > 0 && <details class="article-tags-collapsible">
-          <summary>TAG / NHÃN <span>{article.tags.length}</span></summary>
-          <div>{article.tags.map((tag) => <a class="article-taxonomy-tag" href={`${base}tim-kiem/?tag=${encodeURIComponent(tag)}`}>{tag}</a>)}</div>
+          <summary>CHỦ ĐỀ / NHÃN <span>{article.tags.length}</span></summary>
+          <div>{article.tags.map((tag) => <a class="article-taxonomy-tag" href={base + 'tim-kiem/?tag=' + encodeURIComponent(tag)}>{tag}</a>)}</div>
         </details>}
       </div>
     </header>
     <img class="article-cover" src={imageUrl} alt={article.coverAlt} width="1600" height="900" fetchpriority="high" />
     <div class="article-body"><Content /></div>
+
     {article.sources.length > 0 && <section class="article-sources">
-      <p class="eyebrow">SOURCES / REFERENCES</p>
+      <p class="eyebrow">NGUỒN / TÀI LIỆU THAM KHẢO</p>
       <h2>Nguồn tham khảo</h2>
       <ul>
         {article.sources.map((source) => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a><p>{source.supports}</p></li>)}
       </ul>
     </section>}
+
     {article.facebookCopy && <section class="facebook-copy-panel" data-reveal>
-      <p class="eyebrow">SOCIAL / FACEBOOK</p>
-      <h2>Bản nội dung mạng xã hội</h2>
+      <p class="eyebrow">MẠNG XÃ HỘI / FACEBOOK</p>
+      <h2>Nội dung chia sẻ</h2>
       <p id="facebook-copy" class="facebook-copy-text">{article.facebookCopy}</p>
       <button class="button button-primary" type="button" data-copy-target="facebook-copy">Sao chép nội dung</button>
     </section>}
+
     {relatedPosts.length > 0 && <section class="related-articles">
-      <div class="section-heading"><div><p class="eyebrow">KEEP EXPLORING</p><h2>Nội dung liên quan</h2></div></div>
+      <div class="section-heading"><div><p class="eyebrow">ĐỌC TIẾP</p><h2>Nội dung liên quan</h2></div></div>
       <div class="article-grid">
-        {relatedPosts.map((post) => {
-          const relatedFreshness = getKnowledgeFreshness(post.data.pubDate, post.data.updatedAt);
+        {relatedPosts.map((relatedPost) => {
+          const relatedFreshness = getKnowledgeFreshness(relatedPost.data.pubDate, relatedPost.data.updatedAt);
           return <ArticleCard
-            category={articleCategoryLabels[post.data.category]}
-            categoryKey={post.data.category}
-            topicGroup={post.data.topicGroup}
-            topicGroupLabel={getTopicGroupLabel(post.data.category, post.data.topicGroup)}
-            tags={post.data.tags}
-            title={post.data.title}
-            summary={post.data.description}
-            date={formatKnowledgeDate(post.data.pubDate)}
+            category={articleCategoryLabels[relatedPost.data.category]}
+            categoryKey={relatedPost.data.category}
+            topicGroup={relatedPost.data.topicGroup}
+            topicGroupLabel={getTopicGroupLabel(relatedPost.data.category, relatedPost.data.topicGroup)}
+            tags={relatedPost.data.tags}
+            title={relatedPost.data.title}
+            summary={relatedPost.data.description}
+            date={formatKnowledgeDate(relatedPost.data.pubDate)}
             freshnessLabel={relatedFreshness.label}
             freshnessKind={relatedFreshness.kind}
-            updatedDate={post.data.updatedAt ? formatKnowledgeDate(post.data.updatedAt) : ''}
-            featured={post.data.featured}
-            image={post.data.coverImage}
-            alt={post.data.coverAlt}
-            href={`/bai-viet/${post.data.slug}/`}
+            updatedDate={relatedPost.data.updatedAt ? formatKnowledgeDate(relatedPost.data.updatedAt) : ''}
+            featured={relatedPost.data.featured}
+            image={relatedPost.data.coverImage}
+            alt={relatedPost.data.coverAlt}
+            href={'/bai-viet/' + relatedPost.data.slug + '/'}
           />;
         })}
       </div>
     </section>}
+
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   </article>
 </SiteLayout>

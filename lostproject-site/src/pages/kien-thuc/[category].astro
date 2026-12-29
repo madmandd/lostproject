@@ -47,13 +47,13 @@ const canonical = new URL(`${base}kien-thuc/${CATEGORY_ROUTES[category]}/`, Astr
 ---
 <SiteLayout title={`${info.title} | Kiến thức | LOSTPROJECT`} description={info.description} canonical={canonical}>
   <div class="page-wrap">
-    <SectionIntro eyebrow={`KNOWLEDGE / ${category.toUpperCase()}`} title={`${info.title}<br/><em>Kiến thức thực tế.</em>`} description={info.description} />
+    <SectionIntro eyebrow={`KIẾN THỨC / ${info.label.toUpperCase()}`} title={`${info.title}<br/><em>Kiến thức thực tế.</em>`} description={info.description} />
     <div class="knowledge-category-nav" data-reveal>
       {knowledgeCategoryKeys.map((key) => <a class:list={{ active: key === category }} href={`${base}kien-thuc/${CATEGORY_ROUTES[key]}/`}>{knowledgeCategories[key].label}</a>)}
     </div>
     <section class="knowledge-browser content-panel" data-knowledge-browser data-default-category={category} data-page-size="9">
       <div class="knowledge-browser-head">
-        <div><p class="eyebrow">KNOWLEDGE LIBRARY / FILTERS</p><h2>Tra cứu theo nhu cầu</h2><p>Gõ từ khóa, chọn nhóm nội dung hoặc nhãn cụ thể. Có thể kết hợp nhiều điều kiện.</p></div>
+        <div><p class="eyebrow">THƯ VIỆN KIẾN THỨC / BỘ LỌC</p><h2>Tra cứu theo nhu cầu</h2><p>Gõ từ khóa, chọn nhóm nội dung hoặc nhãn cụ thể. Có thể kết hợp nhiều điều kiện.</p></div>
         <a class="text-arrow" href={`${base}tim-kiem/?category=${category}`}>TÌM TOÀN BỘ WEBSITE <b>↗</b></a>
       </div>
       <div class="knowledge-search-row">
@@ -71,7 +71,7 @@ const canonical = new URL(`${base}kien-thuc/${CATEGORY_ROUTES[category]}/`, Astr
         </div>
       </div>
       <details class="knowledge-filter-group knowledge-tag-filter">
-        <summary><span>TAGS / NHÃN NỘI DUNG</span><small>{tags.length} nhãn phổ biến · tag khác vẫn tìm bằng từ khóa</small></summary>
+        <summary><span>CHỦ ĐỀ / NHÃN NỘI DUNG</span><small>{tags.length} nhãn phổ biến · tag khác vẫn tìm bằng từ khóa</small></summary>
         <div class="knowledge-filter-chips">
           {tags.map((tag) => <button type="button" class="filter-chip" data-tag-filter={tag} aria-pressed="false">{tag}</button>)}
         </div>
@@ -94,7 +94,7 @@ const canonical = new URL(`${base}kien-thuc/${CATEGORY_ROUTES[category]}/`, Astr
           alt={post.data.coverAlt}
           href={`/bai-viet/${post.data.slug}/`}
         />)}
-      </div> : <section class="empty-content"><p class="eyebrow">NO PUBLISHED ARTICLES</p><h2>Nội dung đang được biên tập.</h2><p>Danh mục này sẽ tự hiển thị khi có bài viết được đánh dấu published.</p></section>}
+      </div> : <section class="empty-content"><p class="eyebrow">CHƯA CÓ BÀI VIẾT ĐƯỢC CÔNG BỐ</p><h2>Nội dung đang được biên tập.</h2><p>Danh mục này sẽ tự hiển thị khi có bài viết được đánh dấu published.</p></section>}
       <nav class="knowledge-pagination" data-knowledge-pagination aria-label="Phân trang bài viết" hidden></nav>
       <div class="knowledge-no-results" data-knowledge-empty hidden><strong>Không tìm thấy bài phù hợp.</strong><span>Thử bỏ một bộ lọc hoặc dùng từ khóa khác.</span></div>
     </section>

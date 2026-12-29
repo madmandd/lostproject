@@ -277,13 +277,13 @@ const jsonLd = {
 >
   <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id} data-product-brand={product.brand_id} data-rating-completeness={ratingCompletenessStatus} data-li-status={loadIndexStatus} data-si-status={speedSymbolStatus}>
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
-    <nav class="ts-breadcrumbs" aria-label="Breadcrumb">
+    <nav class="ts-breadcrumbs" aria-label="Điều hướng đường dẫn">
       <a href={base}>Trang chủ</a><span>/</span><a href={base + 'lop-xe/'}>Lốp xe</a><span>/</span><span>{product.brand_name}</span>
     </nav>
 
     <div class="ts-detail-heading">
       <div>
-        <p class="eyebrow">TIRES / PRODUCT REFERENCE</p>
+        <p class="eyebrow">LỐP XE / HỒ SƠ SẢN PHẨM</p>
         <span class={'ts-brand-badge ts-brand-' + product.brand_id} data-mark={brandMark}>{product.brand_name}</span>
         <h1>{product.name}</h1>
         <p class="ts-detail-subtitle">Hồ sơ sản phẩm và bộ ảnh tham chiếu · {product.tire_size || 'Chưa xác định kích thước'}</p>
@@ -309,7 +309,7 @@ const jsonLd = {
           {primaryImageUrl ? (
             <a href={primaryImageUrl} target="_blank" rel="noopener noreferrer" data-gallery-main-link aria-label="Mở ảnh sản phẩm ở kích thước đầy đủ">
               <img src={primaryImageUrl} alt={product.name + ' – ảnh tham chiếu'} data-gallery-main decoding="async" fetchpriority="high" />
-              <span>MỞ ẢNH ĐẦY ĐỦ ↗</span>
+              <span>MỞ ẢNH KÍCH THƯỚC ĐẦY ĐỦ ↗</span>
             </a>
           ) : <p>Chưa có ảnh tham chiếu.</p>}
           <span class="ts-gallery-total">{images.length} ẢNH THAM CHIẾU</span>
@@ -343,7 +343,7 @@ const jsonLd = {
           <p>{priceMatch ? 'Giá nhà cung cấp được ghép từ bản ghi OTOTA có cùng thương hiệu, model, kích thước, chỉ số tải và ký hiệu tốc độ.' : 'Chưa có bản ghi nguồn giá khớp duy nhất với đầy đủ thông tin sản phẩm. LOSTPROJECT không gán giá theo kích thước đơn thuần.'}</p>
           <div class:list={['ts-stock-state', stockTone]}><span></span> {stockLabel}</div>
           {priceMatch?.productUrl && <a class="ts-detail-source-link" href={priceMatch.productUrl} target="_blank" rel="noopener noreferrer">MỞ SẢN PHẨM NGUỒN OTOTA ↗</a>}
-          {priceMatch?.snapshotAt && <small>Snapshot giá: {new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN')}</small>}
+          {priceMatch?.snapshotAt && <small>Thời điểm ghi nhận giá: {new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN')}</small>}
         </div>
 
         <div class:list={['ts-price-source-box', !priceMatch && 'is-unavailable']}>
@@ -365,7 +365,7 @@ const jsonLd = {
 
     <section class="ts-detail-specs content-panel" aria-labelledby="ts-specs-title">
       <header>
-        <p class="eyebrow">TECHNICAL DATA / REFERENCE ONLY</p>
+        <p class="eyebrow">THÔNG SỐ KỸ THUẬT / DỮ LIỆU THAM CHIẾU</p>
         <h2 id="ts-specs-title">Thông số sản phẩm</h2>
         <p>Trường dữ liệu được phân tích từ hồ sơ nguồn. Hãy xác minh trên thành lốp thực tế; không dùng riêng bảng này để kết luận khả năng lắp đặt.</p>
       </header>
@@ -378,17 +378,17 @@ const jsonLd = {
         <article><span>BỀ RỘNG DANH NGHĨA</span><strong>{product.width ? product.width + ' mm' : 'Chưa xác định'}</strong></article>
         <article><span>TỶ LỆ HÔNG</span><strong>{product.aspect_ratio ? product.aspect_ratio + '%' : 'Chưa xác định'}</strong></article>
         <article><span>ĐƯỜNG KÍNH MÂM</span><strong>{product.rim_diameter_in ? 'R' + product.rim_diameter_in : 'Chưa xác định'}</strong></article>
-        <article><span>XL / EXTRA LOAD · HỒ SƠ R2</span><strong>{product.xl === true ? 'Có cờ trong dữ liệu R2' : product.xl === false ? 'Không thấy cờ trong dữ liệu R2' : 'Chưa xác định'}</strong></article>
-        <article><span>RUN-FLAT · HỒ SƠ R2</span><strong>{product.run_flat === true ? 'Có cờ trong dữ liệu R2' : product.run_flat === false ? 'Không thấy cờ trong dữ liệu R2' : 'Chưa xác định'}</strong></article>
-        <article><span>TUBELESS</span><strong>{tubelessStatusLabel}</strong></article>
-        <article><span>PLY RATING · THEO HỒ SƠ R2</span><strong>{product.ply_rating || 'Chưa xác định'}</strong></article>
+        <article><span>XL / TẢI TRỌNG TĂNG CƯỜNG · HỒ SƠ R2</span><strong>{product.xl === true ? 'Có cờ trong dữ liệu R2' : product.xl === false ? 'Không thấy cờ trong dữ liệu R2' : 'Chưa xác định'}</strong></article>
+        <article><span>RUN-FLAT · LỐP CHẠY TIẾP KHI XÌ HƠI · HỒ SƠ R2</span><strong>{product.run_flat === true ? 'Có cờ trong dữ liệu R2' : product.run_flat === false ? 'Không thấy cờ trong dữ liệu R2' : 'Chưa xác định'}</strong></article>
+        <article><span>TUBELESS / KHÔNG SĂM</span><strong>{tubelessStatusLabel}</strong></article>
+        <article><span>CẤP BỐ (PLY RATING) · THEO HỒ SƠ R2</span><strong>{product.ply_rating || 'Chưa xác định'}</strong></article>
         <article><span>SKU</span><strong>{product.sku || 'Chưa có mã SKU'}</strong></article>
         <article><span>SỐ ẢNH</span><strong>{images.length} ảnh WebP</strong></article>
       </div>
       {nominalOverallDiameterMm !== null && (
         <section class="ts-size-interpretation" aria-labelledby="ts-size-interpretation-title">
           <header>
-            <p class="eyebrow">SIZE CODE / NOMINAL GEOMETRY</p>
+            <p class="eyebrow">MÃ KÍCH THƯỚC / HÌNH HỌC DANH NGHĨA</p>
             <h3 id="ts-size-interpretation-title">Giải mã kích thước danh nghĩa</h3>
             <p>Các trị số dưới đây được tính từ trường kích thước trong hồ sơ sản phẩm; không phải số đo thực tế sau lắp hoặc bán kính lăn khi có tải.</p>
           </header>
@@ -402,12 +402,12 @@ const jsonLd = {
       )}
       <div class="ts-service-interpretation">
         <article>
-          <span>LOAD INDEX / LI</span>
+          <span>CHỈ SỐ TẢI / LI</span>
           <strong>{rawLoadIndex || 'Chưa xác định'}{primaryLoadCapacityKg !== null ? ' · ' + primaryLoadCapacityKg + ' kg/lốp' : ''}</strong>
           <p>{secondaryLoadCapacityKg !== null ? 'Bản ghi có hai chỉ số tải: tải đơn ' + primaryLoadCapacityKg + ' kg/lốp và tải kép ' + secondaryLoadCapacityKg + ' kg/lốp trong điều kiện quy định.' : primaryLoadCapacityKg !== null ? 'Mức tải tham chiếu tối đa của một lốp theo bảng LI, trong điều kiện áp suất và tốc độ quy định; không phải tải cho phép của cả trục hoặc tải trọng xe.' : 'Chưa đủ dữ liệu hợp lệ để quy đổi LI thành tải tham chiếu.'}</p>
         </article>
         <article>
-          <span>SPEED SYMBOL / SI</span>
+          <span>KÝ HIỆU TỐC ĐỘ / SI</span>
           <strong>{normalizedSpeedSymbol || 'Chưa xác định'}{speedKmh !== null ? ' · ' + speedKmh + ' km/h' : ''}</strong>
           <p>{speedSymbolStatus === 'valid' ? 'Cấp tốc độ là phân loại khả năng làm việc của lốp theo điều kiện quy định, không phải tốc độ lái xe được khuyến nghị. Quan hệ giữa tải và tốc độ có thể yêu cầu giảm tải ở dải tốc độ cao; phải tra tài liệu áp dụng cho đúng loại lốp.' : speedSymbolStatus === 'missing' ? 'Hồ sơ nguồn chưa có ký hiệu tốc độ. Không suy ra SI từ kích thước hoặc tên model.' : 'Ký hiệu tốc độ trong hồ sơ không nằm trong bảng quy đổi đã xác thực. Cần kiểm tra marking và tài liệu của đúng model trước khi sử dụng.'}</p>
         </article>
@@ -415,14 +415,14 @@ const jsonLd = {
       {verifiedSkuFacts && (
         <section class="ts-sku-verification" data-sku-verification={product.sku} aria-labelledby="ts-sku-verification-title">
           <header>
-            <p class="eyebrow">MANUFACTURER DATA / SKU VERIFIED</p>
+            <p class="eyebrow">DỮ LIỆU NHÀ SẢN XUẤT / XÁC MINH THEO SKU</p>
             <h3 id="ts-sku-verification-title">Thông số xác minh theo đúng mã sản phẩm</h3>
             <p>{verifiedSkuFacts.productName || product.name} · {verifiedSkuFacts.size || product.tire_size} · {verifiedSkuFacts.serviceDescription || loadSpeed}</p>
           </header>
           <div class="ts-sku-verification-grid">
-            <article><span>XL / EXTRA LOAD</span><strong>{verifiedSkuFacts.xl ? 'Có · xác nhận hãng' : 'Chưa xác minh'}</strong>{product.xl === false && <small class="is-conflict">Cờ R2 ghi Không — cần rà soát, không ghi đè dữ liệu nguồn.</small>}</article>
-            <article><span>TUBELESS</span><strong>{verifiedSkuFacts.tubeless ? 'Tubeless · xác nhận hãng' : 'Chưa xác minh'}</strong></article>
-            <article><span>RIM GUARD</span><strong>{verifiedSkuFacts.rimGuard ? 'Có' : 'Chưa xác minh'}</strong></article>
+            <article><span>XL / TẢI TRỌNG TĂNG CƯỜNG</span><strong>{verifiedSkuFacts.xl ? 'Có · xác nhận hãng' : 'Chưa xác minh'}</strong>{product.xl === false && <small class="is-conflict">Cờ R2 ghi Không — cần rà soát, không ghi đè dữ liệu nguồn.</small>}</article>
+            <article><span>TUBELESS / KHÔNG SĂM</span><strong>{verifiedSkuFacts.tubeless ? 'Không săm · xác nhận từ nhà sản xuất' : 'Chưa xác minh'}</strong></article>
+            <article><span>GỜ BẢO VỆ VÀNH / RIM GUARD</span><strong>{verifiedSkuFacts.rimGuard ? 'Có' : 'Chưa xác minh'}</strong></article>
             <article><span>GAI LỐP</span><strong>{verifiedSkuFacts.asymmetricTread ? 'Bất đối xứng' : 'Chưa xác minh'}{verifiedSkuFacts.nonDirectional ? ' · không directional' : ''}</strong><small>Lắp theo INSIDE / OUTSIDE; không tự đặt chiều quay.</small></article>
             <article><span>ĐƯỜNG KÍNH NGOÀI THEO HÃNG</span><strong>{verifiedSkuFacts.overallDiameterMm ? verifiedSkuFacts.overallDiameterMm + ' mm' : 'Chưa xác minh'}</strong><small>Catalogue nhà sản xuất; không phải số đo chiếc lốp đang bán.</small></article>
             <article><span>BỀ RỘNG THEO HÃNG</span><strong>{verifiedSkuFacts.sectionWidthMm ? verifiedSkuFacts.sectionWidthMm + ' mm' : 'Chưa xác minh'}</strong><small>Khác con số danh nghĩa 255 mm trong mã size.</small></article>
@@ -434,7 +434,7 @@ const jsonLd = {
           </div>
           {verifiedSkuFacts.engineeringBreakdown?.length && (
             <div class="ts-sku-engineering">
-              <header><span>SKU-SPECIFIC ENGINEERING / MANUFACTURER EVIDENCE</span><h4>Cơ chế thiết kế được xác nhận cho cấu hình này</h4><p>Diễn giải kỹ thuật dựa trên tài liệu Bridgestone; không phải kết quả thử độc lập trên mọi xe hoặc điều kiện đường.</p></header>
+              <header><span>KỸ THUẬT THEO SKU / TÀI LIỆU NHÀ SẢN XUẤT</span><h4>Cơ chế thiết kế được xác nhận cho cấu hình này</h4><p>Diễn giải kỹ thuật dựa trên tài liệu Bridgestone; không phải kết quả thử độc lập trên mọi xe hoặc điều kiện đường.</p></header>
               <div class="ts-sku-engineering-grid">
                 {verifiedSkuFacts.engineeringBreakdown.map((item, index) => (
                   <article><span>{String(index + 1).padStart(2, '0')} / {item.system}</span><h5>{item.title}</h5><p>{item.mechanism}</p>{item.practicalMeaning && <p class="ts-sku-engineering-meaning"><strong>Ý nghĩa sử dụng:</strong> {item.practicalMeaning}</p>}</article>

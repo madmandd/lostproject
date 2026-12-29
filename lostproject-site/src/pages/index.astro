@@ -5,92 +5,153 @@ import DomainCard from '../components/DomainCard.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { brand, domains, articleCategoryLabels } from '../data/site';
+import { formatKnowledgeDate, getKnowledgeFreshness } from '../data/knowledge-status';
 import brandData from '../data/brands.json';
 import serviceData from '../data/services.json';
 import { servicePath } from '../data/routes';
 
 const base = import.meta.env.BASE_URL;
 const publishedArticles = await getCollection('articles', ({ data }) => data.status === 'published');
-const latestArticles = publishedArticles.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()).slice(0, 3);
-const featuredServices = serviceData.slice(0, 4).map((service) => ({ category: service.category, title: service.name, description: service.summary, image: service.coverImage, alt: service.coverAlt, href: '/' + servicePath(service.group, service.slug) }));
+const latestArticles = publishedArticles
+  .sort((a, b) => (b.data.updatedAt ?? b.data.pubDate).valueOf() - (a.data.updatedAt ?? a.data.pubDate).valueOf())
+  .slice(0, 3);
+const featuredServices = serviceData.slice(0, 4).map((service) => ({
+  category: service.category,
+  title: service.name,
+  description: service.summary,
+  image: service.coverImage,
+  alt: service.coverAlt,
+  href: '/' + servicePath(service.group, service.slug),
+}));
 const heroImage = base + 'assets/images/hero/hero-workshop.webp';
 const projectImage = base + 'assets/images/projects/projects-night-drive.webp';
+const tireCatalogueUrl = base + 'lop-xe/';
+const articleCardProps = (post) => {
+  const freshness = getKnowledgeFreshness(post.data.pubDate, post.data.updatedAt);
+  return {
+    category: articleCategoryLabels[post.data.category],
+    categoryKey: post.data.category,
+    topicGroup: post.data.topicGroup,
+    title: post.data.title,
+    summary: post.data.description,
+    date: formatKnowledgeDate(post.data.pubDate),
+    updatedDate: post.data.updatedAt ? formatKnowledgeDate(post.data.updatedAt) : '',
+    freshnessLabel: freshness.label,
+    freshnessKind: freshness.kind,
+    featured: post.data.featured,
+    tags: post.data.tags,
+    image: post.data.coverImage,
+    alt: post.data.coverAlt,
+    href: '/bai-viet/' + post.data.slug + '/',
+  };
+};
 ---
-<SiteLayout title="LOSTPROJECT — Good Cars. Good People. Better Life." description={brand.description}>
-  <section class="home-hero">
-    <img class="hero-photo" src={heroImage} alt="Không gian xưởng ô tô với chiếc xe được đặt trong ánh sáng tương phản" fetchpriority="high" />
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <p class="eyebrow hero-eyebrow"><span></span> LOSTPROJECT / AUTOMOTIVE CULTURE</p>
-      <h1>Good cars.<br />Good people.<br /><em>Better life.</em></h1>
-      <p class="hero-lead">Không chỉ là chiếc xe bạn lái. Đó còn là những điều bạn khám phá, cách bạn chăm sóc nó và những con người bạn gặp trên hành trình.</p>
-      <div class="hero-actions">
-        <a class="button button-primary" href={base + 'kien-thuc/'}>Khám phá Knowledge <span>↗</span></a>
-        <a class="button button-ghost" href={base + 'du-an/'}>Đi vào Projects <span>↗</span></a>
+<SiteLayout
+  title="LOSTPROJECT — Văn hóa ô tô, kiến thức kỹ thuật và chăm sóc xe"
+  description={brand.description}
+>
+  <section class="lp-home-hero">
+    <div class="lp-home-hero-photo">
+      <img src={heroImage} alt="Không gian xưởng ô tô trong ánh sáng tương phản, hình ảnh tư liệu minh họa" fetchpriority="high" />
+    </div>
+    <div class="lp-home-hero-wash"></div>
+    <div class="lp-home-hero-inner">
+      <div class="lp-home-hero-copy">
+        <p class="lp-home-identity-note"><span>01 / BRAND IDENTITY</span> · VĂN HÓA Ô TÔ ĐỘC LẬP</p>
+        <div class="lp-home-lockup">
+          <img src={base + 'assets/brand/lostproject-lockup.svg'} alt="LOSTPROJECT — GOOD CARS. GOOD PEOPLE. BETTER LIFE." width="540" height="120" />
+        </div>
+        <div class="lp-slash-rule" aria-hidden="true"></div>
+        <h1>Yêu xe bằng kiến thức.<br /><em>Trân trọng từng hành trình.</em></h1>
+        <p class="lp-home-lead">
+          LOSTPROJECT là không gian dành cho người yêu xe và người làm nghề: nơi tìm hiểu sản phẩm, chăm sóc, kỹ thuật và những câu chuyện được kể bằng dữ liệu cùng trải nghiệm có thật.
+        </p>
+        <div class="lp-home-actions">
+          <a class="button button-primary" href={base + 'kien-thuc/'}>Khám phá kiến thức <span>↗</span></a>
+          <a class="button button-ghost" href={tireCatalogueUrl}>Xem danh mục lốp <span>↗</span></a>
+        </div>
       </div>
     </div>
-    <div class="hero-index"><span>LOSTPROJECT / 001</span><span>TIRES · CAR CARE · KNOWLEDGE · PROJECTS</span></div>
-    <div class="hero-scroll"><span></span> EXPLORE THE CULTURE</div>
-  </section>
-
-  <section class="section-block domain-section">
-    <div class="section-heading" data-reveal>
-      <div><p class="eyebrow">01 / THE WORLD AROUND CARS</p><h2>More than a car.<br /><em>A whole culture.</em></h2></div>
-      <p>Từ sản phẩm, chăm sóc và kỹ thuật đến dự án thực tế — LOSTPROJECT kết nối những góc nhìn khác nhau quanh niềm yêu xe.</p>
+    <div class="lp-home-hero-index">
+      <span>LOSTPROJECT / 001</span>
+      <span>05 TRỤ CỘT NỘI DUNG</span>
+      <span>GOOD CARS. GOOD PEOPLE. BETTER LIFE.</span>
     </div>
-    <div class="domain-grid">{domains.map((domain) => <DomainCard {...domain} />)}</div>
   </section>
 
-  <section class="brand-band" data-reveal>
-    <div class="brand-band-title"><span class="red-slash"></span><span>BRAND DIRECTORY</span><small>TYRE MANUFACTURERS</small></div>
-    <div class="brand-list">{brandData.map((item) => <a href={base + 'lop-xe/thuong-hieu/' + item.slug + '/'}>{item.name.toUpperCase()}</a>)}</div>
-    <a href={base + 'lop-xe/thuong-hieu/'} class="brand-band-link">Xem danh mục ↗</a>
-  </section>
-
-  <section class="section-block service-section">
-    <div class="section-heading" data-reveal>
-      <div><p class="eyebrow">02 / CARE & CRAFT</p><h2>Take care of the car.<br /><em>Respect the details.</em></h2></div>
-      <a class="text-arrow" href={base + 'cham-soc-xe/'}>KHÁM PHÁ CÁC NHÓM DỊCH VỤ <b>↗</b></a>
+  <section class="lp-home-section">
+    <div class="lp-home-section-head" data-reveal>
+      <div>
+        <p class="lp-section-index">01 / HỆ SINH THÁI LOSTPROJECT</p>
+        <h2>Mọi điều quanh chiếc xe.<br /><em>Một góc nhìn có chiều sâu.</em></h2>
+      </div>
+      <p>Từ lựa chọn lốp, chăm sóc và bảo dưỡng đến kiến thức kỹ thuật và dự án. Mỗi nhóm nội dung có mục đích riêng, cùng hướng đến trải nghiệm sở hữu xe tốt hơn.</p>
     </div>
-    <div class="service-grid">{featuredServices.map((service) => <ServiceCard {...service} />)}</div>
-    <p class="service-disclaimer">Thông tin dịch vụ đang được hoàn thiện. Phạm vi tiếp nhận, điều kiện thực hiện và giá chỉ được công bố sau khi xác nhận vận hành thực tế.</p>
+    <div class="lp-pillar-grid">
+      {domains.map((domain) => <DomainCard {...domain} />)}
+    </div>
   </section>
 
-  <section class="editorial-section">
-    <div class="editorial-inner">
-      <div class="editorial-top section-heading" data-reveal>
-        <div><p class="eyebrow">03 / KNOWLEDGE — LEARN BEFORE YOU DECIDE</p><h2>Know your car.<br /><em>Make better choices.</em></h2></div>
-        <a class="text-arrow" href={base + 'kien-thuc/'}>TẤT CẢ KIẾN THỨC <b>↗</b></a>
+  <section class="lp-brand-band" aria-label="Danh mục thương hiệu lốp">
+    <div class="lp-brand-band-inner">
+      <div class="lp-brand-band-title">
+        <div><strong>Thương hiệu lốp</strong><small>DANH MỤC ĐANG ĐƯỢC GHI NHẬN</small></div>
+      </div>
+      <div class="lp-brand-band-list">
+        {brandData.map((item) => <a href={base + 'lop-xe/thuong-hieu/' + item.slug + '/'}>{item.name.toUpperCase()}</a>)}
+      </div>
+      <a href={base + 'lop-xe/thuong-hieu/'} class="lp-brand-band-link">Xem tất cả ↗</a>
+    </div>
+  </section>
+
+  <section class="lp-home-section lp-service-section">
+    <div class="lp-home-section-head" data-reveal>
+      <div>
+        <p class="lp-section-index">02 / CHĂM SÓC & BẢO DƯỠNG</p>
+        <h2>Đúng quy trình.<br /><em>Tôn trọng từng chi tiết.</em></h2>
+      </div>
+      <p>Thông tin tham khảo về các hạng mục chăm sóc và bảo dưỡng. Phạm vi tiếp nhận, điều kiện thực hiện và giá cần được xác nhận trước khi công bố.</p>
+    </div>
+    <div class="service-grid">
+      {featuredServices.map((service) => <ServiceCard {...service} />)}
+    </div>
+    <p class="service-disclaimer">
+      Các hạng mục hiện được giới thiệu để cung cấp thông tin. Website chưa xác nhận lịch nhận xe, khả năng cung cấp tại thời điểm cụ thể hoặc mức giá dịch vụ.
+    </p>
+  </section>
+
+  <section class="lp-knowledge-section">
+    <div class="lp-knowledge-section-inner">
+      <div class="lp-home-section-head" data-reveal>
+        <div>
+          <p class="lp-section-index">03 / KNOWLEDGE — THƯ VIỆN KIẾN THỨC</p>
+          <h2>Hiểu trước khi chọn.<br /><em>Biết rõ trước khi làm.</em></h2>
+        </div>
+        <a class="text-arrow" href={base + 'kien-thuc/'}>XEM TOÀN BỘ BÀI VIẾT <b>↗</b></a>
       </div>
       <div class="article-grid">
-        {latestArticles.map((post) => <ArticleCard
-          category={articleCategoryLabels[post.data.category]}
-          title={post.data.title}
-          summary={post.data.description}
-          date={post.data.pubDate.toLocaleDateString('vi-VN')}
-          image={post.data.coverImage}
-          alt={post.data.coverAlt}
-          href={'/bai-viet/' + post.data.slug + '/'}
-        />)}
+        {latestArticles.map((post) => <ArticleCard {...articleCardProps(post)} />)}
       </div>
     </div>
   </section>
 
-  <section class="project-feature" data-reveal>
-    <div class="project-image"><img src={projectImage} alt="Vệt sáng xe trên cung đường đô thị ban đêm" loading="lazy" /></div>
+  <section class="project-feature lp-project-feature" data-reveal>
+    <div class="project-image">
+      <img src={projectImage} alt="Đường phố đô thị về đêm, hình ảnh tư liệu minh họa cho văn hóa xe" loading="lazy" />
+    </div>
     <div class="project-copy">
       <p class="eyebrow">04 / PROJECTS & FIELD STORIES</p>
-      <h2>Every car has<br /><em>a story to tell.</em></h2>
-      <p>Những dự án, trải nghiệm và quá trình thay đổi xe chỉ được kể bằng tư liệu thực tế — không dựng thành tích, không kể thay trải nghiệm chưa có.</p>
-      <a class="button button-ghost" href={base + 'du-an/'}>Khám phá Projects <span>↗</span></a>
+      <h2>Dự án có tư liệu.<br /><em>Câu chuyện có căn cứ.</em></h2>
+      <p>LOSTPROJECT chỉ xuất bản dự án khi có hình ảnh, thông tin cấu hình và quá trình thực hiện đủ rõ để người đọc đối chiếu. Không dựng thành tích, không kể thay trải nghiệm chưa có.</p>
+      <a class="button button-ghost" href={base + 'du-an/'}>Khám phá mục dự án <span>↗</span></a>
     </div>
-    <span class="project-stamp">LOSTPROJECT / FIELD NOTES</span>
+    <span class="project-stamp">LOSTPROJECT / TƯ LIỆU THỰC TẾ</span>
   </section>
 
-  <section class="home-manifesto" data-reveal>
+  <section class="lp-home-manifesto" data-reveal>
     <p class="eyebrow">THE LOSTPROJECT IDEA</p>
     <h2>Good cars.<br />Good people.<br /><em>Better life.</em></h2>
-    <p>Văn hóa xe không chỉ nằm ở chiếc xe. Nó nằm ở kiến thức được chia sẻ, công việc được làm tử tế và những con người cùng tôn trọng hành trình.</p>
+    <p>Văn hóa xe không chỉ nằm ở chiếc xe. Nó còn nằm trong kiến thức được chia sẻ, công việc được làm tử tế và sự tôn trọng giữa những người cùng yêu xe.</p>
     <a class="button button-primary" href={base + 'gioi-thieu/'}>Tìm hiểu LOSTPROJECT <span>↗</span></a>
   </section>
 </SiteLayout>
