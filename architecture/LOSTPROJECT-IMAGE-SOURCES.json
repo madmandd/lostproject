@@ -2,7 +2,7 @@
   "version": 1,
   "license": "Unsplash License",
   "licenseUrl": "https://unsplash.com/license",
-  "reviewedAt": "2026-12-26",
+  "reviewedAt": "2026-12-29",
   "assets": [
     {
       "file": "hero-workshop.webp",
@@ -425,6 +425,42 @@
       "page": "https://unsplash.com/photos/a-microfiber-cloth-rests-on-a-shiny-blue-car-qy20XW0tSlw",
       "source": "https://images.unsplash.com/photo-1761934658038-d0e6792378b1",
       "description": "Microfiber cloth on a glossy blue car surface",
+      "width": 1600
+    },
+    {
+      "file": "tire-manufacturing-cover.webp",
+      "path": "tires/tire-manufacturing-cover.webp",
+      "photographer": "AFINIS Group",
+      "page": "https://unsplash.com/photos/a-bunch-of-tires-are-stacked-on-a-shelf-IN0uI_T0vMs",
+      "source": "https://images.unsplash.com/photo-1689942007812-60baa6a66cf7",
+      "description": "Tires stacked on a shelf in an industrial/warehouse setting",
+      "width": 1600
+    },
+    {
+      "file": "tire-manufacturing-factory.webp",
+      "path": "knowledge/photography/tire-manufacturing-factory.webp",
+      "photographer": "xing bowen",
+      "page": "https://unsplash.com/photos/industrial-machinery-in-a-large-factory-setting-mMgC9U15XR0",
+      "source": "https://images.unsplash.com/photo-1764835994645-3faa2c40f708",
+      "description": "Industrial machinery in a large factory setting; generic manufacturing context, not confirmed as a tire plant",
+      "width": 1600
+    },
+    {
+      "file": "tire-manufacturing-operator.webp",
+      "path": "knowledge/photography/tire-manufacturing-operator.webp",
+      "photographer": "AFINIS Group",
+      "page": "https://unsplash.com/photos/a-man-operating-a-machine-in-a-factory-IiTDwzVT5Sc",
+      "source": "https://images.unsplash.com/photo-1689942007763-6ac7e2d6d842",
+      "description": "Worker operating industrial machinery in a factory; generic manufacturing context",
+      "width": 1600
+    },
+    {
+      "file": "tire-manufacturing-inspection.webp",
+      "path": "knowledge/photography/tire-manufacturing-inspection.webp",
+      "photographer": "Donald Wu",
+      "page": "https://unsplash.com/photos/person-working-on-large-industrial-machine-CvXTmQC4NB4",
+      "source": "https://images.unsplash.com/photo-1795625090818-b7cf5364797c",
+      "description": "Person working on a large industrial machine; illustrative production/inspection context, not tire-specific",
       "width": 1600
     }
   ]
