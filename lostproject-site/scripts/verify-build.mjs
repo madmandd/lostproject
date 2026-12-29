@@ -275,6 +275,34 @@ const initialTirePriceOrderValid=initialTirePriceFlags.length>0&&!initialTirePri
 const tireCommerceCss=fs.readFileSync(path.resolve('src/styles/tires-commerce.css'),'utf8');
 const tireProductDirs=fs.readdirSync(path.join(root,'lop-xe'),{withFileTypes:true}).filter((entry)=>entry.isDirectory()&&!['thuong-hieu','thu-vien-san-pham'].includes(entry.name));
 const tireSampleDetail=fs.readFileSync(path.join(root,'lop-xe/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html'),'utf8');
+const autocareServicesSource = JSON.parse(fs.readFileSync(path.resolve('src/data/services.json'), 'utf8')).filter(service => service.group === 'autocare');
+const autocareLandingSource = fs.readFileSync(path.resolve('src/pages/[section].astro'), 'utf8');
+const autocareLandingHtml = fs.readFileSync(path.join(root, 'cham-soc-xe/index.html'), 'utf8');
+const autocareServiceTemplate = fs.readFileSync(path.resolve('src/pages/cham-soc-xe/dich-vu/[slug].astro'), 'utf8');
+const autocareRouteSlugs = {
+  'detail-wash':'rua-xe-chi-tiet',
+  'interior-care':'ve-sinh-noi-that',
+  'paint-correction':'hieu-chinh-son',
+  'paint-protection':'bao-ve-son',
+  'wheel-and-tire-care':'cham-soc-mam-va-lop',
+};
+const autocareServicePages = autocareServicesSource.map(service => {
+  const routeSlug = autocareRouteSlugs[service.slug];
+  const file = path.join(root, 'cham-soc-xe/dich-vu', routeSlug, 'index.html');
+  return { service, file, html: fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '' };
+});
+const autocareServiceDataValid = autocareServicesSource.length === 5 && autocareServicesSource.every(service =>
+  Array.isArray(service.processStages) && service.processStages.length >= 5 &&
+  Array.isArray(service.prechecks) && service.prechecks.length >= 3 &&
+  Array.isArray(service.qualityChecks) && service.qualityChecks.length >= 3 &&
+  Array.isArray(service.stopConditions) && service.stopConditions.length >= 3 &&
+  Array.isArray(service.limitations) && service.limitations.length >= 2 &&
+  Array.isArray(service.references) && service.references.length >= 2 &&
+  Array.isArray(service.faq) && service.faq.length >= 2 &&
+  service.coverImage && fs.existsSync(path.join(root, service.coverImage)) &&
+  service.availabilityStatus === 'information'
+);
+
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 const sitemapCount=(sitemap.match(/<loc>/g)??[]).length;
 const canonicalMissing=htmlFiles.filter(file=>file.endsWith('404.html')?false:!(/rel="canonical"/.test(fs.readFileSync(file,'utf8'))));
@@ -340,6 +368,12 @@ const checks=[
  ['tire brand badges render monograms with distinct maker color systems',tireStoreSource.includes('brandMark')&&tireStorePage.includes('data-mark=')&&tireCommerceCss.includes('content: attr(data-mark)')&&['michelin','bridgestone','kumho','yokohama','goodyear','bfgoodrich','marshal'].every(brand=>tireCommerceCss.includes('.ts-brand-'+brand))],
  ['tire catalogue keeps responsive storefront styling and reduced-motion support',tireCommerceCss.includes('@media (max-width: 620px)')&&tireCommerceCss.includes('@media (prefers-reduced-motion: reduce)')&&tireCommerceCss.includes('.ts-price-flag')],
  ['924 individual static tire detail pages render multi-image galleries and Product structured data',tireProductDirs.length===924&&tireSampleDetail.includes('data-tire-product-detail')&&tireSampleDetail.includes('data-gallery-thumb')&&tireSampleDetail.includes('"@type":"Product"')&&tireDetailSource.includes('getStaticPaths')],
+ ['Autocare landing route has its own CollectionPage schema, localized canonical, service directory, method, FAQ and knowledge links',autocareLandingHtml.includes('"@type":"CollectionPage"')&&autocareLandingHtml.includes('https://madmandd.github.io/lostproject/cham-soc-xe/')&&autocareLandingHtml.includes('autocare-services')&&autocareLandingHtml.includes('autocare-method')&&autocareLandingHtml.includes('autocare-knowledge')&&autocareLandingHtml.includes('/lostproject/kien-thuc/cham-soc-xe/')&&autocareLandingHtml.includes('Câu hỏi trước khi chọn dịch vụ')],
+ ['Autocare service catalogue contains five detailed records with process, prechecks, verification, stop conditions, evidence and FAQs',autocareServiceDataValid],
+ ['all five localized Autocare service pages render unique canonicals, breadcrumbs, WebPage schema, process steps and info-only status',autocareServicePages.length===5&&autocareServicePages.every(({service,html})=>html.includes('"@type":"WebPage"')&&html.includes('"@type":"BreadcrumbList"')&&html.includes('Trình tự tham khảo')&&html.includes('Trước khi bắt đầu')&&html.includes('Điểm kiểm tra sau xử lý')&&html.includes('Khi nào phải dừng?')&&html.includes('Tài liệu kỹ thuật đối chiếu')&&html.includes('INFORMATION ONLY')&&html.includes('Lịch tiếp nhận')&&html.includes('rel="canonical"'))],
+ ['Autocare service pages link only to published related articles and localized related-service routes',autocareServicePages.every(({service,html})=>(service.relatedArticleSlugs||[]).every(slug=>html.includes('/lostproject/bai-viet/'+slug+'/'))&&(service.relatedServices||[]).every(slug=>autocareRouteSlugs[slug]&&html.includes('/lostproject/cham-soc-xe/dich-vu/'+autocareRouteSlugs[slug]+'/')))&&autocareServicePages.some(({service,html})=>service.slug==='interior-care'&&html.includes('Chủ đề chuyên sâu đang được bổ sung'))],
+ ['Autocare service directory avoids duplicate imagery for paint correction, paint protection and wheel care',new Set(autocareServicesSource.map(service=>service.coverImage)).size===5&&autocareServicesSource.find(s=>s.slug==='paint-protection')?.coverImage==='assets/images/knowledge/photography/water-spot-surface-drops.webp'&&autocareServicesSource.find(s=>s.slug==='wheel-and-tire-care')?.coverImage==='assets/images/knowledge/photography/wheel-detail.webp'],
+ ['Autocare technical reference links have valid HTTPS URLs and claim-scoped support notes',autocareServicesSource.every(service=>service.references.every(ref=>/^https:\/\//.test(ref.url)&&ref.supports&&ref.supports.length>30))],
  ['tire product details show supplier data only when matched and do not invent purchase or inventory claims',tireDetailSource.includes('getOtotaPriceMatch')&&tireDetailSource.includes('priceMatch?.priceVnd')&&tireSampleDetail.includes('Chưa có giá ghép chính xác')&&tireSampleDetail.includes('Chưa ghép được nguồn giá')&&!tireSampleDetail.includes('MUA NGAY')&&!tireSampleDetail.includes('Add to cart')],
  ['tire library preserves source folder, original image paths and exact R2 object keys',tireLibrarySource.includes('source_folder_path')&&tireLibrarySource.includes('source_original_relative_path')&&tireLibrarySource.includes('target_public_path')&&tireLibrarySource.includes('schema_version) !== 2')],
  ['OTOTA enrichment requires a unique full product match and retains source provenance',tirePriceLookupSource.includes('candidates.length !== 1')&&tirePriceLookupSource.includes('brand+model+size+LI/SI')&&tirePriceLookupSource.includes('product_url')&&tirePriceLookupSource.includes('snapshot.scraped_at')],
