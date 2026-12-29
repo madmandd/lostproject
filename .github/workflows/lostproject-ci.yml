@@ -78,6 +78,10 @@ jobs:
           download_image "https://images.unsplash.com/photo-1734557280462-26eb09e1f6ea" "lostproject-site/public/assets/images/knowledge/photography/water-spot-surface-drops.webp" 1600
           download_image "https://images.unsplash.com/photo-1749250821771-06ca01d12619" "lostproject-site/public/assets/images/knowledge/photography/water-spot-car-rain.webp" 1600
           download_image "https://images.unsplash.com/photo-1761934658038-d0e6792378b1" "lostproject-site/public/assets/images/knowledge/photography/water-spot-drying-microfiber.webp" 1600
+          download_image "https://images.unsplash.com/photo-1756239772853-dd42ad5115c3" "lostproject-site/public/assets/images/autocare/autocare-interior-materials-cover.webp" 1600
+          download_image "https://images.unsplash.com/photo-1713212827639-b86db9760a41" "lostproject-site/public/assets/images/knowledge/photography/interior-leather-seat.webp" 1600
+          download_image "https://images.unsplash.com/photo-1786575509533-fe5b6d15e0b9" "lostproject-site/public/assets/images/knowledge/photography/interior-suede-seat.webp" 1600
+          download_image "https://images.unsplash.com/photo-1771491237209-b89bc7290588" "lostproject-site/public/assets/images/knowledge/photography/interior-dashboard-cleaning.webp" 1600
 
 
       - name: Generate editorial collages and social thumbnails
