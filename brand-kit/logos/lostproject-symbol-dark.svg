@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
 <title id="title">LOSTPROJECT signal mark</title><desc id="desc">Two diagonal signal-red speed bars on a dark field; no letter abbreviation.</desc>
-<rect x="4" y="4" width="192" height="192" rx="24" fill="#080B10" stroke="#343B45" stroke-width="3"/>
-<path d="M63 40H104L62 160H21Z" fill="#E12635"/>
-<path d="M124 40H165L123 160H82Z" fill="#E12635" opacity=".62"/>
+<rect x="4" y="4" width="192" height="192" rx="24" fill="#090B0D" stroke="#3A4348" stroke-width="3"/>
+<path d="M63 40H104L62 160H21Z" fill="#D72635"/>
+<path d="M124 40H165L123 160H82Z" fill="#D72635" opacity=".62"/>
 </svg>
