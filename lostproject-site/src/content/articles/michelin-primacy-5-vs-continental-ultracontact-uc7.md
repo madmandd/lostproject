@@ -1,7 +1,7 @@
 ---
 title: "Michelin Primacy 5 và Continental UltraContact UC7: khác nhau ở đâu?"
 slug: "michelin-primacy-5-vs-continental-ultracontact-uc7"
-description: "Đặt hai dòng touring lên cùng bộ tiêu chí: đường ướt, độ ồn, tuổi thọ, hiệu quả và khả năng phù hợp với xe."
+description: "Đặt hai dòng lốp đường trường (touring) lên cùng bộ tiêu chí: khả năng vận hành trên đường ướt, tiếng ồn, tuổi thọ, hiệu quả năng lượng và mức độ phù hợp với xe."
 category: tires
 topicGroup: selection
 status: published
