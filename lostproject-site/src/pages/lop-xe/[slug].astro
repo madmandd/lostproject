@@ -210,7 +210,7 @@ const jsonLd = {
   socialTitle={product.name + ' | LOSTPROJECT'}
   socialDescription={priceMatch?.priceVnd ? "Bộ ảnh và thông số tham chiếu; có giá nguồn cung cấp được ghép theo định danh sản phẩm." : "Bộ ảnh và thông số tham chiếu; kiểm tra nguồn giá nếu có đối chiếu chính xác."}
 >
-  <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id}>
+  <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id} data-product-brand={product.brand_id} data-rating-completeness={product.load_index !== null && product.load_index !== undefined && product.speed_symbol !== null && product.speed_symbol !== undefined && product.speed_symbol !== "" ? "complete" : "missing"}>
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
     <nav class="ts-breadcrumbs" aria-label="Breadcrumb">
       <a href={base}>Trang chủ</a><span>/</span><a href={base + 'lop-xe/'}>Lốp xe</a><span>/</span><span>{product.brand_name}</span>
