@@ -1,5 +1,5 @@
 ---
-title: "Continental UC7 hay Hankook Ventus Prime4: chọn dòng touring nào?"
+title: "Continental UC7 hay Hankook Ventus Prime4: nên chọn lốp đường trường (touring) nào?"
 slug: "continental-uc7-vs-hankook-ventus-prime4"
 description: "Đối chiếu mục tiêu thiết kế và dữ liệu có thể kiểm chứng của UC7 và Ventus Prime4; làm rõ giới hạn khi dùng bài test của UltraContact đời cũ."
 category: tires
