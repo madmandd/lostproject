@@ -14,13 +14,13 @@ readingTime: "11 phút đọc"
 tags: ["UTQG", "nhãn EU", "treadwear", "wet grip", "rolling resistance"]
 featured: false
 facebookCopy: |
-  UTQG 500 A A và nhãn EU A/B/70 dB không phải cùng một hệ thống.
-
-  UTQG gồm treadwear, traction và temperature theo quy định Hoa Kỳ. Nhãn EU thể hiện rolling resistance, wet grip và tiếng ồn lăn ngoài xe, cùng các ký hiệu mùa đông phù hợp.
-
-  Không thể quy đổi treadwear 500 thành số kilomet, cũng không thể coi chữ A của UTQG giống chữ A trên nhãn EU.
-
-  #LostProject #UTQG #TyreLabel
+  UTQG 500 A A và nhãn lốp EU A/B/70 dB không thuộc cùng một hệ thống đánh giá.
+  
+  UTQG gồm độ mòn gai (treadwear), độ bám khi phanh (traction) và khả năng chịu nhiệt (temperature) theo quy định Hoa Kỳ. Nhãn EU thể hiện lực cản lăn, độ bám đường ướt và tiếng ồn lăn bên ngoài, cùng các biểu tượng mùa đông phù hợp.
+  
+  Không thể quy đổi chỉ số treadwear 500 thành số ki-lô-mét sử dụng, cũng không thể xem chữ A của UTQG tương đương chữ A trên nhãn EU.
+  
+  #LOSTPROJECT #UTQG #NhanLopEU
 sources:
   - title: "NHTSA – Tire Safety Ratings and Awareness"
     url: "https://www.nhtsa.gov/vehicle-safety/tires"
