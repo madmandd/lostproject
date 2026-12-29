@@ -1,43 +1,49 @@
 {
   "brand": {
     "name": "LOSTPROJECT",
-    "descriptor": "TIRES / AUTOCARE / MAINTENANCE / PROJECTS",
-    "positioning": "Automotive culture, knowledge and real projects",
-    "slogan": "Những điều chưa từng làm. Làm tới nơi tới chốn.",
-    "version": "1.0",
-    "updated": "2026-12-27"
+    "descriptor": "GOOD CARS. GOOD PEOPLE. BETTER LIFE.",
+    "positioning": "Automotive culture, knowledge, craftsmanship and community",
+    "slogan": "GOOD CARS. GOOD PEOPLE. BETTER LIFE.",
+    "version": "2.0",
+    "updated": "2026-12-29"
   },
   "colors": {
-    "night": "#080B10",
-    "carbon": "#11161D",
-    "graphite": "#191F27",
-    "signalRed": "#E12635",
-    "chalk": "#F1F3F5",
-    "steel": "#A3ACB7",
-    "line": "#343B45",
-    "white": "#FFFFFF",
-    "paper": "#F4F6F8",
-    "mist": "#D8DEE5",
-    "ink": "#121820",
-    "mutedInk": "#56616D",
+    "night": "#090B0D",
+    "carbon": "#14191D",
+    "graphite": "#242C31",
+    "signalRed": "#D72635",
+    "chalk": "#F2EEE7",
+    "steel": "#A9B0B3",
+    "line": "#3A4348",
+    "paper": "#E8E1D5",
+    "mist": "#D5CEC2",
+    "ink": "#111619",
+    "mutedInk": "#5C666A",
     "deepRed": "#B51F2E"
   },
   "typography": {
-    "display": {"family": "Barlow Condensed", "weights": [700, 800, 900]},
+    "display": {"family": "Barlow Condensed", "weights": [700, 800, 900], "style": "Bold / condensed / editorial"},
     "text": {"family": "Be Vietnam Pro", "weights": [400, 500, 600, 700, 800]},
     "technical": {"family": "IBM Plex Mono", "weights": [400, 500, 600], "fallback": "ui-monospace, SFMono-Regular, Consolas, monospace"}
   },
   "layout": {
     "containerMax": "1440px",
-    "readingWidth": "720px",
+    "readingWidth": "740px",
     "gridColumns": {"desktop": 12, "tablet": 8, "mobile": 4},
-    "spacingPx": [4, 8, 12, 16, 24, 32, 48, 64, 96],
-    "radiusPx": {"control": 4, "card": 8, "panel": 16},
+    "spacingPx": [4, 8, 12, 16, 24, 32, 48, 64, 96, 120],
+    "radiusPx": {"control": 2, "card": 4, "panel": 8},
     "breakpointsPx": {"mobile": 540, "tablet": 780, "desktop": 1200}
   },
+  "identityRules": {
+    "wordmark": "Always display the full name LOSTPROJECT; never replace the name with LP or another abbreviation.",
+    "brandLine": "GOOD CARS. GOOD PEOPLE. BETTER LIFE.",
+    "graphicMotif": "Two diagonal signal-red speed bars; use as a secondary mark, not a replacement for the wordmark.",
+    "photography": "Photo-led, documentary automotive imagery. Prefer real vehicles, people, workshop processes and close-up craft details.",
+    "socialArtDirection": "Japanese garage culture and independent automotive editorial; no invented badges, fake stats or unlicensed manufacturer marks."
+  },
   "logo": {
-    "clearSpace": "At least 2x monogram stroke width around the symbol",
-    "minimumDigitalPx": {"primaryLockupWidth": 180, "wordmarkWidth": 140, "symbol": 24},
-    "minimumPrintMm": {"primaryLockupWidth": 32, "symbol": 6}
+    "clearSpace": "At least the cap height of the wordmark around the full lockup.",
+    "minimumDigitalPx": {"primaryLockupWidth": 240, "wordmarkWidth": 160, "signalMark": 24},
+    "minimumPrintMm": {"primaryLockupWidth": 40, "signalMark": 6}
   }
 }

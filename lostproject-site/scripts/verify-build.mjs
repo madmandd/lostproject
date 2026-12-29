@@ -388,9 +388,9 @@ const legacyRoutesExcludedFromSitemap = legacyRoutePaths.every((route) =>
 );
 const checks=[
  ['brand name',/LostProject/i.test(home)],
- ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
+ ['brand promise headline',/Good cars\./i.test(home)&&/Good people\./i.test(home)&&/Better life\./i.test(home)],
  ['reduced motion support',/prefers-reduced-motion/.test(css)],
- ['four main domains',/TIRES[\s\S]*AUTOCARE[\s\S]*MAINTENANCE[\s\S]*PROJECTS/i.test(home)],
+ ['five content pillars',/TIRES[\s\S]*CAR CARE[\s\S]*MAINTENANCE[\s\S]*KNOWLEDGE[\s\S]*PROJECTS/i.test(home)],
  ['published articles match generated routes',articleDirs===publishedSourceCount],
  ['search index contains metadata for every published article',articleSearchDocs.length===publishedSourceCount],
  ['every published article has valid taxonomy, 3+ claim-scoped sources, photo cover, unique photo collage and complete social metadata',taxonomyErrors.length===0],
@@ -415,7 +415,7 @@ const checks=[
  ['924 individual static tire detail pages render multi-image galleries and Product structured data',tireProductDirs.length===924&&tireSampleDetail.includes('data-tire-product-detail')&&tireSampleDetail.includes('data-gallery-thumb')&&tireSampleDetail.includes('"@type":"Product"')&&tireDetailSource.includes('getStaticPaths')],
  ['all 924 tire product detail pages provide a canonical Facebook share URL and copy-link action',tireProductDirs.length===924&&allTireProductDetailsHaveFacebookShare],
  ['all 924 tire detail pages use individual branded 1200x630 JPEG previews with price fields embedded in the generated artwork',tireProductDirs.length===924&&allTireProductDetailsHaveBrandedSocialPreview],
- ['all product social previews use the orange technical/JDM palette and display the supplied hotline',productSocialPreviewRenderer.includes('ORANGE = (255, 143, 38)')&&productSocialPreviewRenderer.includes('CONTACT_PHONE = "0877 950 877"')&&productSocialPreviewRenderer.includes('HOTLINE  /  TƯ VẤN LỐP')],
+ ['all product social previews use the LOSTPROJECT v2 signal-red palette, full brand line and supplied hotline',productSocialPreviewRenderer.includes('RED = (215, 38, 53)')&&productSocialPreviewRenderer.includes('GOOD CARS. GOOD PEOPLE. BETTER LIFE.')&&productSocialPreviewRenderer.includes('CONTACT_PHONE = "0877 950 877"')&&productSocialPreviewRenderer.includes('HOTLINE  /  TƯ VẤN LỐP')],
  ['every generated HTML page has the shared analytics endpoint, explicit opt-in/opt-out controls and footer settings action',htmlFiles.length>0&&allHtmlPagesHaveAnalyticsConsent&&siteLayoutSource.includes("document.addEventListener('astro:page-load', boot)")&&siteLayoutSource.includes('initAnalyticsConsent()')],
  ['footer analytics settings control visually matches neighbouring footer links instead of browser-default button styling',css.includes('.footer-links .footer-privacy-settings')&&css.includes('font-size:10px')&&css.includes('#d3d8de')],
  ['admin analytics route is noindex and the dashboard uses a password field with a protected, read-only Worker endpoint',analyticsDashboardHtml.includes('name="robots" content="noindex,nofollow"')&&analyticsDashboardHtml.includes('data-lp-analytics-dashboard')&&analyticsDashboardHtml.includes('data-analytics-auth')&&analyticsDashboardHtml.includes('type="password"')&&analyticsDashboardHtml.includes('data-analytics-range')&&analyticsDashboardHtml.includes('data-analytics-chart')&&analyticsDashboardHtml.includes('data-analytics-top-pages')&&analyticsDashboardHtml.includes('data-analytics-referrers')&&siteLayoutSource.includes("path === '/admin/analytics/'")&&analyticsWorkerSource.includes('/v1/admin/summary')&&analyticsWorkerSource.includes('ANALYTICS_ADMIN_TOKEN')&&analyticsWorkerSource.includes('Authorization')&&analyticsWorkerSource.includes('constantTimeEqual')&&!analyticsDashboardHtml.includes('Bearer ')],

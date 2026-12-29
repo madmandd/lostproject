@@ -205,7 +205,7 @@ const tirePageSchema = {
 };
 ---
 <SiteLayout
-  title={section === 'tires' ? 'Lốp ô tô: chọn đúng kích thước, thương hiệu | LOSTPROJECT' : (page.eyebrow.split('/').pop()?.trim() || 'LostProject') + ' | LOSTPROJECT'}
+  title={section === 'tires' ? 'Lốp ô tô: chọn đúng kích thước, thương hiệu | LOSTPROJECT' : (page.eyebrow.split('/').pop()?.trim() || 'LOSTPROJECT') + ' | LOSTPROJECT'}
   description={section === 'tires' ? tirePageDescription : page.description}
   canonical={legacyAlias ? sectionCanonical : (section === 'tires' ? tirePageUrl : undefined)}
   robots={legacyAlias ? 'noindex,follow' : undefined}

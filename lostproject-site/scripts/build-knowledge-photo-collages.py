@@ -24,10 +24,10 @@ SOCIAL_OUTPUT = PUBLIC / "assets" / "images" / "social"
 CANVAS = (1600, 900)
 SOCIAL_CANVAS = (1200, 630)
 GUTTER = 12
-BACKGROUND = (10, 13, 18)
-RED = (225, 38, 53)
-WHITE = (245, 247, 249)
-MUTED = (196, 204, 213)
+BACKGROUND = (9, 11, 13)
+RED = (215, 38, 53)
+WHITE = (242, 238, 231)
+MUTED = (169, 176, 179)
 CATEGORY_LABELS = {
     "tires": "TIRES / LỐP XE",
     "maintenance": "MAINTENANCE / BẢO DƯỠNG",
@@ -186,7 +186,7 @@ def build_social_thumbnail(slug: str, article: dict[str, str], collage_path: Pat
     wordmark_font = load_font(24, bold=True)
     draw.text((104, 54), "LOSTPROJECT", font=wordmark_font, fill=WHITE, stroke_width=0)
     descriptor_font = load_font(13, bold=True)
-    draw.text((106, 88), "AUTOMOTIVE CULTURE & KNOWLEDGE", font=descriptor_font, fill=MUTED)
+    draw.text((106, 88), "GOOD CARS. GOOD PEOPLE. BETTER LIFE.", font=load_font(12, bold=True), fill=MUTED)
     note_font = load_font(11, bold=True)
     note = "ẢNH TƯ LIỆU MINH HỌA"
     draw.text((SOCIAL_CANVAS[0] - 74 - measure_text(draw, note, note_font), 74), note, font=note_font, fill=(219, 225, 231))

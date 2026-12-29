@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
-<title id="title">LOSTPROJECT symbol — monochrome white</title><desc id="desc">One-colour white LP monogram for dark or single-colour applications.</desc>
-<path d="M48 48V148H86" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="square"/><path d="M105 148V48H133C164 48 164 94 133 94H105" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="square"/>
-<path d="M31 38L53 16H85L63 38Z" fill="#FFFFFF"/><path d="M42 170H158" stroke="#FFFFFF" stroke-width="7"/></svg>
+<title id="title">LOSTPROJECT signal mark — monochrome white</title>
+<desc id="desc">Two white diagonal signal bars for a single-colour application.</desc>
+<path d="M63 40H104L62 160H21Z" fill="#FFFFFF"/>
+<path d="M124 40H165L123 160H82Z" fill="#FFFFFF"/>
+</svg>

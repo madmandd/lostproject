@@ -4,17 +4,23 @@ const base = import.meta.env.BASE_URL;
 ---
 <footer class="site-footer">
   <div class="footer-main">
-    <a class="brand-lockup footer-brand" href={base}>
-      <span class="brand-mark">LP<span class="brand-slash"></span></span>
-      <span class="brand-type"><strong>LostProject<span class="brand-red">.</span></strong><small>{brand.descriptor}</small></span>
-    </a>
-    <p class="footer-manifesto">Đam mê không dừng ở việc sở hữu một chiếc xe.<br />Đó còn là hành trình hiểu, chăm sóc và khám phá nó.</p>
+    <div class="footer-brand-block">
+      <a class="brand-lockup footer-brand" href={base} aria-label="LOSTPROJECT — trang chủ">
+        <img class="brand-lockup-image" src={base + 'assets/brand/lostproject-wordmark.svg'} width="280" height="52" alt="LOSTPROJECT" loading="lazy" />
+        <span class="brand-lockup-tagline">{brand.slogan}</span>
+      </a>
+      <p class="footer-manifesto">Một chiếc xe có thể đưa ta đến nhiều nơi. Những con người và câu chuyện trên hành trình mới tạo nên ý nghĩa.</p>
+    </div>
     <div class="footer-links">
-      {navigation.slice(1, 6).map((item) => <a href={`${base}${item.href.replace(/^\//, '')}`}>{item.label}</a>)}
-      <a href={`${base}chinh-sach-bao-mat/`}>Quyền riêng tư</a>
-      <a href={`${base}dieu-khoan/`}>Điều khoản</a>
+      {navigation.slice(1, 6).map((item) => <a href={base + item.href.replace(/^\//, '')}>{item.label}</a>)}
+      <a href={base + 'chinh-sach-bao-mat/'}>Quyền riêng tư</a>
+      <a href={base + 'dieu-khoan/'}>Điều khoản</a>
       <button type="button" class="footer-privacy-settings" data-open-analytics-consent>Tùy chọn thống kê</button>
     </div>
   </div>
-  <div class="footer-bottom"><span>© {new Date().getFullYear()} LOSTPROJECT</span><span>TIRES / AUTOCARE / MAINTENANCE / PROJECTS</span><a href={`${base}gioi-thieu/`}>Về LostProject ↗</a></div>
+  <div class="footer-bottom">
+    <span>© {new Date().getFullYear()} LOSTPROJECT</span>
+    <span>GOOD CARS. GOOD PEOPLE. BETTER LIFE.</span>
+    <a href={base + 'gioi-thieu/'}>Về LOSTPROJECT ↗</a>
+  </div>
 </footer>

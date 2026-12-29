@@ -35,7 +35,7 @@ const schema = {
   datePublished: article.pubDate.toISOString(),
   dateModified: (article.updatedAt ?? article.pubDate).toISOString(),
   author: { '@type': 'Organization', name: article.author },
-  publisher: { '@type': 'Organization', name: 'LostProject' },
+  publisher: { '@type': 'Organization', name: 'LOSTPROJECT' },
   mainEntityOfPage: canonical,
   image: [imageUrl, socialImageUrl],
 };
