@@ -4762,6 +4762,124 @@
     {
       "brandId": "bridgestone",
       "tokens": [
+        "POTENZA RE050A",
+        "RE050A",
+        "050A"
+      ],
+      "requiredIdentityStrings": [
+        "050A"
+      ],
+      "exactTireSizes": [
+        "175/55R15"
+      ],
+      "title": "Bridgestone Potenza RE050A · ultra-high-performance summer",
+      "badge": "POTENZA RE050A · UHP / DRY-WET RESPONSE",
+      "segment": "Ultra-high-performance summer passenger tyre",
+      "summary": "Bridgestone Potenza RE050A là lốp hiệu năng cao cho coupe, sedan và xe thể thao, phát triển cho phản hồi lái, kiểm soát và khả năng vào cua trên đường khô/ướt. Dossier này được giới hạn cho SKU trong R2 có tên mã 050A, cỡ 175/55R15 77V TL; trang Bridgestone Thailand công bố cùng model RE050A và đúng quy cách 175/55R15 77V. Không gộp với RE050A RFT, Potenza RE-71, Potenza Race hoặc các biến thể OE khác.",
+      "designIntent": "Bridgestone định vị RE050A là lốp summer ultra-high-performance cho xe thể thao/coupe/sedan, ưu tiên cornering, steering response, control và wet/dry traction. Đây là ý đồ thiết kế của hãng; không phải kết quả thử nghiệm so sánh độc lập hoặc bảo đảm phanh/handling giống nhau ở mọi kích thước và xe.",
+      "points": [
+        "Stabilized centre blocks with tie bar rib: khối gai trung tâm được liên kết bằng gân tie-bar để hạn chế chuyển động/biến dạng block khi chịu lực ngang, hỗ trợ ổn định vào cua theo mô tả Bridgestone.",
+        "Specially shaped block edges with slanted mid grooves: biên dạng cạnh block và rãnh giữa nghiêng nhằm hỗ trợ thoát nước/độ bám trên đường ướt. Không có dữ liệu công khai về lưu lượng thoát nước hoặc ngưỡng chống hydroplaning theo tốc độ.",
+        "Wide circumferential grooves: rãnh chu vi rộng tạo kênh dẫn nước theo chiều lăn, hỗ trợ wet traction. Tính năng không loại bỏ hydroplaning khi nước sâu, tốc độ cao, gai mòn hoặc áp suất sai.",
+        "Solid circumferential centre rib: gân trung tâm liên tục được Bridgestone liên hệ với phản hồi, kiểm soát và ổn định hướng thẳng.",
+        "Alternating block dimensions and block shape: biến thiên hình học/chiều dài block nhằm phân tán tần số âm thanh do gai tạo ra và giảm noise theo công bố của hãng."
+      ],
+      "evidenceNote": "Bridgestone Thailand công bố đúng size 175/55R15 77V trong trang Potenza RE050A; R2 ghi SKU 175/55 R15 77V TL. Các tính năng tread lấy từ trang chính hãng RE050A Thailand, US và Brazil. Chưa tìm thấy thử nghiệm so sánh độc lập công khai đúng size 175/55R15 cho mẫu này trong nguồn đã rà soát. Không gán các thử nghiệm của Potenza Race, RE-71RZ, RE050A RFT hoặc kích thước khác cho SKU này.",
+      "sources": [
+        {
+          "label": "Bridgestone Thailand — Potenza RE050A, exact 175/55R15 77V fitment",
+          "url": "https://www.bridgestone.co.th/en/tire/potenza-re050a",
+          "supports": "Trang sản phẩm chính hãng ghi size 175/55R15, LI/SS 77V, phân loại Summer Ultra-High Performance và liệt kê các cơ chế stabilized center blocks with tie bar rib, slanted mid grooves, wide circumferential grooves, solid center rib và alternating block dimensions."
+        },
+        {
+          "label": "Bridgestone US — Potenza RE050A features and product positioning",
+          "url": "https://tires.bridgestone.com/en-us/tires/automotive/potenza/re050a",
+          "supports": "Nguồn nhà sản xuất tại Mỹ xác nhận định vị performance/summer, dành cho sports cars, coupes and sedans, OE on selected vehicles và mô tả năm nhóm tính năng tread chính."
+        },
+        {
+          "label": "Bridgestone Brazil — Potenza RE050A pattern details",
+          "url": "https://tires.bridgestone.com.br/pt-br/pneus/automotivos/potenza/re050a",
+          "supports": "Nguồn nhà sản xuất mô tả tread design cho steering response/control/noise, 3D block profile hỗ trợ evacuation, tie-bar rib, circumferential grooves và solid centre rib; nguồn không đưa ra bài thử định lượng."
+        },
+        {
+          "label": "Bridgestone Singapore — Potenza RE050A",
+          "url": "https://cwh-int.bridgestone.com.sg/en/tyre/potenza-re050a",
+          "supports": "Nguồn nhà sản xuất khu vực châu Á mô tả ổn định khối gai trung tâm, rãnh giữa nghiêng, rãnh chu vi rộng, gân trung tâm và biến thiên kích thước/hình dạng block để giảm ồn."
+        },
+        {
+          "label": "Bridgestone Japan — how to read tyre size, load index and speed symbol",
+          "url": "https://tire.bridgestone.co.jp/about/replacement/size/",
+          "supports": "Giải thích load index là mã chỉ tải cho phép theo điều kiện quy định và khuyến nghị thay thế bằng lốp có LI bằng hoặc cao hơn yêu cầu OE. Dữ liệu LI/SS của SKU vẫn phải đọc trên hông lốp và đối chiếu đúng ứng dụng."
+        }
+      ],
+      "cardHighlights": [
+        "Tie-bar centre blocks · cornering stability",
+        "Wide circumferential grooves · wet traction",
+        "175/55R15 77V · standard TL, not RFT"
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Ổn định block trung tâm khi chịu lực ngang",
+          "title": "Stabilized centre blocks with tie-bar rib",
+          "mechanism": "Bridgestone mô tả khối gai trung tâm ổn định được liên kết bằng tie-bar rib để cải thiện cornering. Về cơ học, gân liên kết tạo ràng buộc giữa các khối gai kề nhau, hạn chế chuyển động độc lập và giảm biến dạng block khi lực ngang tăng trong cua.",
+          "practicalMeaning": "Đây là thiết kế để duy trì độ ổn định của vùng gai dưới tải ngang, không phải bằng chứng rằng xe có thể vào cua ở một gia tốc ngang cụ thể. Kết quả thực tế phụ thuộc tải, áp suất nguội, nhiệt độ, mặt đường, hệ thống treo và tình trạng gai."
+        },
+        {
+          "system": "Thoát nước và độ bám đường ướt",
+          "title": "Slanted mid grooves · specially shaped block edges",
+          "mechanism": "Rãnh giữa nghiêng kết hợp cạnh block được tạo hình nhằm hỗ trợ dẫn nước khỏi footprint và tạo cạnh tương tác với mặt đường ướt. Bridgestone mô tả tính năng này cho wet performance; nguồn không công bố mặt cắt rãnh, lưu lượng nước, thể tích rỗng hoặc kết quả hydroplaning đúng SKU 175/55R15.",
+          "practicalMeaning": "Cơ chế thoát nước chỉ làm giảm nước bị giữ trong vùng tiếp xúc, không xóa bỏ giới hạn vật lý của hydroplaning. Độ sâu nước, tốc độ, tải, áp suất và độ sâu gai còn lại vẫn có vai trò quyết định."
+        },
+        {
+          "system": "Kênh thoát nước dọc",
+          "title": "Wide circumferential grooves",
+          "mechanism": "Các rãnh chu vi rộng chạy theo hướng lăn hình thành các đường dẫn chính để dịch chuyển nước ra khỏi vùng footprint. Bridgestone liên hệ rãnh này với wet traction; hiệu quả thực tế phụ thuộc tổng thể hình học mặt gai, chiều sâu rãnh và tốc độ nước phải thoát.",
+          "practicalMeaning": "Không lấy riêng rãnh chu vi để khẳng định khả năng chống trượt nước vượt trội hoặc đặt tốc độ an toàn cụ thể. Khi lốp mòn gần giới hạn, khả năng chứa và dẫn nước suy giảm."
+        },
+        {
+          "system": "Phản hồi vô lăng và ổn định hướng",
+          "title": "Solid circumferential centre rib",
+          "mechanism": "Gân trung tâm liên tục giảm các khoảng ngắt trong dải tiếp xúc giữa vai và trung tâm, được Bridgestone mô tả là giúp tăng response/control. Gân trung tâm cũng là vùng nhận tải khi xe chạy thẳng và truyền một phần lực dọc từ mặt đường về cấu trúc lốp.",
+          "practicalMeaning": "Gân liên tục có thể hỗ trợ cảm giác phản hồi tuyến tính, nhưng không thay thế độ cứng khung xe, độ rơ hệ thống lái hoặc căn chỉnh góc đặt bánh. Không suy diễn thành khoảng cách phanh hay độ chính xác lái định lượng."
+        },
+        {
+          "system": "Tiếng ồn mẫu gai",
+          "title": "Alternating block dimensions and block shape",
+          "mechanism": "Bridgestone mô tả sự thay đổi kích thước và hình dạng block để giảm tiếng ồn. Nguyên lý pitch sequencing dùng chuỗi block khác nhau nhằm phân tán năng lượng âm học khỏi một tần số lặp đơn lẻ; trang hãng không công bố số pitch, phổ tần hoặc mức dB của SKU này.",
+          "practicalMeaning": "Thiết kế có thể làm giảm tính đơn điệu của pattern noise. Tiếng ồn trong cabin còn phụ thuộc mặt đường, tốc độ, độ mòn, áp suất, mâm, cách âm và xe sử dụng."
+        },
+        {
+          "system": "Phân loại tải và tốc độ của SKU R2",
+          "title": "175/55R15 77V · radial tubeless",
+          "mechanism": "R2 ghi SKU 175/55 R15, load index 77, speed symbol V, radial và TL. Bridgestone Thailand cũng hiển thị 175/55R15 77V trên trang RE050A. Theo bảng LI, 77 tương ứng tải danh định tối đa 412 kg/lốp trong điều kiện quy định; ký hiệu V tương ứng cấp tốc độ 240 km/h trong điều kiện thử tiêu chuẩn.",
+          "practicalMeaning": "412 kg không phải tải cho phép ở mọi áp suất/tốc độ và không phải mức tải trục được phép của xe. V không phải khuyến nghị chạy 240 km/h trên đường công cộng. Phải tuân theo nhãn tải/áp suất của xe, tải thực tế, giới hạn pháp luật và điều kiện vận hành."
+        }
+      ],
+      "useProfile": [
+        "Xe du lịch/coupe/sedan sử dụng kích cỡ và phiên bản được nhà sản xuất xe chấp thuận; sản phẩm thuộc nhóm summer UHP.",
+        "Người lái ưu tiên phản hồi vô lăng và khả năng xử lý đường khô/ướt, chấp nhận đặc tính lốp hiệu năng cao có thể cứng/nhạy hơn lốp touring thiên tiện nghi.",
+        "Chỉ sử dụng theo đúng size, LI/SI, TL hoặc marking OE ghi trên hông; không thay bằng RE050A RFT hoặc phiên bản OE khác nếu xe không cho phép."
+      ],
+      "tradeoffsAndLimits": [
+        "Trang Bridgestone mô tả RE050A là lốp summer UHP; không coi đây là all-season hoặc winter tyre. Khả năng sử dụng ở nhiệt độ lạnh cần theo khuyến nghị thị trường và điều kiện thực tế.",
+        "Thông tin kỹ thuật công khai tập trung vào cơ chế gai và lợi ích định tính; chưa có dữ liệu phanh ướt/khô, aquaplaning, rolling resistance hay noise dB độc lập đúng size 175/55R15 trong nguồn đã rà soát.",
+        "Một số trang chính hãng có biến thể RE050A RFT. SKU R2 là 175/55R15 77V TL, không có marking RFT; không chuyển kết cấu run-flat hoặc giới hạn vận hành sau mất áp suất sang SKU này.",
+        "Một số thị trường/cỡ RE050A khác nhau về OE marking, LI/SI và cấu trúc; không dùng fitment của 235/35ZR19 hoặc các size khác làm bằng chứng tương đương với 175/55R15.",
+        "Tuyên bố 'developed with Formula One technology' của trang khu vực không được diễn giải là RE050A dùng hợp chất, cấu trúc hoặc thông số của lốp đua F1."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng model/pattern RE050A, size 175/55R15, LI 77, SI V và TL trên hông lốp.",
+        "LI 77 tương ứng 412 kg/lốp theo bảng tải; kiểm tra yêu cầu OE có bằng hoặc cao hơn mức LI/SI, đồng thời lưu ý áp suất và tải thực tế quyết định khả năng chịu tải.",
+        "Không nhầm RE050A tiêu chuẩn với RE050A RFT; không suy diễn xe có thể tiếp tục chạy sau khi mất áp suất.",
+        "Đối chiếu vành 15 inch và chiều rộng vành được Bridgestone phê duyệt cho đúng SKU; không tự chọn mâm chỉ dựa theo cỡ danh nghĩa.",
+        "Đặt áp suất nguội theo bảng của nhà sản xuất xe. Sau lắp kiểm tra cân bằng, độ đồng tâm, rung, alignment và mòn gai."
+      ],
+      "variantScope": "Hồ sơ này chỉ match SKU R2 175/55R15 77V TL được nhận diện là Potenza 050A và khớp cùng size/LI/SI trên trang Bridgestone Thailand RE050A. Áp dụng công nghệ RE050A tiêu chuẩn, không gộp RE050A RFT, Potenza RE-71RZ, Potenza Race hoặc bất kỳ phiên bản OE/homologation khác. Nếu có thêm SKU 050A/RFT hoặc 050A với size/LI khác, phải xác minh riêng trước khi mở rộng exactTireSizes.",
+      "testEvidence": []
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
         "DUELER H/T 684A",
         "DUELER 684A",
         "684A"
@@ -5143,8 +5261,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 35,
-    "researchBatch": "Model-level research batches 1–14",
-    "note": "Added a separate Bridgestone Dueler H/T 684A dossier. Bridgestone Vietnam confirms H/T 684A product identity and 684A pattern code; Bridgestone Australia documents H/T 684 family polyester body plies, jointless cap ply and non-directional tread. These family-level claims are explicitly not represented as SKU/market-specific construction data. Exact matcher against current R2 metadata: 862/924 products (93.3%), with 258 deep dossier matches and 604 basic-profile matches; 62 unmatched. This includes 7/7 previously unprofiled 684A SKUs; D693B/D840/other Dueler codes remain distinct."
+    "expandedModelProfiles": 36,
+    "researchBatch": "Model-level research batches 1–15",
+    "note": "Added standard Bridgestone Potenza RE050A for exact R2 SKU BST000020 (175/55R15 77V TL). Bridgestone Thailand lists precisely this size and service description on its RE050A page; official US, Singapore and Brazil product pages describe the tread mechanisms. The R2 record is TL, not RFT, so RE050A RFT claims are not applied. No independent comparison test specific to 175/55R15 was found; no test scores were fabricated."
   }
 }
