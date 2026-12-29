@@ -1,7 +1,7 @@
 ---
 title: "Lốp đắt tiền có đáng tiền? Cách so sánh trước khi mua"
 slug: "lop-dat-tien-co-phai-luon-tot-hon"
-description: "Phân biệt giá bán, định vị thương hiệu và hiệu năng đo được; kiểm tra đúng size, bài test độc lập, các tiêu chí an toàn và điều kiện bảo hành trước khi trả thêm tiền."
+description: "Phân biệt giá bán, định vị thương hiệu và hiệu năng đo được; kiểm tra đúng kích thước, bài thử độc lập, tiêu chí an toàn và điều kiện bảo hành trước khi quyết định trả thêm tiền."
 category: tires
 topicGroup: selection
 status: published
