@@ -209,7 +209,9 @@ const tubelessStatusLabel = tubelessSkuVerified
 const manufacturingArticlePath = base + 'bai-viet/quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa/';
 
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
-const socialPreviewUrl = 'https://madmandd.github.io/lostproject/assets/images/social-products/' + getTireProductSlug(product) + '.jpg';
+const facebookDebuggerUrl = 'https://developers.facebook.com/tools/debug/?q=' + encodeURIComponent(canonical);
+// Bump this share-card version when the renderer/artwork changes to bypass Facebook's cached image URL.
+const socialPreviewUrl = 'https://madmandd.github.io/lostproject/assets/images/social-products/' + getTireProductSlug(product) + '.jpg?v=lp-share-v2';
 const description = product.name + ' – ' + (product.tire_size || 'kích thước chưa xác định') + ', ' + (loadCapacityLabel !== 'Chưa quy đổi được từ LI' ? 'tải tham chiếu ' + loadCapacityLabel : 'thông số tải cần xác minh') + ', cấp tốc độ ' + speedLabel + '. Công nghệ model chỉ hiển thị khi có hồ sơ nguồn đối chiếu.';
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -258,7 +260,7 @@ const jsonLd = {
   imageWidth={1200}
   imageHeight={630}
   imageType="image/jpeg"
-  socialTitle={product.name + (priceMatch?.priceVnd ? ' | ' + formatPrice(priceMatch.priceVnd) + '/lốp' : '') + ' | LOSTPROJECT'}
+  socialTitle={product.name + (priceMatch?.priceVnd ? ' | Giá tham khảo ' + formatPrice(priceMatch.priceVnd) + '/lốp' : '')}
   socialDescription={priceMatch?.priceVnd
     ? 'Giá tham khảo ' + formatPrice(priceMatch.priceVnd) + '/lốp · nguồn OTOTA · cập nhật ' + new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN') + '. ' + stockLabel + '; vui lòng xác nhận lại giá và tồn kho trước khi mua.'
     : 'Giá bán chưa được xác minh từ một nguồn khớp duy nhất với đúng thương hiệu, model, kích thước và chỉ số tải/tốc độ. Vui lòng liên hệ để xác nhận.'}
@@ -300,6 +302,9 @@ const jsonLd = {
         <span aria-hidden="true">f</span> Chia sẻ Facebook ↗
       </a>
       <button class="ts-share-copy" type="button" data-copy-target="ts-share-canonical">Sao chép liên kết</button>
+      <a class="ts-share-debugger" href={facebookDebuggerUrl} target="_blank" rel="noopener noreferrer" aria-label="Mở Facebook Sharing Debugger để kiểm tra bản xem trước và làm mới dữ liệu đã lưu">
+        <span aria-hidden="true">↗</span> Kiểm tra Facebook Debugger
+      </a>
       <span class="ts-share-url" id="ts-share-canonical" aria-hidden="true">{canonical}</span>
     </div>
 
