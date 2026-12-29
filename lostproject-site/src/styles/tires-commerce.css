@@ -1588,3 +1588,17 @@
   background: #fff8ed;
   color: #755b38;
 }
+
+
+/* Standard and manufacturer references for the tire specification panel */
+.tire-page .ts-spec-sources {
+  display:flex; flex-wrap:wrap; align-items:center; gap:9px 16px;
+  margin-top:17px; padding-top:14px; border-top:1px solid var(--line, #d9dee2);
+}
+.tire-page .ts-spec-sources span {
+  flex-basis:100%; color:var(--muted, #66737d); font-size:8px; font-weight:900; letter-spacing:.8px;
+}
+.tire-page .ts-spec-sources a {
+  color:#8b303b; font-size:9px; font-weight:800; line-height:1.6;
+}
+.tire-page .ts-spec-sources a:hover { text-decoration:underline; }
