@@ -15,12 +15,12 @@ tags: ["Continental UC7", "Hankook Ventus Prime4", "touring", "đường ướt"
 featured: false
 facebookCopy: |
   Continental UC7 hay Hankook Ventus Prime4?
-
-  UC7 nhấn mạnh khả năng thoát nước, giảm ồn và tuổi thọ. Ventus Prime4 hướng tới kiểm soát lái và sự thoải mái, với công nghệ hỗ trợ phanh ướt và giảm tiếng ồn.
-
-  Cần cẩn thận với các bảng test cũ: bài ADAC 2023 so Prime4 với Continental UltraContact đời trước, không phải UC7. Không thể lấy kết quả đó để xếp hạng hai mẫu hiện tại.
-
-  #LostProject #ContinentalUC7 #HankookPrime4
+  
+  UC7 nhấn mạnh khả năng thoát nước, giảm tiếng ồn và tuổi thọ. Ventus Prime4 hướng đến khả năng kiểm soát xe và sự thoải mái, với các công nghệ hỗ trợ phanh ướt và giảm tiếng ồn.
+  
+  Cần đọc đúng phạm vi các bài thử cũ: ADAC 2023 so Prime4 với Continental UltraContact đời trước, không phải UC7. Vì vậy, không thể dùng kết quả đó để xếp hạng trực tiếp hai mẫu đang được so sánh ở đây.
+  
+  #LOSTPROJECT #ContinentalUC7 #HankookPrime4
 sources:
   - title: "Continental Việt Nam – UltraContact UC7"
     url: "https://continental.moveoplus.com/ultracontact-uc7"
