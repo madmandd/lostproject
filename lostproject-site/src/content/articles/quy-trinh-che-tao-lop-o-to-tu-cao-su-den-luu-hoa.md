@@ -1,7 +1,7 @@
 ---
 title: "Công nghệ chế tạo lốp ô tô: từ phối trộn cao su đến lưu hóa và kiểm định"
 slug: "quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa"
-description: "Phân tích quy trình chế tạo lốp radial hiện đại: vật liệu, phối trộn compound, đùn ép, cán tráng, tạo hình lốp xanh, lưu hóa và kiểm soát chất lượng."
+description: "Phân tích quy trình chế tạo lốp bố tỏa tròn (radial) hiện đại: vật liệu, phối trộn hợp chất cao su, đùn ép, cán tráng, tạo hình lốp xanh, lưu hóa và kiểm soát chất lượng."
 category: tires
 topicGroup: manufacturing
 status: published
