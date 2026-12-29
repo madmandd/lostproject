@@ -289,6 +289,26 @@ const manufacturingArticleSlug = 'quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-h
 const manufacturingArticleHtml = fs.readFileSync(path.join(root, 'bai-viet', manufacturingArticleSlug, 'index.html'), 'utf8');
 const manufacturingArticleSource = fs.readFileSync(path.resolve('src/content/articles', manufacturingArticleSlug + '.md'), 'utf8');
 const manufacturingPhotoMap = JSON.parse(fs.readFileSync(path.resolve('../architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json'), 'utf8'));
+const tireHtmlAttribute = (html, name) => html.match(new RegExp('\\\\b' + name + '="([^"]*)"'))?.[1] ?? '';
+const tireCoverageRows = tireProductDirs.map((entry) => {
+  const html = fs.readFileSync(path.join(root, 'lop-xe', entry.name, 'index.html'), 'utf8');
+  return {
+    brand: tireHtmlAttribute(html, 'data-product-brand'),
+    status: tireHtmlAttribute(html, 'data-technology-status'),
+    depth: tireHtmlAttribute(html, 'data-technology-depth'),
+    hasTests: tireHtmlAttribute(html, 'data-technology-has-tests'),
+    ratings: tireHtmlAttribute(html, 'data-rating-completeness'),
+  };
+});
+const technologyMatchedCount = tireCoverageRows.filter((item) => item.status === 'matched').length;
+const technologyDeepMatchCount = tireCoverageRows.filter((item) => item.depth === 'deep').length;
+const technologyTestEvidenceMatchCount = tireCoverageRows.filter((item) => item.hasTests === 'yes').length;
+const missingProductRatingCount = tireCoverageRows.filter((item) => item.ratings === 'missing').length;
+const technologyCoverageByBrand = Object.fromEntries([...new Set(tireCoverageRows.map((item) => item.brand))].map((brand) => [
+  brand,
+  tireCoverageRows.filter((item) => item.brand === brand && item.status === 'matched').length,
+]));
+
 
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 const sitemapCount=(sitemap.match(/<loc>/g)??[]).length;
@@ -356,7 +376,10 @@ const checks=[
  ['tire catalogue keeps responsive storefront styling and reduced-motion support',tireCommerceCss.includes('@media (max-width: 620px)')&&tireCommerceCss.includes('@media (prefers-reduced-motion: reduce)')&&tireCommerceCss.includes('.ts-price-flag')],
  ['924 individual static tire detail pages render multi-image galleries and Product structured data',tireProductDirs.length===924&&tireSampleDetail.includes('data-tire-product-detail')&&tireSampleDetail.includes('data-gallery-thumb')&&tireSampleDetail.includes('"@type":"Product"')&&tireDetailSource.includes('getStaticPaths')],
  ['LI reference table covers expected indices and decodes passenger/dual-load examples',Object.keys(tireTechnicalReference.loadIndexKg || {}).length===127&&tireTechnicalReference.loadIndexKg['91']===615&&tireTechnicalReference.loadIndexKg['112']===1120&&tireTechnicalReference.loadIndexKg['115']===1215&&tireTechnicalReference.speedSymbolKmh['S']===180&&tireTechnicalReference.speedSymbolKmh['V']===240],
- ['model technology reference contains source-backed profiles and detailed mechanism dossiers',tireTechnicalReference.profiles?.length===87&&tireTechnicalReference.profiles.filter(profile=>profile.engineeringBreakdown?.length).length===37&&tireTechnicalReference.profiles.every(profile=>profile.brandId&&profile.tokens?.length&&profile.sources?.length&&profile.sources.every(source=>/^https:\/\//.test(source.url)))],
+ ['model technology reference contains source-backed profiles and detailed mechanism dossiers',tireTechnicalReference.profiles?.length===93&&tireTechnicalReference.profiles.filter(profile=>profile.engineeringBreakdown?.length).length===40&&tireTechnicalReference.profiles.every(profile=>profile.brandId&&profile.tokens?.length&&profile.sources?.length&&profile.sources.every(source=>/^https:\/\//.test(source.url)))],
+ ['all 924 product details expose explicit model-profile and rating-completeness status',tireCoverageRows.length===924&&tireCoverageRows.every(row=>row.brand&&['matched','unverified'].includes(row.status)&&['deep','basic','unverified'].includes(row.depth)&&['yes','no'].includes(row.hasTests)&&['complete','missing'].includes(row.ratings))],
+ ['source-backed technology coverage reaches 880/924 with documented per-brand distribution',technologyMatchedCount===880&&technologyDeepMatchCount===264&&technologyTestEvidenceMatchCount===120&&technologyCoverageByBrand.bfgoodrich===7&&technologyCoverageByBrand.bridgestone===113&&technologyCoverageByBrand.goodyear===2&&technologyCoverageByBrand.kumho===251&&technologyCoverageByBrand.michelin===339&&technologyCoverageByBrand.marshal===40&&technologyCoverageByBrand.yokohama===128],
+ ['54 source records with incomplete LI/SI remain explicitly unverified instead of inferred',missingProductRatingCount===54&&tireDetailSource.includes('Hồ sơ R2 hiện thiếu Load Index hoặc Speed Symbol')&&tireDetailSource.includes('không suy ra hai chỉ số này từ kích thước lốp')],
  ['sample product decodes single/dual LI and speed symbol on the server-rendered page',tireSampleDetail.includes('115/112S')&&tireSampleDetail.includes('1215 kg')&&tireSampleDetail.includes('1120 kg')&&tireSampleDetail.includes('180 km/h')],
  ['product detail pages implement exact brand/model/variant/size gates and link to manufacturing Knowledge',tireDetailSource.includes("tire-technical-reference.json")&&tireDetailSource.includes('requiredIdentityStrings')&&tireDetailSource.includes('exactTireSizes')&&tireDetailSource.includes('manufacturingArticlePath')&&tireDetailSource.includes('ts-tech-crosslinks')&&tireSampleDetail.includes('/lostproject/bai-viet/quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa/')],
  ['manufacturing Knowledge article is published, source-backed, categorized and reciprocal-links product and tire guides',manufacturingArticleSource.includes('topicGroup: manufacturing')&&manufacturingArticleSource.includes('category: tires')&&manufacturingArticleSource.includes('supports:')&&manufacturingArticleHtml.includes('/lostproject/lop-xe/')&&manufacturingArticleHtml.includes('/lostproject/lop-xe/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/')&&manufacturingArticleHtml.includes('/lostproject/bai-viet/doc-thong-so-lop-205-55-r16/')],
