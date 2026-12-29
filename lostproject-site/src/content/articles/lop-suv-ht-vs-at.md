@@ -14,11 +14,11 @@ readingTime: "11 phút đọc"
 tags: ["SUV", "H/T", "A/T", "đường nhựa", "địa hình"]
 featured: false
 facebookCopy: |
-  H/T và A/T không phải hai cấp chất lượng.
-
-  H/T thường ưu tiên sử dụng đường nhựa; A/T hướng tới sự cân bằng giữa đường nhựa và một số bề mặt đường hỗn hợp. Nhưng khả năng thực tế phải đọc theo đúng model, size, 3PMSF, LI/SI và bài test — không thể suy ra chỉ từ chữ A/T.
-
-  #LostProject #SUVTyres #HighwayTerrain #AllTerrain
+  H/T và A/T không phải hai cấp chất lượng của lốp.
+  
+  H/T thường ưu tiên sử dụng trên đường nhựa. A/T hướng đến sự cân bằng giữa đường nhựa và một số bề mặt hỗn hợp. Tuy nhiên, khả năng thực tế phải được xác định theo đúng mẫu lốp, kích thước, chứng nhận dùng trên tuyết (3PMSF), chỉ số tải/tốc độ và kết quả thử nghiệm. Không thể kết luận chỉ từ ký hiệu A/T.
+  
+  #LOSTPROJECT #LopSUV #LopDiaHinh
 sources:
   - title: "Michelin – LTX A/T2"
     url: "https://www.michelinman.com/auto/tires/michelin-ltx-a-t2"
