@@ -1,7 +1,7 @@
 ---
 title: "Michelin Primacy 5 và Primacy 4+: đời mới hơn khác gì?"
 slug: "michelin-primacy-5-vs-primacy-4-plus"
-description: "Đọc đúng phép thử tuổi thọ, phanh ướt và lực cản lăn giữa Primacy 5 và Primacy 4+, kèm điều kiện, giới hạn và checklist chọn lốp."
+description: "Đọc đúng các phép thử về tuổi thọ, phanh ướt và lực cản lăn giữa Primacy 5 và Primacy 4+, kèm điều kiện thử, giới hạn kết luận và danh mục kiểm tra khi chọn lốp."
 category: tires
 topicGroup: selection
 status: published
