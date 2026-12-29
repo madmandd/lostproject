@@ -180,6 +180,7 @@ type TireTechnologyDetails = {
     lowExternalNoise?: boolean; lowFuelConsumption?: boolean; ecoProducts?: boolean;
     manufacturerProductCode?: string; vnCatalogueCode?: string; marketSuffix?: string;
     scope?: string; sources?: Array<{ label: string; url: string }>;
+    engineeringBreakdown?: Array<{ system: string; title: string; mechanism: string; practicalMeaning?: string }>;
   }>;
   testEvidence?: Array<{
     evidenceType: string;
@@ -413,6 +414,16 @@ const jsonLd = {
             <article><span>MÃ SẢN PHẨM BRIDGESTONE NHẬT</span><strong>{verifiedSkuFacts.manufacturerProductCode || 'Chưa xác minh'}</strong></article>
             <article><span>MÃ DANH MỤC BRIDGESTONE VIỆT NAM</span><strong>{verifiedSkuFacts.vnCatalogueCode || 'Chưa xác minh'}</strong></article>
           </div>
+          {verifiedSkuFacts.engineeringBreakdown?.length && (
+            <div class="ts-sku-engineering">
+              <header><span>SKU-SPECIFIC ENGINEERING / MANUFACTURER EVIDENCE</span><h4>Cơ chế thiết kế được xác nhận cho cấu hình này</h4><p>Diễn giải kỹ thuật dựa trên tài liệu Bridgestone; không phải kết quả thử độc lập trên mọi xe hoặc điều kiện đường.</p></header>
+              <div class="ts-sku-engineering-grid">
+                {verifiedSkuFacts.engineeringBreakdown.map((item, index) => (
+                  <article><span>{String(index + 1).padStart(2, '0')} / {item.system}</span><h5>{item.title}</h5><p>{item.mechanism}</p>{item.practicalMeaning && <p class="ts-sku-engineering-meaning"><strong>Ý nghĩa sử dụng:</strong> {item.practicalMeaning}</p>}</article>
+                ))}
+              </div>
+            </div>
+          )}
           {verifiedSkuFacts.scope && <p class="ts-sku-verification-scope">{verifiedSkuFacts.scope}</p>}
           <div class="ts-sku-verification-sources">
             <strong>Nguồn xác minh SKU</strong>
