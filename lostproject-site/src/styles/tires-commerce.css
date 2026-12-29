@@ -2906,3 +2906,33 @@ body.brand-v2 .tire-page.ts-detail-page .ts-detail-disclaimer {
 @media (prefers-reduced-motion: reduce) {
   body.brand-v2 .tire-page.ts-detail-page .ts-gallery-thumb { transition: none !important; }
 }
+
+
+/* Facebook Sharing Debugger action — operational tool, not a second share button */
+body.brand-v2 .tire-page.ts-detail-page .ts-share-debugger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 35px;
+  padding: 7px 12px;
+  border: 1px solid rgba(225,38,53,.34);
+  border-radius: 1px;
+  background: rgba(225,38,53,.1);
+  color: #F28B94;
+  font: 600 8px "IBM Plex Mono", monospace;
+  letter-spacing: .2px;
+}
+body.brand-v2 .tire-page.ts-detail-page .ts-share-debugger:hover,
+body.brand-v2 .tire-page.ts-detail-page .ts-share-debugger:focus-visible {
+  border-color: #E12635;
+  background: rgba(225,38,53,.18);
+  color: #fff;
+}
+@media (max-width: 560px) {
+  body.brand-v2 .tire-page.ts-detail-page .ts-share-debugger {
+    min-height: 33px;
+    padding: 6px 9px;
+    font-size: 7px;
+  }
+}
