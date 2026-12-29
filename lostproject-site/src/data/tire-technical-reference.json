@@ -5339,6 +5339,6 @@
     "lastResearchedAt": "2026-12-29",
     "expandedModelProfiles": 37,
     "researchBatch": "Model-level research batches 1–16",
-    "note": "Added Bridgestone B-Series B390 as an exact size-gated model profile for R2 BST000036 (205/65R15 94S, Indonesia). Official Bridgestone sources confirm a solid centre rib, noise-reduced tread design, steering response and dynamic tread durability; public material is too limited for a deep engineering breakdown, so it is intentionally counted as a source-backed model profile, not a deep dossier. Exact product matcher coverage before CI: 864/924 (93.5%)."
+    "note": "Added an evidence-limited Bridgestone B-Series B390 profile for exact R2 SKU BST000036 (205/65R15 94S, Indonesia). Official Bridgestone Vietnam, US, Australia and India sources confirm B390 identity, solid centre rib, steering response/directional stability, noise reduction and durability; public technical evidence is insufficient for a deep engineering dossier, so this is intentionally a source-backed basic profile. Exact page matcher against current R2 v2: 864/924 products (93.5%), 259 deep dossier matches and 605 basic model-profile matches; 60 unmatched (Bridgestone 24, Yokohama 24, Michelin 10, Kumho 2)."
   }
 }
