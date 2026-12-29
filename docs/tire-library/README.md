@@ -89,3 +89,68 @@ The displayed price and stock state are a dated supplier snapshot, not live inve
 - `/tires/catalog/` remains a technical/reference view of the R2 image library and its provenance.
 - OTOTA is not rendered as a separate competing product grid on `/tires/`. Its snapshot is retained as a price/stock lookup input only.
 - Supplier fields are kept distinct from R2 source fields. Do not write OTOTA prices into the imported R2 JSON unless a separately versioned enrichment artifact and provenance contract are introduced.
+
+
+## Technical specification and model technology layer · 29 December 2026
+
+The current feature branch \`feat/tire-specs-manufacturing-knowledge\` adds a normalized technical reference and connects it to the 924 R2 product detail routes. This work is not production until its PR is merged and GitHub Pages deployment succeeds.
+
+### 1. Standardized service-rating decoding
+
+Source of truth: \`lostproject-site/src/data/tire-technical-reference.json\`.
+
+- Load Index is decoded through the reference table to the nominal load capacity **per tyre**, including separate single/dual load values when the source service description contains two indices.
+- Speed Symbol is decoded as a standardized category, not a recommended road speed. Special markings such as \`(W)\`, \`(Y)\`, \`Z\` and \`ZR\` remain explicitly qualified and must not be flattened to one exact value when the marking alone does not provide it.
+- The table covers LI entries 0–126 and the standard speed categories represented in the source reference. Missing or unparsable values are not fabricated.
+- A decoded LI is not permission to load a vehicle to that amount. Pressure, speed-related derating, axle rating, vehicle payload and OEM instructions still govern. With dual service descriptions, the first LI is single fitment and the second is dual fitment; this is not an axle-total value.
+- SI is not a legal or recommended road speed. High-speed load restrictions and manufacturer load tables still apply.
+- Nominal sidewall height and theoretical outside diameter are calculated only when width, aspect ratio and rim diameter are present. These calculations are geometric references, not measured dimensions, loaded rolling radius or fitment approval.
+
+Reference sources for LI/SI include UNECE Regulation No. 30, the relevant manufacturer service-rating guides and the European Commission tyre-parameter guidance. These sources are linked from the product detail specification block.
+
+### 2. Model-level technology evidence
+
+The JSON reference contains **87 source-backed model/family profiles**, including **37 deep engineering dossiers**. The records distinguish:
+- design intent published by the manufacturer;
+- engineering mechanisms described in manufacturer technical material;
+- practical interpretation, tradeoffs and fitment considerations;
+- independent or manufacturer-reported test records when available, with test size, vehicle/setup and limitations;
+- exact identity gates, required tokens, exact tyre sizes and SKU facts where the evidence requires them.
+
+The matcher requires the correct brand and a bounded model token. Optional required identity strings and exact tyre-size gates are applied before a profile is shown. A profile must not be transferred to a similar model, OE variant, run-flat variant, market-specific version or different tread code without source support. When there is no safe match, the page shows that model-specific technology is not verified.
+
+Do not interpret profile count as 924 independently researched product reports. A model profile may apply to more than one R2 SKU only where the matching rules explicitly permit it. A blank technical record is not a negative technical finding; it means the evidence threshold has not been met.
+
+### 3. Product page and structured data
+
+On each \`/lop-xe/{product}/\` detail page, the technical layer displays the available product-derived fields and computed references:
+- tyre size, width, aspect ratio, radial/bias construction and rim;
+- LI and dual LI with reference kg/tyre;
+- SI category with the corresponding km/h class or qualified special-symbol text;
+- source-backed XL, Run-flat, Tubeless and Ply Rating flags;
+- nominal sidewall/diameter geometry when the required fields exist;
+- model technology dossier, mechanisms, test evidence and claim-scoped external sources where an exact profile matches.
+
+The Product JSON-LD \`additionalProperty\` list reflects the supported fields and omits unavailable values. Do not add unsupported compound percentages, ply counts, belt architecture, origin, warranty or test scores to a product record.
+
+### 4. Manufacturing engineering Knowledge article and internal links
+
+New article:
+\`/bai-viet/quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa/\`
+
+The article covers design requirements, compounds and materials, Banbury mixing, extrusion, calendering, bead/inner liner, green tyre assembly, vulcanization, quality checks, radial versus bias construction and the limits of what a retail product marking reveals. It uses seven claim-scoped references, including Continental, USTMA, Michelin, Yokohama, EPA and Continental's specialist NDT analysis.
+
+The article is mapped under the new tire Knowledge topic group \`manufacturing\`. It has its own cover and a separate three-photo body collage; all four original image sources are registered in \`architecture/LOSTPROJECT-IMAGE-SOURCES.json\` and \`architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json\`. The industrial photographs are illustrative context only and are not described as a verified tire production line or a specific manufacturer's factory.
+
+The product detail page links to the manufacturing article and the existing size-decoding article. The new manufacturing article links to the tire catalogue, a sample product record, the size guide, Standard Load versus XL, and the acoustic-foam technology article. The existing articles on acoustic foam, load/XL and tyre-size decoding link back to the manufacturing guide. These are descriptive editorial links, not keyword-stuffed repeated anchors.
+
+### 5. Validation and release controls
+
+The branch must pass:
+- the published-article validator (source count, taxonomy, unique cover/collage/social assets);
+- the tire product build (all 924 static product routes);
+- LI/SI table assertions and decoded sample-product output;
+- manufacturing article route and both directions of internal links;
+- sitemap, canonical, search-index and zero-broken-internal-link checks.
+
+No production deployment is claimed until the PR and the following GitHub Pages workflow have completed successfully. The branch is still a proposal; main and the live site remain unchanged until merge/deployment.
