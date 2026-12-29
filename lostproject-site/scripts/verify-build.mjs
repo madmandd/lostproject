@@ -288,7 +288,7 @@ const tireTechnicalReference = JSON.parse(fs.readFileSync(path.resolve('src/data
 const manufacturingArticleSlug = 'quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa';
 const manufacturingArticleHtml = fs.readFileSync(path.join(root, 'bai-viet', manufacturingArticleSlug, 'index.html'), 'utf8');
 const manufacturingArticleSource = fs.readFileSync(path.resolve('src/content/articles', manufacturingArticleSlug + '.md'), 'utf8');
-const manufacturingPhotoMap = JSON.parse(fs.readFileSync(path.resolve('../../architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json'), 'utf8'));
+const manufacturingPhotoMap = JSON.parse(fs.readFileSync(path.resolve('../architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json'), 'utf8'));
 
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 const sitemapCount=(sitemap.match(/<loc>/g)??[]).length;
