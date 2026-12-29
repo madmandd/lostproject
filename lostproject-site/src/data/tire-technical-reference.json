@@ -4760,6 +4760,107 @@
       ]
     },
     {
+      "brandId": "bridgestone",
+      "tokens": [
+        "DUELER H/T 684A",
+        "DUELER 684A",
+        "684A"
+      ],
+      "requiredIdentityStrings": [
+        "684A"
+      ],
+      "title": "Bridgestone Dueler H/T 684A · highway SUV / 4x4",
+      "badge": "DUELER H/T 684A · HIGHWAY SUV",
+      "segment": "Highway-terrain tyre for SUV and 4x4 applications",
+      "summary": "Bridgestone Việt Nam xác định mã gai 684A thuộc dòng Dueler và ghi tên sản phẩm Dueler H/T 684A cho các SKU như 265/65R17. Tài liệu kỹ thuật chính hãng của dòng Dueler H/T 684 mô tả định hướng đường trường, độ ổn định thân xe, phản hồi lái, sự êm ái và giảm tiếng ồn. Công nghệ kết cấu được mô tả ở mức dòng H/T 684; không suy rộng thành thông số vật liệu hoặc cấu trúc riêng cho từng xuất xứ/SKU 684A nếu tài liệu không xác nhận.",
+      "designIntent": "Dueler H/T 684 là lốp highway-terrain cho SUV, bán tải và 4x4 sử dụng chủ yếu trên đường nhựa/cao tốc, hướng tới cân bằng ổn định, phản hồi lái, khả năng vận hành khô/ướt và độ êm. Bridgestone Việt Nam liệt kê Dueler H/T 684A trong dòng Dueler với mã gai 684A và các size cụ thể.",
+      "points": [
+        "Reinforced polyester body plies: Bridgestone Australia mô tả lớp thân lốp polyester gia cường nhằm tăng độ ổn định xe và phản hồi lái. Tài liệu không công bố số lớp, mật độ sợi hoặc thông số cord riêng cho từng SKU 684A.",
+        "Jointless cap ply: lớp đai phủ không mối nối được Bridgestone liên hệ với độ êm và tiếng ồn thấp. Không suy đoán vật liệu, số vòng quấn hoặc góc quấn khi không có bản vẽ kết cấu.",
+        "Non-directional tread pattern: mẫu gai không định hướng được hãng liên hệ với giảm tiếng ồn; điều này không đồng nghĩa gai đối xứng tuyệt đối hoặc mọi cấu hình lốp đều có cùng cách đánh dấu INSIDE/OUTSIDE.",
+        "Modern highway tread pattern: Bridgestone mô tả mục tiêu tăng độ ổn định xử lý và tạo hành trình cao tốc yên tĩnh, mượt và thoải mái hơn trên SUV/4x4.",
+        "Vehicle-manufacturer targets / OE application: tài liệu Australia nói mẫu lốp được thiết kế theo mục tiêu của nhà sản xuất xe và được dùng làm OE trên một số mẫu xe. Homologation/OE vẫn phải kiểm tra đúng size, chỉ số và marking."
+      ],
+      "evidenceNote": "Bằng chứng chính hãng xác nhận mã 684A nằm trong dòng Dueler và có SKU H/T 684A tại Việt Nam. Các chi tiết polyester body plies, jointless cap ply và non-directional tread là mô tả Bridgestone cho dòng H/T 684 trên website Australia; trang Việt Nam mô tả cùng sản phẩm H/T 684 nhưng không tách riêng cấu trúc theo mã 684A, nước sản xuất hoặc từng LI/SI. Chưa có kết quả thử nghiệm so sánh độc lập đúng các SKU 684A trong hồ sơ nguồn này.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Dueler H/T 684 product page",
+          "url": "https://www.bridgestone.com.vn/vi/tire/dueler-ht-684",
+          "supports": "Nguồn nhà sản xuất tại Việt Nam xác nhận H/T 684 là lốp SUV/4x4, định hướng đường cao tốc, hiện đại, ổn định, yên tĩnh và êm ái; trang này mô tả hiệu năng như định hướng công nghệ, không phải dữ liệu test."
+        },
+        {
+          "label": "Bridgestone Australia — Dueler H/T 684 technical features",
+          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/dueler/h_t_684",
+          "supports": "Nguồn nhà sản xuất cho mô tả reinforced polyester body plies, jointless cap ply, non-directional tread và lợi ích về stability, steering response, low noise và comfort."
+        },
+        {
+          "label": "Bridgestone Việt Nam — 265/65R17 Dueler H/T 684A SKU identification",
+          "url": "https://www.bridgestone.com.vn/vi/thong-tin-huu-ich/chia-se-ve-lop/lop-xe-bridgestone-265-65r17",
+          "supports": "Nguồn chính hãng ghi tên lốp Dueler H/T 684A, cỡ 265/65R17, radial, tubeless, 112S và bảng giá liệt kê mã gai 684A trong dòng Dueler. Chỉ sử dụng để xác nhận product identity/size/service description."
+        },
+        {
+          "label": "Bridgestone Việt Nam — official retail price list and pattern-code mapping",
+          "url": "https://www.bridgestone.com.vn/vi/khuyen-mai/bang-gia-ban-le-lop-xe-du-lich-bridgestone",
+          "supports": "Bảng giá chính hãng liệt kê 684A trong dòng Dueler ở nhiều kích cỡ như 255/60R18, 265/60R18, 265/65R17 và 265/50R20; hỗ trợ xác nhận mã pattern và SKU theo thị trường."
+        },
+        {
+          "label": "Bridgestone Australia — Dueler H/T 684 265/60R18 110H product-specific page",
+          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/dueler/h_t_684/11004219",
+          "supports": "Trang chính hãng theo SKU xác nhận 265/60R18 110H trong dòng H/T 684, và lặp lại các mô tả cấu trúc polyester body plies, jointless cap ply và non-directional tread. Đây là corroboration cho model family, không phải mã 684A trong catalog Việt Nam."
+        }
+      ],
+      "cardHighlights": [
+        "Reinforced polyester body plies",
+        "Jointless cap ply · quiet highway ride",
+        "Non-directional tread · Dueler 684A code"
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Khung thân và phản hồi lái",
+          "title": "Reinforced polyester body plies",
+          "mechanism": "Bridgestone Australia mô tả thân lốp polyester gia cường nhằm tăng độ ổn định và phản hồi lái. Về mặt kết cấu, lớp bố thân lốp là phần chịu tải và điều khiển biến dạng của carcass khi lốp chịu tải, phanh và vào cua; tài liệu công khai không nêu số lớp polyester, mật độ cord, góc bố hoặc cấu trúc turn-up riêng của 684A.",
+          "practicalMeaning": "Đây là giải pháp ở phần carcass, khác với compound hoặc khối gai. Độ ổn định xe vẫn phụ thuộc áp suất, tải trục, size, mâm, độ cứng hệ thống treo và cấu hình OE."
+        },
+        {
+          "system": "Ổn định vùng đỉnh lốp và độ êm",
+          "title": "Jointless cap ply",
+          "mechanism": "Bridgestone mô tả cap ply không mối nối được sử dụng trong H/T 684 và liên hệ với hành trình êm và tiếng ồn thấp. Về nguyên lý, lớp phủ circumferential liên tục giúp tránh vùng nối chồng tạo gián đoạn cục bộ ở vùng belt package; tài liệu không chỉ rõ vật liệu, số vòng hay độ căng cho mã 684A.",
+          "practicalMeaning": "Không diễn giải thành một cấp tốc độ hoặc mức noise dB cụ thể. Cap ply là một thành phần trong tổng thể kết cấu crown, không tự nó bảo đảm khả năng chịu tải/độ bền nếu lốp sai áp suất hoặc quá tải."
+        },
+        {
+          "system": "Mẫu gai và tiếng ồn",
+          "title": "Non-directional tread pattern",
+          "mechanism": "Bridgestone Australia ghi mẫu gai không định hướng nhằm giảm tiếng ồn phát sinh từ mẫu gai. Việc không yêu cầu một chiều quay cố định có thể làm đơn giản thao tác đảo lốp theo một số cấu hình; tuy nhiên nếu hông có marking INSIDE/OUTSIDE hoặc OE-specific instruction thì vẫn phải theo chỉ dẫn đó.",
+          "practicalMeaning": "Thiết kế gai ảnh hưởng phổ âm và nhịp tiếp xúc, nhưng tiếng ồn trong cabin còn chịu ảnh hưởng mặt đường, tốc độ, độ mòn, áp suất, cách âm xe và mâm/lốp. Không đồng nhất non-directional với symmetric hoặc không có mặt trong/mặt ngoài."
+        },
+        {
+          "system": "Định hướng sử dụng",
+          "title": "Highway-terrain tread and chassis matching",
+          "mechanism": "Bridgestone mô tả H/T 684 là mẫu gai hiện đại cho ổn định xử lý, wet/dry performance và hành trình cao tốc êm hơn trên 4x4. Trang Australia cũng nói sản phẩm được thiết kế theo target của nhà sản xuất xe và có ứng dụng OE trên một số mẫu xe.",
+          "practicalMeaning": "H/T là định hướng highway-terrain, không nên tư vấn như lốp A/T hoặc M/T cho địa hình bùn đá nặng. Cần xác minh đúng xe/size/LI/SI và homologation; cùng model family không đồng nghĩa mọi mã 684A có thể thay thế lẫn nhau."
+        }
+      ],
+      "useProfile": [
+        "SUV, bán tải và 4x4 sử dụng chủ yếu trên đường nhựa, đô thị, quốc lộ và cao tốc; người dùng ưu tiên độ êm và ổn định đường trường.",
+        "Xe được nhà sản xuất phê duyệt đúng size, LI/SI và marking tương ứng; trang Australia nêu OE trên một số mẫu xe nhưng không phải mọi thị trường đều có cùng homologation."
+      ],
+      "tradeoffsAndLimits": [
+        "Trang Bridgestone Việt Nam mô tả H/T 684 cho SUV/4x4 và highway ride, nhưng không cung cấp dữ liệu thử nghiệm đối đầu, quãng phanh hoặc noise dB cụ thể.",
+        "Thông tin reinforced polyester body plies, jointless cap ply và non-directional pattern lấy từ website Bridgestone Australia cho H/T 684 family; hãng không công bố cấu trúc chi tiết theo từng SKU 684A/xuất xứ trong các trang được rà soát.",
+        "H/T là định hướng đường trường; không suy ra khả năng bám bùn, đá, cát hoặc điều kiện off-road nặng như A/T/M/T.",
+        "OE application thay đổi theo thị trường, xe và cỡ; không lấy danh sách OE trên trang Australia để xác nhận homologation tại Việt Nam.",
+        "Chưa xác định được thử nghiệm so sánh độc lập đúng 684A và các size hiện có trong R2; không thêm điểm số/hiệu năng định lượng."
+      ],
+      "fitmentChecks": [
+        "Xác nhận đúng pattern code 684A, không nhầm với D684/684 II, D693B, D840 hoặc các pattern Dueler khác.",
+        "Đối chiếu đầy đủ kích cỡ, LI/SI và load version trên hông lốp với nhãn cửa xe/sách hướng dẫn; R2 có nhiều xuất xứ và chỉ số tải/tốc độ cho cùng pattern.",
+        "Xác minh OE marking hoặc phê duyệt riêng nếu xe yêu cầu lốp homologated; một lốp cùng tên H/T 684 ở thị trường khác chưa đủ chứng minh thay thế đúng.",
+        "Kiểm tra áp suất nguội, tải thực tế, độ mòn và tuổi lốp; không dùng giá trị áp suất tối đa trên hông làm áp suất vận hành.",
+        "Sau lắp, kiểm tra cân bằng, độ đồng tâm, rung và alignment nếu xe kéo lái hoặc có mòn vai bất thường."
+      ],
+      "variantScope": "Áp dụng cho sản phẩm được Bridgestone Việt Nam định danh Dueler H/T 684A / pattern code 684A. Mô tả kết cấu và lợi ích kỹ thuật lấy từ trang chính hãng cho H/T 684 family; nguồn công khai chưa tách sự khác biệt kỹ thuật giữa 684A, H/T 684 variants, thị trường và xuất xứ. Không áp profile này cho H/T 684 II hoặc pattern khác như D693B, D840, DAT2 chỉ vì cùng dòng Dueler."
+    },
+    {
       "brandId": "michelin",
       "tokens": [
         "PRIMACY SUV"
@@ -5042,8 +5143,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 34,
-    "researchBatch": "Model-level research batches 1–13",
-    "note": "Added standard Kumho Solus TA51 separately from TA51a. Official Kumho materials confirm comfort, dimple noise dispersion, optimized contact/load distribution, low-temperature compound, 3D sipes and wear indicators. AutoView 2021 did not disclose test size/vehicle in the accessible article text; its 2023 comparison was 245/45R18 on Hyundai Grandeur IG. These tests are not assigned to the R2 225/50R18 and 225/65R17 SKUs. Exact matcher against current R2 data: 855/924 products (92.5%), of which 251 match deep dossiers and 604 match basic profiles; 69 remain unmatched. TA51 and TA51a are separate matching profiles."
+    "expandedModelProfiles": 35,
+    "researchBatch": "Model-level research batches 1–14",
+    "note": "Added Bridgestone Dueler H/T 684A as a separate exact pattern-code dossier. Bridgestone Vietnam confirms the H/T 684A product identity and 684A pattern-code mapping; Bridgestone Australia documents H/T 684 family construction/features. The dossier explicitly limits polyester/cap-ply/non-directional details to manufacturer H/T 684 family sources and does not claim all 684A markets/SKUs share identical construction. No independent 684A test evidence is currently identified."
   }
 }
