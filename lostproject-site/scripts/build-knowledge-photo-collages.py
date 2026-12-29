@@ -24,10 +24,10 @@ SOCIAL_OUTPUT = PUBLIC / "assets" / "images" / "social"
 CANVAS = (1600, 900)
 SOCIAL_CANVAS = (1200, 630)
 GUTTER = 12
-BACKGROUND = (10, 13, 18)
-RED = (225, 38, 53)
-WHITE = (245, 247, 249)
-MUTED = (196, 204, 213)
+BACKGROUND = (9, 11, 13)
+RED = (215, 38, 53)
+WHITE = (242, 238, 231)
+MUTED = (169, 176, 179)
 CATEGORY_LABELS = {
     "tires": "TIRES / LỐP XE",
     "maintenance": "MAINTENANCE / BẢO DƯỠNG",
