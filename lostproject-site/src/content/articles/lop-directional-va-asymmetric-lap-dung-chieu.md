@@ -1,7 +1,7 @@
 ---
 title: "Lốp có gai định hướng (directional) và gai bất đối xứng (asymmetric): lắp sai chiều ảnh hưởng gì?"
 slug: "lop-directional-va-asymmetric-lap-dung-chieu"
-description: "Phân biệt mũi tên ROTATION với chữ INSIDE/OUTSIDE, hiểu loại lốp directional-asymmetric kết hợp và cách đảo bánh mà không đảo sai cấu hình."
+description: "Phân biệt mũi tên chỉ chiều quay (ROTATION) với ký hiệu mặt trong/mặt ngoài (INSIDE/OUTSIDE), hiểu lốp kết hợp gai định hướng và gai bất đối xứng, đồng thời tránh đảo bánh sai cấu hình."
 category: tires
 topicGroup: fitment
 status: published
