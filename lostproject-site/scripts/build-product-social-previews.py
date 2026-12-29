@@ -239,9 +239,9 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
     # LOSTPROJECT photo stamp: a small, restrained brand marker, not a second headline.
     draw.rounded_rectangle((30, 28, 236, 72), radius=7, fill=(9, 15, 22, 224))
     draw.rounded_rectangle((30, 28, 37, 72), radius=3, fill=RED)
-    draw.text((53, 40), "LOSTPROJECT", font=load_font(16, bold=True), fill=WHITE)
+    draw.text((53, 40), "LOSTPROJECT", font=font(16, bold=True), fill=WHITE)
     photo_caption = "ẢNH SẢN PHẨM THAM CHIẾU" if source_is_exact else "HÌNH ẢNH MINH HỌA"
-    draw.text((30, 590), photo_caption, font=load_font(11, bold=True), fill=(242, 245, 247))
+    draw.text((30, 590), photo_caption, font=font(11, bold=True), fill=(242, 245, 247))
 
     # A light editorial panel balances the supplier photograph and gives the
     # product price a single, unmistakable focal point.
@@ -252,19 +252,19 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
     x = 812
     right = 1165
     content_width = right - x
-    draw.text((x, 34), "TIRE  /  PRODUCT FILE", font=load_font(10, bold=True), fill=(112, 124, 134))
+    draw.text((x, 34), "TIRE  /  PRODUCT FILE", font=font(10, bold=True), fill=(112, 124, 134))
 
     brand = (meta.get("brand_name") or "TIRE").upper()
-    draw.text((x, 59), brand, font=load_font(17, bold=True), fill=RED)
+    draw.text((x, 59), brand, font=font(17, bold=True), fill=RED)
 
     title = model_title(meta)
-    title_face = load_font(31, bold=True)
+    title_face = font(31, bold=True)
     title_lines = wrap_text(draw, title, title_face, content_width)
     if len(title_lines) > 2:
-        title_face = load_font(27, bold=True)
+        title_face = font(27, bold=True)
         title_lines = wrap_text(draw, title, title_face, content_width)
     if len(title_lines) > 2:
-        title_face = load_font(24, bold=True)
+        title_face = font(24, bold=True)
         title_lines = wrap_text(draw, title, title_face, content_width)
     title_y = 99
     for line in title_lines[:2]:
@@ -273,16 +273,16 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
 
     sku = meta.get("sku", "").strip()
     if sku:
-        draw.text((x, title_y + 1), "SKU  " + sku, font=load_font(10, bold=True), fill=(118, 130, 140))
+        draw.text((x, title_y + 1), "SKU  " + sku, font=font(10, bold=True), fill=(118, 130, 140))
 
     chip_y = max(177, title_y + (23 if sku else 10))
     size_line = meta.get("tire_size", "").strip()
     load_speed = meta.get("load_speed", "").strip()
     next_x = x
     if size_line:
-        next_x = draw_chip(draw, next_x, chip_y, size_line, load_font(14, bold=True))
+        next_x = draw_chip(draw, next_x, chip_y, size_line, font(14, bold=True))
     if load_speed and next_x + 100 < right:
-        draw_chip(draw, next_x, chip_y, load_speed, load_font(14, bold=True))
+        draw_chip(draw, next_x, chip_y, load_speed, font(14, bold=True))
 
     divider_y = chip_y + 48
     draw.line((x, divider_y, right, divider_y), fill=(207, 214, 220), width=1)
@@ -293,23 +293,23 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
     price_bottom = price_top + 165
     draw.rounded_rectangle((x, price_top, right, price_bottom), radius=10, fill=(15, 24, 33))
     draw.rounded_rectangle((x, price_top, x + 6, price_bottom), radius=3, fill=RED)
-    draw.text((x + 22, price_top + 18), "GIÁ BÁN THAM KHẢO", font=load_font(12, bold=True), fill=(191, 200, 208))
-    draw.text((x + 22, price_top + 39), "MỖI LỐP", font=load_font(9, bold=True), fill=(133, 146, 156))
+    draw.text((x + 22, price_top + 18), "GIÁ BÁN THAM KHẢO", font=font(12, bold=True), fill=(191, 200, 208))
+    draw.text((x + 22, price_top + 39), "MỖI LỐP", font=font(9, bold=True), fill=(133, 146, 156))
 
     price = format_price(meta.get("price_vnd", ""))
     if price:
-        price_face = load_font(44, bold=True)
+        price_face = font(44, bold=True)
         while text_width(draw, price, price_face) > content_width - 48 and price_face.size > 32:
-            price_face = load_font(price_face.size - 1, bold=True)
+            price_face = font(price_face.size - 1, bold=True)
         price_y = price_top + 73
         draw.text((x + 22, price_y), price, font=price_face, fill=(250, 251, 252))
         source = meta.get("price_source") or "Nguồn đối chiếu"
         date = format_date(meta.get("snapshot_at", ""))
         source_line = source + (("   ·   CẬP NHẬT " + date) if date else "")
-        draw.text((x + 22, price_bottom - 27), source_line, font=load_font(10), fill=(172, 183, 191))
+        draw.text((x + 22, price_bottom - 27), source_line, font=font(10), fill=(172, 183, 191))
     else:
-        draw.text((x + 22, price_top + 69), "LIÊN HỆ", font=load_font(44, bold=True), fill=(250, 251, 252))
-        draw.text((x + 22, price_bottom - 27), "ĐỂ XÁC NHẬN GIÁ HIỆN TẠI", font=load_font(10), fill=(172, 183, 191))
+        draw.text((x + 22, price_top + 69), "LIÊN HỆ", font=font(44, bold=True), fill=(250, 251, 252))
+        draw.text((x + 22, price_bottom - 27), "ĐỂ XÁC NHẬN GIÁ HIỆN TẠI", font=font(10), fill=(172, 183, 191))
 
     stock, stock_color = status_text(meta.get("stock_status", ""))
     stock_y = price_bottom + 17
@@ -318,7 +318,7 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
         (x, stock_y),
         stock,
         (226, 239, 231) if stock_color == GREEN else (242, 235, 222) if stock_color == AMBER else (229, 233, 236),
-        load_font(10, bold=True),
+        font(10, bold=True),
         (42, 111, 72) if stock_color == GREEN else (136, 91, 37) if stock_color == AMBER else (85, 98, 108),
         11,
         7,
@@ -326,11 +326,11 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
 
     footer_y = 548
     draw.line((x, footer_y, right, footer_y), fill=(207, 214, 220), width=1)
-    draw.text((x, footer_y + 16), "LOSTPROJECT", font=load_font(13, bold=True), fill=(21, 31, 40))
+    draw.text((x, footer_y + 16), "LOSTPROJECT", font=font(13, bold=True), fill=(21, 31, 40))
     draw.text(
         (x, footer_y + 38),
         "Giá và tồn kho cần được xác nhận trước khi mua.",
-        font=load_font(9),
+        font=font(9),
         fill=(110, 122, 132),
     )
 
