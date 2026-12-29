@@ -593,6 +593,28 @@ const bridgestoneTechnoTecResearchValid = Boolean(
   bridgestoneTechnoTecProfile.evidenceNote.includes('không được dùng làm thông số hiệu năng của SKU')
 );
 
+const bridgestoneEcopiaEp15Profile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('EP15') &&
+  profile.requiredIdentityStrings?.includes('EP15')
+);
+const bridgestoneEcopiaEp150Profile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('EP150')
+);
+const bridgestoneEcopiaEp15ResearchValid = Boolean(
+  bridgestoneEcopiaEp15Profile &&
+  bridgestoneEcopiaEp15Profile.exactTireSizes?.includes('185/60R15') &&
+  bridgestoneEcopiaEp15Profile.exactTireSizes?.includes('205/65R16') &&
+  bridgestoneEcopiaEp15Profile.sources.length >= 3 &&
+  bridgestoneEcopiaEp15Profile.sources.every(source => source.supports) &&
+  !bridgestoneEcopiaEp15Profile.engineeringBreakdown?.length &&
+  bridgestoneEcopiaEp15Profile.variantScope.includes('Không gộp hoặc chuyển công nghệ từ EP150') &&
+  bridgestoneEcopiaEp150Profile &&
+  bridgestoneEcopiaEp15Profile.tokens.includes('EP15') &&
+  !bridgestoneEcopiaEp15Profile.tokens.includes('EP150')
+);
+
 const tireTestEvidenceProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.testEvidence) && profile.testEvidence.length > 0
 );
@@ -672,6 +694,7 @@ const checks=[
  ['Bridgestone Potenza RE050A matches only the verified 175/55R15 77V standard TL SKU, not RFT',bridgestonePotenzaRe050aResearchValid],
  ['Bridgestone B-Series B390 is mapped only to the verified 205/65R15 SKU and remains an evidence-limited model profile',bridgestoneB390ProfileValid],
  ['Bridgestone Techno TEC has exact 155/65R13 and 165/65R13 scope, documented mechanisms and no unsupported test values',bridgestoneTechnoTecResearchValid],
+ ['Bridgestone Ecopia EP15 remains an identity-only, size-gated profile separate from EP150',bridgestoneEcopiaEp15ResearchValid],
  ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
  ['model dossiers separate third-party tests from manufacturer benchmarks with exact test size and limitations',tireTestEvidenceValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
