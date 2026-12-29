@@ -291,6 +291,10 @@ const autocareServicePages = autocareServicesSource.map(service => {
   const file = path.join(root, 'cham-soc-xe/dich-vu', routeSlug, 'index.html');
   return { service, file, html: fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '' };
 });
+const autocareServicePageAudit = autocareServicePages.map(({service, file, html}) => {
+  const requiredText = ['"@type":"WebPage"','"@type":"BreadcrumbList"','Trình tự tham khảo','Trước khi bắt đầu','Điểm kiểm tra sau xử lý','Khi nào phải dừng?','Tài liệu kỹ thuật đối chiếu','INFORMATION ONLY','Lịch tiếp nhận','rel="canonical"'];
+  return {slug:service.slug,exists:fs.existsSync(file),bytes:html.length,missing:requiredText.filter(value=>!html.includes(value)),canonical:html.match(/<link[^>]*rel="canonical"[^>]*>/i)?.[0]??null};
+});
 const autocareServiceDataValid = autocareServicesSource.length === 5 && autocareServicesSource.every(service =>
   Array.isArray(service.processStages) && service.processStages.length >= 5 &&
   Array.isArray(service.prechecks) && service.prechecks.length >= 3 &&
@@ -381,5 +385,6 @@ const checks=[
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
 const failed=checks.filter(([,passed])=>!passed);
+if (failed.some(([name]) => name.includes('Autocare'))) console.error('Autocare service page audit:', JSON.stringify(autocareServicePageAudit, null, 2));
 if(failed.length){console.error('Build checks failed:',failed.map(([name])=>name));if(canonicalMissing.length)console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));console.error('Sitemap URLs:',sitemapCount);process.exit(1);}
 console.log(`Build verification passed: ${required.length} required files, ${publishedSourceCount} published articles with unique photographic collages and social previews, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs, ${checks.length} checks and zero broken internal links.`);
