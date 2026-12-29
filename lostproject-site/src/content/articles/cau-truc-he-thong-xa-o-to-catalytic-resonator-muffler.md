@@ -14,13 +14,13 @@ readingTime: "11 phút đọc"
 tags: ["hệ thống xả", "catalytic converter", "resonator", "muffler", "cảm biến lambda"]
 featured: false
 facebookCopy: |
-  Catalytic converter, resonator và muffler không phải ba tên gọi của cùng một món đồ.
-
-  Catalyst/DPF/SCR xử lý thành phần khí thải theo cấu hình động cơ. Lambda và các cảm biến khác cung cấp dữ liệu giám sát. Resonator và muffler xử lý tiếng ồn. Mỗi bộ phận có một chức năng và cách kiểm tra riêng.
-
-  Hiểu đúng đường đi của khí và dữ liệu trước khi thay bất kỳ đoạn ống hoặc bầu pô nào.
-
-  #LOSTPROJECT #ExhaustSystem #CatalyticConverter
+  Bộ xúc tác khí thải (catalytic converter), bầu cộng hưởng (resonator) và bầu giảm thanh (muffler) không phải ba tên gọi của cùng một bộ phận.
+  
+  Bộ xúc tác, bộ lọc hạt và hệ thống xử lý chọn lọc (SCR) xử lý thành phần khí thải theo cấu hình động cơ. Cảm biến ô-xy và các cảm biến khác cung cấp dữ liệu giám sát. Bầu cộng hưởng và bầu giảm thanh xử lý tiếng ồn. Mỗi bộ phận có chức năng và cách kiểm tra riêng.
+  
+  Hãy hiểu đúng đường đi của khí thải và tín hiệu cảm biến trước khi thay bất kỳ đoạn ống hay bầu pô nào.
+  
+  #LOSTPROJECT #HeThongXa #KhiThaiOTo
 sources:
   - title: "UNECE – Regulation No. 59, Replacement Silencing Systems"
     url: "https://unece.org/fileadmin/DAM/trans/doc/2015/wp29/ECE-TRANS-WP29-2015-004e.pdf"
