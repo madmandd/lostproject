@@ -7,7 +7,7 @@ topicGroup: interior
 status: published
 pubDate: 2026-12-29
 updatedAt: "2026-12-29T16:00:00+07:00"
-coverImage: "assets/images/autocare/autocare-interior-material-identification-cover.webp"
+coverImage: "assets/images/autocare/autocare-interior-materials-cover.webp"
 coverAlt: "Cận cảnh ghế ô tô bọc da màu nâu với bề mặt đục lỗ và đường may; ảnh tư liệu minh họa, không xác định cấu trúc của một mẫu ghế cụ thể."
 author: "LostProject Editorial"
 readingTime: "13 phút đọc"
