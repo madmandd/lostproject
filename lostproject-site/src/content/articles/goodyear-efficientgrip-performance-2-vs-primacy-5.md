@@ -15,12 +15,12 @@ tags: ["Goodyear EfficientGrip Performance 2", "Michelin Primacy 5", "touring", 
 featured: false
 facebookCopy: |
   Goodyear EfficientGrip Performance 2 hay Michelin Primacy 5?
-
-  Trong bài ADAC 2026 cỡ 225/50 R17, Goodyear có điểm tổng thể tốt hơn; Michelin lại có lợi thế về độ mài mòn, tiêu thụ nhiên liệu và một số phép đo aquaplaning. Các chương trình thử khác cho kết quả không hoàn toàn giống nhau.
-
-  Đừng chọn bằng một điểm tổng hợp. Hãy xem đúng kích thước, phép đo và ưu tiên sử dụng của xe.
-
-  #LostProject #Goodyear #Michelin #SoSanhLop
+  
+  Trong bài thử ADAC 2026 ở kích thước 225/50 R17, Goodyear có điểm tổng thể tốt hơn; Michelin lại có lợi thế về mài mòn, mức tiêu thụ nhiên liệu và một số phép đo chống trượt nước. Các chương trình thử khác không cho kết quả hoàn toàn giống nhau.
+  
+  Đừng chọn lốp chỉ bằng một điểm tổng hợp. Hãy xem đúng kích thước, từng phép đo và ưu tiên sử dụng của xe.
+  
+  #LOSTPROJECT #Goodyear #Michelin #SoSanhLop
 sources:
   - title: "ADAC – Summer Tyre Test 2026, 225/50 R17"
     url: "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/225-50-r17-2026/"
