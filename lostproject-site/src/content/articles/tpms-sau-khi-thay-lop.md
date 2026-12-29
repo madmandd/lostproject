@@ -14,11 +14,11 @@ readingTime: "11 phút đọc"
 tags: ["TPMS", "cảm biến áp suất lốp", "reset/relearn", "thay lốp", "áp suất"]
 featured: false
 facebookCopy: |
-  TPMS sáng sau khi thay lốp chưa chắc là cảm biến hỏng.
-
-  Đo áp suất thực tế trước, rồi xác định xe dùng hệ thống trực tiếp hay gián tiếp. Reset, initialization, relearn và đăng ký sensor ID là các thao tác khác nhau; không có một quy trình dùng chung cho mọi hãng.
-
-  #LostProject #TPMS #TirePressure
+  Đèn TPMS sáng sau khi thay lốp chưa chắc là cảm biến đã hỏng.
+  
+  Hãy đo áp suất thực tế trước, sau đó xác định xe dùng hệ thống giám sát trực tiếp hay gián tiếp. Đặt lại hệ thống, khởi tạo, học lại vị trí và đăng ký mã cảm biến là các thao tác khác nhau; không có một quy trình chung cho mọi hãng xe.
+  
+  #LOSTPROJECT #TPMS #ApSuatLop
 sources:
   - title: "NHTSA – Tire Safety: Tire Pressure Monitoring System"
     url: "https://www.nhtsa.gov/vehicle-safety/tires"
