@@ -44,7 +44,7 @@ for (const filePath of htmlFiles) {
   if (isNoIndex) continue;
   urls.push(publicUrl);
   if (!['/chinh-sach-bao-mat/', '/dieu-khoan/', '/tim-kiem/'].includes(route)) {
-    const title = ((html.match(/<title[^>]*>(.*?)<\/title>/i) || [])[1] || 'LostProject').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').trim();
+    const title = ((html.match(/<title[^>]*>(.*?)<\/title>/i) || [])[1] || 'LOSTPROJECT').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').trim();
     const description = ((html.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || '').replace(/&amp;/g, '&').trim();
     const bodyHtml = (html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i) || [])[1] || html;
     const visibleText = bodyHtml
