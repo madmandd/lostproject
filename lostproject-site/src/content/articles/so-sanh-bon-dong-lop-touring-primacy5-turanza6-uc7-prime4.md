@@ -15,12 +15,12 @@ tags: ["Michelin", "Bridgestone", "Continental", "Hankook", "touring"]
 featured: false
 facebookCopy: |
   Primacy 5, Turanza 6, Continental UC7 hay Hankook Prime4?
-
-  Bốn dòng touring đều có điểm mạnh và công nghệ riêng. Michelin nhấn tuổi thọ và tiện nghi; Bridgestone tập trung comfort/quietness; Continental nhấn rãnh thoát nước và xử lý tiếng ồn; Hankook hướng đến kiểm soát và phanh ướt.
-
-  Không có bảng xếp hạng chung nếu thiếu thử nghiệm cùng kích thước và điều kiện.
-
-  #LostProject #TireComparison #TouringTyres
+  
+  Bốn dòng lốp đường trường (touring) đều có điểm mạnh và công nghệ riêng. Michelin nhấn mạnh tuổi thọ và tiện nghi; Bridgestone tập trung sự êm ái và giảm ồn; Continental chú trọng rãnh thoát nước và xử lý tiếng ồn; Hankook hướng đến khả năng kiểm soát và phanh ướt.
+  
+  Không có bảng xếp hạng chung đáng tin cậy nếu thiếu thử nghiệm cùng kích thước, xe và điều kiện.
+  
+  #LOSTPROJECT #SoSanhLop #LopTouring
 sources:
   - title: "Michelin – Primacy 5"
     url: "https://www.michelin.vn/auto/tyres/michelin-primacy-5"
