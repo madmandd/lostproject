@@ -1,7 +1,7 @@
 ---
 title: "Cân bằng động và căn chỉnh góc đặt bánh: khác nhau ở đâu?"
 slug: "can-bang-dong-va-can-chinh-goc-dat-banh"
-description: "Phân biệt mất cân bằng khối lượng, độ đảo và Road Force với sai lệch toe/camber/caster; quy trình chẩn đoán rung, kéo lệch và mòn lốp trước khi quyết định dịch vụ."
+description: "Phân biệt mất cân bằng khối lượng, độ đảo và phép đo độ biến thiên lực hướng kính (Road Force) với sai lệch góc chụm, góc nghiêng bánh và caster; quy trình tìm nguyên nhân rung, kéo lệch và mòn lốp."
 category: tires
 topicGroup: tire-maintenance
 status: published
