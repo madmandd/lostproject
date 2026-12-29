@@ -107,3 +107,29 @@ The PR build must confirm:
 - sitemap, canonical, search index and general article/photo integrity checks remain green.
 
 A passing build validates implementation, not the existence of a live business or operational service.
+
+
+## Knowledge batch 4 — interior material identification · 29 December 2026
+
+New published article:
+\`/bai-viet/nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan/\`
+
+The article adds the missing material-identification coverage for the Interior Care service. It distinguishes coated/pigmented leather, semi-aniline/aniline, PU/PVC/vinyl and leatherette, Alcantara/microfibre, suede/nubuck, textiles/headliner, plastics and displays. It explicitly discourages water-drop testing on unknown/porous finishes; material confirmation should start with vehicle/upholstery documentation, manufacturer specification, and a hidden-area compatibility test only where the product instructions allow it.
+
+The article has seven claim-scoped references:
+- Alcantara's official cleaning/maintenance instructions;
+- a 2024 Buick Envision OEM manual as an example of one vehicle-specific boundary (not a universal OEM rule);
+- Koch-Chemie Pol Star technical data sheet (dilution and material scope apply only to that product);
+- COLOURLOCK material-identification guide and automotive leather-care guide;
+- XPEL Interior Cleaner product page (fabric exclusion and hidden-area test apply only to that product);
+- Swissvax material-care FAQ as a supporting classification reference.
+
+A separate cover and three separate body photographs were added to the image source manifest/photo map, with explicit download commands in CI, Pages and asset-sync. The suede-like image is captioned only as visual context; the article does not claim it is verified Alcantara. The interior service page now links to the article, and the Autocare landing lists it automatically in the published-article set.
+
+Autocare Knowledge coverage is now **4 published articles**:
+1. Safe exterior wash process
+2. Snow-foam surfactant / dilution / dwell-time
+3. Water spots vs clearcoat etching
+4. Interior material identification and safe cleaning
+
+The next gaps are paint-correction defect diagnosis, PPF/coating versus wax/sealant and wheel-finish/chemical compatibility. Do not link generic or unrelated articles just to make every service card have a Knowledge link.
