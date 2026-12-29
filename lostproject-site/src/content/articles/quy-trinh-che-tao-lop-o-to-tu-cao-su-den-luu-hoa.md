@@ -15,12 +15,12 @@ tags: ["chế tạo lốp", "cao su", "lưu hóa", "radial", "kiểm định"]
 featured: false
 facebookCopy: |
   Một chiếc lốp không được tạo ra bằng cách đổ cao su vào khuôn.
-
-  Nó là một kết cấu composite gồm nhiều compound, lớp bố, đai thép, bead, inner liner, hông lốp và mặt gai. Các cụm được chế tạo riêng, ghép thành lốp xanh, sau đó lưu hóa dưới điều kiện nhiệt độ, áp suất và thời gian được kiểm soát.
-
-  Bài viết đi từ vật liệu đến kiểm định cuối cùng, đồng thời phân biệt công nghệ sản xuất chung với công nghệ riêng của từng model.
-
-  #LostProject #TireEngineering #TireManufacturing
+  
+  Đây là kết cấu vật liệu tổng hợp gồm nhiều hợp chất cao su, lớp bố, đai thép, vòng tanh, lớp lót kín khí, hông lốp và mặt gai. Các cụm được chế tạo riêng, ghép thành lốp xanh, sau đó lưu hóa dưới điều kiện nhiệt độ, áp suất và thời gian được kiểm soát.
+  
+  Bài viết đi từ vật liệu đến kiểm định cuối cùng, đồng thời phân biệt quy trình sản xuất chung với công nghệ riêng của từng mẫu lốp.
+  
+  #LOSTPROJECT #CheTaoLop #KyThuatLopXe
 sources:
   - title: "Continental Tires — Tire production"
     url: "https://www.continental-tires.com/tire-knowledge/tire-production/"
