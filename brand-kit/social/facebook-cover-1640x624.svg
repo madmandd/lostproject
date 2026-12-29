@@ -1,9 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 624" role="img" aria-labelledby="title desc">
-<title id="title">LOSTPROJECT Facebook cover 1640 × 624</title><desc id="desc">Brand cover with LP monogram, slogan and four automotive pillars.</desc>
-<defs><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/></pattern><linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1B2D3B" stop-opacity=".2"/><stop offset="1" stop-color="#E12635" stop-opacity=".1"/></linearGradient></defs>
-<rect width="1640" height="624" fill="#080B10"/><rect width="1640" height="624" fill="url(#grid)"/><path d="M1210 -40L1350 -40L1060 664H920Z" fill="#E12635" opacity=".9"/><path d="M1370 -40H1640V624H1095Z" fill="url(#glow)"/>
-<g transform="translate(118 156)"><rect width="148" height="148" rx="23" fill="#11161D" stroke="#343B45" stroke-width="4"/><path d="M35 35V112H64" fill="none" stroke="#F1F3F5" stroke-width="12"/><path d="M82 112V35H103C127 35 127 72 103 72H82" fill="none" stroke="#F1F3F5" stroke-width="12"/><path d="M24 26L41 9H66L49 26Z" fill="#E12635"/><path d="M29 126H119" stroke="#E12635" stroke-width="5"/></g>
-<text x="302" y="254" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="118" font-weight="900">LOSTPROJECT</text>
-<text x="307" y="316" fill="#F1F3F5" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="25" font-weight="700">Những điều chưa từng làm.</text><text x="307" y="356" fill="#E12635" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="25" font-weight="800">Làm tới nơi tới chốn.</text>
-<path d="M307 389H920" stroke="#343B45" stroke-width="2"/><text x="307" y="430" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2.6">TIRES / AUTOCARE / MAINTENANCE / PROJECTS</text>
-<text x="307" y="475" fill="#6F7B87" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">AUTOMOTIVE CULTURE · KNOWLEDGE · REAL PROJECTS</text></svg>
+<title id="title">LOSTPROJECT JDM carwork Facebook cover</title>
+<desc id="desc">A Japanese workshop inspired cover with a low coupe line illustration, workshop labels, pit-board typography and the original LOSTPROJECT identity.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#111820"/><stop offset="1" stop-color="#080B10"/></linearGradient>
+  <linearGradient id="car" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A3ACB7" stop-opacity=".2"/><stop offset="1" stop-color="#A3ACB7" stop-opacity=".02"/></linearGradient>
+  <pattern id="floor" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#A3ACB7" stroke-opacity=".07" stroke-width="1"/></pattern>
+  <pattern id="hazard" width="32" height="32" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="16" height="32" fill="#E12635"/><rect x="16" width="16" height="32" fill="#080B10"/></pattern>
+</defs>
+<rect width="1640" height="624" fill="url(#bg)"/>
+<rect width="1640" height="624" fill="url(#floor)"/>
+<path d="M0 520H1640" stroke="#56616D" stroke-width="2"/>
+<path d="M0 532H1640" stroke="#343B45" stroke-width="1" stroke-dasharray="18 12"/>
+<path d="M1180 0H1236L1010 624H954Z" fill="#E12635" opacity=".9"/>
+<path d="M1245 0H1640V624H1045Z" fill="#11161D" opacity=".72"/>
+<rect x="0" y="0" width="20" height="624" fill="#E12635"/>
+<g transform="translate(78 84)">
+  <rect width="70" height="70" rx="10" fill="#11161D" stroke="#56616D" stroke-width="2"/>
+  <path d="M19 18V53H32M39 53V18H48C59 18 59 35 48 35H39" fill="none" stroke="#F1F3F5" stroke-width="5"/>
+  <path d="M13 14L21 6H33L25 14Z" fill="#E12635"/>
+</g>
+<text x="166" y="131" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="78" font-weight="900" letter-spacing="2">LOSTPROJECT</text>
+<text x="169" y="177" fill="#E12635" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" letter-spacing="3">JDM CARWORK / GARAGE CULTURE</text>
+<text x="80" y="285" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="50" font-weight="800">BUILT TO UNDERSTAND.</text>
+<text x="80" y="339" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="50" font-weight="800">WORKED ON WITH PURPOSE.</text>
+<path d="M80 373H680" stroke="#56616D" stroke-width="2"/>
+<path d="M80 373H220" stroke="#E12635" stroke-width="7"/>
+<text x="80" y="420" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.8">TIRES / DETAILING / MECHANICAL / BUILDS / DRIVE</text>
+<text x="80" y="472" fill="#6F7B87" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2">GARAGE NOTES  —  TECH FILES  —  BUILD LOGS</text>
+<!-- Original, non-model-specific coupe line illustration -->
+<g transform="translate(710 58)">
+  <path d="M65 345L108 318L161 306L223 224Q249 190 301 180L502 176Q547 178 582 215L648 282L738 302L784 327L798 361L786 390H47L33 369Z" fill="url(#car)" stroke="#D7DCE1" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M239 224Q265 196 304 194L493 190Q531 193 558 224L600 275H199Z" fill="#080B10" stroke="#A3ACB7" stroke-width="3"/>
+  <path d="M376 194L365 275M500 192L533 275" stroke="#56616D" stroke-width="3"/>
+  <path d="M122 316L204 291H610L703 311M82 346H177M653 346H765" fill="none" stroke="#A3ACB7" stroke-width="3"/>
+  <path d="M62 363H156M698 363H784" stroke="#E12635" stroke-width="8"/>
+  <path d="M88 388A72 72 0 0 0 232 388M615 388A72 72 0 0 0 760 388" fill="#080B10" stroke="#D7DCE1" stroke-width="4"/>
+  <circle cx="160" cy="389" r="45" fill="#11161D" stroke="#56616D" stroke-width="4"/>
+  <circle cx="687" cy="389" r="45" fill="#11161D" stroke="#56616D" stroke-width="4"/>
+  <circle cx="160" cy="389" r="13" fill="none" stroke="#E12635" stroke-width="4"/>
+  <circle cx="687" cy="389" r="13" fill="none" stroke="#E12635" stroke-width="4"/>
+  <path d="M47 398H800" stroke="#E12635" stroke-width="3" stroke-dasharray="12 8"/>
+  <path d="M288 305H510" stroke="#A3ACB7" stroke-width="2" stroke-dasharray="5 8"/>
+</g>
+<g transform="translate(1500 62)">
+  <rect width="90" height="500" fill="#11161D" stroke="#56616D" stroke-width="2"/>
+  <text x="45" y="36" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle" letter-spacing="1">LP / 001</text>
+  <text x="45" y="115" fill="#E12635" font-family="Noto Sans JP, sans-serif" font-size="30" text-anchor="middle">整</text>
+  <text x="45" y="155" fill="#F1F3F5" font-family="Noto Sans JP, sans-serif" font-size="30" text-anchor="middle">備</text>
+  <text x="45" y="195" fill="#F1F3F5" font-family="Noto Sans JP, sans-serif" font-size="30" text-anchor="middle">記</text>
+  <text x="45" y="235" fill="#F1F3F5" font-family="Noto Sans JP, sans-serif" font-size="30" text-anchor="middle">録</text>
+  <path d="M20 267H70" stroke="#56616D" stroke-width="2"/>
+  <text x="45" y="302" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="9" text-anchor="middle">WORK</text>
+  <text x="45" y="319" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="9" text-anchor="middle">RECORD</text>
+  <text x="45" y="460" fill="#E12635" font-family="Barlow Condensed, Impact, sans-serif" font-size="22" font-weight="900" text-anchor="middle">LP</text>
+</g>
+<rect x="80" y="554" width="130" height="12" fill="url(#hazard)"/>
+<text x="235" y="565" fill="#6F7B87" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">INDEPENDENT AUTOMOTIVE CULTURE &amp; KNOWLEDGE</text>
+</svg>
