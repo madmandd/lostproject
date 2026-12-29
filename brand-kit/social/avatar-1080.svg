@@ -1,8 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
-<title id="title">LOSTPROJECT avatar 1080 × 1080</title><desc id="desc">Dark square avatar with the LP brand symbol.</desc>
-<defs><pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#FFFFFF" stroke-opacity=".055"/></pattern><radialGradient id="glow"><stop offset="0" stop-color="#263C4D" stop-opacity=".65"/><stop offset="1" stop-color="#080B10" stop-opacity="0"/></radialGradient></defs>
-<rect width="1080" height="1080" fill="#080B10"/><rect width="1080" height="1080" fill="url(#grid)"/><circle cx="540" cy="510" r="470" fill="url(#glow)"/>
-<rect x="200" y="200" width="680" height="680" rx="110" fill="#11161D" stroke="#343B45" stroke-width="8"/>
-<g transform="translate(300 296) scale(2.4)"><path d="M48 48V148H86" fill="none" stroke="#F1F3F5" stroke-width="16" stroke-linecap="square"/><path d="M105 148V48H133C164 48 164 94 133 94H105" fill="none" stroke="#F1F3F5" stroke-width="16" stroke-linecap="square"/><path d="M31 38L53 16H85L63 38Z" fill="#E12635"/><path d="M42 170H158" fill="none" stroke="#E12635" stroke-width="7"/></g>
-<path d="M120 948H960" stroke="#343B45" stroke-width="2"/><path d="M120 948H300" stroke="#E12635" stroke-width="8"/>
-<text x="540" y="1000" text-anchor="middle" fill="#A3ACB7" font-family="Barlow Condensed, Impact, sans-serif" font-size="34" font-weight="800" letter-spacing="8">LOSTPROJECT</text></svg>
+<title id="title">LOSTPROJECT Garage Culture avatar</title>
+<desc id="desc">A dark motorsport-garage avatar with the original LP monogram, tachometer marks and signal-red workshop stripe.</desc>
+<defs>
+  <radialGradient id="field"><stop stop-color="#29323C"/><stop offset=".72" stop-color="#11161D"/><stop offset="1" stop-color="#080B10"/></radialGradient>
+  <pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 28L28 0M-7 7L7-7M21 35L35 21" stroke="#F1F3F5" stroke-opacity=".045" stroke-width="1"/></pattern>
+</defs>
+<rect width="1080" height="1080" fill="#080B10"/>
+<circle cx="540" cy="490" r="468" fill="url(#field)" stroke="#343B45" stroke-width="3"/>
+<circle cx="540" cy="490" r="420" fill="none" stroke="#56616D" stroke-opacity=".6" stroke-width="2" stroke-dasharray="2 14"/>
+<circle cx="540" cy="490" r="385" fill="none" stroke="#E12635" stroke-width="5" stroke-dasharray="165 2250" transform="rotate(-82 540 490)"/>
+<g stroke="#A3ACB7" stroke-width="5" stroke-linecap="square">
+  <path d="M540 61V91M752 119L738 145M909 278L882 292M969 490H939M909 702L882 688M752 861L738 835M540 919V889M328 861L342 835M171 702L198 688M111 490H141M171 278L198 292M328 119L342 145"/>
+</g>
+<rect width="1080" height="1080" fill="url(#mesh)"/>
+<path d="M110 735H970" stroke="#343B45" stroke-width="2"/>
+<path d="M110 735H360" stroke="#E12635" stroke-width="9"/>
+<g transform="translate(330 250) scale(2.1)">
+  <path d="M48 48V148H86" fill="none" stroke="#F1F3F5" stroke-width="16" stroke-linecap="square"/>
+  <path d="M105 148V48H133C164 48 164 94 133 94H105" fill="none" stroke="#F1F3F5" stroke-width="16" stroke-linecap="square"/>
+  <path d="M31 38L53 16H85L63 38Z" fill="#E12635"/>
+  <path d="M42 170H158" fill="none" stroke="#E12635" stroke-width="7"/>
+</g>
+<text x="540" y="820" text-anchor="middle" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="66" font-weight="900" letter-spacing="8">LOSTPROJECT</text>
+<text x="540" y="875" text-anchor="middle" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="19" font-weight="600" letter-spacing="4">GARAGE CULTURE / TECH / DRIVE</text>
+<text x="540" y="978" text-anchor="middle" fill="#E12635" font-family="Barlow Condensed, Impact, sans-serif" font-size="22" font-weight="800" letter-spacing="5">EST. LP — WORKSHOP ARCHIVE</text>
+</svg>
