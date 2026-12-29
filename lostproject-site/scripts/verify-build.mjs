@@ -560,7 +560,7 @@ const bridgestonePotenzaRe050aResearchValid = Boolean(
   bridgestonePotenzaRe050aProfile.sources.every(source => source.supports) &&
   bridgestonePotenzaRe050aProfile.variantScope.includes('RE050A RFT') &&
   bridgestonePotenzaRe050aProfile.variantScope.includes('175/55R15') &&
-  bridgestonePotenzaRe050aProfile.evidenceNote.includes('chưa tìm thấy thử nghiệm so sánh độc lập')
+  bridgestonePotenzaRe050aProfile.evidenceNote.toLowerCase().includes('chưa tìm thấy thử nghiệm so sánh độc lập')
 );
 
 const bridgestoneB390Profile = tireTechnicalReference.profiles.find(profile =>
