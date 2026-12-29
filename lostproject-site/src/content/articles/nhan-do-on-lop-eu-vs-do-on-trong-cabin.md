@@ -14,11 +14,13 @@ readingTime: "11 phút đọc"
 tags: ["độ ồn lốp", "nhãn EU", "external noise", "cavity resonance", "tiện nghi"]
 featured: false
 facebookCopy: |
-  Số dB trên nhãn lốp EU không phải tiếng ồn người ngồi trong cabin nghe thấy.
-
-  Nhãn đo tiếng ồn lăn bên ngoài theo phương pháp chuẩn hóa. Cabin còn chịu ảnh hưởng của cộng hưởng khoang lốp, kết cấu thân xe, cách âm, mặt đường, tốc độ và áp suất lốp.
-
-  #LostProject #TyreNoise #EUtyreLabel
+  Số dB trên nhãn lốp EU không phải mức tiếng ồn mà người ngồi trong cabin nghe thấy.
+  
+  Nhãn EU đo tiếng ồn lăn bên ngoài theo phương pháp chuẩn hóa. Độ ồn trong cabin còn chịu ảnh hưởng của cộng hưởng khoang lốp, kết cấu thân xe, vật liệu cách âm, mặt đường, tốc độ và áp suất lốp.
+  
+  Vì vậy, không thể dùng một con số trên nhãn để dự đoán chính xác độ êm trong mọi mẫu xe.
+  
+  #LOSTPROJECT #DoOnLop #NhanLopEU
 sources:
   - title: "European Commission – Tyre Properties and Test Methods"
     url: "https://energy-efficient-products.ec.europa.eu/product-list/tyres/tyre-properties-and-test-methods_en"
