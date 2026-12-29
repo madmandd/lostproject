@@ -475,6 +475,34 @@ const primacy5ResearchValid = Boolean(
   )
 );
 
+const kumhoTa91StandardProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'kumho' &&
+  profile.tokens.includes('MAJESTY 9 SOLUS TA91') &&
+  profile.requiredIdentityStrings?.includes('TA91') &&
+  !profile.requiredIdentityStrings?.includes('EV')
+);
+const kumhoTa91EvIndex = tireTechnicalReference.profiles.findIndex(profile =>
+  profile.brandId === 'kumho' && profile.tokens.includes('TA91 EV')
+);
+const kumhoTa91StandardIndex = tireTechnicalReference.profiles.findIndex(profile =>
+  profile.brandId === 'kumho' && profile.tokens.includes('MAJESTY 9 SOLUS TA91')
+);
+const kumhoTa91ResearchValid = Boolean(
+  kumhoTa91StandardProfile &&
+  kumhoTa91StandardProfile.engineeringBreakdown?.length >= 5 &&
+  kumhoTa91StandardProfile.sources.length >= 4 &&
+  kumhoTa91StandardProfile.sources.every(source => source.supports) &&
+  kumhoTa91StandardProfile.variantScope.includes('không có hậu tố EV') &&
+  kumhoTa91StandardProfile.testEvidence?.some(test =>
+    test.organization.includes('Tire Rack') && test.year === 2020 && test.dimension.includes('225/50R17')
+  ) &&
+  kumhoTa91StandardProfile.testEvidence?.some(test =>
+    test.organization.includes('Tire Rack') && test.year === 2024 && test.dimension.includes('215/55R17')
+  ) &&
+  kumhoTa91EvIndex >= 0 &&
+  kumhoTa91StandardIndex > kumhoTa91EvIndex
+);
+
 const tireTestEvidenceProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.testEvidence) && profile.testEvidence.length > 0
 );
@@ -548,6 +576,7 @@ const checks=[
  ['manufacturer technology library contains 20+ sourced model profiles and expected high-volume models',technologyProfilesValid],
  ['deep model research includes engineering mechanisms, practical meaning, limitations, fitment checks and variant gates',deepTireResearchValid],
  ['Michelin Primacy 5 has five engineering mechanisms and separately scoped ADAC, UTAC, DEKRA and TÜV test evidence',primacy5ResearchValid],
+ ['Kumho Majesty 9 Solus TA91 standard has its own dossier and remains separate from TA91 EV',kumhoTa91ResearchValid],
  ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
  ['model dossiers separate third-party tests from manufacturer benchmarks with exact test size and limitations',tireTestEvidenceValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
