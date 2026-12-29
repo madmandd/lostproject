@@ -14,11 +14,11 @@ readingTime: "10 phút đọc"
 tags: ["directional", "asymmetric", "chiều quay lốp", "INSIDE/OUTSIDE", "đảo lốp"]
 featured: false
 facebookCopy: |
-  ROTATION và INSIDE/OUTSIDE không nói cùng một điều.
-
-  Lốp directional phải quay theo mũi tên khi xe tiến. Lốp asymmetric phải đặt mặt OUTSIDE ra ngoài. Một số mẫu kết hợp cả hai, nên phải đáp ứng đồng thời hai điều kiện.
-
-  #LostProject #DirectionalTyre #AsymmetricTyre
+  Mũi tên chỉ chiều quay (ROTATION) và ký hiệu mặt trong/mặt ngoài (INSIDE/OUTSIDE) không nói cùng một điều.
+  
+  Lốp có gai một chiều phải quay đúng theo mũi tên khi xe tiến. Lốp có gai bất đối xứng phải đặt mặt OUTSIDE hướng ra ngoài. Một số mẫu kết hợp cả hai thiết kế, vì vậy phải đáp ứng đồng thời hai điều kiện.
+  
+  #LOSTPROJECT #GaiLop #LapLopDungChieu
 sources:
   - title: "Continental – Fitting tyres"
     url: "https://www.continental-tires.com/tire-knowledge/fitting-tires/"
