@@ -1,7 +1,7 @@
 ---
 title: "Đọc thông số lốp 205/55 R16: từng con số nói gì?"
 slug: "doc-thong-so-lop-205-55-r16"
-description: "Giải mã chiều rộng, tỷ lệ hông, cấu trúc radial, đường kính mâm, Load Index và Speed Symbol; phân biệt kích thước danh nghĩa với kích thước thực và kiểm tra tính tương thích."
+description: "Giải mã bề rộng, tỷ lệ chiều cao hông, kết cấu bố tỏa tròn (radial), đường kính vành, chỉ số tải (LI) và ký hiệu tốc độ (SI); phân biệt kích thước danh nghĩa với kích thước thực và kiểm tra khả năng tương thích."
 category: tires
 topicGroup: specifications
 status: published
