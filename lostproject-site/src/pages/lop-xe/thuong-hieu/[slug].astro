@@ -1,0 +1,26 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import SectionIntro from '../../../components/SectionIntro.astro';
+import brandData from '../../../data/brands.json';
+
+export async function getStaticPaths() {
+  return brandData.map((brand) => ({ params: { slug: brand.slug }, props: { brand } }));
+}
+const { brand } = Astro.props;
+---
+<SiteLayout title={`${brand.name} | Thương hiệu lốp | LostProject`} description={brand.summary}>
+  <div class="page-wrap">
+    <SectionIntro eyebrow={`TIRES / BRAND PROFILE / ${brand.name.toUpperCase()}`} title={`${brand.name}<br/><em>Hồ sơ thương hiệu.</em>`} description={brand.summary} image="assets/images/tires/tires-tread.webp" imageAlt="Cận cảnh hoa lốp ô tô" />
+    <section class="content-panel brand-profile-panel" data-reveal>
+      <p class="eyebrow">BRAND INFORMATION</p>
+      <h2>{brand.name}</h2>
+      <p>{brand.editorialNote}</p>
+      <dl class="brand-facts">
+        <div><dt>Quốc gia xuất xứ</dt><dd>{brand.country}</dd></div>
+        <div><dt>Website chính thức</dt><dd><a href={brand.officialWebsite} target="_blank" rel="noopener noreferrer">{brand.officialWebsite} ↗</a></dd></div>
+      </dl>
+      <a class="button button-ghost" href={brand.officialWebsite} target="_blank" rel="noopener noreferrer">Truy cập website hãng <span>↗</span></a>
+      <p class="service-disclaimer">LostProject là nguồn thông tin độc lập, không đại diện hoặc tự nhận là đối tác của thương hiệu được nhắc tới. Vui lòng xác minh thông số và danh mục tại website chính thức.</p>
+    </section>
+  </div>
+</SiteLayout>

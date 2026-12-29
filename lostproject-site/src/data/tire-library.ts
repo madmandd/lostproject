@@ -157,7 +157,7 @@ export function getTireProductSlug(product: Pick<TireProduct, 'id' | 'name'>): s
 }
 
 export function getTireProductPath(product: Pick<TireProduct, 'id' | 'name'>): string {
-  return 'tires/' + getTireProductSlug(product) + '/';
+  return 'lop-xe/' + getTireProductSlug(product) + '/';
 }
 
 export function getTireImageUrl(assetBaseUrl: string, image?: TireImage | null): string {
@@ -173,5 +173,5 @@ export function getTirePriceLookupHref(
 ): string {
   if (!coveredBrands.includes(product.brand_name)) return '';
   const query = [product.brand_name, product.tire_size].filter(Boolean).join(' ');
-  return base + 'tires/?q=' + encodeURIComponent(query) + '#san-pham';
+  return base + 'lop-xe/?q=' + encodeURIComponent(query) + '#san-pham';
 }

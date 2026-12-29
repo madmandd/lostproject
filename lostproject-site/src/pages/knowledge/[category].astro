@@ -1,97 +1,29 @@
 ---
-import { getCollection } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import SectionIntro from '../../components/SectionIntro.astro';
-import ArticleCard from '../../components/ArticleCard.astro';
-import { articleCategoryLabels } from '../../data/site';
-import { knowledgeCategories, knowledgeCategoryKeys, getTopicGroupLabel } from '../../data/knowledge-taxonomy';
-import { formatKnowledgeDate, getKnowledgeFreshness } from '../../data/knowledge-status';
+import { knowledgeCategoryKeys, knowledgeCategories } from '../../data/knowledge-taxonomy';
+import { CATEGORY_ROUTES } from '../../data/routes';
 
 export async function getStaticPaths() {
-  return knowledgeCategoryKeys.map((category) => ({ params: { category } }));
+  return knowledgeCategoryKeys.map((category) => ({ params: { category }, props: { category } }));
 }
-const { category } = Astro.params;
-const info = knowledgeCategories[category];
-const posts = (await getCollection('articles', ({ data }) => data.status === 'published' && data.category === category))
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const toSearchText = (body) => body
-  .replace(/<figure\b[\s\S]*?<\/figure>/gi, ' ')
-  .replace(/<[^>]+>/g, ' ')
-  .replace(/!\[[^\]]*\]\([^)]+\)/g, ' ')
-  .replace(/\s+/g, ' ')
-  .trim();
-const activeGroups = info.groups.map((group) => ({
-  ...group,
-  count: posts.filter((post) => post.data.topicGroup === group.id).length,
-})).filter((group) => group.count > 0);
-const tagCounts = new Map<string, number>();
-posts.forEach((post) => post.data.tags.forEach((tag) => tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1)));
-const tags = [...tagCounts.entries()]
-  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'vi'))
-  .slice(0, 8)
-  .map(([tag]) => tag);
-const getArticleCardMeta = (post) => {
-  const freshness = getKnowledgeFreshness(post.data.pubDate, post.data.updatedAt);
-  return {
-    freshnessLabel: freshness.label,
-    freshnessKind: freshness.kind,
-    updatedDate: post.data.updatedAt ? formatKnowledgeDate(post.data.updatedAt) : '',
-  };
-};
+const { category } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const targetPath = 'kien-thuc/' + CATEGORY_ROUTES[category] + '/';
+const redirectUrl = base + targetPath;
+const canonical = new URL(redirectUrl, Astro.site ?? 'https://madmandd.github.io').toString();
+const info = knowledgeCategories[category];
 ---
-<SiteLayout title={`${info.title} | Knowledge | LostProject`} description={info.description}>
-  <div class="page-wrap">
-    <SectionIntro eyebrow={`KNOWLEDGE / ${category.toUpperCase()}`} title={`${info.title}<br/><em>Kiến thức thực tế.</em>`} description={info.description} />
-    <div class="knowledge-category-nav" data-reveal>
-      {knowledgeCategoryKeys.map((key) => <a class:list={{ active: key === category }} href={`${base}knowledge/${key}/`}>{knowledgeCategories[key].label}</a>)}
-    </div>
-    <section class="knowledge-browser content-panel" data-knowledge-browser data-default-category={category} data-page-size="9">
-      <div class="knowledge-browser-head">
-        <div><p class="eyebrow">KNOWLEDGE LIBRARY / FILTERS</p><h2>Tra cứu theo nhu cầu</h2><p>Gõ từ khóa, chọn nhóm nội dung hoặc nhãn cụ thể. Có thể kết hợp nhiều điều kiện.</p></div>
-        <a class="text-arrow" href={`${base}search/?category=${category}`}>TÌM TOÀN BỘ WEBSITE <b>↗</b></a>
-      </div>
-      <div class="knowledge-search-row">
-        <label class="knowledge-search-field">
-          <span>Tìm trong danh mục {info.label}</span>
-          <input type="search" data-knowledge-query placeholder="Ví dụ: Primacy 5, UC7, đảo lốp, phanh ướt..." autocomplete="off" />
-        </label>
-        <button type="button" class="filter-reset" data-knowledge-clear>Đặt lại bộ lọc</button>
-      </div>
-      <div class="knowledge-filter-group">
-        <p>NHÓM CHỦ ĐỀ</p>
-        <div class="knowledge-filter-chips">
-          <button type="button" class="filter-chip" data-topic-filter="all" aria-pressed="true">Tất cả chủ đề</button>
-          {activeGroups.map((group) => <button type="button" class="filter-chip" data-topic-filter={group.id} aria-pressed="false">{group.label} <span>{group.count}</span></button>)}
-        </div>
-      </div>
-      <details class="knowledge-filter-group knowledge-tag-filter">
-        <summary><span>TAGS / NHÃN NỘI DUNG</span><small>{tags.length} nhãn phổ biến · tag khác vẫn tìm bằng từ khóa</small></summary>
-        <div class="knowledge-filter-chips">
-          {tags.map((tag) => <button type="button" class="filter-chip" data-tag-filter={tag} aria-pressed="false">{tag}</button>)}
-        </div>
-      </details>
-      <div class="knowledge-results-head"><p data-knowledge-status aria-live="polite">{posts.length} bài trong danh mục.</p></div>
-      {posts.length > 0 ? <div class="article-grid knowledge-results-grid">
-        {posts.map((post) => <ArticleCard
-          category={articleCategoryLabels[post.data.category]}
-          categoryKey={post.data.category}
-          topicGroup={post.data.topicGroup}
-          tags={post.data.tags}
-          topicGroupLabel={getTopicGroupLabel(post.data.category, post.data.topicGroup)}
-          title={post.data.title}
-          summary={post.data.description}
-          searchText={toSearchText(post.body)}
-          date={formatKnowledgeDate(post.data.pubDate)}
-          {...getArticleCardMeta(post)}
-          featured={post.data.featured}
-          image={post.data.coverImage}
-          alt={post.data.coverAlt}
-          href={`/bai-viet/${post.data.slug}/`}
-        />)}
-      </div> : <section class="empty-content"><p class="eyebrow">NO PUBLISHED ARTICLES</p><h2>Nội dung đang được biên tập.</h2><p>Danh mục này sẽ tự hiển thị khi có bài viết được đánh dấu published.</p></section>}
-      <nav class="knowledge-pagination" data-knowledge-pagination aria-label="Phân trang bài viết" hidden></nav>
-      <div class="knowledge-no-results" data-knowledge-empty hidden><strong>Không tìm thấy bài phù hợp.</strong><span>Thử bỏ một bộ lọc hoặc dùng từ khóa khác.</span></div>
-    </section>
-  </div>
+<SiteLayout
+  title={`${info.title} | Trang đã chuyển | LOSTPROJECT`}
+  description={info.description}
+  canonical={canonical}
+  robots="noindex,follow"
+  redirectUrl={redirectUrl}
+>
+  <section class="route-redirect-note page-wrap">
+    <p class="eyebrow">ĐƯỜNG DẪN ĐÃ ĐƯỢC VIỆT HÓA</p>
+    <h1>Danh mục đã chuyển<br/><em>sang địa chỉ mới.</em></h1>
+    <p>Trình duyệt sẽ chuyển đến danh mục tiếng Việt tương ứng.</p>
+    <a class="button button-primary" href={redirectUrl}>Mở danh mục {info.label} ↗</a>
+  </section>
 </SiteLayout>

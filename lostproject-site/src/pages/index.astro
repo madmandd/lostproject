@@ -7,11 +7,12 @@ import ArticleCard from '../components/ArticleCard.astro';
 import { brand, domains, articleCategoryLabels } from '../data/site';
 import brandData from '../data/brands.json';
 import serviceData from '../data/services.json';
+import { servicePath } from '../data/routes';
 
 const base = import.meta.env.BASE_URL;
 const publishedArticles = await getCollection('articles', ({ data }) => data.status === 'published');
 const latestArticles = publishedArticles.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()).slice(0, 3);
-const featuredServices = serviceData.slice(0, 4).map((service) => ({ category: service.category, title: service.name, description: service.summary, image: service.coverImage, alt: service.coverAlt, href: `/${service.group}/services/${service.slug}/` }));
+const featuredServices = serviceData.slice(0, 4).map((service) => ({ category: service.category, title: service.name, description: service.summary, image: service.coverImage, alt: service.coverAlt, href: `/${servicePath(service.group, service.slug)}` }));
 const heroImage = `${base}assets/images/hero/hero-workshop.webp`;
 const projectImage = `${base}assets/images/projects/projects-night-drive.webp`;
 ---
@@ -24,8 +25,8 @@ const projectImage = `${base}assets/images/projects/projects-night-drive.webp`;
       <h1>Những điều chưa từng làm.<br /><em>Làm tới nơi tới chốn.</em></h1>
       <p class="hero-lead">{brand.description}</p>
       <div class="hero-actions">
-        <a class="button button-primary" href={`${base}autocare/`}>Khám phá dịch vụ <span>↗</span></a>
-        <a class="button button-ghost" href={`${base}knowledge/`}>Đọc kiến thức <span>↗</span></a>
+        <a class="button button-primary" href={`${base}cham-soc-xe/`}>Khám phá dịch vụ <span>↗</span></a>
+        <a class="button button-ghost" href={`${base}kien-thuc/`}>Đọc kiến thức <span>↗</span></a>
       </div>
     </div>
     <div class="hero-index"><span>LP / 001</span><span>BUILT AROUND CARS</span></div>
@@ -42,14 +43,14 @@ const projectImage = `${base}assets/images/projects/projects-night-drive.webp`;
 
   <section class="brand-band" data-reveal>
     <div class="brand-band-title"><span class="red-slash"></span><span>THƯƠNG HIỆU LỐP</span><small>SELECTED BRANDS</small></div>
-    <div class="brand-list">{brandData.map((brand) => <a href={`${base}tires/brands/${brand.slug}/`}>{brand.name.toUpperCase()}</a>)}</div>
-    <a href={`${base}tires/brands/`} class="brand-band-link">Xem danh mục ↗</a>
+    <div class="brand-list">{brandData.map((brand) => <a href={`${base}lop-xe/thuong-hieu/${brand.slug}/`}>{brand.name.toUpperCase()}</a>)}</div>
+    <a href={`${base}lop-xe/thuong-hieu/`} class="brand-band-link">Xem danh mục ↗</a>
   </section>
 
   <section class="section-block service-section">
     <div class="section-heading" data-reveal>
       <div><p class="eyebrow">02 / AUTOCARE & MAINTENANCE</p><h2>Chăm chiếc xe.<br /><em>Đúng cách.</em></h2></div>
-      <a class="text-arrow" href={`${base}autocare/`}>XEM CÁC NHÓM DỊCH VỤ <b>↗</b></a>
+      <a class="text-arrow" href={`${base}cham-soc-xe/`}>XEM CÁC NHÓM DỊCH VỤ <b>↗</b></a>
     </div>
     <div class="service-grid">{featuredServices.map((service) => <ServiceCard {...service} />)}</div>
     <p class="service-disclaimer">Thông tin dịch vụ đang được hoàn thiện. Hạng mục, phạm vi tiếp nhận và giá chỉ được công bố sau khi xác nhận vận hành thực tế.</p>
@@ -58,7 +59,7 @@ const projectImage = `${base}assets/images/projects/projects-night-drive.webp`;
   <section class="editorial-section">
     <div class="editorial-top section-heading" data-reveal>
       <div><p class="eyebrow">03 / KNOWLEDGE</p><h2>Hiểu trước khi chọn.<br /><em>Biết trước khi làm.</em></h2></div>
-      <a class="text-arrow" href={`${base}knowledge/`}>TẤT CẢ KIẾN THỨC <b>↗</b></a>
+      <a class="text-arrow" href={`${base}kien-thuc/`}>TẤT CẢ KIẾN THỨC <b>↗</b></a>
     </div>
     <div class="article-grid">
       {latestArticles.map((post) => <ArticleCard
@@ -79,7 +80,7 @@ const projectImage = `${base}assets/images/projects/projects-night-drive.webp`;
       <p class="eyebrow">04 / PROJECT JOURNAL</p>
       <h2>Mỗi chiếc xe<br /><em>một câu chuyện.</em></h2>
       <p>Ghi lại quá trình tìm hiểu, chăm sóc và những dự án thực tế. Không dựng thành tích, không kể thay trải nghiệm chưa có.</p>
-      <a class="button button-ghost" href={`${base}projects/`}>Khám phá Projects <span>↗</span></a>
+      <a class="button button-ghost" href={`${base}du-an/`}>Khám phá Projects <span>↗</span></a>
     </div>
     <span class="project-stamp">LOSTPROJECT / FIELD NOTES</span>
   </section>
