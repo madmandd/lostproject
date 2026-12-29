@@ -5044,6 +5044,6 @@
     "lastResearchedAt": "2026-12-29",
     "expandedModelProfiles": 34,
     "researchBatch": "Model-level research batches 1–13",
-    "note": "Added standard Kumho Solus TA51 as a distinct profile from TA51a. Official Kumho materials confirm the 2021 standard model's comfort, dimple noise-dispersion, optimized contact/load distribution, low-temperature compound, 3D sipes and wear indicators. AutoView's 2021 comparison does not disclose size/vehicle in accessible text; its 2023 comparison is 245/45R18 on Hyundai Grandeur IG. Those tests must not be transferred to R2 SKUs 225/50R18 or 225/65R17, and TA51a features are not inherited."
+    "note": "Added standard Kumho Solus TA51 separately from TA51a. Official Kumho materials confirm comfort, dimple noise dispersion, optimized contact/load distribution, low-temperature compound, 3D sipes and wear indicators. AutoView 2021 did not disclose test size/vehicle in the accessible article text; its 2023 comparison was 245/45R18 on Hyundai Grandeur IG. These tests are not assigned to the R2 225/50R18 and 225/65R17 SKUs. Exact matcher against current R2 data: 855/924 products (92.5%), of which 251 match deep dossiers and 604 match basic profiles; 69 remain unmatched. TA51 and TA51a are separate matching profiles."
   }
 }
