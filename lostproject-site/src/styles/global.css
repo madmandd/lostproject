@@ -837,3 +837,129 @@ body.brand-v2 .footer-bottom{
 @media(prefers-reduced-motion:reduce){
   body.brand-v2 .hero-photo{animation:none;transform:none}
 }
+
+
+
+/* Detail routes and utility states — Brand System v2 */
+body.brand-v2 .service-detail-list{
+  margin:20px 0 0;padding:0;list-style:none;display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;
+}
+body.brand-v2 .service-detail-list li{
+  position:relative;padding:16px 8px 16px 22px;
+  border-top:1px solid #3a4348;color:#cbd0ce;font-size:11px;line-height:1.8;
+}
+body.brand-v2 .service-detail-list li::before{
+  content:"";position:absolute;left:2px;top:23px;width:7px;height:2px;
+  background:var(--red);transform:skew(-24deg);
+}
+body.brand-v2 .service-status-panel{
+  margin:28px 0 0;padding:36px 38px;position:relative;overflow:hidden;
+  border:1px solid #3a4348;border-top:3px solid var(--red);
+  background:linear-gradient(125deg,#171e22,#0e1215 80%);
+}
+body.brand-v2 .service-status-panel::after{
+  content:"";position:absolute;right:-70px;top:-75px;width:230px;height:230px;
+  border:1px solid #e8e1d514;transform:rotate(28deg);
+}
+body.brand-v2 .service-status-panel .status-marker{
+  display:inline-flex;align-items:center;min-height:26px;padding:0 10px;
+  border:1px solid #a9b0b34d;background:#ffffff06;color:#c5cbc8;
+  font:700 8px "IBM Plex Mono",monospace;letter-spacing:1.3px;
+}
+body.brand-v2 .service-status-panel h2{
+  margin:20px 0 10px;color:var(--paper);
+  font:800 34px/1 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;
+}
+body.brand-v2 .service-status-panel p{
+  max-width:690px;color:#aeb6b6;font-size:11px;line-height:1.85;
+}
+body.brand-v2 .service-status-panel .text-arrow{margin-top:12px}
+body.brand-v2 .brand-profile-panel{
+  border-color:#3a4348;border-radius:2px;background:#14191d;
+}
+body.brand-v2 .brand-profile-panel h2{font-size:38px}
+body.brand-v2 .brand-facts{
+  border-top:1px solid #3a4348;border-left:1px solid #3a4348;
+}
+body.brand-v2 .brand-facts>*{padding:14px;border-right:1px solid #3a4348;border-bottom:1px solid #3a4348}
+body.brand-v2 .brand-facts dt{color:#a9b0b3;font:600 8px "IBM Plex Mono",monospace;letter-spacing:1px}
+body.brand-v2 .brand-facts dd{margin:7px 0 0;color:#f2eee7;font-size:12px;font-weight:700}
+body.brand-v2 .route-redirect-note{
+  min-height:60vh;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+}
+body.brand-v2 .route-redirect-note h1{
+  max-width:760px;margin:0;color:var(--paper);
+  font:900 clamp(50px,6.5vw,82px)/.9 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;
+}
+body.brand-v2 .route-redirect-note h1 em{color:var(--red);font-style:normal}
+body.brand-v2 .route-redirect-note>p:not(.eyebrow){max-width:600px;color:#a9b0b3;font-size:12px;line-height:1.8}
+body.brand-v2 .empty-content{
+  padding:38px;border:1px dashed #4a555a;background:#111619;
+}
+body.brand-v2 .empty-content h2{
+  margin:5px 0 10px;color:var(--paper);
+  font:800 34px "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;
+}
+body.brand-v2 .empty-content p:not(.eyebrow){color:#a9b0b3;font-size:11px;line-height:1.8}
+body.brand-v2 .knowledge-category-nav a{
+  border-radius:2px;border-color:#3a4348;background:#14191d;
+  font:600 9px "IBM Plex Mono",monospace;
+}
+body.brand-v2 .knowledge-category-nav a:hover,body.brand-v2 .knowledge-category-nav a.active{
+  border-color:var(--red);background:#d7263514;color:#fff;
+}
+body.brand-v2 .featured-knowledge-heading h2{
+  color:var(--paper);font:800 38px "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;
+}
+body.brand-v2 .featured-knowledge-heading>span{
+  border:1px solid #3a4348;padding:8px 10px;color:#a9b0b3;
+  font:600 8px "IBM Plex Mono",monospace;letter-spacing:1px;
+}
+body.brand-v2 .article-tags-collapsible{
+  border:1px solid #c9c0b3;border-radius:2px;background:#f4efe6;
+}
+body.brand-v2 .article-tags-collapsible summary{
+  padding:8px 10px;color:#303a3e;font:700 8px "IBM Plex Mono",monospace;
+}
+body.brand-v2 .article-tags-collapsible>div{padding:0 10px 10px}
+body.brand-v2 .article-tags-collapsible .article-taxonomy-tag{border-color:#c9c0b3;color:#303a3e}
+body.brand-v2 .article-tags-collapsible .article-taxonomy-tag:hover{border-color:#b51f2e;color:#9e1e2a}
+body.brand-v2 .article-sources h2,body.brand-v2 .facebook-copy-panel h2{
+  color:var(--paper);font-size:34px;
+}
+body.brand-v2 .related-articles .section-heading{align-items:flex-end}
+body.brand-v2 .search-status{color:#a9b0b3;font:500 9px "IBM Plex Mono",monospace}
+body.brand-v2 .search-result-meta{color:#e45a65;font:700 8px "IBM Plex Mono",monospace;letter-spacing:1px}
+body.brand-v2 .search-result h2{font-size:26px}
+body.brand-v2 .search-result p{font-size:11px;line-height:1.75}
+body.brand-v2 .search-result .article-tags button{border-radius:2px}
+body.brand-v2 .notice-line{border-color:#3a4348}
+body.brand-v2 .notice-line strong{color:#e45a65}
+body.brand-v2 .brand-directory{border-color:#3a4348}
+body.brand-v2 .brand-directory a{border-color:#3a4348}
+body.brand-v2 .brand-directory strong{font-size:21px}
+body.brand-v2 .brand-directory a:hover{background:#ffffff08}
+body.brand-v2 .content-panel .section-heading h2{font-size:36px}
+body.brand-v2 .article-body blockquote{
+  margin:26px 0;padding:18px 22px;border-left:3px solid var(--red);
+  background:#14191d;color:#d5d8d4;
+}
+body.brand-v2 .article-body hr{border:0;border-top:1px solid #3a4348;margin:32px 0}
+body.brand-v2 .article-body img{border-radius:2px}
+body.brand-v2 .article-body .article-inline-figure{border-radius:2px;background:#14191d;border-color:#3a4348}
+body.brand-v2 .article-body .article-inline-figure img{border-radius:1px}
+@media(max-width:780px){
+  body.brand-v2 .service-detail-list{grid-template-columns:1fr}
+  body.brand-v2 .service-status-panel{padding:27px 21px}
+  body.brand-v2 .service-status-panel h2{font-size:30px}
+  body.brand-v2 .brand-facts{grid-template-columns:1fr 1fr}
+  body.brand-v2 .empty-content{padding:26px 18px}
+  body.brand-v2 .article-tags-collapsible{max-width:100%}
+}
+@media(max-width:540px){
+  body.brand-v2 .service-status-panel{padding:24px 18px}
+  body.brand-v2 .service-status-panel h2{font-size:27px}
+  body.brand-v2 .route-redirect-note{min-height:58vh}
+  body.brand-v2 .route-redirect-note h1{font-size:48px}
+}
