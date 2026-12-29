@@ -276,6 +276,34 @@
       "page": "https://unsplash.com/photos/a-microfiber-cloth-rests-on-a-shiny-blue-car-qy20XW0tSlw",
       "description": "Khăn microfiber trên bề mặt sơn xe bóng",
       "alt": "Khăn microfiber đặt trên bề mặt sơn xe bóng"
+    },
+    "tire_mfg_cover": {
+      "path": "tires/tire-manufacturing-cover.webp",
+      "photographer": "AFINIS Group",
+      "page": "https://unsplash.com/photos/a-bunch-of-tires-are-stacked-on-a-shelf-IN0uI_T0vMs",
+      "description": "Tires stacked on a shelf in an industrial/warehouse setting",
+      "alt": "Các lốp ô tô được xếp trên giá trong không gian công nghiệp"
+    },
+    "tire_mfg_factory": {
+      "path": "knowledge/photography/tire-manufacturing-factory.webp",
+      "photographer": "xing bowen",
+      "page": "https://unsplash.com/photos/industrial-machinery-in-a-large-factory-setting-mMgC9U15XR0",
+      "description": "Industrial machinery in a large factory setting; generic manufacturing context, not confirmed as a tire plant",
+      "alt": "Máy móc công nghiệp trong không gian nhà xưởng"
+    },
+    "tire_mfg_operator": {
+      "path": "knowledge/photography/tire-manufacturing-operator.webp",
+      "photographer": "AFINIS Group",
+      "page": "https://unsplash.com/photos/a-man-operating-a-machine-in-a-factory-IiTDwzVT5Sc",
+      "description": "Worker operating industrial machinery in a factory; generic manufacturing context",
+      "alt": "Người vận hành máy móc công nghiệp trong nhà xưởng"
+    },
+    "tire_mfg_inspection": {
+      "path": "knowledge/photography/tire-manufacturing-inspection.webp",
+      "photographer": "Donald Wu",
+      "page": "https://unsplash.com/photos/person-working-on-large-industrial-machine-CvXTmQC4NB4",
+      "description": "Person working on a large industrial machine; illustrative production/inspection context, not tire-specific",
+      "alt": "Công nhân thao tác với máy công nghiệp cỡ lớn"
     }
   },
   "articles": {
@@ -768,6 +796,16 @@
       ],
       "alt": "Bề mặt sơn xe khi có nước đọng, khu vực sơn bóng sau khi chăm sóc và thao tác lau bề mặt bằng khăn microfiber.",
       "caption": "Ảnh tư liệu minh họa bề mặt sơn, nước đọng và thao tác chăm sóc; không phải ảnh chẩn đoán một ca hư hỏng hoặc kết quả sửa chữa của LOSTPROJECT."
+    },
+    "quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa": {
+      "cover": "tire_mfg_cover",
+      "tiles": [
+        "tire_mfg_factory",
+        "tire_mfg_operator",
+        "tire_mfg_inspection"
+      ],
+      "alt": "Các bối cảnh máy móc công nghiệp, vận hành thiết bị và lốp ô tô được dùng làm ảnh tư liệu minh họa quy trình chế tạo.",
+      "caption": "Ảnh minh họa môi trường sản xuất và thiết bị công nghiệp; không phải ảnh dây chuyền lốp được xác nhận, không đại diện nhà máy hoặc model cụ thể."
     }
   }
 }
