@@ -1,7 +1,7 @@
 ---
 title: "Chọn lốp theo đi phố hay cao tốc: ưu tiên nào thực sự quan trọng?"
 slug: "chon-lop-theo-di-pho-hay-cao-toc"
-description: "Cách chọn lốp theo hành trình thực tế: fitment trước, sau đó đánh giá phanh ướt, ổn định, độ ồn, hiệu quả và tải trọng bằng dữ liệu đúng cỡ."
+description: "Cách chọn lốp theo hành trình thực tế: xác định đúng kích thước và khả năng tương thích lắp đặt (fitment), sau đó đánh giá phanh ướt, độ ổn định, tiếng ồn, hiệu quả năng lượng và tải trọng bằng dữ liệu đúng cỡ."
 category: tires
 topicGroup: selection
 status: published
