@@ -14,13 +14,13 @@ readingTime: "12 phút đọc"
 tags: ["dầu động cơ", "SAE", "API SQ", "ACEA", "phê duyệt OEM"]
 featured: false
 facebookCopy: |
-  Hai chai dầu cùng ghi 5W-30 chưa chắc thay thế cho nhau được.
-
-  SAE phân loại độ nhớt; API/ILSAC và ACEA đặt yêu cầu hiệu năng theo phạm vi riêng; nhiều động cơ còn cần đúng phê duyệt OEM. Từ năm 2025, API đã đưa API SQ và ILSAC GF-7A/GF-7B vào hệ phân loại; GF-7B chỉ dành cho dầu 0W-16.
-
-  Chọn đúng thông số của động cơ trước, rồi mới so sánh thương hiệu và giá. Đừng dùng dầu đặc hơn để che hao dầu hoặc tiếng máy.
-
-  #LostProject #EngineOil #BaoDuongOTo
+  Hai chai dầu cùng ghi 5W-30 chưa chắc có thể thay thế cho nhau.
+  
+  SAE phân loại độ nhớt; API, ILSAC và ACEA đặt ra các yêu cầu hiệu năng theo hệ thống riêng. Nhiều động cơ còn yêu cầu đúng phê duyệt của nhà sản xuất xe (OEM). Từ năm 2025, API đã đưa API SQ và ILSAC GF-7A/GF-7B vào hệ phân loại; GF-7B chỉ dành cho dầu 0W-16.
+  
+  Hãy xác định đúng tiêu chuẩn mà động cơ yêu cầu trước khi so sánh thương hiệu và giá. Không dùng dầu đặc hơn để che giấu hiện tượng hao dầu hoặc tiếng máy bất thường.
+  
+  #LOSTPROJECT #DauDongCo #BaoDuongOTo
 sources:
   - title: "SAE International – J300_202405 Engine Oil Viscosity Classification"
     url: "https://saemobilus.sae.org/standards/j300_202405-engine-oil-viscosity-classification"
