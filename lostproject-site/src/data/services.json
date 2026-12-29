@@ -144,7 +144,9 @@
       "Không dùng hơi nước, dung môi mạnh hoặc extraction ướt nếu chưa có hướng dẫn cho đúng vật liệu và cấu trúc.",
       "Dừng và chuyển chuyên gia khi có mốc sâu, chất lỏng ngấm vào module điện, mùi hóa chất/vi sinh kéo dài hoặc hư hỏng cần tháo lắp."
     ],
-    "relatedArticleSlugs": [],
+    "relatedArticleSlugs": [
+      "nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan"
+    ],
     "relatedServices": [
       "detail-wash",
       "paint-protection"
