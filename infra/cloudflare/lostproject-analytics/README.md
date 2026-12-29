@@ -8,6 +8,7 @@ This service receives optional, consent-based page-view events from the static A
 - Public endpoint: `https://lostproject-analytics.madmandtt.workers.dev/v1/page-view`
 - D1 database: `lostproject-analytics`
 - D1 binding: `DB`
+- D1 primary location: `APAC`
 - Allowed browser origin: `https://madmandd.github.io`
 
 The production site remains hosted on GitHub Pages. The Worker is only the collection API; it does not proxy or replace the website.
@@ -71,3 +72,7 @@ ORDER BY day_vn DESC, page_views DESC;
 - The privacy notice on the site describes the optional collection and how to change the choice through the footer settings control.
 
 The schema is duplicated in `schema.sql` for review and future migrations.
+
+## Consent preference
+
+The browser preference is stored locally under `lp.analytics.consent.v1` with version, choice and timestamp. It is used to remember the visitor's decision and is not a server-side, identity-verified consent receipt. The site uses explicit opt-in and offers a persistent footer control to change the choice. Obtain legal review before using these measurements for advertising, profiling, combining with identifiable data, or other regulated purposes; add a separately reviewed verifiable consent-record process if the intended use requires formal evidence of each subject's consent.
