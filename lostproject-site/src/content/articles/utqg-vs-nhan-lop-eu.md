@@ -1,7 +1,7 @@
 ---
 title: "Hệ thống phân hạng chất lượng lốp Hoa Kỳ (UTQG) và nhãn lốp EU: khác nhau thế nào?"
 slug: "utqg-vs-nhan-lop-eu"
-description: "Giải thích đúng ba chỉ tiêu treadwear–traction–temperature của UTQG và rolling resistance–wet grip–external noise của nhãn EU; hiểu phạm vi, phép thử và những điều không thể quy đổi."
+description: "Giải thích ba chỉ tiêu độ mòn gai, độ bám và khả năng chịu nhiệt của hệ thống UTQG với lực cản lăn, độ bám ướt và tiếng ồn ngoài xe trên nhãn EU; hiểu phạm vi thử và những chỉ số không thể quy đổi."
 category: tires
 topicGroup: specifications
 status: published
