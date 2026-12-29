@@ -1,7 +1,7 @@
 ---
 title: "Nhận lốp mới tại xưởng: 8 điểm cần kiểm tra trước khi lắp"
 slug: "kiem-tra-lop-moi-truoc-khi-lap"
-description: "Checklist nhận lốp gồm đúng mã, size, tải/tốc độ, DOT/TIN, tình trạng hông–bead–mặt gai, tính đồng bộ, điều kiện lưu kho và nghiệm thu sau khi lắp."
+description: "Danh mục kiểm tra khi nhận lốp gồm đúng mã, kích thước, chỉ số tải/tốc độ, mã DOT/TIN, tình trạng hông–mép tanh–mặt gai, tính đồng bộ, điều kiện lưu kho và nghiệm thu sau lắp đặt."
 category: tires
 topicGroup: condition
 status: published
