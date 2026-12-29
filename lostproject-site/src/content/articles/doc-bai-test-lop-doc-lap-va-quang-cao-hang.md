@@ -1,7 +1,7 @@
 ---
 title: "Đọc bài test lốp: phân biệt thử nghiệm độc lập và quảng cáo hãng"
 slug: "doc-bai-test-lop-doc-lap-va-quang-cao-hang"
-description: "Cách kiểm tra kích thước, xe thử, cách mua mẫu, điều kiện mặt đường, phép đo, trọng số và độ lặp lại để biết một bài test lốp đáng tin đến đâu."
+description: "Cách kiểm tra kích thước, xe thử, cách lấy mẫu, điều kiện mặt đường, phép đo, trọng số đánh giá và độ lặp lại để xác định một bài thử lốp có đáng tin cậy hay không."
 category: tires
 topicGroup: selection
 status: published
