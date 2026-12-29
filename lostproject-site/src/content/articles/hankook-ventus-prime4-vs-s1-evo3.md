@@ -1,5 +1,5 @@
 ---
-title: "Hankook Ventus Prime4 và Ventus S1 evo3: touring hay hiệu năng?"
+title: "Hankook Ventus Prime4 và Ventus S1 evo3: lốp đường trường (touring) hay lốp hiệu năng cao?"
 slug: "hankook-ventus-prime4-vs-s1-evo3"
 description: "Hai dòng Hankook có mục tiêu khác nhau: Prime4 thiên touring hằng ngày, S1 evo3 thiên hiệu năng và kiểm soát ở tốc độ cao."
 category: tires
