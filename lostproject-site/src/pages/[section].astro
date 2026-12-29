@@ -176,6 +176,52 @@ const getTireCardProps = (post) => ({
   href: '/bai-viet/' + post.data.slug + '/',
   ...getArticleCardMeta(post),
 });
+const autocarePageUrl = 'https://madmandd.github.io/lostproject/cham-soc-xe/';
+const autocarePageDescription = 'Tra cứu chăm sóc xe ô tô theo từng hạng mục: rửa xe, vệ sinh nội thất, hiệu chỉnh sơn, bảo vệ bề mặt, mâm và lốp. Mỗi dịch vụ có phạm vi, quy trình tham khảo, điểm kiểm soát và giới hạn kỹ thuật rõ ràng.';
+const autocareServices = serviceData.filter((item) => item.group === 'autocare');
+const autocareArticleSlugs = [
+  'rua-xe-dung-quy-trinh-tranh-xuoc-son',
+  'bot-tuyet-surfactant-ty-le-pha-dwell-time',
+  'water-spot-can-khoang-vs-clearcoat-etching',
+];
+const autocareArticles = autocareArticleSlugs
+  .map((slug) => publishedArticles.find((post) => post.data.slug === slug))
+  .filter((post) => post !== undefined);
+const autocareKnowledgeCardProps = (post) => getTireCardProps(post);
+const autocareSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Chăm sóc xe ô tô: quy trình, vật liệu và giới hạn kỹ thuật',
+  description: autocarePageDescription,
+  url: autocarePageUrl,
+  inLanguage: 'vi-VN',
+  breadcrumb: {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: 'https://madmandd.github.io/lostproject/' },
+      { '@type': 'ListItem', position: 2, name: 'Chăm sóc xe', item: autocarePageUrl },
+    ],
+  },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: autocareServices.length + autocareArticles.length,
+    itemListElement: [
+      ...autocareServices.map((service, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: service.name,
+        url: 'https://madmandd.github.io/lostproject/' + servicePath(service.group, service.slug),
+      })),
+      ...autocareArticles.map((post, index) => ({
+        '@type': 'ListItem',
+        position: autocareServices.length + index + 1,
+        name: post.data.title,
+        url: 'https://madmandd.github.io/lostproject/bai-viet/' + post.data.slug + '/',
+      })),
+    ],
+  },
+};
+
 const tirePageUrl = 'https://madmandd.github.io/lostproject/lop-xe/';
 const tirePageDescription = 'Duyệt danh mục lốp ô tô theo thương hiệu, kích thước, chỉ số tải và tốc độ; xem bộ ảnh tham chiếu riêng cho từng hồ sơ, sau đó đối chiếu giá và khả năng cung cấp từ nguồn bán hàng.';
 const tirePageSchema = {
@@ -205,15 +251,15 @@ const tirePageSchema = {
 };
 ---
 <SiteLayout
-  title={section === 'tires' ? 'Lốp ô tô: chọn đúng kích thước, thương hiệu | LOSTPROJECT' : (page.eyebrow.split('/').pop()?.trim() || 'LostProject') + ' | LOSTPROJECT'}
-  description={section === 'tires' ? tirePageDescription : page.description}
-  canonical={legacyAlias ? sectionCanonical : (section === 'tires' ? tirePageUrl : undefined)}
+  title={section === 'tires' ? 'Lốp ô tô: chọn đúng kích thước, thương hiệu | LOSTPROJECT' : section === 'autocare' ? 'Chăm sóc xe ô tô: quy trình và kỹ thuật | LOSTPROJECT' : (page.eyebrow.split('/').pop()?.trim() || 'LostProject') + ' | LOSTPROJECT'}
+  description={section === 'tires' ? tirePageDescription : section === 'autocare' ? autocarePageDescription : page.description}
+  canonical={legacyAlias ? sectionCanonical : section === 'tires' ? tirePageUrl : section === 'autocare' ? autocarePageUrl : undefined}
   robots={legacyAlias ? 'noindex,follow' : undefined}
   redirectUrl={legacyAlias ? redirectUrl : undefined}
-  image={section === 'tires' ? 'assets/images/tires/tires-tread.webp' : undefined}
-  imageAlt={section === 'tires' ? 'Cận cảnh hoa lốp ô tô và các khối gai trên mặt lốp' : undefined}
-  socialTitle={section === 'tires' ? 'Lốp ô tô: chọn đúng trước khi thay | LOSTPROJECT' : undefined}
-  socialDescription={section === 'tires' ? tirePageDescription : undefined}
+  image={section === 'tires' ? 'assets/images/tires/tires-tread.webp' : section === 'autocare' ? 'assets/images/autocare/autocare-exterior-wash.webp' : undefined}
+  imageAlt={section === 'tires' ? 'Cận cảnh hoa lốp ô tô và các khối gai trên mặt lốp' : section === 'autocare' ? 'Xe trong quy trình rửa ngoại thất; ảnh tư liệu minh họa chăm sóc bề mặt' : undefined}
+  socialTitle={section === 'tires' ? 'Lốp ô tô: chọn đúng trước khi thay | LOSTPROJECT' : section === 'autocare' ? 'Chăm sóc xe ô tô: làm đúng quy trình, đúng vật liệu | LOSTPROJECT' : undefined}
+  socialDescription={section === 'tires' ? tirePageDescription : section === 'autocare' ? autocarePageDescription : undefined}
 >
   {legacyAlias ? (
     <section class="route-redirect-note page-wrap">
@@ -223,10 +269,11 @@ const tirePageSchema = {
       <a class="button button-primary" href={redirectUrl}>Mở trang mới ↗</a>
     </section>
   ) : (
-  <div class={section === 'tires' ? 'page-wrap tire-page' : 'page-wrap'}>
+  <div class={section === 'tires' ? 'page-wrap tire-page' : section === 'autocare' ? 'page-wrap autocare-page' : 'page-wrap'}>
     {section === 'tires'
       ? <SectionIntro eyebrow="01 / TIRES" title="Tìm đúng bộ lốp.<br/><em>Đối chiếu trước khi chọn.</em>" description="Duyệt hồ sơ sản phẩm theo thương hiệu và thông số, xem bộ ảnh riêng ở từng trang chi tiết. Giá và tình trạng cung cấp được ghép từ nguồn nhà cung cấp khi định danh sản phẩm khớp duy nhất; dữ liệu snapshot không thay thế việc xác nhận thực tế." image="assets/images/tires/tires-tread.webp" imageAlt="Cận cảnh các rãnh và khối gai trên mặt lốp ô tô" />
       : <SectionIntro {...page} />}
+    {section === 'autocare' && <script type="application/ld+json" set:html={JSON.stringify(autocareSchema)}></script>}
     {section === 'tires' && <>
       <script type="application/ld+json" set:html={JSON.stringify(tirePageSchema)}></script>
 
@@ -346,8 +393,88 @@ const tirePageSchema = {
         </details>
       </section>
     </>}
-    {['autocare','maintenance'].includes(section) && <section class="content-panel">
-      <div class="section-heading"><div><p class="eyebrow">SERVICE AREAS</p><h2>{section === 'autocare' ? 'Các nhóm chăm sóc' : 'Hạng mục cơ bản'}</h2></div></div>
+    {section === 'autocare' && <>
+      <nav class="autocare-quick-nav" aria-label="Đi nhanh trong danh mục chăm sóc xe">
+        <a href="#autocare-services">Hạng mục <span>01</span></a>
+        <a href="#autocare-method">Cách tiếp cận <span>02</span></a>
+        <a href="#autocare-knowledge">Kiến thức <span>03</span></a>
+        <a href="#autocare-faq">Câu hỏi <span>04</span></a>
+      </nav>
+
+      <section class="autocare-intro-panel content-panel" data-reveal>
+        <div>
+          <p class="eyebrow">DETAILING / MATERIAL / PROCESS</p>
+          <h2>Chăm sóc xe không phải<br/><em>một gói làm sạch chung.</em></h2>
+          <p>Mỗi bề mặt có vật liệu, lớp hoàn thiện và khả năng chịu hóa chất khác nhau. Một quy trình đúng phải bắt đầu từ việc nhận diện tình trạng, xác định mục tiêu và giới hạn can thiệp — không bắt đầu bằng lời hứa “sáng bóng” hay một loại hóa chất dùng cho mọi vị trí.</p>
+        </div>
+        <div class="autocare-intro-stat">
+          <strong>{autocareServices.length}</strong>
+          <span>NHÓM DỊCH VỤ THAM KHẢO</span>
+          <small>Không đồng nghĩa với xác nhận lịch nhận xe, giá hoặc năng lực thi công.</small>
+        </div>
+      </section>
+
+      <section class="autocare-services-section" id="autocare-services" data-reveal aria-labelledby="autocare-services-title">
+        <div class="autocare-section-heading">
+          <div>
+            <p class="eyebrow">SERVICE DIRECTORY / 01</p>
+            <h2 id="autocare-services-title">Chọn hạng mục theo vấn đề</h2>
+            <p>Mở từng trang để xem phạm vi, các bước tham khảo, điểm kiểm tra và lúc cần dừng thay vì tiếp tục xử lý bề mặt.</p>
+          </div>
+          <span>{autocareServices.length} HẠNG MỤC</span>
+        </div>
+        <div class="service-grid autocare-service-grid">{selectedServices.map((service) => <ServiceCard {...service} />)}</div>
+      </section>
+
+      <section class="autocare-method-panel content-panel" id="autocare-method" data-reveal aria-labelledby="autocare-method-title">
+        <div class="autocare-section-heading">
+          <div>
+            <p class="eyebrow">WORKFLOW / 02</p>
+            <h2 id="autocare-method-title">Một quy trình có trách nhiệm</h2>
+            <p>Thứ tự dưới đây giúp tách quan sát, lựa chọn hóa chất, thao tác và nghiệm thu. Không phải quy trình thi công cố định cho mọi xe hoặc mọi sản phẩm.</p>
+          </div>
+        </div>
+        <div class="autocare-method-grid">
+          <article><span>01 / OBSERVE</span><h3>Nhận diện bề mặt</h3><p>Xác định sơn, film, coating, da phủ, textile, nhựa, kính hay finish mâm; ghi nhận hư hỏng và vùng đã sửa.</p></article>
+          <article><span>02 / DEFINE</span><h3>Xác định mục tiêu</h3><p>Phân biệt làm sạch, khử bám bẩn, hiệu chỉnh khuyết điểm và phủ bảo vệ. Đây là các công việc khác nhau.</p></article>
+          <article><span>03 / TEST</span><h3>Thử phạm vi nhỏ</h3><p>Đối chiếu nhãn/TDS/SDS, thử vùng khuất hoặc test spot theo phương pháp phù hợp trước khi mở rộng.</p></article>
+          <article><span>04 / EXECUTE</span><h3>Can thiệp vừa đủ</h3><p>Chọn hóa chất, pad, dụng cụ và mức tác động theo vật liệu, hướng dẫn nhà sản xuất và tình trạng thực tế.</p></article>
+          <article><span>05 / VERIFY</span><h3>Nghiệm thu và ghi nhận</h3><p>Kiểm tra dư lượng, biến đổi bề mặt, vết còn lại và các giới hạn; không che đi vấn đề chưa xử lý được.</p></article>
+        </div>
+        <p class="autocare-boundary-note"><strong>Ranh giới kỹ thuật:</strong> Nếu chưa xác định được vật liệu, hóa chất, lớp phủ hoặc mức độ hư hỏng, phải dừng để tra tài liệu hoặc chuyển người có chuyên môn. Không tiếp tục tăng nồng độ, lực chà hay mức mài chỉ để đạt kết quả nhìn thấy ngay.</p>
+      </section>
+
+      <section class="autocare-knowledge-section" id="autocare-knowledge" data-reveal aria-labelledby="autocare-knowledge-title">
+        <div class="autocare-section-heading">
+          <div>
+            <p class="eyebrow">KNOWLEDGE / 03</p>
+            <h2 id="autocare-knowledge-title">Kiến thức đã được biên tập</h2>
+            <p>Ba bài hiện có tập trung vào rửa xe, hóa học bọt tuyết và chẩn đoán cặn khoáng/etching. Những chủ đề nội thất, hiệu chỉnh sơn và bảo vệ vật liệu sẽ được bổ sung khi đạt chuẩn nghiên cứu.</p>
+          </div>
+          <a class="text-arrow" href={base + knowledgeCategoryPath('autocare')}>MỞ THƯ VIỆN AUTОCARE <b>↗</b></a>
+        </div>
+        <div class="article-grid autocare-article-grid">
+          {autocareArticles.map((post) => <ArticleCard {...autocareKnowledgeCardProps(post)} />)}
+        </div>
+      </section>
+
+      <section class="autocare-faq content-panel" id="autocare-faq" data-reveal aria-labelledby="autocare-faq-title">
+        <div class="autocare-section-heading">
+          <div><p class="eyebrow">COMMON QUESTIONS / 04</p><h2 id="autocare-faq-title">Câu hỏi trước khi chọn dịch vụ</h2></div>
+        </div>
+        <details><summary>Rửa xe, hiệu chỉnh sơn và phủ bảo vệ có phải một quy trình?</summary><p>Không. Rửa xe loại bỏ bụi bẩn; hiệu chỉnh sơn xử lý một số khuyết điểm bằng cách tác động lên lớp phủ; coating hoặc PPF là lớp bảo vệ được thi công theo hệ vật liệu riêng. Không thay thế bước này bằng bước khác.</p></details>
+        <details><summary>Có thể dùng cùng một hóa chất cho toàn bộ nội thất và ngoại thất?</summary><p>Không. Cần xác định vật liệu và finish. Tài liệu của từng sản phẩm có thể giới hạn bề mặt sử dụng; thử trên vùng khuất khi nhà sản xuất yêu cầu.</p></details>
+        <details><summary>Trang này có xác nhận LOSTPROJECT đang nhận xe và có bảng giá?</summary><p>Không. Đây là danh mục thông tin kỹ thuật. Lịch, giá, thời gian, địa điểm và khả năng tiếp nhận chưa được xác nhận trên website; không nên hiểu thẻ dịch vụ là lời chào bán hoặc đặt lịch.</p></details>
+      </section>
+
+      <div class="autocare-footer-links">
+        <a href={base + 'kien-thuc/cham-soc-xe/'}>Xem toàn bộ kiến thức chăm sóc xe <b>↗</b></a>
+        <a href={base + 'lien-he/'}>Thông tin liên hệ của LOSTPROJECT <b>↗</b></a>
+      </div>
+    </>}
+
+    {section === 'maintenance' && <section class="content-panel">
+      <div class="section-heading"><div><p class="eyebrow">SERVICE AREAS</p><h2>Hạng mục cơ bản</h2></div></div>
       <div class="service-grid">{selectedServices.map((service) => <ServiceCard {...service} />)}</div>
       <p class="service-disclaimer">Các thẻ hiện mô tả nhóm dịch vụ. Quy trình chi tiết, bảng giá, thời gian và khả năng nhận xe sẽ được cập nhật sau khi chốt điều kiện vận hành.</p>
     </section>}
