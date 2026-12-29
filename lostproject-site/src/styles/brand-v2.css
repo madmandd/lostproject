@@ -617,3 +617,55 @@ body.brand-v2::selection { background: var(--red); color: #fff; }
   .brand-v2 *::before,
   .brand-v2 *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Editorial cards are consistent across Knowledge, category archives and search */
+.brand-v2 .article-grid .article-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--surface);
+}
+.brand-v2 .article-grid .article-card:hover { border-color: var(--red); }
+.brand-v2 .article-grid .article-media { position: relative; min-width: 0; }
+.brand-v2 .article-grid .article-image {
+  display: block;
+  min-height: 0;
+  aspect-ratio: 16 / 10;
+}
+.brand-v2 .article-grid .article-image img { width: 100%; height: 100%; object-fit: cover; }
+.brand-v2 .article-grid .article-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 17px;
+}
+.brand-v2 .article-grid .article-topic-label {
+  margin: 0 0 7px;
+  color: #F06A76;
+  font: 500 8px "IBM Plex Mono", monospace;
+  letter-spacing: .7px;
+}
+.brand-v2 .article-grid .article-copy h3 {
+  margin: 0 0 9px;
+  color: var(--text);
+  font: 800 23px/1.05 "Barlow Condensed", sans-serif;
+  text-transform: none;
+}
+.brand-v2 .article-grid .article-copy .article-summary { color: var(--muted); font-size: 10px; line-height: 1.75; }
+.brand-v2 .article-grid .article-card-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: auto 0 12px;
+  padding-top: 12px;
+  color: var(--subtle);
+  font: 500 8px "IBM Plex Mono", monospace;
+}
+.brand-v2 .article-grid .article-state-badge {
+  border-radius: 1px;
+  font: 500 7px "IBM Plex Mono", monospace;
+}
