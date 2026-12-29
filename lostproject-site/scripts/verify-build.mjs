@@ -308,13 +308,15 @@ const alenzaSkuProfile=tireTechnicalReference.profiles.find(profile=>profile.bra
 const alenzaSkuFacts=alenzaSkuProfile?.verifiedSkus?.BST000188;
 const allTireProductDetailsHaveFacebookShare=tireProductDirs.every(entry=>{
  const html=fs.readFileSync(path.join(root,'lop-xe',entry.name,'index.html'),'utf8');
- return html.includes('facebook.com/sharer/sharer.php?u=')&&html.includes('data-copy-target="ts-share-canonical"')&&html.includes('id="ts-share-canonical"');
+ return html.includes('facebook.com/sharer/sharer.php?u=')&&html.includes('data-copy-target="ts-share-canonical"')&&html.includes('id="ts-share-canonical"')&&html.includes('data-copy-target="ts-share-caption"')&&html.includes('id="ts-share-caption"')&&html.includes('Sao chép nội dung chia sẻ')&&html.includes('Sao chép liên kết bài đăng')&&html.includes('Sao chép liên kết bình luận')&&html.includes('Facebook không tự điền nội dung vào ô soạn bài');
 });
 const allTireProductDetailsHaveBrandedSocialPreview=tireProductDirs.every(entry=>{
  const html=fs.readFileSync(path.join(root,'lop-xe',entry.name,'index.html'),'utf8');
  const imageUrl=html.match(/<meta property="og:image" content="([^"]+)"/)?.[1]||'';
  const imagePath=path.join(root,'assets/images/social-products',entry.name+'.jpg');
- return imageUrl.endsWith('/assets/images/social-products/'+entry.name+'.jpg')&&
+ return imageUrl.includes('/assets/images/social-products/'+entry.name+'.jpg?v=lp-share-v3')&&
+   html.includes('property="og:image:url" content="'+imageUrl+'"')&&
+   html.includes('property="og:image:secure_url" content="'+imageUrl+'"')&&
    fs.existsSync(imagePath)&&html.includes('property="og:image:type" content="image/jpeg"')&&
    html.includes('property="og:image:width" content="1200"')&&html.includes('property="og:image:height" content="630"')&&
    html.includes('name="lp:share-card" content="product"');
@@ -415,7 +417,9 @@ const checks=[
  ['tire catalogue keeps responsive storefront styling and reduced-motion support',tireCommerceCss.includes('@media (max-width: 620px)')&&tireCommerceCss.includes('@media (prefers-reduced-motion: reduce)')&&tireCommerceCss.includes('.ts-price-flag')],
  ['tire route uses the shared dark editorial layout with consistent content grids and responsive breakpoints',tireRouteCss.includes('editorial layout normalization v2')&&tireRouteCss.includes('body.brand-v2 .tire-page .tire-brand-grid')&&tireRouteCss.includes('body.brand-v2 .tire-page .tire-content-section .article-grid')&&tireCommerceCss.includes('Brand Kit v2.0 — tire commerce layout and product detail surfaces')&&tireCommerceCss.includes('body.brand-v2 .tire-page .ts-store-grid')&&tireCommerceCss.includes('@media (max-width: 560px)')],
  ['924 individual static tire detail pages render multi-image galleries and Product structured data',tireProductDirs.length===924&&tireSampleDetail.includes('data-tire-product-detail')&&tireSampleDetail.includes('data-gallery-thumb')&&tireSampleDetail.includes('"@type":"Product"')&&tireDetailSource.includes('getStaticPaths')],
+ ['individual tire detail pages use a clear product hierarchy with progressive disclosure for secondary technical data',tireDetailSource.includes('ts-spec-grid-primary')&&tireDetailSource.includes('ts-spec-grid-secondary')&&tireDetailSource.includes('ts-detail-accordion--technology')&&tireDetailSource.includes('aria-hidden="true"')&&tireCommerceCss.includes('editorial hierarchy v3')&&tireCommerceCss.includes('body.brand-v2 .tire-page.ts-detail-page .ts-detail-layout')&&tireCommerceCss.includes('@media (max-width: 560px)')],
  ['all 924 tire product detail pages provide a canonical Facebook share URL and copy-link action',tireProductDirs.length===924&&allTireProductDetailsHaveFacebookShare],
+ ['all 924 tire product detail pages provide a prefilled Facebook Sharing Debugger link, versioned Open Graph image and SKU-aware copyable caption',tireProductDirs.length===924&&tireProductDirs.every(entry=>{const html=fs.readFileSync(path.join(root,'lop-xe',entry.name,'index.html'),'utf8');return html.includes('developers.facebook.com/tools/debug/?q=')&&html.includes('class="ts-share-debugger"')&&html.includes('/assets/images/social-products/'+entry.name+'.jpg?v=lp-share-v3')&&html.includes('Sao chép nội dung chia sẻ')&&html.includes('id="ts-share-caption"')&&html.includes('Sao chép liên kết bình luận')&&html.includes('property="og:title"');})&&tireDetailSource.includes('aria-label="Mở Facebook Sharing Debugger')&&tireDetailSource.includes('socialTitle={product.name')&&tireDetailSource.includes('productShareCaption')&&tireDetailSource.includes("priceMatch?.priceVnd")],
  ['all 924 tire detail pages use individual branded 1200x630 JPEG previews with price fields embedded in the generated artwork',tireProductDirs.length===924&&allTireProductDetailsHaveBrandedSocialPreview],
  ['all product social previews use the LOSTPROJECT v2 signal-red palette, full brand line and supplied hotline',productSocialPreviewRenderer.includes('RED = (215, 38, 53)')&&productSocialPreviewRenderer.includes('GOOD CARS. GOOD PEOPLE. BETTER LIFE.')&&productSocialPreviewRenderer.includes('CONTACT_PHONE = "0877 950 877"')&&productSocialPreviewRenderer.includes('HOTLINE  /  TƯ VẤN LỐP')],
  ['every generated HTML page has the shared analytics endpoint, explicit opt-in/opt-out controls and footer settings action',htmlFiles.length>0&&allHtmlPagesHaveAnalyticsConsent&&siteLayoutSource.includes("document.addEventListener('astro:page-load', boot)")&&siteLayoutSource.includes('initAnalyticsConsent()')],
