@@ -5511,6 +5511,6 @@
     "lastResearchedAt": "2026-12-29",
     "expandedModelProfiles": 39,
     "researchBatch": "Model-level research batches 1–18",
-    "note": "Added a basic identity-only Bridgestone Ecopia EP15 profile for five officially listed sizes: 185/60R15, 195/60R16, 205/55R16, 205/55R17 and 205/65R16. Bridgestone Vietnam's current 2026 retail price list and official 2024 promotion list identify EP15 pattern codes and size/service descriptions. Public sources reviewed did not reveal EP15-specific compound, carcass, tread mechanism or performance tests; EP150 NanoPro-Tech/wet/fuel claims are explicitly not inherited. Exact page matcher coverage pre-CI is expected to rise by seven R2 EP15 product records; profile is basic, not deep."
+    "note": "Added a basic identity-only Bridgestone Ecopia EP15 profile for five manufacturer-listed sizes: 185/60R15, 195/60R16, 205/55R16, 205/55R17 and 205/65R16. Bridgestone Vietnam's 2026 retail list and 2024 product promotion list identify EP15 pattern codes and service descriptions; Bridgestone Japan's separate EP150 press release shows EP150 is a distinct pattern identity. No EP150 NanoPro-Tech or other EP150 features are transferred to EP15. The profile is intentionally not a deep dossier, and original R2 SKU collision/review flags remain unchanged. Exact product matcher against current R2 v2: 873/924 products (94.5%), 261 deep dossier matches and 612 basic profile matches; 51 unmatched (Bridgestone 15, Yokohama 24, Michelin 10, Kumho 2)."
   }
 }
