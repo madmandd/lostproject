@@ -1,7 +1,7 @@
 ---
 title: "Michelin Primacy 5 hay Pilot Sport 5: touring hay thể thao?"
 slug: "michelin-primacy-5-vs-pilot-sport-5"
-description: "So sánh hai dòng Michelin khác định hướng: Primacy 5 thiên touring, Pilot Sport 5 thiên hiệu năng thể thao trên đường thường."
+description: "So sánh hai dòng Michelin có định hướng khác nhau: Primacy 5 thiên về lốp đường trường (touring), Pilot Sport 5 thiên về hiệu năng thể thao trên đường phố."
 category: tires
 topicGroup: selection
 status: published
