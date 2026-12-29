@@ -5972,6 +5972,58 @@
         "Không suy ra 3PMSF từ M+S hoặc tên all-terrain."
       ],
       "variantScope": "Chỉ áp dụng cho record R2 GEOLANDAR G94B 265/60R18 110H (YOKR6675) ở cấp dòng G94. Không gán cho G94B ở 225/65R17 hoặc các pattern G94AV/G94BV của xe khác nếu chưa xác minh suffix."
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "E70 E70D",
+        "E70D",
+        "DB E70"
+      ],
+      "exactTireSizes": [
+        "185/60R15"
+      ],
+      "title": "Yokohama dB E70 · pattern E70D 185/60R15",
+      "badge": "dB E70 · ORIGINAL EQUIPMENT",
+      "summary": "Yokohama liệt kê dB E70 pattern E70D ở kích thước 185/60R15 84H cho Toyota Vios (RHD). Nhà sản xuất mô tả họ E70 sử dụng nền tảng thiết kế/vật liệu BluEarth nhằm cân bằng an toàn, sự thoải mái và hiệu quả nhiên liệu; E70 được xác định là lốp mùa hè cho xe du lịch trong thông cáo phát triển.",
+      "points": [
+        "Danh mục OE chính thức xác nhận tên sản phẩm dB E70, pattern E70D, kích thước 185/60R15 84H và ứng dụng RHD.",
+        "Yokohama mô tả E70 thuộc họ sản phẩm dùng nền tảng thiết kế và vật liệu BluEarth, hướng đến an toàn, comfort và fuel efficiency.",
+        "Nguồn hãng phân biệt E70 với S34: E70 là lốp mùa hè cho xe du lịch, còn S34 được định vị all-season; không suy diễn đặc tính S34 sang E70D."
+      ],
+      "evidenceNote": "Hồ sơ R2 YOKF4846 ghi Yokohama E70/E70D 185/60R15 84H, trùng pattern và cấu hình OE dB E70 E70D trong danh mục Yokohama 2019/2020. Thông cáo BluEarth E70 cung cấp định hướng chung ở cấp họ sản phẩm, không công bố công thức compound, số lớp bố, rãnh gai hay hiệu suất định lượng riêng cho E70D. Vì vậy đây là profile nhận diện + định hướng thiết kế, không phải dossier kỹ thuật sâu.",
+      "sources": [
+        {
+          "label": "Yokohama Global — 2020 Asia/Oceania OE catalogue: Toyota Vios, dB E70 E70D 185/60R15 84H (RHD)",
+          "url": "https://www.y-yokohama.com/global/product/tire/pdf/tires/catalogue/2020_asia_oceania.pdf",
+          "supports": "Xác nhận chính xác tên dB E70, pattern E70D, size 185/60R15 84H và phạm vi tay lái phải."
+        },
+        {
+          "label": "Yokohama Rubber — BluEarth E70 OE for Toyota Prius, design/material and summer category",
+          "url": "https://www.y-yokohama.com/release/?id=2607&lang=en&sp=600",
+          "supports": "Nguồn phát triển hãng nêu E70 thuộc nền tảng BluEarth về thiết kế/vật liệu, an toàn, comfort và fuel efficiency; phân biệt E70 summer với S34 all-season."
+        },
+        {
+          "label": "Yokohama Global — original-equipment tyre catalogue",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/oe/",
+          "supports": "Danh mục OE chính thức, dùng đối chiếu tên model/pattern theo xe và size."
+        }
+      ],
+      "cardHighlights": [
+        "BluEarth design basis",
+        "Summer passenger OE"
+      ],
+      "designIntent": "Lốp mùa hè xe du lịch hướng đến cân bằng an toàn, độ thoải mái và hiệu quả sử dụng theo định hướng BluEarth.",
+      "tradeoffsAndLimits": [
+        "Nguồn công khai không có số liệu phanh, lực cản lăn hoặc tiếng ồn dB riêng cho E70D 185/60R15.",
+        "Không đồng nhất dB E70 với BluEarth E70 ở mọi size, pattern hoặc thị trường.",
+        "Không dùng đặc tính all-season của BluEarth S34 để mô tả E70."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng pattern E70D, 185/60R15 84H và phê duyệt xe.",
+        "Không suy diễn các thông số XL, run-flat hoặc noise insert khi source không ghi."
+      ],
+      "variantScope": "Chỉ áp dụng cho product label E70/E70D ở 185/60R15 84H (YOKF4846). Không mở rộng sang E70B, E70C, E70NZ hoặc các size/vehicle khác."
     }
   ],
   "ratingReferences": [
@@ -5998,8 +6050,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 46,
-    "researchBatch": "Model-level research batches 1–21",
-    "note": "Expanded source-backed profiles to 94 model/family records with 40 deep engineering dossiers. New G94 profile is size-gated to R2 GEOLANDAR G94B 265/60R18 110H only; Yokohama's official OE sources confirm family G94 at this size and list suffixes G94AV/G94BV, while R2's shortened G94B does not identify which OE suffix. No broad alias is made for G94B at other sizes. Profile-matching coverage against live R2 will be recomputed in CI; missing model, variant, LI/SI, XL, Acoustic and OE suffix discrepancies remain unresolved rather than inferred."
+    "expandedModelProfiles": 47,
+    "researchBatch": "Model-level research batches 1–22",
+    "note": "The research library contains 95 profiles including exact-size-scoped YOKOHAMA dB E70 E70D (185/60R15 84H). This is a basic identity/design-intent profile only, not a deep technical dossier; its OE identity comes from Yokohama's Asia/Oceania catalogue. Matching coverage will be recalculated by the PR build against current R2; brand/pattern and SKU/XL discrepancies remain explicitly unresolved."
   }
 }
