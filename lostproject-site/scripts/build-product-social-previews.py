@@ -230,16 +230,9 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
     canvas = ImageEnhance.Contrast(canvas).enhance(1.05)
     canvas = ImageEnhance.Color(canvas).enhance(0.90)
 
-    # Gentle left/bottom shade gives the image a deliberate editorial frame.
-    overlay = Image.new("RGBA", CANVAS, (0, 0, 0, 0))
-    pixels = overlay.load()
-    for x in range(CANVAS[0]):
-        right_fade = max(0.0, min(1.0, (x - 480) / 350))
-        alpha = int(10 + 44 * right_fade)
-        for y in range(CANVAS[1]):
-            bottom_fade = max(0.0, min(1.0, (y - 465) / 165))
-            pixels[x, y] = (5, 9, 14, min(92, alpha + int(48 * bottom_fade)))
-    canvas = Image.alpha_composite(canvas.convert("RGBA"), overlay)
+    # Light, even grading preserves the supplier photo while reducing harsh contrast.
+    shade = Image.new("RGBA", CANVAS, (5, 8, 12, 24))
+    canvas = Image.alpha_composite(canvas.convert("RGBA"), shade)
 
     draw = ImageDraw.Draw(canvas)
 
@@ -266,10 +259,10 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
 
     title = model_title(meta)
     title_face = load_font(31, bold=True)
-    title_lines = wrap_text(draw, title, title_face, content_width, max_width=content_width)
+    title_lines = wrap_text(draw, title, title_face, content_width)
     if len(title_lines) > 2:
         title_face = load_font(27, bold=True)
-        title_lines = wrap_text(draw, title, title_face, content_width, max_width=content_width)
+        title_lines = wrap_text(draw, title, title_face, content_width)
     if len(title_lines) > 2:
         title_face = load_font(24, bold=True)
         title_lines = wrap_text(draw, title, title_face, content_width, max_width=content_width)
