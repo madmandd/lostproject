@@ -1646,3 +1646,17 @@
 @media (max-width:620px) {
   .tire-page .ts-sku-verification-grid { grid-template-columns:1fr; }
 }
+
+
+.tire-page .ts-sku-engineering { margin:14px 0; padding-top:12px; border-top:1px solid #dce3e8; }
+.tire-page .ts-sku-engineering>header>span { color:#8b303b; font-size:7px; font-weight:900; letter-spacing:.7px; }
+.tire-page .ts-sku-engineering>header h4 { margin:5px 0; color:#263742; font-size:12px; }
+.tire-page .ts-sku-engineering>header p { margin:0 0 10px; color:#687680; font-size:8px; line-height:1.7; }
+.tire-page .ts-sku-engineering-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.tire-page .ts-sku-engineering-grid article { min-width:0; padding:11px 12px; border:1px solid #dce3e8; border-radius:6px; background:#fff; }
+.tire-page .ts-sku-engineering-grid article>span { color:#8b303b; font-size:7px; font-weight:900; letter-spacing:.5px; }
+.tire-page .ts-sku-engineering-grid article h5 { margin:6px 0; color:#293a45; font-size:10px; }
+.tire-page .ts-sku-engineering-grid article p { margin:0; color:#5a6973; font-size:8px; line-height:1.75; }
+.tire-page .ts-sku-engineering-grid article .ts-sku-engineering-meaning { margin-top:8px; padding-top:7px; border-top:1px solid #e6ebee; }
+.tire-page .ts-sku-engineering-grid article .ts-sku-engineering-meaning strong { color:#293a45; }
+@media (max-width:620px) { .tire-page .ts-sku-engineering-grid { grid-template-columns:1fr; } }
