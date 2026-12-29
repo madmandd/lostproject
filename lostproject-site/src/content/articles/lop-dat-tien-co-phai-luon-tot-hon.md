@@ -14,11 +14,11 @@ readingTime: "10 phút đọc"
 tags: ["chọn lốp", "so sánh lốp", "giá trị sử dụng", "phanh ướt", "thử nghiệm độc lập"]
 featured: false
 facebookCopy: |
-  Giá cao không tự động chứng minh lốp tốt hơn — nhưng giá thấp cũng không đủ để kết luận lốp kém.
-
-  Hãy xác nhận đúng size, đọc kết quả thử độc lập, kiểm tra phanh ướt, handling, độ bền và điều kiện bảo hành. Chỉ trả thêm khi khác biệt đó có ý nghĩa với cách bạn sử dụng xe.
-
-  #LostProject #TireBuying #TyreTest
+  Giá cao không tự động chứng minh lốp tốt hơn; giá thấp cũng chưa đủ để kết luận lốp kém.
+  
+  Hãy xác nhận đúng kích thước, đọc kết quả thử độc lập, kiểm tra phanh ướt, khả năng xử lý, độ bền và điều kiện bảo hành. Chỉ trả thêm khi khác biệt đó thực sự có ý nghĩa với cách bạn sử dụng xe.
+  
+  #LOSTPROJECT #ChonLop #ThuNghiemLop
 sources:
   - title: "ADAC – Summer Tyre Test 225/50 R17 (2026)"
     url: "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/225-50-r17-2026/"
