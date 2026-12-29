@@ -3,6 +3,7 @@ import { ClientRouter } from 'astro:transitions';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/global.css';
+import '../styles/analytics-consent.css';
 
 interface Props {
   title?: string;
@@ -54,6 +55,7 @@ const {
   redirectUrl,
 } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const analyticsEndpoint = 'https://lostproject-analytics.madmandtt.workers.dev/v1/page-view';
 const defaultImage = `${base}assets/brand/lostproject-social-cover.svg`;
 const resolvedImage = image ?? defaultImage;
 const resolvedImageUrl = resolvedImage.startsWith('http')
@@ -69,6 +71,7 @@ const resolvedSocialDescription = socialDescription ?? description;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#080b10" />
     <meta name="description" content={description} />
+    <meta name="lp-analytics-endpoint" content={analyticsEndpoint} />
     {robots && <meta name="robots" content={robots} />}
     {redirectUrl && <meta http-equiv="refresh" content={`0;url=${redirectUrl}`} />}
     {canonical && <link rel="canonical" href={canonical} />}
@@ -116,6 +119,27 @@ const resolvedSocialDescription = socialDescription ?? description;
     <SiteHeader />
     <main id="main-content" transition:animate="fade"><slot /></main>
     <SiteFooter />
+    <section
+      class="lp-analytics-consent"
+      id="lp-analytics-consent"
+      aria-labelledby="lp-analytics-consent-title"
+      aria-describedby="lp-analytics-consent-copy"
+      hidden
+    >
+      <div class="lp-analytics-consent-copy">
+        <p class="lp-analytics-eyebrow">LOSTPROJECT / PRIVACY</p>
+        <h2 id="lp-analytics-consent-title">Cho phép thống kê lượt xem?</h2>
+        <p id="lp-analytics-consent-copy">
+          Nếu đồng ý, LOSTPROJECT gửi đường dẫn và tiêu đề trang cùng hostname giới thiệu tới Cloudflare để cộng gộp lượt xem theo ngày.
+          Không tạo mã người xem hoặc mã phiên trong cơ sở dữ liệu thống kê.
+          <a href={`${base}chinh-sach-bao-mat/`}>Đọc thông báo quyền riêng tư</a>.
+        </p>
+      </div>
+      <div class="lp-analytics-consent-actions">
+        <button type="button" class="lp-analytics-accept" data-analytics-choice="granted">Cho phép thống kê</button>
+        <button type="button" class="lp-analytics-decline" data-analytics-choice="denied">Không tham gia</button>
+      </div>
+    </section>
     <div class="scroll-progress" aria-hidden="true"><span></span></div>
     <script>
       const initMotion = () => {
@@ -1270,7 +1294,121 @@ const resolvedSocialDescription = socialDescription ?? description;
           });
       };
 
-      const boot = () => { initMotion(); initMenu(); initCopy(); initKnowledgeBrowser(); initSearch(); initTireCatalog(); };
+      const ANALYTICS_CONSENT_KEY = 'lp.analytics.consent.v1';
+      let analyticsChoice = 'unset';
+      let analyticsChoiceLoaded = false;
+      let analyticsLastTrackedPath = '';
+      let analyticsPreviousTrackedPath = '';
+
+      const loadAnalyticsChoice = () => {
+        if (analyticsChoiceLoaded) return;
+        analyticsChoiceLoaded = true;
+        try {
+          const saved = JSON.parse(window.localStorage.getItem(ANALYTICS_CONSENT_KEY) || 'null');
+          if (saved?.version === 1 && (saved.choice === 'granted' || saved.choice === 'denied')) {
+            analyticsChoice = saved.choice;
+          }
+        } catch {
+          analyticsChoice = 'unset';
+        }
+      };
+
+      const currentAnalyticsPath = () => {
+        if (window.location.origin !== 'https://madmandd.github.io') return '';
+        const prefix = '/lostproject';
+        const pathname = window.location.pathname;
+        if (pathname === prefix || pathname === prefix + '/') return '/';
+        if (!pathname.startsWith(prefix + '/')) return '';
+        return pathname.slice(prefix.length) || '/';
+      };
+
+      const analyticsReferrerHost = () => {
+        if (analyticsPreviousTrackedPath) return 'internal';
+        if (!document.referrer) return 'direct';
+        try {
+          const referrer = new URL(document.referrer);
+          if (referrer.origin === window.location.origin) return 'internal';
+          return referrer.hostname.toLowerCase() || 'direct';
+        } catch {
+          return 'direct';
+        }
+      };
+
+      const trackCurrentPageView = () => {
+        if (analyticsChoice !== 'granted') return;
+        if (document.querySelector('meta[http-equiv="refresh"]')) return;
+        const path = currentAnalyticsPath();
+        if (!path || path === analyticsLastTrackedPath) return;
+        const endpoint = document.querySelector('meta[name="lp-analytics-endpoint"]')?.content;
+        if (!endpoint) return;
+        const payload = JSON.stringify({
+          pagePath: path,
+          pageTitle: document.title || '',
+          referrerHost: analyticsReferrerHost(),
+        });
+        const body = new Blob([payload], { type: 'text/plain;charset=UTF-8' });
+        let queued = false;
+        try {
+          queued = Boolean(navigator.sendBeacon && navigator.sendBeacon(endpoint, body));
+        } catch {
+          queued = false;
+        }
+        if (!queued) {
+          fetch(endpoint, {
+            method: 'POST',
+            mode: 'cors',
+            credentials: 'omit',
+            keepalive: true,
+            headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+            body: payload,
+          }).catch(() => {});
+        }
+        analyticsLastTrackedPath = path;
+        analyticsPreviousTrackedPath = path;
+      };
+
+      const initAnalyticsConsent = () => {
+        const banner = document.getElementById('lp-analytics-consent');
+        if (!banner) return;
+        loadAnalyticsChoice();
+        if (!banner.dataset.bound) {
+          banner.dataset.bound = 'true';
+          banner.querySelectorAll('[data-analytics-choice]').forEach((button) => {
+            button.addEventListener('click', () => {
+              const choice = button.getAttribute('data-analytics-choice');
+              if (choice !== 'granted' && choice !== 'denied') return;
+              analyticsChoice = choice;
+              analyticsChoiceLoaded = true;
+              try {
+                window.localStorage.setItem(ANALYTICS_CONSENT_KEY, JSON.stringify({
+                  version: 1,
+                  choice,
+                  recordedAt: new Date().toISOString(),
+                }));
+              } catch {
+                // Without a saved choice, tracking is limited to this page load.
+              }
+              banner.hidden = true;
+              if (choice === 'granted') {
+                analyticsLastTrackedPath = '';
+                trackCurrentPageView();
+              }
+            });
+          });
+        }
+        document.querySelectorAll('[data-open-analytics-consent]:not([data-analytics-settings-bound])').forEach((button) => {
+          button.dataset.analyticsSettingsBound = 'true';
+          button.addEventListener('click', () => {
+            // Pause further events while the visitor reviews or changes the choice.
+            analyticsChoice = 'unset';
+            banner.hidden = false;
+            banner.querySelector('[data-analytics-choice="denied"]')?.focus();
+          });
+        });
+        banner.hidden = analyticsChoice !== 'unset';
+        if (analyticsChoice === 'granted') trackCurrentPageView();
+      };
+      const boot = () => { initMotion(); initMenu(); initCopy(); initKnowledgeBrowser(); initSearch(); initTireCatalog(); initAnalyticsConsent(); };
       document.addEventListener('astro:page-load', boot);
       boot();
     </script>

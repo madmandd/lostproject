@@ -457,14 +457,24 @@ const tirePageSchema = {
     {section === 'privacy' && <section class="policy-content content-panel" data-reveal>
       <p class="eyebrow">PRIVACY NOTICE</p>
       <h2>Quyền riêng tư và dữ liệu</h2>
-      <p>Phiên bản website hiện tại là website tĩnh. LOSTPROJECT chưa triển khai tài khoản thành viên, thanh toán, biểu mẫu đặt lịch hoặc cơ sở dữ liệu khách hàng trực tiếp trên website.</p>
-      <h3>Dữ liệu do website xử lý</h3>
-      <p>Máy chủ lưu trữ có thể ghi nhận dữ liệu kỹ thuật cơ bản trong log vận hành theo chính sách của nền tảng lưu trữ. Website hiện không tích hợp công cụ phân tích hành vi hoặc pixel quảng cáo.</p>
-      <h3>Dịch vụ và tài nguyên bên ngoài</h3>
-      <p>Website hiện tải phông chữ từ Google Fonts; trình duyệt của người truy cập sẽ kết nối tới máy chủ của nhà cung cấp này để lấy tài nguyên. Khi truy cập website của nhà sản xuất, mạng xã hội hoặc bên thứ ba, việc xử lý dữ liệu tuân theo chính sách riêng của đơn vị đó.</p>
-      <h3>Cập nhật</h3>
-      <p>Thông báo này sẽ được cập nhật khi LOSTPROJECT bổ sung biểu mẫu, công cụ thống kê, cookie không thiết yếu hoặc dịch vụ xử lý dữ liệu khác.</p>
-      <p class="service-disclaimer">Cập nhật: 23/12/2026. Đây là nội dung thông tin cho phiên bản hiện tại, không thay thế tư vấn pháp lý.</p>
+      <p>LOSTPROJECT hiện là website nội dung tĩnh, chưa triển khai tài khoản thành viên, thanh toán, biểu mẫu đặt lịch hoặc hồ sơ khách hàng. Website có cung cấp tùy chọn đo lường lượt xem tổng hợp; tính năng này chỉ hoạt động sau khi bạn chủ động chọn “Cho phép thống kê”.</p>
+
+      <h3>Lựa chọn của bạn</h3>
+      <p>Khi truy cập, bạn có thể chọn “Cho phép thống kê” hoặc “Không tham gia”. Nếu không tham gia, trang vẫn hoạt động bình thường và không gửi sự kiện lượt xem đến hệ thống thống kê. Bạn có thể mở “Tùy chọn thống kê” ở chân trang để thay đổi lựa chọn bất cứ lúc nào. Trạng thái lựa chọn được lưu trên trình duyệt của thiết bị để ghi nhớ quyết định này.</p>
+
+      <h3>Dữ liệu lượt xem được ghi nhận</h3>
+      <p>Nếu bạn đồng ý, hệ thống ghi nhận đường dẫn trang (không kèm query string hoặc fragment), tiêu đề trang, ngày theo múi giờ Việt Nam, tên máy chủ giới thiệu ở mức hostname (hoặc “trực tiếp”/“nội bộ”), số lượt xem tổng hợp và thời điểm ghi nhận gần nhất. Dữ liệu được cộng gộp theo ngày, trang và nguồn giới thiệu.</p>
+      <p>LOSTPROJECT không ghi mã định danh người xem, mã phiên, địa chỉ IP hoặc User-Agent vào cơ sở dữ liệu thống kê; không lưu toàn bộ URL giới thiệu, query string hay thông tin nhập từ biểu mẫu. Không có pixel quảng cáo hoặc cookie quảng cáo trong tính năng này. Tuy vậy, hạ tầng Cloudflare vẫn phải tiếp nhận một số metadata mạng cần thiết để định tuyến và xử lý yêu cầu HTTP.</p>
+
+      <h3>Đơn vị xử lý và lưu trữ</h3>
+      <p>Sự kiện được gửi tới Cloudflare Worker và lưu dưới dạng số liệu tổng hợp trong Cloudflare D1 (vùng lưu trữ APAC). Dữ liệu tổng hợp hiện được giữ cho đến khi quản trị viên xóa; chưa thiết lập thời hạn tự động xóa. GitHub Pages tiếp tục là nền tảng phân phối website tĩnh. Google Fonts được tải từ hạ tầng của Google; việc xử lý khi trình duyệt kết nối tới dịch vụ bên ngoài tuân theo chính sách của nhà cung cấp tương ứng.</p>
+
+      <h3>Giới hạn của số liệu</h3>
+      <p>Đây là số lượt xem trang, không phải số người dùng duy nhất hoặc số phiên truy cập. Người từ chối, trình duyệt chặn script, thiết bị ngoại tuyến hoặc phần mềm tự động có thể khiến số liệu thiếu hoặc sai lệch. Số liệu phù hợp cho phân tích xu hướng tổng hợp, không dùng làm chứng từ thanh toán, đo lường người dùng duy nhất hoặc kiểm toán bảo mật.</p>
+
+      <h3>Cập nhật và liên hệ</h3>
+      <p>Thông báo sẽ được cập nhật khi LOSTPROJECT thay đổi mục đích, loại dữ liệu, nhà cung cấp hoặc thời hạn lưu trữ. Trước khi dùng số liệu cho mục đích thương mại hoặc kết hợp với dữ liệu nhận diện cá nhân, cần rà soát pháp lý và cập nhật thông báo/biện pháp đồng ý tương ứng.</p>
+      <p class="service-disclaimer">Cập nhật: 29/12/2026. Nội dung này mô tả cách vận hành kỹ thuật hiện tại và không thay thế tư vấn pháp lý.</p>
     </section>}
     {section === 'terms' && <section class="policy-content content-panel" data-reveal>
       <p class="eyebrow">TERMS / DISCLAIMER</p>

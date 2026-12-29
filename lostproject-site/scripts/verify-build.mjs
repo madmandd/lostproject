@@ -279,6 +279,20 @@ const tireStoreSource=fs.readFileSync(path.resolve('src/components/TireProductGr
 const tireDetailSource=fs.readFileSync(path.resolve('src/pages/lop-xe/[slug].astro'),'utf8');
 const tirePriceLookupSource=fs.readFileSync(path.resolve('src/data/otota-price-lookup.ts'),'utf8');
 const productSocialPreviewRenderer=fs.readFileSync(path.resolve('scripts/build-product-social-previews.py'),'utf8');
+const siteLayoutSource=fs.readFileSync(path.resolve('src/layouts/SiteLayout.astro'),'utf8');
+const privacyPolicySource=fs.readFileSync(path.resolve('src/pages/[section].astro'),'utf8');
+const analyticsWorkerSource=fs.readFileSync(path.resolve('..','infra/cloudflare/lostproject-analytics/worker.js'),'utf8');
+const analyticsSchemaSource=fs.readFileSync(path.resolve('..','infra/cloudflare/lostproject-analytics/schema.sql'),'utf8');
+const analyticsReadmeSource=fs.readFileSync(path.resolve('..','infra/cloudflare/lostproject-analytics/README.md'),'utf8');
+const privacyPolicyHtml=fs.readFileSync(path.join(root,'chinh-sach-bao-mat/index.html'),'utf8');
+const allHtmlPagesHaveAnalyticsConsent=htmlFiles.every(file=>{
+ const html=fs.readFileSync(file,'utf8');
+ return html.includes('name="lp-analytics-endpoint"')&&
+   html.includes('id="lp-analytics-consent"')&&
+   html.includes('data-analytics-choice="granted"')&&
+   html.includes('data-analytics-choice="denied"')&&
+   html.includes('data-open-analytics-consent');
+});
 const tireStorePage=fs.readFileSync(path.join(root,'lop-xe/index.html'),'utf8');
 const initialTirePriceFlags=[...tireStorePage.matchAll(/<article class="ts-product-card"[^>]*data-has-price="(true|false)"/g)].map((match)=>match[1]);
 const initialTirePriceOrderValid=initialTirePriceFlags.length>0&&!initialTirePriceFlags.some((flag,index)=>flag==='true'&&initialTirePriceFlags.slice(index+1).includes('false'));
@@ -400,6 +414,12 @@ const checks=[
  ['all 924 tire product detail pages provide a canonical Facebook share URL and copy-link action',tireProductDirs.length===924&&allTireProductDetailsHaveFacebookShare],
  ['all 924 tire detail pages use individual branded 1200x630 JPEG previews with price fields embedded in the generated artwork',tireProductDirs.length===924&&allTireProductDetailsHaveBrandedSocialPreview],
  ['all product social previews use the orange technical/JDM palette and display the supplied hotline',productSocialPreviewRenderer.includes('ORANGE = (255, 143, 38)')&&productSocialPreviewRenderer.includes('CONTACT_PHONE = "0877 950 877"')&&productSocialPreviewRenderer.includes('HOTLINE  /  TƯ VẤN LỐP')],
+ ['every generated HTML page has the shared analytics endpoint, explicit opt-in/opt-out controls and footer settings action',htmlFiles.length>0&&allHtmlPagesHaveAnalyticsConsent&&siteLayoutSource.includes("document.addEventListener('astro:page-load', boot)")&&siteLayoutSource.includes('initAnalyticsConsent()')],
+ ['page-view client tracking strips deployment base, ignores query strings and deduplicates repeated boot calls',siteLayoutSource.includes("const prefix = '/lostproject'")&&siteLayoutSource.includes("document.querySelector('meta[http-equiv=\"refresh\"]')")&&siteLayoutSource.includes('analyticsLastTrackedPath')&&siteLayoutSource.includes('navigator.sendBeacon')&&siteLayoutSource.includes('referrerHost: analyticsReferrerHost()')],
+ ['privacy notice describes opt-in page-view aggregation, stored fields and visitor choice controls',privacyPolicyHtml.includes('Cho phép thống kê')&&privacyPolicyHtml.includes('Không tham gia')&&privacyPolicyHtml.includes('không phải số người dùng duy nhất')&&privacyPolicyHtml.includes('Tùy chọn thống kê')],
+ ['page-view Worker restricts browser origin, validates route payload, uses Vietnam day buckets and aggregates with prepared D1 statements',analyticsWorkerSource.includes('https://madmandd.github.io')&&analyticsWorkerSource.includes('validOrigin(request)')&&analyticsWorkerSource.includes('Asia/Ho_Chi_Minh')&&analyticsWorkerSource.includes('INSERT INTO page_view_daily')&&analyticsWorkerSource.includes('.bind(day, pagePath, pageTitle, referrerHost, lastSeenAt)')&&!analyticsWorkerSource.includes('CF-Connecting-IP')],
+ ['daily aggregate schema and dashboard query documentation cover day, page and referrer dimensions',analyticsSchemaSource.includes('PRIMARY KEY (day_vn, page_path, referrer_host)')&&analyticsSchemaSource.includes('views INTEGER')&&analyticsReadmeSource.includes('Most-viewed routes')&&analyticsReadmeSource.includes('Referrers')],
+
  ['Alenza BST000188 exposes its matched supplier price to the social-card renderer',alenzaSkuDetail.includes('name="lp:share-card" content="product"')&&alenzaSkuDetail.includes('name="lp:share-price-vnd" content="5250000"')&&alenzaSkuDetail.includes('assets/images/social-products/bridgestone-255-50-r20-109v-jp-alenza-al01-bst000188-9f381040.jpg')],
  ['Alenza AL01 SKU BST000188 has manufacturer-verified exact-size data and six SKU-scoped engineering mechanisms',Boolean(alenzaSkuFacts)&&alenzaSkuFacts.size==='255/50R20'&&alenzaSkuFacts.serviceDescription==='109V XL'&&alenzaSkuFacts.xl===true&&alenzaSkuFacts.tubeless===true&&alenzaSkuFacts.rimGuard===true&&alenzaSkuFacts.overallDiameterMm===764&&alenzaSkuFacts.sectionWidthMm===260&&alenzaSkuFacts.standardRimWidthIn===8&&alenzaSkuFacts.manufacturerProductCode==='PSR14928'&&alenzaSkuFacts.vnCatalogueCode==='255/50R20-AL01-JP-T'&&alenzaSkuFacts.engineeringBreakdown?.length===6&&alenzaSkuFacts.sources?.length===3],
  ['Alenza BST000188 static product page renders Facebook sharing, exact SKU verification and sourced dimensions',alenzaSkuDetail.includes('facebook.com/sharer/sharer.php?u=')&&alenzaSkuDetail.includes('data-copy-target="ts-share-canonical"')&&alenzaSkuDetail.includes('data-sku-verification="BST000188"')&&alenzaSkuDetail.includes('764 mm')&&alenzaSkuDetail.includes('260 mm')&&alenzaSkuDetail.includes('8 inch')&&alenzaSkuDetail.includes('PSR14928')&&alenzaSkuDetail.includes('255/50R20-AL01-JP-T')&&alenzaSkuDetail.includes('M-shaped 3D grooves')],
