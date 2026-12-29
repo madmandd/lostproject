@@ -2591,6 +2591,156 @@
       ]
     },
     {
+      "brandId": "kumho",
+      "tokens": [
+        "MAJESTY 9 SOLUS TA91",
+        "MAJESTY9 SOLUS TA91",
+        "TA91"
+      ],
+      "requiredIdentityStrings": [
+        "TA91"
+      ],
+      "title": "Kumho Majesty 9 Solus TA91 · touring comfort / acoustic design",
+      "badge": "MAJESTY 9 SOLUS TA91 · TOURING / COMFORT",
+      "segment": "Premium touring passenger tyre; category label varies by market",
+      "summary": "Kumho Majesty 9 Solus TA91 là lốp touring passenger thiên về độ êm, độ ổn định và cảm giác lái tinh tế. Tài liệu Kumho mô tả gai bất đối xứng, hợp chất silica, Sound Harmony và khả năng xử lý trên đường khô/ướt; cấu trúc gai và khung lốp được phân tích riêng bên dưới. Không gộp hồ sơ này với TA91 EV.",
+      "designIntent": "Kumho định vị Majesty 9 Solus TA91 cho sedan hiệu năng cao và xe du lịch cần sự êm ái, giảm ồn, độ ổn định và phanh trên đường khô/ướt. Nguồn theo từng thị trường có thể gắn nhãn touring all-season hoặc summer; vì vậy phân loại mùa cần đối chiếu đúng SKU, thị trường và marking thay vì suy ra từ tên model.",
+      "points": [
+        "Gai bất đối xứng chia vùng: vai ngoài có tỷ lệ rỗng thấp và khối gai cứng hơn để hỗ trợ ổn định ngang/cua; vùng trong tập trung vào độ bám ướt và thoát nước.",
+        "Hợp chất mặt gai gia cường silica được mô tả cho cấu hình touring; nguồn không công bố tỷ lệ silica, công thức polymer hoặc thông số trộn compound.",
+        "Bốn rãnh chu vi kết hợp rãnh ngang/notch góc cao tạo đường dẫn nước khỏi vệt tiếp xúc; không loại bỏ nguy cơ hydroplaning.",
+        "Kumho mô tả Sound Harmony để tăng tiện nghi âm học; tài liệu kỹ thuật bán lẻ mô tả thêm cạnh block vát và pitch/orientation của block giúp hạn chế tiếng ồn.",
+        "Cấu trúc được công bố trong tài liệu kỹ thuật Tire Rack gồm casing polyester hai lớp, hai đai thép bất đối xứng và nylon quấn xoắn quanh đai; không tự suy rộng cấu trúc này sang TA91 EV hoặc biến thể OE khác."
+      ],
+      "evidenceNote": "Dossier phân biệt dữ liệu nhà sản xuất với hai bài thử so sánh do Tire Rack tự thực hiện. Bài 2020 dùng 225/50R17 98W trên BMW F36 430i Gran Coupe; bài 2024 dùng 215/55R17 94V XL trên Toyota Camry 2025. Kết quả khác nhau theo nhóm đối thủ và setup: năm 2020 TA91 được đánh giá cao về comfort/noise và dry-lap, trong khi bài 2024 ghi nhận hạn chế rõ hơn ở wet/low-traction và winter. Không gộp hai bài thành một điểm số phổ quát.",
+      "sources": [
+        {
+          "label": "Kumho Tire — Majesty 9 Solus TA91 product detail",
+          "url": "https://www.kumhosaudi.com/index.php/en/product-detail-api/majesty-9-solus-ta91",
+          "supports": "Nguồn sản phẩm của Kumho cho định vị premium touring, đời giới thiệu 2018, Sound Harmony, mẫu gai bất đối xứng, silica compound và nhóm xe mục tiêu. Danh mục kích thước hiển thị theo thị trường riêng."
+        },
+        {
+          "label": "Tire Rack — Kumho Majesty 9 Solus TA91 technical description and construction",
+          "url": "https://www.tirerack.com/tires/tires.jsp?partnum=245WR7TA91XL&sidewall=Blackwall&tab=Specs&tireMake=Kumho&tireModel=Majesty+9+Solus+TA91",
+          "supports": "Tài liệu sản phẩm ghi silica-reinforced all-season compound, phân vùng gai trong/ngoài, bốn rãnh chu vi, high-angle/lateral notches, chamfered blocks, pitch/orientation, two-ply polyester casing và asymmetric steel belts reinforced by spirally-wound nylon. Đây là nguồn mô tả kỹ thuật của nhà bán lẻ, không thay cho bản vẽ chế tạo của nhà sản xuất."
+        },
+        {
+          "label": "Tire Rack — Testing Grand Touring All-Season Tires 2020",
+          "url": "https://www.tirerack.com/tires/tests/testDisplay.jsp?ttid=251",
+          "supports": "Bài thử so sánh của Tire Rack: TA91 225/50R17 98W trên BMW F36 430i Gran Coupe 2020; mô tả comfort/noise, dry lap, wet braking/lateral traction, understeer khi chạy mạnh và kết quả yếu hơn ở light snow/ice."
+        },
+        {
+          "label": "Tire Rack — The Unsung Heroes of the Daily Driver, 2024 Test 4 with Winter Update",
+          "url": "https://www.tirerack.com/tires/tests/testDisplay.jsp?ttid=330",
+          "supports": "Bài thử so sánh của Tire Rack: TA91 215/55R17 94V XL trên Toyota Camry 2025; nhận xét steering, dry emergency lane change, wet traction/braking, noise trên mặt đường thô và snow/ice."
+        },
+        {
+          "label": "Kumho Tire — 2023 Annual Report, brand portfolio",
+          "url": "https://www.kumhotire.com/fileViewer/pdf/1719964348760_2811983050257807492/attr/company/2023%20Annual%20Report%28EN%29.pdf#page=26",
+          "supports": "Nguồn công ty xác nhận Majesty Solus là nhóm sản phẩm comfort/premium và phân biệt tên TA91(EV) trong portfolio. Không dùng báo cáo này để chuyển công nghệ EV sang TA91 tiêu chuẩn."
+        }
+      ],
+      "cardHighlights": [
+        "Asymmetric zoning · silica compound",
+        "Sound Harmony · four circumferential grooves",
+        "TA91 standard ≠ TA91 EV"
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Phân vùng vệt tiếp xúc",
+          "title": "Asymmetric tread · outer/inner zoning",
+          "mechanism": "Tire Rack mô tả vùng vai ngoài có tỷ lệ khoảng rỗng thấp hơn và block cứng hơn để tăng độ ổn định ngang/cornering traction; vùng trong được định hướng cho wet traction và khả năng chống trượt nước. Kumho giới thiệu gai bất đối xứng cho khả năng xử lý và phanh trên bề mặt khô/ướt.",
+          "practicalMeaning": "Cấu trúc này phân công hai vùng gai theo ưu tiên khác nhau thay vì dùng cùng một hình học trên toàn mặt gai. Khi lắp, phải tuân theo ký hiệu INSIDE/OUTSIDE trên hông nếu có; không tự đảo chiều để đổi hướng rãnh."
+        },
+        {
+          "system": "Thoát nước và chống hydroplaning",
+          "title": "Four circumferential grooves · high-angle and lateral notches",
+          "mechanism": "Bốn rãnh chu vi tạo đường thoát nước dọc theo chu vi lốp; rãnh ngang và notch góc cao tạo nhánh đẩy nước ra khỏi footprint. Tread channels cùng sipe tạo thêm cạnh và đường dẫn khi gai đi qua vùng nước.",
+          "practicalMeaning": "Thiết kế hướng tới giảm nước bị giữ trong vệt tiếp xúc, nhưng khả năng chống hydroplaning vẫn suy giảm khi tốc độ tăng, nước sâu, gai mòn hoặc áp suất không đúng. Không dùng tên công nghệ để đặt ra ngưỡng tốc độ an toàn."
+        },
+        {
+          "system": "Hợp chất mặt gai",
+          "title": "Silica-reinforced touring compound",
+          "mechanism": "Tài liệu TA91 mô tả compound gia cường silica trong cấu hình all-season. Silica trong lốp thường được dùng để điều chỉnh cân bằng hysteresis/grip/rolling loss, nhưng nguồn sản phẩm không công bố tỷ lệ silica, loại silane coupling agent, polymer blend hay chỉ số tan delta riêng của TA91.",
+          "practicalMeaning": "Có thể ghi nhận hãng dùng compound gia cường silica; không thể suy ra phần trăm tiết kiệm nhiên liệu, quãng phanh hoặc tuổi thọ chỉ từ thông tin đó. Không sao chép thành phần compound từ một model Kumho khác."
+        },
+        {
+          "system": "Âm học gai lốp",
+          "title": "Sound Harmony · chamfered block edges · pitch/orientation",
+          "mechanism": "Kumho gọi giải pháp tiện nghi âm học trên TA91 tiêu chuẩn là Sound Harmony. Tài liệu kỹ thuật Tire Rack mô tả cạnh block vát và việc sắp xếp pitch/hướng block giúp hạn chế âm thanh do biến dạng khối gai và tương tác với mặt đường.",
+          "practicalMeaning": "Thiết kế gai có thể làm thay đổi phổ âm phát sinh tại vùng tiếp xúc, nhưng tiếng ồn cabin còn phụ thuộc nhựa đường, tốc độ, độ mòn, áp suất, kích thước, mâm, hệ thống treo và cách âm xe. Không quy đổi thành một mức dB cabin chung."
+        },
+        {
+          "system": "Khung lốp và đai thép",
+          "title": "Two-ply polyester casing · asymmetric steel belts · spiral-wound nylon",
+          "mechanism": "Tài liệu sản phẩm Tire Rack mô tả casing polyester hai lớp; hai đai thép bất đối xứng được gia cường bằng nylon quấn xoắn. Casing chịu tải và biến dạng tổng thể; belt package tăng độ ổn định vùng gai và kiểm soát biến dạng ở tốc độ cao.",
+          "practicalMeaning": "Đây là cấu hình kết cấu do nguồn bán lẻ ghi cho TA91 tiêu chuẩn, không phải bản vẽ ply turn-up, góc đai, độ căng nylon hoặc cấu tạo từng size. Không chuyển cấu trúc này sang TA91 EV hoặc các phiên bản OE nếu không có tài liệu riêng."
+        },
+        {
+          "system": "Sipe và khả năng bám trong điều kiện trơn",
+          "title": "Tread sipes · all-season compound",
+          "mechanism": "Tài liệu TA91 mô tả sipe trong mẫu gai kết hợp compound all-season để tạo thêm cạnh bám khi mặt đường trơn, bao gồm tuyết nhẹ và băng. Nguồn không đưa ra xác nhận 3PMSF cho toàn bộ dải kích cỡ.",
+          "practicalMeaning": "Không xem lốp touring all-season là lốp mùa đông chuyên dụng. Bài thử Tire Rack 2020 và 2024 đều cho thấy giới hạn rõ khi chuyển sang tuyết/băng; điều kiện mùa đông thực tế phải được đánh giá bằng marking và thử nghiệm đúng size."
+        }
+      ],
+      "useProfile": [
+        "Xe sedan/crossover/minivan cần một lốp touring thiên về êm, tiện nghi và phản hồi lái vừa phải.",
+        "Người dùng đường nhựa ở điều kiện nhiệt đới có thể quan tâm độ ồn và xử lý đường ướt; vẫn phải xem hiệu năng theo size, áp suất, tải và chất lượng mặt đường.",
+        "Dùng trong dải size/LI/SI và phiên bản được nhà sản xuất xe cho phép; không suy rộng test Bắc Mỹ sang điều kiện vận hành Việt Nam."
+      ],
+      "tradeoffsAndLimits": [
+        "Tire Rack 2020 test ghi nhận TA91 có comfort/noise nổi bật, rất gần nhóm đầu ở wet braking/skid-pad và có dry average lap nhanh nhất trong bốn lốp thử; tuy nhiên understeer xuất hiện khi lái mạnh và khả năng light-snow/ice yếu hơn mong muốn.",
+        "Tire Rack 2024 test cho kết quả thận trọng hơn: lái phản hồi tốt và xử lý emergency lane change trên khô tốt, nhưng lực bám ướt giảm so với nhiều đối thủ, braking/lateral traction chỉ trung bình, snow/ice yếu và tiếng ồn gai dễ nhận thấy trên mặt đường thô.",
+        "Hai bài thử do cùng đơn vị Tire Rack thực hiện, với hai nhóm đối thủ, xe, cỡ lốp và thời điểm khác nhau. Không coi đây là hai phòng thí nghiệm độc lập hoặc gộp thành điểm trung bình.",
+        "Kumho regional product page phân loại TA91 là premium touring all-season, trong khi một số thị trường/nhà bán lẻ có thể hiển thị summer touring. Phân loại mùa phải gắn đúng thị trường và marking; không khẳng định có 3PMSF khi không có nguồn xác nhận.",
+        "Không có công thức compound đầy đủ, tỷ lệ silica, góc đai thép, thông số ply turn-up, lực căng nylon hay dữ liệu mòn định lượng theo từng SKU trong nguồn đã truy cập."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng chuỗi TA91 tiêu chuẩn trên hông lốp, tránh nhầm với TA91 EV. K-Silent foam và các claim giảm lực cản lăn dành cho TA91 EV không được áp sang TA91 thường.",
+        "Kiểm tra size, load index, speed symbol, XL, tải đơn/kép và marking OE; tên model không đủ để xác nhận lắp vừa xe.",
+        "Lắp gai bất đối xứng đúng INSIDE/OUTSIDE nếu marking có yêu cầu; kiểm tra hướng dẫn lốp và quy trình lắp của nhà sản xuất.",
+        "Đặt áp suất nguội theo nhãn xe và tải thực tế; không lấy áp suất tối đa trên hông lốp làm áp suất vận hành.",
+        "Sau lắp kiểm tra cân bằng, độ đồng tâm, rung và mòn vai; nếu có kéo lái hoặc mòn bất thường phải kiểm tra alignment và hệ thống treo."
+      ],
+      "variantScope": "Chỉ áp dụng cho Kumho Majesty 9 Solus TA91 tiêu chuẩn (không có hậu tố EV). Không áp công nghệ K-Silent foam, EV structural reinforcement hoặc các tuyên bố rolling-resistance của Majesty 9 Solus TA91 EV. Không gộp với Solus TA51/TA51a, TA31 hoặc các dòng Majesty khác. Kết quả thử 225/50R17 98W (BMW F36 430i, 2020) và 215/55R17 94V XL (Toyota Camry, 2025) phải giữ riêng.",
+      "testEvidence": [
+        {
+          "evidenceType": "Thử nghiệm so sánh lốp do nhà bán lẻ chuyên ngành thực hiện",
+          "organization": "Tire Rack — Grand Touring All-Season Test 2020",
+          "year": 2020,
+          "dimension": "225/50R17 98W",
+          "vehicle": "2020 BMW F36 430i Gran Coupe",
+          "setup": "Bài thử bốn lốp Grand Touring All-Season, dùng lốp mới/full tread depth trên mâm 17×7.5. Có vòng chạy đường phố 6 mile, đường thử khô/ướt, skid pad, bài thử tuyết nhẹ và băng.",
+          "findings": [
+            "Tire Rack nhận xét TA91 có mức refinement/comfort cao hơn các mẫu còn lại trong nhóm; noise comfort dẫn đầu trên mặt đường trơn và ngang nhóm trên mặt đường thô.",
+            "Trong thử nghiệm khô, TA91 đạt average lap nhanh nhất nhóm bốn sản phẩm và cảm giác lái được mô tả là linh hoạt, cân bằng.",
+            "Trong thử nghiệm ướt, TA91 đứng rất gần nhóm dẫn đầu về braking và skid-pad; khi chạy quyết liệt, understeer trở thành điểm hạn chế.",
+            "Khả năng tăng tốc/phanh trên tuyết nhẹ và hiệu năng trên băng kém hơn các đối thủ trong nhóm thử."
+          ],
+          "limitations": "Bài thử so sánh của Tire Rack, không phải phép thử được thực hiện bởi ADAC/TÜV/DEKRA. Chỉ áp dụng cho 225/50R17 98W trên BMW F36 430i và nhóm bốn lốp năm 2020; không phải kết quả mọi kích thước TA91.",
+          "sourceLabel": "Tire Rack — Testing Grand Touring All-Season Tires 2020",
+          "sourceUrl": "https://www.tirerack.com/tires/tests/testDisplay.jsp?ttid=251"
+        },
+        {
+          "evidenceType": "Thử nghiệm so sánh lốp do nhà bán lẻ chuyên ngành thực hiện",
+          "organization": "Tire Rack — The Unsung Heroes of the Daily Driver, 2024 Test 4",
+          "year": 2024,
+          "dimension": "215/55R17 94V XL",
+          "vehicle": "2025 Toyota Camry FWD",
+          "setup": "Bài thử nhóm Grand Touring All-Season trên Toyota Camry 2025, gồm road ride, dry/wet track, emergency lane change, snow và ice; bài được cập nhật với winter test.",
+          "findings": [
+            "TA91 được nhận xét có tay lái chắc và phản hồi tốt; khả năng xử lý bài emergency lane change trên đường khô nằm trong nhóm mạnh.",
+            "Trên đường ướt, Tire Rack ghi nhận lực bám giảm đáng kể so với nhiều đối thủ; phanh và lateral traction ở mức trung bình, understeer rõ khi slalom.",
+            "Trong tuyết, biên độ bám thấp và khả năng sửa sai giữa cua kém; bài thử ghi nhận TA91 là một trong những mẫu yếu nhất của nhóm ở snow/ice.",
+            "Trên mặt đường thô, người thử ghi nhận tiếng growl của gai và độ êm kém hơn nhóm dẫn đầu."
+          ],
+          "limitations": "Bài thử so sánh của Tire Rack, không phải phép thử độc lập bởi phòng thử nghiệm được công nhận. Chỉ áp dụng cho 215/55R17 94V XL trên Toyota Camry 2025 và nhóm đối thủ trong bài thử 2024; không so sánh trực tiếp điểm số với bài 2020.",
+          "sourceLabel": "Tire Rack — The Unsung Heroes of the Daily Driver, 2024 Test 4 with Winter Update",
+          "sourceUrl": "https://www.tirerack.com/tires/tests/testDisplay.jsp?ttid=330"
+        }
+      ]
+    },
+    {
       "brandId": "michelin",
       "tokens": [
         "PRIMACY 3"
@@ -4744,8 +4894,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 32,
-    "researchBatch": "Model-level research batches 1–11",
-    "note": "Added a deep Michelin Primacy 5 dossier with EverTread, EverGrip, Silent Rib Gen-3 and MaxTouch mechanisms. Independent ADAC 2026 (225/50 R17) and UTAC/Aftonbladet 2025 (225/45 R17) evidence are kept separate; manufacturer-commissioned DEKRA/TÜV tests retain their exact size/vehicle scope and are not treated as universal performance guarantees."
+    "expandedModelProfiles": 33,
+    "researchBatch": "Model-level research batches 1–12",
+    "note": "Added standard Kumho Majesty 9 Solus TA91 as a distinct non-EV dossier, separate from TA91 EV. Five R2 records are eligible for exact TA91 matching. Technical mechanisms use Kumho product information plus retailer technical construction descriptions; Tire Rack 2020 (225/50R17 BMW 430i) and 2024 (215/55R17 Toyota Camry) comparative tests remain separate and are not presented as independent laboratory results."
   }
 }
