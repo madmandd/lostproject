@@ -5898,6 +5898,80 @@
         "Không suy ra các tính năng chống mòn, wet braking định lượng hoặc độ ồn cabin khi nguồn không công bố."
       ],
       "variantScope": "Chỉ áp dụng cho tên/pattern A349 trong size 215/60R17. R2 không ghi rõ mã OE A349A hoặc xe gốc."
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "GEOLANDAR G94B"
+      ],
+      "exactTireSizes": [
+        "265/60R18"
+      ],
+      "title": "Yokohama GEOLANDAR G94 · 265/60R18 110H",
+      "badge": "GEOLANDAR G94 · ALL-TERRAIN SUV",
+      "summary": "Yokohama xác nhận Geolandar G94 là lốp all-terrain cho SUV/pickup, cân bằng độ bền, hiệu quả nhiên liệu, sự thoải mái, an toàn và khả năng vận hành trên nhiều loại mặt đường. Cấu hình 265/60R18 110H được hãng liệt kê cho Mitsubishi Pajero Sport/Triton.",
+      "points": [
+        "Hãng mô tả cấu trúc gai và profile được điều chỉnh để cân bằng độ bền trong điều kiện địa hình khắc nghiệt với giảm tiếng ồn ngoài xe.",
+        "Yokohama nêu mục tiêu giảm lực cản lăn và cải thiện độ ổn định lái.",
+        "Ở thông cáo G94 cho Triton, hãng cho biết độ cứng phần belt được tăng cường nhằm đáp ứng điều kiện vận hành khắc nghiệt của pickup.",
+        "Danh mục OE toàn cầu liệt kê G94AV/G94BV tại 265/60R18 110H; hồ sơ R2 ghi mã rút gọn G94B nên không khẳng định đây chính xác là suffix AV hay BV."
+      ],
+      "evidenceNote": "Hồ sơ R2 YOKR6675 ghi GEOLANDAR G94B 265/60R18 110H. Yokohama xác nhận GEOLANDAR G94 ở đúng size/service 265/60R18 110H cho Pajero Sport và Triton; danh mục OE ghi các pattern suffix G94AV/G94BV. Do R2 không lưu suffix đầy đủ, hồ sơ này chỉ trình bày công nghệ chung của dòng G94 ở đúng kích thước, không tuyên bố một mã OE/vehicle-specific tune cụ thể. Không áp cho G94B ở size khác hoặc cho GEOLANDAR G018/G056/G058.",
+      "sources": [
+        {
+          "label": "Yokohama Rubber — GEOLANDAR G94 OE for Mitsubishi Pajero Sport, 265/60R18 110H",
+          "url": "https://www.y-yokohama.com/release/?id=4321&lang=en",
+          "supports": "Nguồn nhà sản xuất xác nhận model G94, ứng dụng Pajero Sport, size 265/60R18 110H và các mục tiêu durability, lower exterior noise, lower rolling resistance, steering stability."
+        },
+        {
+          "label": "Yokohama Rubber — GEOLANDAR G94 OE for Mitsubishi Triton, 265/60R18 110H",
+          "url": "https://www.y-yokohama.com/release/?id=4245&lang=en&sp=160",
+          "supports": "Nguồn nhà sản xuất xác nhận GEOLANDAR G94 ở 265/60R18 110H và việc tăng rigidity phần belt cho pickup."
+        },
+        {
+          "label": "Yokohama Global — 2026 Original Equipment catalogue, G94AV/G94BV at 265/60R18 110H",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/oe/",
+          "supports": "Đối chiếu pattern suffix G94AV/G94BV với size/service; không xác định bản rút gọn G94B của R2 thuộc suffix nào."
+        }
+      ],
+      "cardHighlights": [
+        "All-terrain durability",
+        "Reinforced belt rigidity · stability"
+      ],
+      "designIntent": "All-terrain SUV/pickup tire, cân bằng độ bền trên nhiều bề mặt, sự thoải mái, hiệu quả lăn và độ ổn định theo định vị của Yokohama.",
+      "engineeringBreakdown": [
+        {
+          "system": "Kết cấu đai",
+          "title": "Increased belt-section rigidity",
+          "mechanism": "Yokohama cho biết cấu hình G94 cho Triton được tăng cường độ cứng vùng belt để chịu điều kiện vận hành khắc nghiệt của pickup.",
+          "practicalMeaning": "Nguồn không nêu số lớp belt, vật liệu cord hay độ dày; không được tự gán cấu trúc chi tiết."
+        },
+        {
+          "system": "Độ bền và NVH",
+          "title": "Tread/profile tuning",
+          "mechanism": "Yokohama mô tả gai và profile được điều chỉnh để duy trì durability trong môi trường khắc nghiệt đồng thời giảm tiếng ồn ngoài xe.",
+          "practicalMeaning": "Đây là định hướng hãng công bố; không có số dB hoặc phép thử đối đầu trong nguồn đã rà soát."
+        },
+        {
+          "system": "Hiệu quả lăn và điều khiển",
+          "title": "Low rolling resistance · steering stability",
+          "mechanism": "Hãng nêu mục tiêu giảm lực cản lăn và duy trì ổn định lái trong cấu hình G94 dành cho SUV/pickup.",
+          "practicalMeaning": "Không có giá trị RR cụ thể hoặc thử nghiệm độc lập cùng size 265/60R18 110H trong nguồn được dùng."
+        }
+      ],
+      "useProfile": [
+        "SUV/pickup có phê duyệt đúng size 265/60R18 110H.",
+        "Người dùng cần một lốp all-terrain đa dụng, không nên coi profile này là đánh giá off-road chuyên sâu."
+      ],
+      "tradeoffsAndLimits": [
+        "Thông số và đặc tính nêu ở đây là mô tả nhà sản xuất; chưa có bài test độc lập cùng size/xe để xác nhận mức hiệu suất.",
+        "R2 ghi G94B, còn danh mục OE công bố G94AV/G94BV. Không thể xác định hậu tố OE cụ thể chỉ từ chuỗi mã ngắn."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng size 265/60R18 110H, marking M+S nếu có trên hông, và phê duyệt OEM của xe.",
+        "Không suy ra 3PMSF từ M+S hoặc tên all-terrain."
+      ],
+      "variantScope": "Chỉ áp dụng cho record R2 GEOLANDAR G94B 265/60R18 110H (YOKR6675) ở cấp dòng G94. Không gán cho G94B ở 225/65R17 hoặc các pattern G94AV/G94BV của xe khác nếu chưa xác minh suffix."
     }
   ],
   "ratingReferences": [
@@ -5924,8 +5998,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 45,
-    "researchBatch": "Model-level research batches 1–20",
-    "note": "Expanded with official size/pattern-scoped profiles for Bridgestone Ecopia EP850 (225/55R18 98V), Michelin Latitude Tour HP (255/50R19 107H ZP DT), Michelin Pilot Sport EV Acoustic (255/45R20 105W), Michelin Primacy 4 MO (245/40R18 97Y), Yokohama GEOLANDAR A/T G31 pattern G31A (265/65R18 114V), and Yokohama ASPEC A349 (215/60R17 96H). Added a narrowly scoped official Michelin catalog alias for the R2 short name 'Pilot 4 SUV' at 285/50R20 116W. Exact matcher is to be recalculated against current R2 during CI/audit. Identical size alone is not enough when OE variant indicators conflict; Yokohama AE50/V107E remain unresolved where official OE sources indicate XL but current R2 flags do not. Do not transfer SilentFoam, Acoustic, ZP, MO, or run-flat technology to variants without exact product evidence."
+    "expandedModelProfiles": 46,
+    "researchBatch": "Model-level research batches 1–21",
+    "note": "Expanded source-backed profiles to 94 model/family records with 40 deep engineering dossiers. New G94 profile is size-gated to R2 GEOLANDAR G94B 265/60R18 110H only; Yokohama's official OE sources confirm family G94 at this size and list suffixes G94AV/G94BV, while R2's shortened G94B does not identify which OE suffix. No broad alias is made for G94B at other sizes. Profile-matching coverage against live R2 will be recomputed in CI; missing model, variant, LI/SI, XL, Acoustic and OE suffix discrepancies remain unresolved rather than inferred."
   }
 }
