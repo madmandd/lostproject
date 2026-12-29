@@ -1563,36 +1563,134 @@
       ],
       "title": "Công nghệ Bridgestone Alenza 001 / AL01",
       "badge": "ALENZA AL01 · LUXURY SUV",
-      "summary": "Bridgestone Việt Nam xác nhận pattern AL01 thuộc dòng Alenza; trang sản phẩm Alenza 001 công bố các thiết kế gai nhằm tăng tiếp xúc, phanh, handling và comfort trên SUV.",
+      "summary": "Bridgestone Việt Nam xác nhận AL01 thuộc dòng Alenza. Tài liệu hãng mô tả MRB, chamfered edges và rãnh 3D chữ M; Bridgestone Australia bổ sung cấu trúc 4 rãnh vòng, gai bất đối xứng, Nano Pro-Tech và Extra Load. Dữ liệu hình học/XL/TL dưới đây chỉ áp dụng cho SKU đã xác minh.",
       "points": [
-        "Multi-Round Block (MRB) tối ưu các cạnh bo tròn trên sống gai để tăng áp suất tiếp xúc, phản hồi lái và độ bám đường ướt.",
-        "Chamfered edges hạn chế khối gai cong gập khi phanh, giúp duy trì diện tích tiếp xúc trên đường khô và ướt.",
-        "M-shaped 3D grooves và compound mới được hãng mô tả giúp giảm chuyển động mặt gai và hạn chế mòn không đều.",
-        "Trang Bridgestone Australia mô tả thêm bốn rãnh vòng, tread bất đối xứng multi-round block, compound Nano Pro-Tech và sequencing giảm tiếng ồn."
+        "Multi-Round Block (MRB): các cạnh bo tròn trên sống gai được Bridgestone mô tả là làm tăng áp suất tiếp xúc, hỗ trợ phản hồi lái, ổn định, bám ướt và phanh.",
+        "Chamfered edges: vát cạnh hạn chế khối gai bị gập khi phanh, giúp duy trì diện tích tiếp xúc; hãng mô tả lợi ích cho phanh khô và ướt.",
+        "M-shaped 3D grooves: thiết kế rãnh 3D chữ M kết hợp hợp chất mới nhằm hạn chế chuyển động mặt gai và mòn không đều. Hãng công bố mức tăng độ bền đến 11% so với các dòng SUV Bridgestone khác; đây là tuyên bố so sánh của hãng, không phải kết quả độc lập cho mọi size.",
+        "4 circumferential grooves và chamfering blocks: Bridgestone Australia liên hệ thiết kế này với hiệu năng phanh/độ an toàn trên đường khô và ướt; không có dữ liệu khoảng cách phanh riêng cho SKU BST000188.",
+        "Nano Pro-Tech compound: hãng mô tả khả năng chịu nhiệt và chống mài mòn để giảm hao mòn, hỗ trợ tuổi thọ. Công thức, tỷ lệ silica/polymer và thông số compound không được công bố trong nguồn sản phẩm.",
+        "Asymmetric tread với multi-round block design: hướng tới sự thoải mái và độ chính xác đánh lái. Đây là gai bất đối xứng, không có chiều quay bắt buộc; lắp theo ký hiệu INSIDE/OUTSIDE trên hông."
       ],
       "evidenceNote": "Bridgestone Việt Nam liệt kê mã gai AL01 thuộc dòng Alenza trong danh mục sản phẩm; trang sản phẩm Việt Nam mô tả Alenza 001, và trang khu vực chính thức của Bridgestone gọi pattern là AL01. Công nghệ được trình bày theo dòng Alenza 001/AL01, không áp sang AL01+ nếu không có xác nhận biến thể.",
       "sources": [
         {
-          "label": "Bridgestone Việt Nam — ALENZA 001, MRB, chamfered edges and M-shaped 3D grooves",
-          "url": "https://www.bridgestone.com.vn/vi/tire/alenza-001"
+          "label": "Bridgestone Việt Nam — Alenza 001: MRB, chamfered edges, M-shaped 3D grooves",
+          "url": "https://www.bridgestone.com.vn/vi/tire/alenza-001",
+          "supports": "Cơ chế MRB, vát cạnh, rãnh M 3D; hãng nêu rõ trang hiệu suất là hướng dẫn so sánh theo công nghệ, không phải dữ liệu thử nghiệm."
         },
         {
-          "label": "Bridgestone Việt Nam — product code/pattern AL01 mapped to Alenza",
-          "url": "https://www.bridgestone.com.vn/content/dam/bridgestone/consumer/bst/PDF/danh-sach-san-pham-khoi-loc-khai-xuan-q1-2026.pdf"
+          "label": "Bridgestone Việt Nam — danh mục sản phẩm Q1 2026: 255/50R20-AL01-JP-T, 109V, AL01 / Alenza",
+          "url": "https://www.bridgestone.com.vn/content/dam/bridgestone/consumer/bst/PDF/danh-sach-san-pham-khoi-loc-khai-xuan-q1-2026.pdf",
+          "supports": "Đối chiếu kích thước, service description, pattern AL01, dòng Alenza và mã danh mục JP."
         },
         {
-          "label": "Bridgestone Lebanon — ALENZA AL01 exact product pattern",
-          "url": "https://www.bridgestonelb.com/bridgestone-product/Details/286/al01"
+          "label": "Bridgestone Japan — ALENZA 001 255/50R20 109V XL, code PSR14928",
+          "url": "https://tire-onlinestore.bridgestone.co.jp/product/PSR14928.html",
+          "supports": "Nguồn chính xác theo size/service: XL, Tubeless, Rim Guard, OD 764 mm, section width 260 mm, standard rim 8 inch, asymmetric non-directional tread, Japanese rolling-resistance/wet-grip labels."
         },
         {
-          "label": "Bridgestone Australia — Alenza 001 compound and asymmetric tread",
-          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/alenza/001"
+          "label": "Bridgestone Australia — Alenza 001 255/50R20 109V",
+          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/alenza/001/11004054",
+          "supports": "Đối chiếu size/service, XL, TL, OD 764 mm, bốn rãnh vòng, Nano Pro-Tech, asymmetric multi-round block."
         }
       ],
       "cardHighlights": [
         "Multi-Round Block · MRB",
         "M-shaped 3D grooves · chamfered edges"
-      ]
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "TREAD BLOCK / CONTACT",
+          "title": "Multi-Round Block (MRB)",
+          "mechanism": "Bridgestone mô tả việc tối ưu các cạnh bo tròn trên sống khối gai để tăng áp suất tiếp xúc tại vùng thiết kế. Đây là mô tả thiết kế của hãng; không có bản đồ áp suất tiếp xúc hay số liệu độc lập cho SKU này.",
+          "practicalMeaning": "Mục tiêu là giữ tiếp xúc và phản hồi lái ổn định hơn khi chịu lực ngang/dọc. Không diễn giải thành bảo đảm bám đường trên mọi mặt đường."
+        },
+        {
+          "system": "BRAKING / BLOCK STABILITY",
+          "title": "Chamfered edges",
+          "mechanism": "Cạnh khối gai được vát để hạn chế mép gai gập vào trong khi phanh, giúp duy trì vùng tiếp xúc hữu hiệu theo mô tả Bridgestone Việt Nam.",
+          "practicalMeaning": "Hãng liên hệ thiết kế với hiệu năng phanh khô và ướt. Không có khoảng cách phanh theo mét hoặc phép thử độc lập cho cỡ 255/50R20 trong nguồn đã xem."
+        },
+        {
+          "system": "TREAD RIGIDITY / WEAR",
+          "title": "M-shaped 3D grooves",
+          "mechanism": "Rãnh 3D hình chữ M kết hợp hợp chất mới được hãng mô tả là giảm chuyển động tương đối của mặt gai, qua đó hạn chế mòn không đều.",
+          "practicalMeaning": "Giữ ổn định khối gai là mục tiêu thiết kế; không suy ra tuổi thọ cụ thể nếu thiếu điều kiện sử dụng và kết quả thử cho đúng size."
+        },
+        {
+          "system": "COMPOUND / THERMAL & ABRASION",
+          "title": "Nano Pro-Tech compound",
+          "mechanism": "Trang Bridgestone Australia mô tả compound Nano Pro-Tech có khả năng chịu nhiệt và chống mài mòn, nhằm giảm hao mòn và hỗ trợ tuổi thọ. Công thức hóa học, tỷ lệ silica và quy trình phối trộn không được công bố.",
+          "practicalMeaning": "Không gán phần trăm silica, loại polymer hoặc nhiệt độ vận hành cụ thể khi nhà sản xuất không cung cấp."
+        },
+        {
+          "system": "WET / DRAINAGE & TREAD LAYOUT",
+          "title": "Four circumferential grooves",
+          "mechanism": "Bridgestone Australia liệt kê bốn rãnh vòng và liên hệ cấu hình này với an toàn/phanh trên đường khô và ướt. Nguồn không cung cấp tiết diện rãnh hoặc lưu lượng thoát nước cho SKU.",
+          "practicalMeaning": "Có thể mô tả đây là đặc điểm cấu trúc gai; không đưa ra ngưỡng tốc độ chống hydroplaning hay hiệu suất định lượng."
+        },
+        {
+          "system": "TREAD ARCHITECTURE / STEERING & COMFORT",
+          "title": "Asymmetric, non-directional tread",
+          "mechanism": "Hãng xác nhận gai bất đối xứng và không quy định chiều quay; hông lốp có ký hiệu INSIDE/OUTSIDE. Multi-round block được hãng liên hệ với comfort và steering performance.",
+          "practicalMeaning": "Lắp đúng mặt trong/ngoài là bắt buộc theo marking; không xoay ngẫu nhiên theo chiều quay như lốp directional."
+        }
+      ],
+      "designIntent": "Lốp mùa hè cho SUV hạng sang, định hướng cân bằng phanh/bám khô-ướt, độ êm, độ bền gai và phản hồi lái. Đây là định vị thiết kế của Bridgestone, không phải xếp hạng độc lập.",
+      "segment": "Premium SUV / Summer touring-performance",
+      "tradeoffsAndLimits": [
+        "Nguồn hãng không công bố tỷ lệ compound, cấu trúc carcass/belt, số lớp bố vật lý hoặc thông số nhiệt riêng cho SKU này.",
+        "Tuyên bố tăng độ bền đến 11% trên trang Bridgestone Việt Nam là so sánh của nhà sản xuất; không coi là quãng đường bảo hành hoặc kết quả áp dụng cho mọi size.",
+        "Nhãn rolling resistance A và wet grip a trên trang Nhật là nhãn thị trường Nhật của đúng mã sản phẩm; không tự chuyển thành nhãn EU hoặc nhãn Việt Nam.",
+        "Thông số đường kính 764 mm và bề rộng 260 mm là thông số catalogue của nhà sản xuất; khác với phép tính hình học danh nghĩa từ 255/50R20."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu 255/50R20 và service description 109V XL với placard/owner manual của đúng đời xe; 109 tương ứng 1.030 kg/lốp theo bảng LI, nhưng không phải tải xe/ tải trục cho phép.",
+        "Xác nhận vành đo chuẩn 8 inch theo catalogue; không dùng con số này để kết luận mọi vành 20 inch đều tương thích.",
+        "Gai bất đối xứng, không directional: lắp theo INSIDE/OUTSIDE, không tự đặt chiều quay.",
+        "XL cần áp suất theo bảng tải–áp suất của nhà sản xuất và yêu cầu OEM; không bơm theo áp suất tối đa ghi trên hông lốp.",
+        "Kiểm tra DOT/date code, tình trạng lưu kho, hư hỏng, độ sâu gai và dấu hiệu sửa chữa trên chiếc lốp thực tế; nguồn catalogue không xác nhận tình trạng một chiếc hàng tồn."
+      ],
+      "variantScope": "Profile AL01/Alenza 001 chỉ áp dụng khi R2 identity có Bridgestone + AL01/Alenza 001. Dữ liệu hình học và đặc tính SKU dưới đây chỉ được gắn cho BST000188 khi đồng thời khớp 255/50R20 và 109V; không áp sang AL01+ hoặc biến thể Run-flat/OE khác.",
+      "verifiedSkus": {
+        "BST000188": {
+          "productName": "ALENZA 001",
+          "size": "255/50R20",
+          "serviceDescription": "109V XL",
+          "xl": true,
+          "tubeless": true,
+          "rimGuard": true,
+          "asymmetricTread": true,
+          "nonDirectional": true,
+          "overallDiameterMm": 764,
+          "sectionWidthMm": 260,
+          "standardRimWidthIn": 8,
+          "wetGripLabel": "a",
+          "rollingResistanceLabel": "A",
+          "lowExternalNoise": true,
+          "lowFuelConsumption": true,
+          "ecoProducts": true,
+          "manufacturerProductCode": "PSR14928",
+          "vnCatalogueCode": "255/50R20-AL01-JP-T",
+          "marketSuffix": "JP",
+          "scope": "Chỉ áp dụng cho SKU BST000188 khi R2 record đồng thời khớp Bridgestone, AL01, 255/50R20 và 109V. Suffix JP trong danh mục là mã phân loại nguồn; Bridgestone Nhật lưu ý không thể chỉ định quốc gia/vùng sản xuất của từng chiếc.",
+          "sources": [
+            {
+              "label": "Bridgestone Japan — exact SKU size/service and technical specification",
+              "url": "https://tire-onlinestore.bridgestone.co.jp/product/PSR14928.html"
+            },
+            {
+              "label": "Bridgestone Australia — 255/50R20 109V, OD 764 mm, TL",
+              "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/alenza/001/11004054"
+            },
+            {
+              "label": "Bridgestone Vietnam — Q1 2026 AL01 product list",
+              "url": "https://www.bridgestone.com.vn/content/dam/bridgestone/consumer/bst/PDF/danh-sach-san-pham-khoi-loc-khai-xuan-q1-2026.pdf"
+            }
+          ]
+        }
+      }
     },
     {
       "brandId": "michelin",
