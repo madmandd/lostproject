@@ -148,3 +148,15 @@ The four source images are distinct from one another and from earlier Knowledge 
 - PR #22 merged as `88d17692332977317ed90102002fa690471f5039`; optimized image assets and generated collage/social files were committed by asset-sync as `67f9f49a4681823500811bc94f71ef618923945c`.
 - PR CI [51843472586](https://github.com/madmandd/lostproject/actions/runs/51843472586), main CI [51843619489](https://github.com/madmandd/lostproject/actions/runs/51843619489), image-sync build/verify [51843619458](https://github.com/madmandd/lostproject/actions/runs/51843619458), combined LOSTPROJECT/TIRE HUB deployment [51843619472](https://github.com/madmandd/lostproject/actions/runs/51843619472), and final GitHub Pages deployment on the image-backed main SHA [51843708146](https://github.com/madmandd/lostproject/actions/runs/51843708146) all completed successfully.
 - The new article has one unique local cover, three different source photographs in its 1600×900 WebP body collage and a dedicated 1200×630 social JPEG. All six outputs are present in the main Git tree.
+
+
+## Tire manufacturing Knowledge article — 29 December 2026
+
+| Local asset | Purpose | Photographer | Source page |
+|---|---|---|---|
+| \`tires/tire-manufacturing-cover.webp\` | Unique cover: tires on a storage shelf in an industrial setting | AFINIS Group | https://unsplash.com/photos/a-bunch-of-tires-are-stacked-on-a-shelf-IN0uI_T0vMs |
+| \`knowledge/photography/tire-manufacturing-factory.webp\` | In-body tile: generic industrial machinery | xing bowen | https://unsplash.com/photos/industrial-machinery-in-a-large-factory-setting-mMgC9U15XR0 |
+| \`knowledge/photography/tire-manufacturing-operator.webp\` | In-body tile: worker operating industrial machinery | AFINIS Group | https://unsplash.com/photos/a-man-operating-a-machine-in-a-factory-IiTDwzVT5Sc |
+| \`knowledge/photography/tire-manufacturing-inspection.webp\` | In-body tile: generic industrial machine operation | Donald Wu | https://unsplash.com/photos/person-working-on-large-industrial-machine-CvXTmQC4NB4 |
+
+The four photographs are separate from each other and from all previously mapped Knowledge assets. The article cover is not reused in the in-body collage. The three tiles are documentary industrial context only: they are not represented as a verified tyre factory, a specific brand's production line, an X-ray inspection unit or evidence of a named model's process. The source manifest records author, source page and original Unsplash CDN URL; all image files are downloaded as local WebP by the asset-sync, CI and Pages workflows. The existing collage/social generator creates the article-specific 1600 × 900 body collage and 1200 × 630 JPEG social preview.
