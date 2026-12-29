@@ -171,6 +171,16 @@ type TireTechnologyDetails = {
   fitmentChecks?: string[];
   variantScope?: string;
   sources?: Array<{ label: string; url: string; supports?: string }>;
+  verifiedSkus?: Record<string, {
+    productName?: string; size?: string; serviceDescription?: string;
+    xl?: boolean; tubeless?: boolean; rimGuard?: boolean;
+    asymmetricTread?: boolean; nonDirectional?: boolean;
+    overallDiameterMm?: number; sectionWidthMm?: number; standardRimWidthIn?: number;
+    wetGripLabel?: string; rollingResistanceLabel?: string;
+    lowExternalNoise?: boolean; lowFuelConsumption?: boolean; ecoProducts?: boolean;
+    manufacturerProductCode?: string; vnCatalogueCode?: string; marketSuffix?: string;
+    scope?: string; sources?: Array<{ label: string; url: string }>;
+  }>;
   testEvidence?: Array<{
     evidenceType: string;
     organization: string;
@@ -185,9 +195,9 @@ type TireTechnologyDetails = {
   }>;
 };
 const technologyDetails = technologyProfile as unknown as TireTechnologyDetails | undefined;
-const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as Record<string, { tubeless?: boolean }>;
-const verifiedSkuFacts = verifiedSkuFactsBySku[String(product.sku || '').toUpperCase()] ?? {};
-const tubelessSkuVerified = verifiedSkuFacts.tubeless === true;
+const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as NonNullable<TireTechnologyDetails['verifiedSkus']>;
+const verifiedSkuFacts = verifiedSkuFactsBySku[String(product.sku || '').trim().toUpperCase()];
+const tubelessSkuVerified = verifiedSkuFacts?.tubeless === true;
 const tubelessStatusLabel = tubelessSkuVerified
   ? (product.tubeless === false ? 'Đã xác minh theo SKU; cờ R2 trái chiều' : 'Đã xác minh theo SKU')
   : product.tubeless === true
@@ -224,6 +234,14 @@ const jsonLd = {
     { '@type': 'PropertyValue', name: 'Cờ Tubeless trong hồ sơ nguồn R2', value: product.tubeless === true ? 'Có ghi nhận' : product.tubeless === false ? 'Không thấy cờ trong bản ghi' : undefined },
     { '@type': 'PropertyValue', name: 'Tubeless được xác minh theo SKU', value: tubelessSkuVerified ? 'Có' : undefined },
     { '@type': 'PropertyValue', name: 'Ply Rating theo hồ sơ nguồn', value: product.ply_rating ?? undefined },
+    { '@type': 'PropertyValue', name: 'XL xác minh theo đúng SKU', value: verifiedSkuFacts?.xl === true ? 'XL / Extra Load' : undefined },
+    { '@type': 'PropertyValue', name: 'Tubeless xác minh theo đúng SKU', value: verifiedSkuFacts?.tubeless === true ? 'Tubeless' : undefined },
+    { '@type': 'PropertyValue', name: 'Rim Guard xác minh theo đúng SKU', value: verifiedSkuFacts?.rimGuard === true ? 'Có' : undefined },
+    { '@type': 'PropertyValue', name: 'Đường kính ngoài theo catalogue hãng', value: verifiedSkuFacts?.overallDiameterMm ? verifiedSkuFacts.overallDiameterMm + ' mm' : undefined },
+    { '@type': 'PropertyValue', name: 'Bề rộng theo catalogue hãng', value: verifiedSkuFacts?.sectionWidthMm ? verifiedSkuFacts.sectionWidthMm + ' mm' : undefined },
+    { '@type': 'PropertyValue', name: 'Vành đo chuẩn theo catalogue hãng', value: verifiedSkuFacts?.standardRimWidthIn ? verifiedSkuFacts.standardRimWidthIn + ' inch' : undefined },
+    { '@type': 'PropertyValue', name: 'Mã sản phẩm nhà sản xuất', value: verifiedSkuFacts?.manufacturerProductCode || undefined },
+    { '@type': 'PropertyValue', name: 'Mã danh mục Bridgestone Việt Nam', value: verifiedSkuFacts?.vnCatalogueCode || undefined },
     { '@type': 'PropertyValue', name: 'Mã SKU', value: product.sku || undefined },
     { '@type': 'PropertyValue', name: 'Công nghệ model', value: technologyProfile?.summary },
   ].filter((property) => property.value !== undefined && property.value !== null && property.value !== ''),
@@ -256,6 +274,14 @@ const jsonLd = {
         <strong>{product.sku || product.id}</strong>
         {product.review_required && <em>CẦN RÀ SOÁT DỮ LIỆU</em>}
       </div>
+    </div>
+
+    <div class="ts-share-actions" aria-label="Chia sẻ sản phẩm">
+      <a class="ts-share-facebook" href={'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(canonical)} target="_blank" rel="noopener noreferrer" aria-label="Chia sẻ sản phẩm này lên Facebook">
+        <span aria-hidden="true">f</span> Chia sẻ Facebook ↗
+      </a>
+      <button class="ts-share-copy" type="button" data-copy-target="ts-share-canonical">Sao chép liên kết</button>
+      <span class="ts-share-url" id="ts-share-canonical">{canonical}</span>
     </div>
 
     <div class="ts-detail-layout">
@@ -367,6 +393,33 @@ const jsonLd = {
           <p>{speedSymbolStatus === 'valid' ? 'Cấp tốc độ là phân loại khả năng làm việc của lốp theo điều kiện quy định, không phải tốc độ lái xe được khuyến nghị. Quan hệ giữa tải và tốc độ có thể yêu cầu giảm tải ở dải tốc độ cao; phải tra tài liệu áp dụng cho đúng loại lốp.' : speedSymbolStatus === 'missing' ? 'Hồ sơ nguồn chưa có ký hiệu tốc độ. Không suy ra SI từ kích thước hoặc tên model.' : 'Ký hiệu tốc độ trong hồ sơ không nằm trong bảng quy đổi đã xác thực. Cần kiểm tra marking và tài liệu của đúng model trước khi sử dụng.'}</p>
         </article>
       </div>
+      {verifiedSkuFacts && (
+        <section class="ts-sku-verification" data-sku-verification={product.sku} aria-labelledby="ts-sku-verification-title">
+          <header>
+            <p class="eyebrow">MANUFACTURER DATA / SKU VERIFIED</p>
+            <h3 id="ts-sku-verification-title">Thông số xác minh theo đúng mã sản phẩm</h3>
+            <p>{verifiedSkuFacts.productName || product.name} · {verifiedSkuFacts.size || product.tire_size} · {verifiedSkuFacts.serviceDescription || loadSpeed}</p>
+          </header>
+          <div class="ts-sku-verification-grid">
+            <article><span>XL / EXTRA LOAD</span><strong>{verifiedSkuFacts.xl ? 'Có · xác nhận hãng' : 'Chưa xác minh'}</strong>{product.xl === false && <small class="is-conflict">Cờ R2 ghi Không — cần rà soát, không ghi đè dữ liệu nguồn.</small>}</article>
+            <article><span>TUBELESS</span><strong>{verifiedSkuFacts.tubeless ? 'Tubeless · xác nhận hãng' : 'Chưa xác minh'}</strong></article>
+            <article><span>RIM GUARD</span><strong>{verifiedSkuFacts.rimGuard ? 'Có' : 'Chưa xác minh'}</strong></article>
+            <article><span>GAI LỐP</span><strong>{verifiedSkuFacts.asymmetricTread ? 'Bất đối xứng' : 'Chưa xác minh'}{verifiedSkuFacts.nonDirectional ? ' · không directional' : ''}</strong><small>Lắp theo INSIDE / OUTSIDE; không tự đặt chiều quay.</small></article>
+            <article><span>ĐƯỜNG KÍNH NGOÀI THEO HÃNG</span><strong>{verifiedSkuFacts.overallDiameterMm ? verifiedSkuFacts.overallDiameterMm + ' mm' : 'Chưa xác minh'}</strong><small>Catalogue nhà sản xuất; không phải số đo chiếc lốp đang bán.</small></article>
+            <article><span>BỀ RỘNG THEO HÃNG</span><strong>{verifiedSkuFacts.sectionWidthMm ? verifiedSkuFacts.sectionWidthMm + ' mm' : 'Chưa xác minh'}</strong><small>Khác con số danh nghĩa 255 mm trong mã size.</small></article>
+            <article><span>VÀNH ĐO CHUẨN</span><strong>{verifiedSkuFacts.standardRimWidthIn ? verifiedSkuFacts.standardRimWidthIn + ' inch' : 'Chưa xác minh'}</strong></article>
+            <article><span>NHÃN THỊ TRƯỜNG NHẬT</span><strong>{verifiedSkuFacts.rollingResistanceLabel ? 'Lực cản lăn ' + verifiedSkuFacts.rollingResistanceLabel : '—'}{verifiedSkuFacts.wetGripLabel ? ' · Bám ướt ' + verifiedSkuFacts.wetGripLabel : ''}</strong><small>Không tự quy đổi sang nhãn EU hoặc nhãn thị trường khác.</small></article>
+            <article><span>ĐẶC TÍNH KHÁC THEO HÃNG</span><strong>{[verifiedSkuFacts.lowExternalNoise ? 'Ồn ngoài thấp' : '',verifiedSkuFacts.lowFuelConsumption ? 'Lốp tiết kiệm nhiên liệu' : '',verifiedSkuFacts.ecoProducts ? 'Eco-Products' : ''].filter(Boolean).join(' · ') || 'Chưa xác minh'}</strong></article>
+            <article><span>MÃ SẢN PHẨM BRIDGESTONE NHẬT</span><strong>{verifiedSkuFacts.manufacturerProductCode || 'Chưa xác minh'}</strong></article>
+            <article><span>MÃ DANH MỤC BRIDGESTONE VIỆT NAM</span><strong>{verifiedSkuFacts.vnCatalogueCode || 'Chưa xác minh'}</strong></article>
+          </div>
+          {verifiedSkuFacts.scope && <p class="ts-sku-verification-scope">{verifiedSkuFacts.scope}</p>}
+          <div class="ts-sku-verification-sources">
+            <strong>Nguồn xác minh SKU</strong>
+            {(verifiedSkuFacts.sources || []).map((source) => <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a>)}
+          </div>
+        </section>
+      )}
       <p class="ts-rating-note">LI là mã tải tham chiếu của một lốp ở áp suất và điều kiện quy định. Nếu có hai chỉ số tải, giá trị thứ nhất thường là tải đơn, giá trị thứ hai là tải kép. SI biểu thị cấp tốc độ trong điều kiện tiêu chuẩn, không phải khuyến nghị lái xe. LI tối đa không mặc nhiên được phép sử dụng tại mọi tốc độ; có thể phải giảm tải ở cấp tốc độ cao. Luôn đối chiếu nhãn áp suất, tài liệu xe và phê duyệt OEM.</p>
       {(loadIndexStatus !== 'valid' || speedSymbolStatus !== 'valid') && (
         <p class="ts-rating-note ts-rating-warning" role="note">
