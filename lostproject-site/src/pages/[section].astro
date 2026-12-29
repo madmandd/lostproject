@@ -357,7 +357,7 @@ const tirePageSchema = {
         <a class="button button-ghost" href={`${base}tim-kiem/`}>TÌM TRÊN TOÀN WEBSITE <span>↗</span></a>
       </div>
       <div class="knowledge-categories">
-        {knowledgeCategoryStats.map((item) => <a href={`${base}kien-thuc/${item.key}/`}><span>{item.number}</span><div><strong>{item.label}</strong><small>{item.count} bài viết</small></div><b>↗</b></a>)}
+        {knowledgeCategoryStats.map((item) => <a href={`${base}${knowledgeCategoryPath(item.key)}`}><span>{item.number}</span><div><strong>{item.label}</strong><small>{item.count} bài viết</small></div><b>↗</b></a>)}
       </div>
 
       {featuredArticles.length > 0 && <section class="featured-knowledge" aria-labelledby="featured-knowledge-title">
