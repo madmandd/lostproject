@@ -344,7 +344,7 @@ const jsonLd = {
         <p class="ts-rating-note ts-rating-warning" role="note">Hồ sơ R2 hiện thiếu Load Index hoặc Speed Symbol. LOSTPROJECT không suy ra hai chỉ số này từ kích thước lốp; hãy kiểm tra marking trên hông lốp và tài liệu kỹ thuật của đúng mã sản phẩm trước khi chọn hoặc lắp.</p>
       )}
 
-      <section class="ts-technology-profile" aria-labelledby="ts-technology-title" data-technology-status={technologyProfile ? "matched" : "unverified"} data-technology-profile={technologyProfile?.title ?? "unverified"} data-product-brand={product.brand_id} data-product-id={product.id}>
+      <section class="ts-technology-profile" aria-labelledby="ts-technology-title" data-technology-status={technologyProfile ? "matched" : "unverified"} data-technology-depth={technologyDetails?.engineeringBreakdown?.length ? "deep" : technologyProfile ? "basic" : "unverified"} data-technology-has-tests={technologyDetails?.testEvidence?.length ? "yes" : "no"} data-technology-profile={technologyProfile?.title ?? "unverified"} data-product-brand={product.brand_id} data-product-id={product.id}>
         <p class="eyebrow">MODEL TECHNOLOGY / SOURCE-VERIFIED</p>
         <h3 id="ts-technology-title">{technologyProfile?.title || 'Công nghệ riêng của model chưa có tài liệu xác nhận'}</h3>
         <p>{technologyProfile?.summary || 'LOSTPROJECT chưa có nguồn kỹ thuật từ nhà sản xuất để xác nhận công nghệ hợp chất cao su, cấu trúc lớp bố/đai hoặc thiết kế gai riêng cho model/biến thể này. Không suy diễn công nghệ từ tên thương hiệu.'}</p>
