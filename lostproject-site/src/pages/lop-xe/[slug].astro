@@ -254,8 +254,10 @@ const jsonLd = {
   canonical={canonical}
   image={primaryImageUrl || 'assets/images/tires/tires-stack.webp'}
   imageAlt={product.name + ' – ảnh lốp tham chiếu'}
-  socialTitle={product.name + ' | LOSTPROJECT'}
-  socialDescription={priceMatch?.priceVnd ? "Bộ ảnh và thông số tham chiếu; có giá nguồn cung cấp được ghép theo định danh sản phẩm." : "Bộ ảnh và thông số tham chiếu; kiểm tra nguồn giá nếu có đối chiếu chính xác."}
+  socialTitle={product.name + (priceMatch?.priceVnd ? ' | ' + formatPrice(priceMatch.priceVnd) + '/lốp' : '') + ' | LOSTPROJECT'}
+  socialDescription={priceMatch?.priceVnd
+    ? 'Giá tham khảo ' + formatPrice(priceMatch.priceVnd) + '/lốp · nguồn OTOTA · cập nhật ' + new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN') + '. ' + stockLabel + '; vui lòng xác nhận lại giá và tồn kho trước khi mua.'
+    : 'Giá bán chưa được xác minh từ một nguồn khớp duy nhất với đúng thương hiệu, model, kích thước và chỉ số tải/tốc độ. Vui lòng liên hệ để xác nhận.'}
 >
   <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id} data-product-brand={product.brand_id} data-rating-completeness={ratingCompletenessStatus} data-li-status={loadIndexStatus} data-si-status={speedSymbolStatus}>
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
