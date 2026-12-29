@@ -292,6 +292,15 @@ const allTireProductDetailsHaveFacebookShare=tireProductDirs.every(entry=>{
  const html=fs.readFileSync(path.join(root,'lop-xe',entry.name,'index.html'),'utf8');
  return html.includes('facebook.com/sharer/sharer.php?u=')&&html.includes('data-copy-target="ts-share-canonical"')&&html.includes('id="ts-share-canonical"');
 });
+const allTireProductDetailsHaveBrandedSocialPreview=tireProductDirs.every(entry=>{
+ const html=fs.readFileSync(path.join(root,'lop-xe',entry.name,'index.html'),'utf8');
+ const imageUrl=html.match(/<meta property="og:image" content="([^"]+)"/)?.[1]||'';
+ const imagePath=path.join(root,'assets/images/social-products',entry.name+'.jpg');
+ return imageUrl.endsWith('/assets/images/social-products/'+entry.name+'.jpg')&&
+   fs.existsSync(imagePath)&&html.includes('property="og:image:type" content="image/jpeg"')&&
+   html.includes('property="og:image:width" content="1200"')&&html.includes('property="og:image:height" content="630"')&&
+   html.includes('name="lp:share-card" content="product"');
+});
 const manufacturingArticleSlug = 'quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa';
 const manufacturingArticleHtml = fs.readFileSync(path.join(root, 'bai-viet', manufacturingArticleSlug, 'index.html'), 'utf8');
 const manufacturingArticleSource = fs.readFileSync(path.resolve('src/content/articles', manufacturingArticleSlug + '.md'), 'utf8');
@@ -388,6 +397,8 @@ const checks=[
  ['tire catalogue keeps responsive storefront styling and reduced-motion support',tireCommerceCss.includes('@media (max-width: 620px)')&&tireCommerceCss.includes('@media (prefers-reduced-motion: reduce)')&&tireCommerceCss.includes('.ts-price-flag')],
  ['924 individual static tire detail pages render multi-image galleries and Product structured data',tireProductDirs.length===924&&tireSampleDetail.includes('data-tire-product-detail')&&tireSampleDetail.includes('data-gallery-thumb')&&tireSampleDetail.includes('"@type":"Product"')&&tireDetailSource.includes('getStaticPaths')],
  ['all 924 tire product detail pages provide a canonical Facebook share URL and copy-link action',tireProductDirs.length===924&&allTireProductDetailsHaveFacebookShare],
+ ['all 924 tire detail pages use individual branded 1200x630 JPEG previews with price fields embedded in the generated artwork',tireProductDirs.length===924&&allTireProductDetailsHaveBrandedSocialPreview],
+ ['Alenza BST000188 exposes its matched supplier price to the social-card renderer',alenzaSkuDetail.includes('name="lp:share-card" content="product"')&&alenzaSkuDetail.includes('name="lp:share-price-vnd" content="5250000"')&&alenzaSkuDetail.includes('assets/images/social-products/bridgestone-255-50-r20-109v-jp-alenza-al01-bst000188-9f381040.jpg')],
  ['Alenza AL01 SKU BST000188 has manufacturer-verified exact-size data and six SKU-scoped engineering mechanisms',Boolean(alenzaSkuFacts)&&alenzaSkuFacts.size==='255/50R20'&&alenzaSkuFacts.serviceDescription==='109V XL'&&alenzaSkuFacts.xl===true&&alenzaSkuFacts.tubeless===true&&alenzaSkuFacts.rimGuard===true&&alenzaSkuFacts.overallDiameterMm===764&&alenzaSkuFacts.sectionWidthMm===260&&alenzaSkuFacts.standardRimWidthIn===8&&alenzaSkuFacts.manufacturerProductCode==='PSR14928'&&alenzaSkuFacts.vnCatalogueCode==='255/50R20-AL01-JP-T'&&alenzaSkuFacts.engineeringBreakdown?.length===6&&alenzaSkuFacts.sources?.length===3],
  ['Alenza BST000188 static product page renders Facebook sharing, exact SKU verification and sourced dimensions',alenzaSkuDetail.includes('facebook.com/sharer/sharer.php?u=')&&alenzaSkuDetail.includes('data-copy-target="ts-share-canonical"')&&alenzaSkuDetail.includes('data-sku-verification="BST000188"')&&alenzaSkuDetail.includes('764 mm')&&alenzaSkuDetail.includes('260 mm')&&alenzaSkuDetail.includes('8 inch')&&alenzaSkuDetail.includes('PSR14928')&&alenzaSkuDetail.includes('255/50R20-AL01-JP-T')&&alenzaSkuDetail.includes('M-shaped 3D grooves')],
  ['LI reference table covers expected indices and decodes passenger/dual-load examples',Object.keys(tireTechnicalReference.loadIndexKg || {}).length===127&&tireTechnicalReference.loadIndexKg['91']===615&&tireTechnicalReference.loadIndexKg['112']===1120&&tireTechnicalReference.loadIndexKg['115']===1215&&tireTechnicalReference.speedSymbolKmh['S']===180&&tireTechnicalReference.speedSymbolKmh['V']===240],
