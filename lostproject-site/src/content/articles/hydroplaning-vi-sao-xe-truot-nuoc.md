@@ -1,5 +1,5 @@
 ---
-title: "Hydroplaning: vì sao xe có thể mất độ bám trên đường mưa?"
+title: "Trượt nước (hydroplaning): vì sao xe có thể mất độ bám trên đường mưa?"
 slug: "hydroplaning-vi-sao-xe-truot-nuoc"
 description: "Giải thích cơ chế lớp nước tách lốp khỏi mặt đường, các biến số ảnh hưởng và cách xử lý khi xe mất phản hồi lái; không có một ngưỡng tốc độ an toàn cố định."
 category: tires
