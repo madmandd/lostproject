@@ -289,7 +289,7 @@ const manufacturingArticleSlug = 'quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-h
 const manufacturingArticleHtml = fs.readFileSync(path.join(root, 'bai-viet', manufacturingArticleSlug, 'index.html'), 'utf8');
 const manufacturingArticleSource = fs.readFileSync(path.resolve('src/content/articles', manufacturingArticleSlug + '.md'), 'utf8');
 const manufacturingPhotoMap = JSON.parse(fs.readFileSync(path.resolve('../architecture/LOSTPROJECT-KNOWLEDGE-PHOTO-MAP-v1.json'), 'utf8'));
-const tireHtmlAttribute = (html, name) => html.match(new RegExp('\\\\b' + name + '="([^"]*)"'))?.[1] ?? '';
+const tireHtmlAttribute = (html, name) => html.match(new RegExp(name + '="([^"]*)"'))?.[1] ?? '';
 const tireCoverageRows = tireProductDirs.map((entry) => {
   const html = fs.readFileSync(path.join(root, 'lop-xe', entry.name, 'index.html'), 'utf8');
   return {
