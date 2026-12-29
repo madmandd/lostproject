@@ -14,13 +14,13 @@ readingTime: "12 phút đọc"
 tags: ["foam chống ồn", "tiếng ồn khoang lốp", "ContiSilent", "Michelin Acoustic", "NVH"]
 featured: false
 facebookCopy: |
-  Foam chống ồn không phải lớp cách âm toàn bộ chiếc xe.
-
-  Foam polyurethane gắn bên trong lốp nhằm giảm một thành phần tiếng ồn do cộng hưởng không khí trong khoang lốp. Nó không tự xử lý tiếng gió, bạc đạn, hệ thống treo, mặt đường hoặc mọi tiếng ồn từ gai lốp.
-
-  Con số giảm dB do hãng công bố phải được đọc cùng dải tần, xe và điều kiện thử. Quy trình sửa lốp có foam cũng phải theo đúng hướng dẫn của hãng lốp.
-
-  #LostProject #ContiSilent #AcousticTyre #NVH
+  Lớp mút giảm ồn bên trong lốp không phải là lớp cách âm cho toàn bộ chiếc xe.
+  
+  Mút polyurethane gắn ở mặt trong lốp nhằm giảm một thành phần tiếng ồn do cộng hưởng không khí trong khoang lốp. Nó không tự xử lý tiếng gió, ổ bi, hệ thống treo, tiếng mặt đường hay mọi âm thanh phát ra từ hoa gai.
+  
+  Mức giảm tiếng ồn do nhà sản xuất công bố cần được đọc cùng dải tần, mẫu xe và điều kiện thử. Việc sửa chữa lốp có lớp mút cũng phải tuân theo hướng dẫn của đúng nhà sản xuất.
+  
+  #LOSTPROJECT #GiamOnLop #KyThuatLopXe
 sources:
   - title: "Continental – ContiSilent, Vietnam product information"
     url: "https://www.continental-tires.com/vn/vi/products/car/continental-tire-technologies/contisilent/"
