@@ -3,7 +3,14 @@ import path from 'node:path';
 
 const root = path.resolve('dist');
 const required = [
-  'index.html','tires/index.html','tires/catalog/index.html','tires/brands/index.html','tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
+  'index.html',
+  'lop-xe/index.html','lop-xe/thu-vien-san-pham/index.html','lop-xe/thuong-hieu/index.html','lop-xe/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
+  'lop-xe/thuong-hieu/michelin/index.html','lop-xe/thuong-hieu/bridgestone/index.html','lop-xe/thuong-hieu/continental/index.html','lop-xe/thuong-hieu/goodyear/index.html','lop-xe/thuong-hieu/pirelli/index.html','lop-xe/thuong-hieu/hankook/index.html','lop-xe/thuong-hieu/kumho/index.html','lop-xe/thuong-hieu/yokohama/index.html',
+  'cham-soc-xe/dich-vu/rua-xe-chi-tiet/index.html','cham-soc-xe/dich-vu/ve-sinh-noi-that/index.html','cham-soc-xe/dich-vu/hieu-chinh-son/index.html','cham-soc-xe/dich-vu/bao-ve-son/index.html','cham-soc-xe/dich-vu/cham-soc-mam-va-lop/index.html',
+  'bao-duong/dich-vu/dau-dong-co/index.html','bao-duong/dich-vu/bo-loc/index.html','bao-duong/dich-vu/kiem-tra-tong-quat/index.html',
+  'cham-soc-xe/index.html','bao-duong/index.html','du-an/index.html','kien-thuc/index.html','kien-thuc/lop-xe/index.html','kien-thuc/cham-soc-xe/index.html','kien-thuc/bao-duong/index.html','kien-thuc/du-an/index.html','gioi-thieu/index.html','lien-he/index.html','tim-kiem/index.html','chinh-sach-bao-mat/index.html','dieu-khoan/index.html',
+  'tires/index.html','tires/catalog/index.html','tires/brands/index.html','lop-xe/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
+  'tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
   'tires/brands/michelin/index.html','tires/brands/bridgestone/index.html','tires/brands/continental/index.html','tires/brands/goodyear/index.html','tires/brands/pirelli/index.html','tires/brands/hankook/index.html','tires/brands/kumho/index.html','tires/brands/yokohama/index.html',
   'autocare/services/detail-wash/index.html','autocare/services/interior-care/index.html','autocare/services/paint-correction/index.html','autocare/services/paint-protection/index.html','autocare/services/wheel-and-tire-care/index.html',
   'maintenance/services/engine-oil/index.html','maintenance/services/filters/index.html','maintenance/services/general-inspection/index.html',
@@ -165,9 +172,9 @@ if (catalogErrors.length) {
   console.error('OTOTA catalog validation failed:', catalogErrors);
   process.exit(1);
 }
-const tireCatalogPage = fs.readFileSync(path.join(root, 'tires/index.html'), 'utf8');
+const tireCatalogPage = fs.readFileSync(path.join(root, 'lop-xe/index.html'), 'utf8');
 const tireCatalogClient = fs.readFileSync(path.resolve('src/layouts/SiteLayout.astro'), 'utf8');
-const tireLibrarySource = fs.readFileSync(path.resolve('src/pages/tires/catalog.astro'), 'utf8');
+const tireLibrarySource = fs.readFileSync(path.resolve('src/pages/lop-xe/thu-vien-san-pham.astro'), 'utf8');
 const tireCatalogUiChecks = [
   ['primary tire catalogue renders the R2 image product library', tireCatalogPage.includes('data-tire-store') && tireCatalogPage.includes('ts-product-card')],
   ['primary catalogue keeps product search and brand filters', tireCatalogPage.includes('data-store-query') && tireCatalogPage.includes('data-store-brand-select')],
@@ -257,23 +264,55 @@ const cssDir=path.join(root,'_astro');
 const cssFiles=fs.existsSync(cssDir)?fs.readdirSync(cssDir).filter(n=>n.endsWith('.css')):[];
 const css=cssFiles.map(n=>fs.readFileSync(path.join(cssDir,n),'utf8')).join('\n');
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
-const knowledgeLanding=fs.readFileSync(path.join(root,'knowledge/index.html'),'utf8');
-const tireLibraryPage=fs.readFileSync(path.join(root,'tires/catalog/index.html'),'utf8');
+const knowledgeLanding=fs.readFileSync(path.join(root,'kien-thuc/index.html'),'utf8');
+const tireLibraryPage=fs.readFileSync(path.join(root,'lop-xe/thu-vien-san-pham/index.html'),'utf8');
 const tireStoreSource=fs.readFileSync(path.resolve('src/components/TireProductGrid.astro'),'utf8');
-const tireDetailSource=fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'),'utf8');
+const tireDetailSource=fs.readFileSync(path.resolve('src/pages/lop-xe/[slug].astro'),'utf8');
 const tirePriceLookupSource=fs.readFileSync(path.resolve('src/data/otota-price-lookup.ts'),'utf8');
-const tireStorePage=fs.readFileSync(path.join(root,'tires/index.html'),'utf8');
+const tireStorePage=fs.readFileSync(path.join(root,'lop-xe/index.html'),'utf8');
 const initialTirePriceFlags=[...tireStorePage.matchAll(/<article class="ts-product-card"[^>]*data-has-price="(true|false)"/g)].map((match)=>match[1]);
 const initialTirePriceOrderValid=initialTirePriceFlags.length>0&&!initialTirePriceFlags.some((flag,index)=>flag==='true'&&initialTirePriceFlags.slice(index+1).includes('false'));
 const tireCommerceCss=fs.readFileSync(path.resolve('src/styles/tires-commerce.css'),'utf8');
-const tireProductDirs=fs.readdirSync(path.join(root,'tires'),{withFileTypes:true}).filter((entry)=>entry.isDirectory()&&!['brands','catalog'].includes(entry.name));
-const tireSampleDetail=fs.readFileSync(path.join(root,'tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html'),'utf8');
+const tireProductDirs=fs.readdirSync(path.join(root,'lop-xe'),{withFileTypes:true}).filter((entry)=>entry.isDirectory()&&!['thuong-hieu','thu-vien-san-pham'].includes(entry.name));
+const tireSampleDetail=fs.readFileSync(path.join(root,'lop-xe/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html'),'utf8');
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 const sitemapCount=(sitemap.match(/<loc>/g)??[]).length;
 const canonicalMissing=htmlFiles.filter(file=>file.endsWith('404.html')?false:!(/rel="canonical"/.test(fs.readFileSync(file,'utf8'))));
 const articleDirs=fs.readdirSync(path.join(root,'bai-viet'),{withFileTypes:true}).filter(x=>x.isDirectory()).length;
 const sourceArticleFiles=fs.readdirSync(path.resolve('src/content/articles'),{withFileTypes:true}).filter(x=>x.isFile()&&x.name.endsWith('.md'));
 const publishedSourceCount=sourceArticleFiles.filter(file=>/^status: *published *$/m.test(fs.readFileSync(path.resolve('src/content/articles',file.name),'utf8'))).length;
+const routeAliasChecks = [
+  ['tires/index.html', '/lostproject/lop-xe/'],
+  ['tires/catalog/index.html', '/lostproject/lop-xe/thu-vien-san-pham/'],
+  ['tires/brands/index.html', '/lostproject/lop-xe/thuong-hieu/'],
+  ['tires/brands/michelin/index.html', '/lostproject/lop-xe/thuong-hieu/michelin/'],
+  ['autocare/services/detail-wash/index.html', '/lostproject/cham-soc-xe/dich-vu/rua-xe-chi-tiet/'],
+  ['maintenance/services/engine-oil/index.html', '/lostproject/bao-duong/dich-vu/dau-dong-co/'],
+  ['knowledge/tires/index.html', '/lostproject/kien-thuc/lop-xe/'],
+  ['search/index.html', '/lostproject/tim-kiem/'],
+  ['about/index.html', '/lostproject/gioi-thieu/'],
+].every(([file, target]) => {
+  const fullPath = path.join(root, file);
+  if (!fs.existsSync(fullPath)) return false;
+  const html = fs.readFileSync(fullPath, 'utf8');
+  return html.includes('noindex,follow') &&
+    html.includes(`0;url=${target}`) &&
+    html.includes(`href="${target}"`) &&
+    html.includes(`rel="canonical" href="https://madmandd.github.io${target}"`);
+});
+const legacyRoutePaths = [
+  '/lostproject/tires/',
+  '/lostproject/tires/catalog/',
+  '/lostproject/tires/brands/',
+  '/lostproject/autocare/services/',
+  '/lostproject/maintenance/services/',
+  '/lostproject/knowledge/',
+  '/lostproject/search/',
+  '/lostproject/about/',
+];
+const legacyRoutesExcludedFromSitemap = legacyRoutePaths.every((route) =>
+  !sitemap.includes(`https://madmandd.github.io${route}`)
+);
 const checks=[
  ['brand name',/LostProject/i.test(home)],
  ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
@@ -286,9 +325,11 @@ const checks=[
  ['tag set and featured selection stay compact',publishedArticles.every(article=>article.tags.length<=5)&&featuredCount<=3],
  ['every published article has a unique 1200x630 JPEG social thumbnail',socialImageUsage.size===publishedSourceCount],
  ['every published article has one local three-photo collage with alt text and caption',publishedArticles.every(article=>article.inlineImageCount===1&&article.bodyImage&&article.bodyAlt&&article.hasFigureCaption)],
- ['Knowledge archive and category archives include pagination controls',htmlFiles.filter(file=>file==='knowledge/index.html'||/^knowledge\/(?:tires|maintenance|autocare|projects)\/index\.html$/.test(file)).every(file=>fs.readFileSync(file,'utf8').includes('knowledge-pagination'))],
+ ['Knowledge archive and category archives include pagination controls',htmlFiles.filter(file=>file==='kien-thuc/index.html'||/^kien-thuc\/(?:lop-xe|bao-duong|cham-soc-xe|du-an)\/index\.html$/.test(file)).every(file=>fs.readFileSync(file,'utf8').includes('knowledge-pagination'))],
  ['robots points to sitemap',robots.includes('/lostproject/sitemap.xml')],
- ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
+ ['Vietnamese canonical routes preserve working noindex meta-refresh aliases for legacy URLs',routeAliasChecks],
+ ['legacy English routes are excluded from sitemap',legacyRoutesExcludedFromSitemap],
+ ['sitemap generated routes',sitemapCount===htmlFiles.filter((file)=>!file.endsWith(path.sep+'404.html')&&!/name="robots" content="noindex/i.test(fs.readFileSync(file,'utf8'))).length],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],

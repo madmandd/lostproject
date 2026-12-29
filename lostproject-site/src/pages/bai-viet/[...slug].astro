@@ -5,6 +5,7 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import { articleCategoryLabels } from '../../data/site';
 import { getTopicGroupLabel } from '../../data/knowledge-taxonomy';
 import { formatKnowledgeDate, getKnowledgeFreshness } from '../../data/knowledge-status';
+import { knowledgeCategoryPath } from '../../data/routes';
 
 export async function getStaticPaths() {
   const posts = await getCollection('articles', ({ data }) => data.status === 'published');
@@ -57,7 +58,7 @@ const schema = {
 >
   <article class="article-detail page-wrap">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href={base}>Trang chủ</a><span>/</span><a href={`${base}knowledge/`}>Kiến thức</a><span>/</span><span>{articleCategoryLabels[article.category]}</span>
+      <a href={base}>Trang chủ</a><span>/</span><a href={`${base}kien-thuc/`}>Kiến thức</a><span>/</span><span>{articleCategoryLabels[article.category]}</span>
     </nav>
     <header class="article-header" data-reveal>
       <p class="eyebrow">{articleCategoryLabels[article.category]} / FIELD NOTES</p>
@@ -72,11 +73,11 @@ const schema = {
         <span>{article.readingTime}</span>
       </div>
       <div class="article-taxonomy">
-        <a class="article-taxonomy-category" href={`${base}knowledge/${article.category}/`}>{articleCategoryLabels[article.category]}</a>
+        <a class="article-taxonomy-category" href={`${base}${knowledgeCategoryPath(article.category)}`}>{articleCategoryLabels[article.category]}</a>
         <span class="article-taxonomy-topic">{topicGroupLabel}</span>
         {article.tags.length > 0 && <details class="article-tags-collapsible">
           <summary>TAG / NHÃN <span>{article.tags.length}</span></summary>
-          <div>{article.tags.map((tag) => <a class="article-taxonomy-tag" href={`${base}search/?tag=${encodeURIComponent(tag)}`}>{tag}</a>)}</div>
+          <div>{article.tags.map((tag) => <a class="article-taxonomy-tag" href={`${base}tim-kiem/?tag=${encodeURIComponent(tag)}`}>{tag}</a>)}</div>
         </details>}
       </div>
     </header>

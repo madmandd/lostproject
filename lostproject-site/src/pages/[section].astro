@@ -12,13 +12,25 @@ import { knowledgeCategories, knowledgeCategoryKeys, getTopicGroupLabel } from '
 import { formatKnowledgeDate, getKnowledgeFreshness } from '../data/knowledge-status';
 import brandData from '../data/brands.json';
 import serviceData from '../data/services.json';
+import { SECTION_ROUTES, knowledgeCategoryPath, servicePath } from '../data/routes';
 
 export function getStaticPaths() {
-  return ['tires','autocare','maintenance','projects','knowledge','about','contact','privacy','terms'].map((section) => ({ params: { section } }));
+  const localized = Object.entries(SECTION_ROUTES).map(([section, slug]) => ({
+    params: { section: slug },
+    props: { section, legacyAlias: false },
+  }));
+  const legacy = Object.keys(SECTION_ROUTES).map((section) => ({
+    params: { section },
+    props: { section, legacyAlias: true },
+  }));
+  return [...localized, ...legacy];
 }
 
 const base = import.meta.env.BASE_URL;
-const { section } = Astro.params;
+const { section, legacyAlias = false } = Astro.props;
+const sectionSlug = SECTION_ROUTES[section];
+const sectionCanonical = 'https://madmandd.github.io/lostproject/' + sectionSlug + '/';
+const redirectUrl = base + sectionSlug + '/';
 const heroBySection = {
   tires: {
     title: 'Chọn đúng lốp.<br/><em>Hiểu rõ chiếc xe.</em>',
@@ -75,7 +87,7 @@ const heroBySection = {
   },
 };
 const page = heroBySection[section];
-const selectedServices = serviceData.filter((item) => item.group === section).map((item) => ({ category: item.category, title: item.name, description: item.summary, image: item.coverImage, alt: item.coverAlt, href: `/${item.group}/services/${item.slug}/` }));
+const selectedServices = serviceData.filter((item) => item.group === section).map((item) => ({ category: item.category, title: item.name, description: item.summary, image: item.coverImage, alt: item.coverAlt, href: '/' + servicePath(item.group, item.slug) }));
 const publishedArticles = (await getCollection('articles', ({ data }) => data.status === 'published'))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const latestArticles = publishedArticles.slice(0, 6);
@@ -164,7 +176,7 @@ const getTireCardProps = (post) => ({
   href: '/bai-viet/' + post.data.slug + '/',
   ...getArticleCardMeta(post),
 });
-const tirePageUrl = 'https://madmandd.github.io/lostproject/tires/';
+const tirePageUrl = 'https://madmandd.github.io/lostproject/lop-xe/';
 const tirePageDescription = 'Duyệt danh mục lốp ô tô theo thương hiệu, kích thước, chỉ số tải và tốc độ; xem bộ ảnh tham chiếu riêng cho từng hồ sơ, sau đó đối chiếu giá và khả năng cung cấp từ nguồn bán hàng.';
 const tirePageSchema = {
   '@context': 'https://schema.org',
@@ -195,12 +207,22 @@ const tirePageSchema = {
 <SiteLayout
   title={section === 'tires' ? 'Lốp ô tô: chọn đúng kích thước, thương hiệu | LOSTPROJECT' : (page.eyebrow.split('/').pop()?.trim() || 'LostProject') + ' | LOSTPROJECT'}
   description={section === 'tires' ? tirePageDescription : page.description}
-  canonical={section === 'tires' ? tirePageUrl : undefined}
+  canonical={legacyAlias ? sectionCanonical : (section === 'tires' ? tirePageUrl : undefined)}
+  robots={legacyAlias ? 'noindex,follow' : undefined}
+  redirectUrl={legacyAlias ? redirectUrl : undefined}
   image={section === 'tires' ? 'assets/images/tires/tires-tread.webp' : undefined}
   imageAlt={section === 'tires' ? 'Cận cảnh hoa lốp ô tô và các khối gai trên mặt lốp' : undefined}
   socialTitle={section === 'tires' ? 'Lốp ô tô: chọn đúng trước khi thay | LOSTPROJECT' : undefined}
   socialDescription={section === 'tires' ? tirePageDescription : undefined}
 >
+  {legacyAlias ? (
+    <section class="route-redirect-note page-wrap">
+      <p class="eyebrow">ĐƯỜNG DẪN ĐÃ ĐƯỢC VIỆT HÓA</p>
+      <h1>Trang này đã chuyển<br/><em>sang địa chỉ mới.</em></h1>
+      <p>Đường dẫn cũ vẫn được giữ để hỗ trợ truy cập. Trình duyệt sẽ tự chuyển tới địa chỉ tiếng Việt.</p>
+      <a class="button button-primary" href={redirectUrl}>Mở trang mới ↗</a>
+    </section>
+  ) : (
   <div class={section === 'tires' ? 'page-wrap tire-page' : 'page-wrap'}>
     {section === 'tires'
       ? <SectionIntro eyebrow="01 / TIRES" title="Tìm đúng bộ lốp.<br/><em>Đối chiếu trước khi chọn.</em>" description="Duyệt hồ sơ sản phẩm theo thương hiệu và thông số, xem bộ ảnh riêng ở từng trang chi tiết. Giá và tình trạng cung cấp được ghép từ nguồn nhà cung cấp khi định danh sản phẩm khớp duy nhất; dữ liệu snapshot không thay thế việc xác nhận thực tế." image="assets/images/tires/tires-tread.webp" imageAlt="Cận cảnh các rãnh và khối gai trên mặt lốp ô tô" />
@@ -210,7 +232,7 @@ const tirePageSchema = {
 
       <nav class="tire-quick-nav" aria-label="Đi nhanh đến nội dung lốp">
         <a href="#danh-muc-lop" aria-label="Duyệt danh mục và trang chi tiết sản phẩm">Danh mục sản phẩm <span>01</span></a>
-        <a href="/lostproject/tires/catalog/" aria-label="Mở thư viện ảnh gốc và đường dẫn nguồn">Thư viện ảnh <span>02</span></a>
+        <a href={base + 'lop-xe/thu-vien-san-pham/'} aria-label="Mở thư viện ảnh gốc và đường dẫn nguồn">Thư viện ảnh <span>02</span></a>
         <a href="#thuong-hieu">Thương hiệu <span>03</span></a>
         <a href="#chon-lop">Hướng dẫn chọn lốp <span>04</span></a>
         <a href="#cau-hoi-thuong-gap">Câu hỏi thường gặp <span>05</span></a>
@@ -235,8 +257,8 @@ const tirePageSchema = {
           <article><span>04</span><h3>Kiểm tra chi phí lắp</h3><p>Yêu cầu tách rõ giá lốp, tháo lắp, cân bằng, van, TPMS, bảo hành và các khoản phát sinh có căn cứ.</p></article>
         </div>
         <div class="tire-pathway-actions">
-          <a class="button button-primary" href={base + 'knowledge/tires/'}>TRA CỨU {tireArticles.length} BÀI VỀ LỐP <span>↗</span></a>
-          <a class="button button-ghost" href={base + 'tires/brands/'}>XEM DANH MỤC THƯƠNG HIỆU <span>↗</span></a>
+          <a class="button button-primary" href={base + knowledgeCategoryPath('tires')}>TRA CỨU {tireArticles.length} BÀI VỀ LỐP <span>↗</span></a>
+          <a class="button button-ghost" href={base + 'lop-xe/thuong-hieu/'}>XEM DANH MỤC THƯƠNG HIỆU <span>↗</span></a>
         </div>
       </section>
 
@@ -247,10 +269,10 @@ const tirePageSchema = {
             <h2 id="tire-brands-title">Các hãng lốp ô tô</h2>
             <p>Hồ sơ hãng dẫn tới nguồn thông tin chính thức. Đặc tính và khả năng phù hợp luôn phải được đánh giá theo từng dòng, kích thước và phiên bản lốp cụ thể.</p>
           </div>
-          <a class="text-arrow" href={base + 'tires/brands/'}>XEM TẤT CẢ THƯƠNG HIỆU <b>↗</b></a>
+          <a class="text-arrow" href={base + 'lop-xe/thuong-hieu/'}>XEM TẤT CẢ THƯƠNG HIỆU <b>↗</b></a>
         </div>
         <div class="tire-brand-grid">
-          {brandData.map((item, index) => <a class="tire-brand-card" data-brand-name={item.name} href={base + 'tires/brands/' + item.slug + '/'}>
+          {brandData.map((item, index) => <a class="tire-brand-card" data-brand-name={item.name} href={base + 'lop-xe/thuong-hieu/' + item.slug + '/'}>
             <span class={'tire-brand-mark tire-brand-mark-' + item.slug} aria-hidden="true">{tireBrandMarks[item.slug] ?? item.name.slice(0, 2).toUpperCase()}</span>
             <span class="tire-brand-index">0{index + 1} / {item.country}</span>
             <span class="tire-brand-coverage" data-brand-coverage>ĐANG ĐỐI CHIẾU DỮ LIỆU</span>
@@ -270,7 +292,7 @@ const tirePageSchema = {
             <h2 id="tire-guides-title">Chọn đúng lốp cho đúng xe</h2>
             <p>Những kiến thức nền tảng cần kiểm tra trước khi quyết định mua hoặc thay lốp.</p>
           </div>
-          <a class="text-arrow" href={base + 'knowledge/tires/'}>XEM TOÀN BỘ KIẾN THỨC <b>↗</b></a>
+          <a class="text-arrow" href={base + knowledgeCategoryPath('tires')}>XEM TOÀN BỘ KIẾN THỨC <b>↗</b></a>
         </div>
         <div class="article-grid tire-article-grid">
           {tireGuideArticles.map((post) => <ArticleCard {...getTireCardProps(post)} />)}
@@ -332,10 +354,10 @@ const tirePageSchema = {
     {section === 'knowledge' && <section class="knowledge-library" data-reveal>
       <div class="knowledge-intro-row">
         <div><p class="eyebrow">KNOWLEDGE / LIBRARY</p><h2>Thư viện kiến thức<br/><em>tra cứu theo vấn đề.</em></h2><p>Danh mục rõ ràng, nhãn cụ thể và tìm kiếm theo từ khóa. Chỉ hiển thị nội dung đã qua biên tập.</p></div>
-        <a class="button button-ghost" href={`${base}search/`}>TÌM TRÊN TOÀN WEBSITE <span>↗</span></a>
+        <a class="button button-ghost" href={`${base}tim-kiem/`}>TÌM TRÊN TOÀN WEBSITE <span>↗</span></a>
       </div>
       <div class="knowledge-categories">
-        {knowledgeCategoryStats.map((item) => <a href={`${base}knowledge/${item.key}/`}><span>{item.number}</span><div><strong>{item.label}</strong><small>{item.count} bài viết</small></div><b>↗</b></a>)}
+        {knowledgeCategoryStats.map((item) => <a href={`${base}${knowledgeCategoryPath(item.key)}`}><span>{item.number}</span><div><strong>{item.label}</strong><small>{item.count} bài viết</small></div><b>↗</b></a>)}
       </div>
 
       {featuredArticles.length > 0 && <section class="featured-knowledge" aria-labelledby="featured-knowledge-title">
@@ -394,7 +416,7 @@ const tirePageSchema = {
             {knowledgeTags.map((tag) => <button type="button" class="filter-chip" data-tag-filter={tag} aria-pressed="false">{tag}</button>)}
           </div>
         </details>
-        <div class="knowledge-results-head"><p data-knowledge-status aria-live="polite">{publishedArticles.length} bài viết.</p><a href={`${base}search/`}>Tìm kiếm nâng cao ↗</a></div>
+        <div class="knowledge-results-head"><p data-knowledge-status aria-live="polite">{publishedArticles.length} bài viết.</p><a href={`${base}tim-kiem/`}>Tìm kiếm nâng cao ↗</a></div>
         <div class="article-grid knowledge-results-grid">
           {publishedArticles.map((post) => <ArticleCard
             category={articleCategoryLabels[post.data.category]}
@@ -421,7 +443,7 @@ const tirePageSchema = {
       <span class="empty-index">FIELD NOTES / 001</span>
       <h2>Những dự án đầu tiên<br/><em>đang được chuẩn bị.</em></h2>
       <p>Không tạo case study giả để lấp đầy giao diện. Khi có dự án thực tế, mỗi trang sẽ lưu lại tình trạng ban đầu, công việc đã thực hiện, hình ảnh và kết quả quan sát.</p>
-      <a class="button button-ghost" href={`${base}knowledge/`}>Khám phá kiến thức <span>↗</span></a>
+      <a class="button button-ghost" href={`${base}kien-thuc/`}>Khám phá kiến thức <span>↗</span></a>
     </section>}
     {section === 'about' && <section class="manifesto-panel content-panel" data-reveal>
       <p class="eyebrow">OUR APPROACH</p><h2>{brand.slogan}</h2>
@@ -458,4 +480,5 @@ const tirePageSchema = {
       <p class="service-disclaimer">Cập nhật: 23/12/2026. LOSTPROJECT có thể điều chỉnh nội dung này khi tính năng website thay đổi.</p>
     </section>}
   </div>
+  )}
 </SiteLayout>

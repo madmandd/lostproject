@@ -1,13 +1,14 @@
 ---
 import SiteLayout from '../../../layouts/SiteLayout.astro';
-import SectionIntro from '../../../components/SectionIntro.astro';
-import brandData from '../../../data/brands.json';
+const base = import.meta.env.BASE_URL;
+const redirectUrl = base + 'lop-xe/thuong-hieu/';
+const canonical = new URL(redirectUrl, Astro.site ?? 'https://madmandd.github.io').toString();
 ---
-<SiteLayout title="Thương hiệu lốp | LostProject" description="Danh mục thương hiệu lốp xe ô tô.">
-  <div class="page-wrap">
-    <SectionIntro eyebrow="TIRES / BRAND DIRECTORY" title="Những thương hiệu<br/><em>được tìm hiểu.</em>" description="Hồ sơ thương hiệu được xây dựng dựa trên danh mục chính thức, công nghệ được công bố và thông tin có thể kiểm chứng." />
-    <section class="content-panel" data-reveal>
-      <div class="brand-directory">{brandData.map((brand,index) => <a href={brand.slug + '/'}><span>0{index+1}</span><strong>{brand.name}</strong><b>↗</b></a>)}</div>
-    </section>
-  </div>
+<SiteLayout title="Thương hiệu lốp | Trang đã chuyển | LOSTPROJECT" description="Danh mục thương hiệu lốp đã chuyển sang đường dẫn tiếng Việt." canonical={canonical} robots="noindex,follow" redirectUrl={redirectUrl}>
+  <section class="route-redirect-note page-wrap">
+    <p class="eyebrow">THƯƠNG HIỆU ĐÃ ĐƯỢC CHUYỂN</p>
+    <h1>Danh mục thương hiệu đã chuyển<br/><em>sang địa chỉ mới.</em></h1>
+    <p>Đường dẫn cũ được giữ để hỗ trợ truy cập và sẽ tự chuyển tới địa chỉ tiếng Việt.</p>
+    <a class="button button-primary" href={redirectUrl}>Mở trang mới ↗</a>
+  </section>
 </SiteLayout>

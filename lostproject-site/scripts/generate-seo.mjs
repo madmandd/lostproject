@@ -40,8 +40,10 @@ for (const filePath of htmlFiles) {
     html = html.replace('</head>', `  <meta property="og:url" content="${publicUrl}" />\n</head>`);
   }
   fs.writeFileSync(filePath, html, 'utf8');
+  const isNoIndex = /<meta\s+name=["']robots["']\s+content=["'][^"']*noindex/i.test(html);
+  if (isNoIndex) continue;
   urls.push(publicUrl);
-  if (!['/privacy/', '/terms/', '/search/'].includes(route)) {
+  if (!['/chinh-sach-bao-mat/', '/dieu-khoan/', '/tim-kiem/'].includes(route)) {
     const title = ((html.match(/<title[^>]*>(.*?)<\/title>/i) || [])[1] || 'LostProject').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').trim();
     const description = ((html.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || '').replace(/&amp;/g, '&').trim();
     const bodyHtml = (html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i) || [])[1] || html;

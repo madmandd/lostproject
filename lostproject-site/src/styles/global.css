@@ -383,3 +383,26 @@
 }
 @media (max-width: 780px) { .brand-lockup-image { width: 198px; } }
 @media (max-width: 420px) { .brand-lockup-image { width: 172px; } }
+
+
+/* Legacy URL compatibility pages */
+.route-redirect-note {
+  width: min(100% - 2rem, 880px);
+  margin-inline: auto;
+  padding-block: clamp(4rem, 10vw, 8rem);
+  min-height: 58vh;
+}
+.route-redirect-note h1 {
+  margin: .75rem 0 1rem;
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  line-height: .98;
+}
+.route-redirect-note h1 em {
+  color: var(--accent, #dc3434);
+  font-style: normal;
+}
+.route-redirect-note p:not(.eyebrow) {
+  max-width: 42rem;
+  color: var(--muted, #a4a9b1);
+  line-height: 1.75;
+}
