@@ -1,7 +1,7 @@
 ---
 title: "Bridgestone Turanza 6 hay Potenza Sport: lốp đường trường (touring) và lốp hiệu năng cực cao (UHP) khác gì?"
 slug: "bridgestone-turanza-6-vs-potenza-sport"
-description: "So sánh hai hướng sản phẩm Bridgestone: Turanza 6 thiên touring tiện nghi, Potenza Sport thiên hiệu năng cao; chọn theo nhu cầu thay vì bảng thắng-thua."
+description: "So sánh hai hướng thiết kế của Bridgestone: Turanza 6 thiên về lốp đường trường (touring) và tiện nghi, Potenza Sport thiên về hiệu năng cao; cách chọn theo nhu cầu thay vì chỉ nhìn thứ hạng."
 category: tires
 topicGroup: selection
 status: published
