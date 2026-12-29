@@ -1,7 +1,7 @@
 ---
 title: "Báo giá lốp: phân biệt giá một chiếc và chi phí lắp trọn gói"
 slug: "bao-gia-lop-gia-tron-goi-va-chi-phi-lap"
-description: "Checklist đọc báo giá lốp và quy trình lắp tại xưởng: xác nhận thông số, van/TPMS, cân bằng động, mô-men siết và nghiệm thu."
+description: "Hướng dẫn đọc báo giá lốp và chi phí lắp đặt trọn gói: xác nhận thông số, van và TPMS, cân bằng động, lực siết bu-lông và các bước nghiệm thu."
 category: tires
 topicGroup: selection
 status: published
