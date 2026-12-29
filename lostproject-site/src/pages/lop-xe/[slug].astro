@@ -223,7 +223,7 @@ const productShareCaption = [
   ] : ['Giá bán: chưa có nguồn khớp chính xác để xác minh.']),
   'Hãy đối chiếu kích thước, tải trọng, cấp tốc độ và yêu cầu của nhà sản xuất xe trước khi lựa chọn.',
   'Xem hồ sơ sản phẩm: ' + canonical,
-].join('\\n\\n');
+].join('\n\n');
 // Bump this share-card version when the renderer/artwork changes to bypass Facebook's cached image URL.
 const socialPreviewUrl = 'https://madmandd.github.io/lostproject/assets/images/social-products/' + getTireProductSlug(product) + '.jpg?v=lp-share-v3';
 const description = product.name + ' – ' + (product.tire_size || 'kích thước chưa xác định') + ', ' + (loadCapacityLabel !== 'Chưa quy đổi được từ LI' ? 'tải tham chiếu ' + loadCapacityLabel : 'thông số tải cần xác minh') + ', cấp tốc độ ' + speedLabel + '. Công nghệ model chỉ hiển thị khi có hồ sơ nguồn đối chiếu.';
