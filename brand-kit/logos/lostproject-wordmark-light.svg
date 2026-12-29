@@ -3,5 +3,5 @@
 <desc id="desc">Full LOSTPROJECT name in condensed italic lettering with two signal-red speed slashes.</desc>
 <path d="M8 20H34L17 52H-9Z" fill="#B51F2E"/>
 <path d="M37 20H63L46 52H20Z" fill="#B51F2E" opacity=".7"/>
-<text x="78" y="111" fill="#121820" font-family="Barlow Condensed, Impact, sans-serif" font-size="110" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
+<text x="78" y="111" fill="#111619" font-family="Barlow Condensed, Impact, sans-serif" font-size="110" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
 </svg>
