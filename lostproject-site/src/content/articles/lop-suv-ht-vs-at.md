@@ -1,7 +1,7 @@
 ---
 title: "Lốp SUV H/T và A/T: khác nhau ở đường nhựa và địa hình ra sao?"
 slug: "lop-suv-ht-vs-at"
-description: "So sánh Highway Terrain và All Terrain qua khối gai, rãnh, kết cấu, độ ồn, độ bám đường nhựa và khả năng đi đường hỗn hợp; xác định giới hạn của nhãn H/T–A/T."
+description: "So sánh lốp đường nhựa (Highway Terrain) và lốp địa hình hỗn hợp (All Terrain) qua khối gai, rãnh, kết cấu, tiếng ồn, độ bám trên đường nhựa và giới hạn sử dụng của ký hiệu H/T–A/T."
 category: tires
 topicGroup: selection
 status: published
