@@ -1,9 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-<title id="title">LOSTPROJECT social cover 1200 × 630</title><desc id="desc">Share preview with brand identity and slogan.</desc>
-<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity=".05"/></pattern><linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263F52" stop-opacity=".65"/><stop offset="1" stop-color="#080B10" stop-opacity="0"/></linearGradient></defs>
-<rect width="1200" height="630" fill="#080B10"/><rect width="1200" height="630" fill="url(#grid)"/><path d="M720 0H1200V630H580Z" fill="url(#beam)"/><path d="M1025 -30H1100L840 660H765Z" fill="#E12635"/>
-<g transform="translate(98 156)"><rect width="142" height="142" rx="22" fill="#11161D" stroke="#343B45" stroke-width="4"/><path d="M34 34V108H62" fill="none" stroke="#F1F3F5" stroke-width="12"/><path d="M80 108V34H101C124 34 124 70 101 70H80" fill="none" stroke="#F1F3F5" stroke-width="12"/><path d="M23 25L40 8H65L48 25Z" fill="#E12635"/><path d="M28 122H116" stroke="#E12635" stroke-width="5"/></g>
-<text x="286" y="258" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="112" font-weight="900">LOSTPROJECT</text>
-<text x="292" y="326" fill="#F1F3F5" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="25" font-weight="700">Những điều chưa từng làm.</text><text x="292" y="367" fill="#E12635" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="25" font-weight="800">Làm tới nơi tới chốn.</text>
-<path d="M292 402H1032" stroke="#343B45" stroke-width="2"/><text x="292" y="446" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.2">TIRES / AUTOCARE / MAINTENANCE / PROJECTS</text>
-<text x="292" y="483" fill="#6F7B87" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" letter-spacing="1.4">AUTOMOTIVE CULTURE · KNOWLEDGE · REAL PROJECTS</text></svg>
+<title id="title">LOSTPROJECT — Good Cars. Good People. Better Life.</title>
+<desc id="desc">Automotive culture cover with full LOSTPROJECT wordmark, the new brand line and a real workshop photograph.</desc>
+<defs>
+  <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B10" stop-opacity=".94"/><stop offset=".55" stop-color="#080B10" stop-opacity=".62"/><stop offset="1" stop-color="#080B10" stop-opacity=".18"/></linearGradient>
+  <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 52L52 0M-13 13L13-13M39 65L65 39" stroke="#F1F3F5" stroke-opacity=".06" stroke-width="1"/></pattern>
+</defs>
+<image href="../images/hero/hero-workshop.webp" x="0" y="0" width="1200" height="630" preserveAspectRatio="xMidYMid slice"/>
+<rect width="1200" height="630" fill="url(#shade)"/><rect width="1200" height="630" fill="url(#grain)"/>
+<rect x="0" y="0" width="14" height="630" fill="#E12635"/>
+<path d="M920 -40H1000L730 670H650Z" fill="#E12635" opacity=".82"/>
+<path d="M82 104H1118" stroke="#F1F3F5" stroke-opacity=".26" stroke-width="1"/>
+<path d="M82 104H230" stroke="#E12635" stroke-width="6"/>
+<path d="M92 158H127L105 202H70Z" fill="#E12635"/><path d="M134 158H169L147 202H112Z" fill="#E12635" opacity=".68"/>
+<text x="190" y="249" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="126" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
+<text x="196" y="305" fill="#F1F3F5" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3.5">GOOD CARS. GOOD PEOPLE. BETTER LIFE.</text>
+<path d="M196 344H740" stroke="#A3ACB7" stroke-opacity=".55" stroke-width="2"/>
+<text x="196" y="394" fill="#F1F3F5" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="600" letter-spacing="2">TIRES / CAR CARE / KNOWLEDGE / PROJECTS / CULTURE</text>
+<text x="196" y="446" fill="#D7DCE1" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20">Văn hóa xe bắt đầu từ sự tò mò và được tạo nên bởi con người.</text>
+<text x="84" y="588" fill="#F1F3F5" fill-opacity=".72" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="3">UNDERSTAND THE CAR · RESPECT THE CRAFT · ENJOY THE JOURNEY</text>
+</svg>
