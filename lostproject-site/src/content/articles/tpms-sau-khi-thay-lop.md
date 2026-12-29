@@ -1,7 +1,7 @@
 ---
 title: "Đèn cảnh báo áp suất lốp (TPMS) sáng sau khi thay lốp: cần bơm, đặt lại hay kiểm tra cảm biến?"
 slug: "tpms-sau-khi-thay-lop"
-description: "Tách cảnh báo áp suất thấp, lỗi cảm biến và lỗi khởi tạo; phân biệt direct/indirect TPMS, sensor ID, wheel-location relearn và quy trình kiểm tra sau thay lốp."
+description: "Phân biệt cảnh báo áp suất thấp, lỗi cảm biến và lỗi khởi tạo; nhận biết TPMS trực tiếp/gián tiếp, mã cảm biến, quy trình học lại vị trí bánh và kiểm tra sau khi thay lốp."
 category: tires
 topicGroup: pressure
 status: published
