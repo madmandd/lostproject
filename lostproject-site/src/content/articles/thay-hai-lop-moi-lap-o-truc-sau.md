@@ -1,7 +1,7 @@
 ---
 title: "Thay 2 lốp mới: vì sao cặp lốp mới thường được lắp ở trục sau?"
 slug: "thay-hai-lop-moi-lap-o-truc-sau"
-description: "Hiểu liên hệ giữa chênh lệch độ bám trước/sau, oversteer trên đường ướt và khuyến nghị lắp cặp mới ở cầu sau; nhận diện ngoại lệ AWD, staggered và giới hạn OEM."
+description: "Hiểu mối liên hệ giữa chênh lệch độ bám trước/sau, nguy cơ văng đuôi (oversteer) trên đường ướt và khuyến nghị lắp cặp lốp mới ở trục sau; nhận diện ngoại lệ với AWD, kích thước trước/sau khác nhau và yêu cầu OEM."
 category: tires
 topicGroup: condition
 status: published
