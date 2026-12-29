@@ -110,7 +110,7 @@ Reference sources for LI/SI include UNECE Regulation No. 30, the relevant manufa
 
 ### 2. Model-level technology evidence
 
-The JSON reference contains **87 source-backed model/family profiles**, including **37 deep engineering dossiers**. The records distinguish:
+The JSON reference now contains **95 source-backed model/family profiles**, including **41 deep engineering dossiers**. Exact matching against live R2 v2 data covers **882/924 product records (95.3%)**: 265 matched product records use deep dossiers, 120 matched records have test-evidence profiles, and 42 records remain unverified. The current per-brand counts and 42 unresolved SKU-level cases are recorded in [technology-coverage-audit.md](technology-coverage-audit.md). The records distinguish:
 - design intent published by the manufacturer;
 - engineering mechanisms described in manufacturer technical material;
 - practical interpretation, tradeoffs and fitment considerations;
@@ -154,3 +154,21 @@ The branch must pass:
 - sitemap, canonical, search-index and zero-broken-internal-link checks.
 
 No production deployment is claimed until the PR and the following GitHub Pages workflow have completed successfully. The branch is still a proposal; main and the live site remain unchanged until merge/deployment.
+
+
+## Final evidence snapshot — 29 December 2026
+
+The latest exact matcher snapshot is 882/924 (95.3%) against the live R2 v2 library. The remaining 42 records are itemized by SKU/model in [technology-coverage-audit.md](technology-coverage-audit.md). Do not widen model tokens or remove exact-size/variant gates solely to improve the percentage.
+
+The source R2 metadata still has 54 records missing LI or SI, 80 products marked for review, 10 missing SKUs, 16 SKU-collision products and 8 ambiguous brand records. These categories overlap. Missing LI/SI values stay visibly unverified on detail pages and are not estimated from tyre size.
+
+The unmatched cases include:
+- Firestone records stored in mixed Bridgestone/Firestone folders;
+- distinct Turanza T05/T05B/T01A/T005A pattern identifiers;
+- standard Dueler D400 versus D400 Run-Flat;
+- Michelin Primacy 3/Primacy 3 ST and Primacy 4 MO/acoustic variant collisions;
+- Alliance AL30 under Yokohama parent folders;
+- Yokohama OE records where the source catalogue says XL but R2 records XL=false;
+- pattern suffix and product-family conflicts such as G94B/G94AV/G94BV and AVID S35A/ADVAN S35A.
+
+No product data is rewritten in the raw R2 source object. Any future corrections must be versioned, SKU/size-scoped and backed by exact product/manufacturer evidence. A source-confirmed family-level feature is not a bill of materials or an independent test result for each product.
