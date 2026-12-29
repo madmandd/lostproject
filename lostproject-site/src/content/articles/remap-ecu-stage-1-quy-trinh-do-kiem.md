@@ -1,5 +1,5 @@
 ---
-title: "Remap ECU và Stage 1: cần kiểm tra gì trước khi tăng công suất?"
+title: "Hiệu chỉnh bộ điều khiển động cơ (ECU) cấp 1 (Stage 1): cần kiểm tra gì trước khi tăng công suất?"
 slug: "remap-ecu-stage-1-quy-trinh-do-kiem"
 description: "Một quy trình remap có cơ sở phải có hồ sơ xe, kiểm tra cơ khí, log desired/actual, giám sát knock–lambda–nhiệt–nhiên liệu và xác minh trước/sau; Stage 1 không phải chuẩn công suất chung."
 category: maintenance
