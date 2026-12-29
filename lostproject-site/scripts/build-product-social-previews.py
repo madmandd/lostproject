@@ -167,7 +167,7 @@ def rounded_label(draw: ImageDraw.ImageDraw, xy, text: str, fill, face, text_fil
     draw.text((x + pad_x, y + pad_y - box[1]), text, font=face, fill=text_fill)
     return rect[3]
 
-def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path) -> None:
+def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, source_is_exact: bool) -> None:
     canvas = Image.new("RGB", CANVAS, DARK)
     photo_panel = ImageOps.fit(
         photo,
@@ -199,7 +199,7 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path) ->
         16,
         10,
     )
-    draw.text((36, 574), "ẢNH SẢN PHẨM THAM CHIẾU", font=font(12, True), fill=(242, 244, 246))
+    draw.text((36, 574), "ẢNH SẢN PHẨM THAM CHIẾU" if source_is_exact else "HÌNH ẢNH MINH HỌA", font=font(12, True), fill=(242, 244, 246))
 
     x = 836
     max_text_width = 316
@@ -225,7 +225,7 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path) ->
     draw.line((x, y + 2, 1150, y + 2), fill=(54, 66, 78), width=2)
     y += 25
 
-    draw.text((x, y), "GIÁ THAM KHẢO  /  1 LỐP", font=font(14, True), fill=MUTED)
+    draw.text((x, y), "GIÁ BÁN THAM KHẢO  /  1 LỐP", font=font(13, True), fill=MUTED)
     y += 29
     price = format_price(meta.get("price_vnd", ""))
     if price:
@@ -279,7 +279,7 @@ def process(meta: dict[str, str], fallback_bytes: bytes) -> tuple[str, bool, str
             photo = image.convert("RGB")
 
     output = OUTPUT_ROOT / (slug + ".jpg")
-    make_preview(meta, photo, output)
+    make_preview(meta, photo, output, source_ok)
     return slug, source_ok, str(output)
 
 def main() -> int:
