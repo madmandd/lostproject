@@ -5444,6 +5444,6 @@
     "lastResearchedAt": "2026-12-29",
     "expandedModelProfiles": 38,
     "researchBatch": "Model-level research batches 1–17",
-    "note": "Added a deep Bridgestone Techno TEC dossier scoped to exact R2 sizes 155/65R13 73T and 165/65R13 77H (both Thai-market TL SKUs). Official Vietnam product pages document block size combination, optimized sipe angle/lug pattern, chamfered edge and reinforced casing. Bridgestone's internal-test news claims 3 m shorter wet braking and up to 62,000 km, but lacks sufficient test size/vehicle/protocol detail to apply to these SKUs; no numeric claims are included in testEvidence. Exact R2 matcher coverage pre-CI rises to 866/924 (93.7%)."
+    "note": "Added a deep Bridgestone Techno TEC dossier for the exact two R2 Thailand-market TL SKUs: 155/65R13 73T (BST000002) and 165/65R13 77H (BST000003). Official Bridgestone Vietnam pages support block-size combination, optimized sipe angle/lug pattern, chamfered edge and reinforced casing. Bridgestone's internal test news mentions a 3 m shorter wet stop and up to 62,000 km but does not disclose enough size/vehicle/protocol detail to apply either number to these R2 SKUs; no numeric performance claims were added to testEvidence. Exact page matcher against current R2 v2: 866/924 products (93.7%), 261 deep dossier matches and 605 basic model-profile matches; 58 unmatched (Bridgestone 22, Yokohama 24, Michelin 10, Kumho 2)."
   }
 }
