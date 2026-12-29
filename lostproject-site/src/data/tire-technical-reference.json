@@ -4956,6 +4956,111 @@
     {
       "brandId": "bridgestone",
       "tokens": [
+        "BRIDGESTONE TECHNO",
+        "TECHNO TEC",
+        "TECHNO"
+      ],
+      "requiredIdentityStrings": [
+        "TEC"
+      ],
+      "exactTireSizes": [
+        "155/65R13",
+        "165/65R13"
+      ],
+      "title": "Bridgestone Techno TEC · compact passenger / wet-road reliability",
+      "badge": "TECHNO TEC · COMPACT PASSENGER",
+      "segment": "Passenger tyre for small and mid-sized cars",
+      "summary": "Bridgestone Techno TEC là lốp du lịch cho xe cỡ nhỏ và cỡ trung tại thị trường Việt Nam, bao gồm các ứng dụng taxi/dịch vụ. Hãng công bố bốn hướng thiết kế chính: phối hợp kích thước khối gai để giảm rung và mòn không đều; tối ưu góc sipe và rãnh ngang để hạn chế biến dạng, dẫn nước; vát cạnh khối gai để đồng nhất tiếp xúc; và gia cường khung lốp phù hợp điều kiện đường Việt Nam. Hồ sơ chỉ áp dụng cho hai SKU R2 có mã gai TEC: 155/65R13 73T và 165/65R13 77H, xuất xứ Thái Lan.",
+      "designIntent": "Bridgestone định vị Techno là lốp cho xe du lịch cỡ nhỏ/cỡ trung, hướng đến độ tin cậy trên đường ướt, độ bền và chi phí vận hành phù hợp xe chạy thường xuyên. Đây không phải lốp UHP, all-terrain hoặc lốp thương mại tải nặng; những số liệu thử nghiệm quảng cáo của hãng không được dùng như cam kết tuổi thọ cho hai SKU R2.",
+      "points": [
+        "Block Size Combination: phối hợp các khối gai có kích thước khác nhau để giảm rung sinh ra từ chu kỳ tiếp xúc, hạn chế mòn không đều và hỗ trợ độ bền gai. Nguồn không công bố pitch sequence, số block hay phân bố bước gai của từng size.",
+        "Optimised Sipe Angle & Lug Pattern: tối ưu góc sipe và rãnh ngang để hạn chế biến dạng khối gai và tạo đường dẫn nước ra khỏi vùng tiếp xúc, hỗ trợ khả năng vận hành trên đường ướt.",
+        "Chamfered Edge: vát cạnh khối gai giúp cải thiện độ đồng nhất khi block chạm mặt đường, hướng tới phân bố tiếp xúc và lực đều hơn, qua đó hỗ trợ traction, phanh và handling trên khô/ướt.",
+        "Reinforced Casing: Bridgestone Việt Nam mô tả khung lốp được gia cường để phù hợp điều kiện đường sá Việt Nam; tài liệu công khai không xác định vật liệu cord, số lớp bố, độ dày hay cấu trúc belt cho từng SKU nên không suy đoán các thông số này."
+      ],
+      "evidenceNote": "Bridgestone Việt Nam công bố đúng hai SKU mã gai TEC: 155/65R13 73T Thái Lan và 165/65R13 77H Thái Lan. Trang sản phẩm 155/65R13 mô tả ba cơ chế gai; trang Techno brand bổ sung casing reinforcement. Thông cáo Bridgestone từng nêu thử nghiệm nội bộ Nhật Bản về khoảng phanh ướt ngắn hơn 3 m và tuổi thọ lên tới 62.000 km, nhưng không công bố setup đủ chi tiết để quy cho riêng hai size R2; các con số này không được dùng làm thông số hiệu năng của SKU.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Techno 155/65R13 product page (Vietnamese)",
+          "url": "https://www.bridgestone.com.vn/vi/tire/techno/155-65r13",
+          "supports": "Nguồn nhà sản xuất đúng size 155/65R13 mô tả block size combination, optimised sipe angle/lug pattern và chamfered edge; xác nhận Techno dành cho xe nhỏ/cỡ trung và điều kiện đường ướt."
+        },
+        {
+          "label": "Bridgestone Việt Nam — Techno product-family page",
+          "url": "https://www.bridgestone.com.vn/vi/tire-brand/techno",
+          "supports": "Nguồn nhà sản xuất mô tả khung lốp được gia cường phù hợp đường Việt Nam, rãnh/vân gai tối ưu giảm ồn và tăng bám, vát cạnh rãnh, các khối gai kích thước phối hợp hạn chế mòn không đều và rung."
+        },
+        {
+          "label": "Bridgestone Việt Nam — official passenger tyre price list, effective 3 March 2026",
+          "url": "https://www.bridgestone.com.vn/vi/khuyen-mai/bang-gia-ban-le-lop-xe-du-lich-bridgestone",
+          "supports": "Bảng giá hãng ghi 155/65R13-TEC-TL-T, LI/SI 073T, pattern TEC, dòng Techno, xuất xứ Thái Lan; và 165/65R13-TEC-TL-T, 077H, pattern TEC, Techno, xuất xứ Thái Lan."
+        },
+        {
+          "label": "Bridgestone Việt Nam — Techno official experimental-results statement",
+          "url": "https://www.bridgestone.com.vn/en/about/news/buy-bridgestone-techno-tire-receive-2-in-1-cushion-tire-pillow",
+          "supports": "Thông tin Bridgestone Japan experimental results được hãng công bố: chamfered-edge prototype/tyre so với normal tyre, braking distance ngắn hơn 3 m trên wet road; block arrangement ngăn mòn không đều và hãng nói tyre life up to 62,000 km. Bài không công bố size/xe/protocol đủ để chuyển các con số sang 155/65R13 hoặc 165/65R13; vì vậy chỉ dùng để xác định đây là claim hãng, không nhập vào testEvidence."
+        },
+        {
+          "label": "Bridgestone Việt Nam — English Techno 155/65R13 page",
+          "url": "https://www.bridgestone.com.vn/en/tire/techno/155-65r13",
+          "supports": "Bản tiếng Anh cùng nguồn nhà sản xuất giải thích ba feature: block size combination, optimised sipe angle/lug pattern và chamfered edge; danh sách size có cả 155/65R13 và 165/65R13."
+        }
+      ],
+      "cardHighlights": [
+        "Block Size Combination · irregular-wear control",
+        "Optimised sipes/lug pattern · water channelling",
+        "Chamfered Edge · uniform block contact"
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Kích thước khối gai và rung động",
+          "title": "Block Size Combination",
+          "mechanism": "Bridgestone cho biết phối hợp kích thước các khối gai nhằm phân tán dao động lặp lại khi từng block vào/ra vùng tiếp xúc. Khi nhịp va chạm của block không đồng nhất, năng lượng rung và tiếng ồn theo chu kỳ có thể được phân bố thay vì tập trung tại một chu kỳ duy nhất. Hãng liên hệ điều này với giảm rung, hạn chế mòn không đều và tăng durability; không công bố pitch sequence hay kích thước block cụ thể.",
+          "practicalMeaning": "Mục tiêu là giảm rung/mòn bất thường do tương tác gai-mặt đường. Tuy nhiên mòn lốp vẫn chịu ảnh hưởng mạnh bởi áp suất, góc đặt bánh, giảm xóc, tải trục và thói quen đánh lái/phanh; phối hợp block không thay thế căn chỉnh bánh xe."
+        },
+        {
+          "system": "Góc sipe, rãnh ngang và thoát nước",
+          "title": "Optimised Sipe Angle & Lug Pattern",
+          "mechanism": "Bridgestone mô tả góc sipe và lug pattern được tối ưu để hạn chế biến dạng khối gai đồng thời dẫn nước ra khỏi vùng footprint. Sipe tạo cạnh bám và đường phân đoạn block; rãnh ngang/lug tạo nhánh để nước di chuyển từ vùng tiếp xúc về các rãnh lớn hơn. Hãng không công bố cross-section, void ratio, lưu lượng thoát nước hoặc hydroplaning speed theo size.",
+          "practicalMeaning": "Cấu trúc hướng tới hỗ trợ wet-road traction, nhưng không loại bỏ hiện tượng hydroplaning. Tốc độ, độ sâu nước, áp suất, tải và độ sâu gai còn lại vẫn quyết định mức rủi ro. Không dùng cụm từ chống trượt nước như một bảo đảm tuyệt đối."
+        },
+        {
+          "system": "Độ đồng nhất tiếp xúc của block",
+          "title": "Chamfered Edge",
+          "mechanism": "Cạnh vát làm giảm sự thay đổi đột ngột của hình học cạnh block khi block tiếp xúc hoặc rời mặt đường. Bridgestone mô tả cơ chế này cải thiện độ đồng nhất giữa các block khi tiếp xúc, qua đó hỗ trợ traction, handling và braking trên khô/ướt. Hãng không công bố góc vát, bán kính mép hoặc biểu đồ áp suất footprint.",
+          "practicalMeaning": "Có thể diễn giải là giảm xu hướng tiếp xúc không đều ở cạnh block và hỗ trợ sự ổn định lực tiếp xúc; không thể suy ra quãng phanh cụ thể nếu thiếu setup thử nghiệm. Claim 3 m shorter wet braking trên trang tin của hãng không được gán cho hai size đang có trong R2 vì bài không công bố cỡ/xe/điều kiện đầy đủ."
+        },
+        {
+          "system": "Khung lốp cho điều kiện đường Việt Nam",
+          "title": "Reinforced Casing",
+          "mechanism": "Trang sản phẩm Techno của Bridgestone Việt Nam mô tả khung lốp gia cường phù hợp điều kiện đường sá trong nước. Đây là mô tả cấp dòng sản phẩm; nguồn không công bố loại sợi, số lớp ply, cấu trúc belt package, bead filler hoặc chỉ tiêu độ cứng riêng của hai SKU TEC.",
+          "practicalMeaning": "Có thể ghi nhận hãng định hướng casing cho độ tin cậy trên điều kiện đường Việt Nam, nhưng không tự suy ra khả năng chịu ổ gà, quá tải hoặc áp suất thấp. Tải cho phép vẫn phải tuân theo service description 73T/77H và áp suất nguội do nhà sản xuất xe quy định."
+        }
+      ],
+      "useProfile": [
+        "Xe du lịch cỡ nhỏ/cỡ trung chạy đô thị và dịch vụ thường xuyên; Bridgestone nêu taxi là nhóm ứng dụng tiêu biểu.",
+        "Người dùng ưu tiên lốp du lịch tiêu chuẩn, độ bền và khả năng vận hành đường ướt hơn là hiệu năng thể thao tốc độ cao.",
+        "Chỉ áp dụng cho đúng hai SKU R2 155/65R13 73T và 165/65R13 77H; size khác của Techno phải xác minh theo đúng service description."
+      ],
+      "tradeoffsAndLimits": [
+        "Trang Bridgestone Việt Nam ghi các feature comparison/technology overview là hướng dẫn tổng quát dựa trên công nghệ, không phải dữ liệu thử nghiệm hiệu năng.",
+        "Thông cáo hãng nêu mức phanh ướt ngắn hơn 3 m và tuổi thọ đến 62.000 km, nhưng thiếu thông tin size, xe, tải, tốc độ, tình trạng gai và protocol đủ để đối chiếu hai SKU R2; không trình bày như kết quả đảm bảo.",
+        "Không công bố vật liệu casing, cord count, ply rating hoặc cấu trúc đai cụ thể; reinforced casing chỉ được mô tả ở mức claim cấp dòng sản phẩm.",
+        "Không sử dụng các mô tả này để suy ra Techno Sports, Techno Sports+ hoặc một pattern TEC khác nếu mã/size không khớp."
+      ],
+      "fitmentChecks": [
+        "SKU BST000002: 155/65R13 73T TL, pattern TEC, xuất xứ Thái Lan; SKU BST000003: 165/65R13 77H TL, pattern TEC, xuất xứ Thái Lan.",
+        "LI 73 và 77 phải được đối chiếu với bảng tải chuẩn và yêu cầu xe; không thay thế LI bằng cách chỉ nhìn kích cỡ 155/65R13 hoặc 165/65R13.",
+        "Kiểm tra đúng vành 13 inch, chiều rộng vành được phê duyệt, khoảng hở hốc bánh và áp suất nguội theo tem xe.",
+        "Không dùng 62.000 km như tuổi thọ cam kết; thay lốp dựa theo độ sâu gai, chỉ báo mòn, hư hại, tuổi cao su và quy định thị trường.",
+        "Sau lắp cân bằng, kiểm tra rung/đảo và alignment; rung hoặc mòn lệch vẫn cần kiểm tra xe chứ không mặc định do compound/gai."
+      ],
+      "variantScope": "Chỉ match Bridgestone Techno có pattern code TEC và R2 exact sizes 155/65R13 hoặc 165/65R13. Không gộp với Techno Sports, Techno Sports+, Ecopia EP150 hoặc các size khác chỉ vì thiết kế/brand gần nhau. Claim thử nghiệm nội bộ Nhật Bản về 3 m phanh ướt và up to 62,000 km không được đưa vào testEvidence vì nguồn không nêu đủ điều kiện/size để quy chiếu.",
+      "testEvidence": []
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
         "DUELER H/T 684A",
         "DUELER 684A",
         "684A"
@@ -5337,8 +5442,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 37,
-    "researchBatch": "Model-level research batches 1–16",
-    "note": "Added an evidence-limited Bridgestone B-Series B390 profile for exact R2 SKU BST000036 (205/65R15 94S, Indonesia). Official Bridgestone Vietnam, US, Australia and India sources confirm B390 identity, solid centre rib, steering response/directional stability, noise reduction and durability; public technical evidence is insufficient for a deep engineering dossier, so this is intentionally a source-backed basic profile. Exact page matcher against current R2 v2: 864/924 products (93.5%), 259 deep dossier matches and 605 basic model-profile matches; 60 unmatched (Bridgestone 24, Yokohama 24, Michelin 10, Kumho 2)."
+    "expandedModelProfiles": 38,
+    "researchBatch": "Model-level research batches 1–17",
+    "note": "Added a deep Bridgestone Techno TEC dossier scoped to exact R2 sizes 155/65R13 73T and 165/65R13 77H (both Thai-market TL SKUs). Official Vietnam product pages document block size combination, optimized sipe angle/lug pattern, chamfered edge and reinforced casing. Bridgestone's internal-test news claims 3 m shorter wet braking and up to 62,000 km, but lacks sufficient test size/vehicle/protocol detail to apply to these SKUs; no numeric claims are included in testEvidence. Exact R2 matcher coverage pre-CI rises to 866/924 (93.7%)."
   }
 }
