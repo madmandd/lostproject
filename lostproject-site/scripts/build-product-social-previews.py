@@ -265,7 +265,7 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
         title_lines = wrap_text(draw, title, title_face, content_width)
     if len(title_lines) > 2:
         title_face = load_font(24, bold=True)
-        title_lines = wrap_text(draw, title, title_face, content_width, max_width=content_width)
+        title_lines = wrap_text(draw, title, title_face, content_width)
     title_y = 99
     for line in title_lines[:2]:
         draw.text((x, title_y), line, font=title_face, fill=(20, 29, 38))
