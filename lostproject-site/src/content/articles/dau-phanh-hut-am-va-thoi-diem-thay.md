@@ -1,5 +1,5 @@
 ---
-title: "DOT 3, DOT 4, DOT 5 và DOT 5.1: khác nhau ở đâu?"
+title: "DOT 3, DOT 4, DOT 5 và DOT 5.1: các loại dầu phanh khác nhau ở đâu?"
 slug: "dau-phanh-hut-am-va-thoi-diem-thay"
 description: "Phân biệt nền hóa học, điểm sôi khô/ướt và độ nhớt của dầu phanh; hiểu vì sao DOT 5 khác DOT 5.1, và cách đánh giá dầu theo yêu cầu ABS/ESC của xe."
 category: maintenance
