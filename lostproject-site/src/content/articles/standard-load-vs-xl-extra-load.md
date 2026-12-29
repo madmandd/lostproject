@@ -14,11 +14,11 @@ readingTime: "10 phút đọc"
 tags: ["Standard Load", "XL", "Load Index", "áp suất lốp", "tải trọng"]
 featured: false
 facebookCopy: |
-  Cùng một kích thước lốp có thể có bản Standard Load và Extra Load.
-
-  XL có khả năng tải lớn hơn trong điều kiện áp suất tương ứng, nhưng không cho phép tăng tải trọng xe hoặc tự bơm thêm hơi. Cần so cả Load Index, áp suất và yêu cầu của nhà sản xuất.
-
-  #LostProject #ExtraLoad #TireLoadIndex
+  Cùng một kích thước danh nghĩa có thể có phiên bản tải tiêu chuẩn (Standard Load) và tải trọng tăng cường (Extra Load/XL).
+  
+  Phiên bản XL có khả năng chịu tải cao hơn khi sử dụng đúng áp suất tương ứng, nhưng không cho phép tăng tải trọng thiết kế của xe hoặc tự ý bơm thêm hơi. Cần đối chiếu đồng thời chỉ số tải, áp suất và yêu cầu của nhà sản xuất xe.
+  
+  #LOSTPROJECT #TaiTrongLop #ExtraLoad
 sources:
   - title: "Michelin – Tire Load Rating and Speed Rating"
     url: "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-load-rating-speed-rating"
