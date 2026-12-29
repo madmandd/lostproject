@@ -259,13 +259,13 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
 
     title = model_title(meta)
     title_face = font(31, bold=True)
-    title_lines = wrap_text(draw, title, title_face, content_width)
+    title_lines = wrap_lines(draw, title, title_face, content_width, max_lines=2)
     if len(title_lines) > 2:
         title_face = font(27, bold=True)
-        title_lines = wrap_text(draw, title, title_face, content_width)
+        title_lines = wrap_lines(draw, title, title_face, content_width, max_lines=2)
     if len(title_lines) > 2:
         title_face = font(24, bold=True)
-        title_lines = wrap_text(draw, title, title_face, content_width)
+        title_lines = wrap_lines(draw, title, title_face, content_width, max_lines=2)
     title_y = 99
     for line in title_lines[:2]:
         draw.text((x, title_y), line, font=title_face, fill=(20, 29, 38))
