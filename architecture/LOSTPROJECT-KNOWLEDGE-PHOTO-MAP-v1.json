@@ -276,6 +276,34 @@
       "page": "https://unsplash.com/photos/a-microfiber-cloth-rests-on-a-shiny-blue-car-qy20XW0tSlw",
       "description": "Khăn microfiber trên bề mặt sơn xe bóng",
       "alt": "Khăn microfiber đặt trên bề mặt sơn xe bóng"
+    },
+    "interior_material_cover": {
+      "path": "autocare/autocare-interior-materials-cover.webp",
+      "photographer": "Obi",
+      "page": "https://unsplash.com/photos/close-up-of-luxurious-brown-leather-car-seat-interior-ZoIlc5ZA5Qw",
+      "description": "Cận cảnh ghế ô tô bọc da nâu với bề mặt đục lỗ và đường may.",
+      "alt": "Cận cảnh bề mặt ghế ô tô bọc da nâu đục lỗ và đường may."
+    },
+    "interior_dashboard_cleaning": {
+      "path": "knowledge/photography/interior-dashboard-cleaning.webp",
+      "photographer": "Luay Barani",
+      "page": "https://unsplash.com/photos/man-cleaning-car-dashboard-with-brush-pdMgepnEapo",
+      "description": "Người dùng cọ mềm vệ sinh bảng điều khiển ô tô.",
+      "alt": "Cọ mềm đang được dùng để làm sạch một phần bảng điều khiển ô tô."
+    },
+    "interior_suede_seat": {
+      "path": "knowledge/photography/interior-suede-seat.webp",
+      "photographer": "Luke Miller",
+      "page": "https://unsplash.com/photos/convertible-car-interior-with-green-stitching-a93EZW1Kzyg",
+      "description": "Khoang xe có bề mặt bọc dạng suede/microfibre màu xám và đường chỉ xanh; không xác nhận vật liệu là Alcantara.",
+      "alt": "Bề mặt bọc dạng suede màu xám với đường chỉ xanh trong khoang ô tô."
+    },
+    "interior_leather_seat": {
+      "path": "knowledge/photography/interior-leather-seat.webp",
+      "photographer": "Nils Limp",
+      "page": "https://unsplash.com/photos/a-close-up-of-the-seats-in-a-car-E8yKS-6x4is",
+      "description": "Cận cảnh ghế xe bọc da màu đen.",
+      "alt": "Cận cảnh ghế ô tô màu đen với bề mặt da và đường may."
     }
   },
   "articles": {
@@ -768,6 +796,16 @@
       ],
       "alt": "Bề mặt sơn xe khi có nước đọng, khu vực sơn bóng sau khi chăm sóc và thao tác lau bề mặt bằng khăn microfiber.",
       "caption": "Ảnh tư liệu minh họa bề mặt sơn, nước đọng và thao tác chăm sóc; không phải ảnh chẩn đoán một ca hư hỏng hoặc kết quả sửa chữa của LOSTPROJECT."
+    },
+    "nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan": {
+      "cover": "interior_material_cover",
+      "tiles": [
+        "interior_leather_seat",
+        "interior_suede_seat",
+        "interior_dashboard_cleaning"
+      ],
+      "alt": "Ảnh tư liệu minh họa ghế bọc da, vật liệu dạng suede và thao tác làm sạch bảng điều khiển.",
+      "caption": "Ảnh tư liệu minh họa những loại bề mặt và thao tác trong nội thất ô tô; không xác nhận chất liệu của từng xe hoặc đại diện cho một phép thử hóa chất."
     }
   }
 }
