@@ -1,7 +1,7 @@
 ---
 title: "Kiểm định khí thải ô tô năm 2027: cần kiểm tra gì ở hệ thống xả?"
 slug: "kiem-dinh-khi-thai-o-to-2027-he-thong-xa"
-description: "Từ 01/01/2027, xe sản xuất 2017–2021 lưu thông tại Hà Nội và TP.HCM áp dụng mức khí thải 4 theo lộ trình hiện hành. Hiểu đúng đối tượng, phép đo và cách chuẩn bị xe."
+description: "Từ ngày 01/01/2027, xe sản xuất giai đoạn 2017–2021 lưu thông tại Hà Nội và TP.HCM áp dụng mức khí thải 4 theo lộ trình hiện hành. Tìm hiểu đúng đối tượng, phép đo và cách chuẩn bị xe."
 category: maintenance
 topicGroup: exhaust
 status: published
