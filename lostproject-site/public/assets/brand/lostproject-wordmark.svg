@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 150" role="img" aria-labelledby="title desc">
 <title id="title">LOSTPROJECT wordmark</title>
 <desc id="desc">Full LOSTPROJECT name in condensed italic lettering with two signal-red speed slashes.</desc>
-<path d="M8 20H34L17 52H-9Z" fill="#E12635"/>
-<path d="M37 20H63L46 52H20Z" fill="#E12635" opacity=".65"/>
-<text x="78" y="111" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="110" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
+<path d="M8 20H34L17 52H-9Z" fill="#D72635"/>
+<path d="M37 20H63L46 52H20Z" fill="#D72635" opacity=".65"/>
+<text x="78" y="111" fill="#F2EEE7" font-family="Barlow Condensed, Impact, sans-serif" font-size="110" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
 </svg>
