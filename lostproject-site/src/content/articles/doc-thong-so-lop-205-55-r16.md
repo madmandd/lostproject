@@ -6,7 +6,7 @@ category: tires
 topicGroup: specifications
 status: published
 pubDate: 2026-12-24
-updatedAt: "2026-12-25T22:22:00+07:00"
+updatedAt: "2026-12-29T12:00:00+07:00"
 coverImage: "assets/images/knowledge/photography/sidewall-size.webp"
 coverAlt: "Thông số kích thước được dập nổi trên hông lốp"
 author: "LostProject Editorial"
@@ -98,6 +98,8 @@ Nếu muốn đổi sang size khác, phải kiểm tra đường kính tổng, c
 **Sai lầm 1: “Cùng 205/55 R16 thì lắp được mọi xe dùng size đó.”** Chưa đúng. Cần đối chiếu tải, tốc độ, mâm, khoảng hở, cấu trúc, ứng dụng và áp suất.
 
 **Sai lầm 2: “Lốp XL cùng size chắc chắn tốt hơn.”** XL có đặc tính tải/áp suất khác; nó không tự động cải thiện mọi tiêu chí và cũng không cho phép chở quá tải. Cần chọn theo thông số nhà sản xuất xe.
+
+Để xem cấu trúc các lớp vật liệu, cách phối trộn compound, tạo hình lốp xanh, lưu hóa và kiểm tra chất lượng, đọc thêm bài nền **[Công nghệ chế tạo lốp ô tô: từ phối trộn cao su đến lưu hóa](/lostproject/bai-viet/quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa/)**.
 
 **Kết luận:** Đọc đúng mã size là bước đầu, không phải quyết định cuối cùng. Với 205/55 R16, hãy xác nhận cả service description, biến thể lốp, mâm và danh mục được xe phê duyệt trước khi đặt hàng.
 

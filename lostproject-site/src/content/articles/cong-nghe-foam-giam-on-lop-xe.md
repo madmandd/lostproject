@@ -6,7 +6,7 @@ category: tires
 topicGroup: performance
 status: published
 pubDate: 2026-12-25
-updatedAt: 2026-12-26
+updatedAt: "2026-12-29T12:00:00+07:00"
 coverImage: "assets/images/tires/tires-tread.webp"
 coverAlt: "Cận cảnh các rãnh và khối gai trên mặt lốp ô tô"
 author: "LostProject Editorial"
@@ -113,6 +113,8 @@ Nếu chưa xác định đúng hãng, dòng lốp và quy trình sửa được
 - So giá với phiên bản không foam cùng kích thước và thông số.
 - Kiểm tra xe hiện có nguồn ồn khác như bạc đạn, lốp mòn lệch, mâm cong hoặc hệ thống treo.
 - Hỏi trước quy trình kiểm tra và sửa thủng của đúng hãng nếu có sự cố.
+
+Để xem cấu trúc các lớp vật liệu, cách phối trộn compound, tạo hình lốp xanh, lưu hóa và kiểm tra chất lượng, đọc thêm bài nền **[Công nghệ chế tạo lốp ô tô: từ phối trộn cao su đến lưu hóa](/lostproject/bai-viet/quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa/)**.
 
 **Kết luận:** Foam tiêu âm là giải pháp xử lý một phần cộng hưởng khoang lốp, không phải cách âm toàn diện. Giá trị của nó phụ thuộc xe, lốp, mặt đường và dải tần tiếng ồn. Muốn đánh giá đúng, phải xác minh đúng mã sản phẩm, kiểm tra cụm bánh và so sánh có kiểm soát; khi sửa chữa, luôn theo đúng hướng dẫn của nhà sản xuất lốp.
 
