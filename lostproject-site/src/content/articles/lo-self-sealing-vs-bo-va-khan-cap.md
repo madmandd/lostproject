@@ -14,11 +14,11 @@ readingTime: "11 phút đọc"
 tags: ["self-sealing", "ContiSeal", "Michelin Selfseal", "bộ vá", "thủng lốp"]
 featured: false
 facebookCopy: |
-  Lốp self-sealing không phải run-flat và cũng không phải bộ vá dạng chai.
-
-  Lớp keo bên trong có thể tự bịt một số vết xuyên nhỏ trong vùng gai, nhưng giới hạn đường kính và điều kiện áp dụng phụ thuộc đúng sản phẩm. Lốp vẫn cần được kiểm tra sau khi thủng.
-
-  #LostProject #SelfSealing #TireRepair
+  Lốp tự bịt kín (self-sealing) không phải lốp tự chạy khi mất áp (run-flat), cũng không giống bộ vá dạng chai.
+  
+  Lớp keo bên trong có thể tự bịt một số vết xuyên nhỏ trong vùng mặt gai, nhưng giới hạn đường kính và điều kiện áp dụng phụ thuộc từng sản phẩm. Sau khi lốp bị thủng, vẫn cần kiểm tra trước khi tiếp tục sử dụng.
+  
+  #LOSTPROJECT #LopTuBitKin #SuaChuaLop
 sources:
   - title: "Continental – ContiSeal Technology"
     url: "https://www.continental-tires.com/brand-and-technology/technology/contiseal/"
