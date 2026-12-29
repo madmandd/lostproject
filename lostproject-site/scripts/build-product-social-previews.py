@@ -30,11 +30,13 @@ PANEL_X = 790
 
 DARK = (9, 13, 18)
 PANEL = (12, 18, 25)
-RED = (224, 39, 54)
+ORANGE = (255, 143, 38)
+ORANGE_DARK = (205, 102, 20)
 WHITE = (246, 248, 250)
 MUTED = (160, 173, 184)
 GREEN = (81, 178, 125)
 AMBER = (223, 160, 76)
+CONTACT_PHONE = "0877 950 877"
 
 FONT_BOLD_CANDIDATES = (
     "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
@@ -208,51 +210,48 @@ def draw_chip(
     height = text_h + 19
     draw.rounded_rectangle(
         (x, y, x + width, y + height),
-        radius=7,
-        fill=(255, 255, 255),
-        outline=(210, 217, 222),
-        width=1,
+        radius=6,
+        fill=(24, 34, 44),
+        outline=ORANGE,
+        width=2,
     )
-    draw.text((x + 13, y + 9 - box[1]), text, font=face, fill=(28, 39, 49))
+    draw.text((x + 13, y + 9 - box[1]), text, font=face, fill=WHITE)
     return x + width + 9
 
 
 def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, source_is_exact: bool) -> None:
-    # Preserve the complete product artwork at its native aspect ratio.
-    # A blurred, low-contrast extension fills the photo zone without cropping
-    # catalogue labels or hiding the model/size printed in the source image.
+    # Keep the supplied product photo intact in the left-hand frame.
     photo_area_width = 770
-    canvas = Image.new("RGB", CANVAS, (16, 22, 29))
+    canvas = Image.new("RGB", CANVAS, DARK)
     blurred = ImageOps.fit(
         photo,
         (photo_area_width, CANVAS[1]),
         method=Image.Resampling.LANCZOS,
         centering=(0.50, 0.50),
     )
-    blurred = blurred.filter(ImageFilter.GaussianBlur(24))
-    blurred = ImageEnhance.Brightness(blurred).enhance(0.52)
-    blurred = ImageEnhance.Color(blurred).enhance(0.58)
+    blurred = blurred.filter(ImageFilter.GaussianBlur(25))
+    blurred = ImageEnhance.Brightness(blurred).enhance(0.48)
+    blurred = ImageEnhance.Color(blurred).enhance(0.52)
     canvas.paste(blurred, (0, 0))
 
-    # Keep the entire original photo visible inside an editorial 16:9 frame.
     photo_frame = ImageOps.contain(
         photo,
-        (photo_area_width - 36, 450),
+        (photo_area_width - 42, 468),
         method=Image.Resampling.LANCZOS,
     )
-    photo_frame = ImageEnhance.Contrast(photo_frame).enhance(1.03)
-    photo_frame = ImageEnhance.Color(photo_frame).enhance(0.94)
+    photo_frame = ImageEnhance.Contrast(photo_frame).enhance(1.04)
+    photo_frame = ImageEnhance.Color(photo_frame).enhance(0.92)
     photo_x = (photo_area_width - photo_frame.width) // 2
     photo_y = (CANVAS[1] - photo_frame.height) // 2
 
     shadow = Image.new("RGBA", CANVAS, (0, 0, 0, 0))
     shadow_draw = ImageDraw.Draw(shadow)
     shadow_draw.rounded_rectangle(
-        (photo_x - 5, photo_y + 8, photo_x + photo_frame.width + 5, photo_y + photo_frame.height + 8),
+        (photo_x - 6, photo_y + 8, photo_x + photo_frame.width + 6, photo_y + photo_frame.height + 8),
         radius=10,
-        fill=(0, 0, 0, 120),
+        fill=(0, 0, 0, 135),
     )
-    shadow = shadow.filter(ImageFilter.GaussianBlur(12))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(13))
     canvas = Image.alpha_composite(canvas.convert("RGBA"), shadow)
 
     photo_mask = Image.new("L", photo_frame.size, 0)
@@ -265,112 +264,122 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
     ImageDraw.Draw(canvas).rounded_rectangle(
         (photo_x - 1, photo_y - 1, photo_x + photo_frame.width, photo_y + photo_frame.height),
         radius=8,
-        outline=(246, 248, 250, 230),
+        outline=(223, 229, 235, 225),
         width=2,
     )
 
     draw = ImageDraw.Draw(canvas)
-
-    # LOSTPROJECT photo stamp: a small, restrained brand marker, not a second headline.
-    draw.rounded_rectangle((30, 28, 236, 72), radius=7, fill=(9, 15, 22, 224))
-    draw.rounded_rectangle((30, 28, 37, 72), radius=3, fill=RED)
-    draw.text((53, 40), "LOSTPROJECT", font=font(16, bold=True), fill=WHITE)
+    # Small orange brand tag on the image side.
+    draw.rounded_rectangle((28, 26, 258, 78), radius=7, fill=(9, 15, 22, 238))
+    draw.polygon([(42, 39), (51, 39), (43, 64), (34, 64)], fill=ORANGE)
+    draw.polygon([(57, 39), (66, 39), (58, 64), (49, 64)], fill=ORANGE_DARK)
+    draw.text((79, 36), "LOSTPROJECT", font=font(17, bold=True), fill=WHITE)
+    draw.text((80, 58), "TIRES  /  KNOWLEDGE  /  CAR CARE", font=font(7), fill=(186, 197, 207))
     photo_caption = "ẢNH SẢN PHẨM THAM CHIẾU" if source_is_exact else "HÌNH ẢNH MINH HỌA"
-    draw.text((30, 590), photo_caption, font=font(11, bold=True), fill=(242, 245, 247))
+    draw.text((29, 594), photo_caption, font=font(10, bold=True), fill=(237, 241, 244))
 
-    # A light editorial panel balances the supplier photograph and gives the
-    # product price a single, unmistakable focal point.
+    # Technical/JDM information panel: graphite, white, and orange.
     panel_x = 770
-    draw.rectangle((panel_x, 0, CANVAS[0], CANVAS[1]), fill=(243, 245, 246, 255))
-    draw.rectangle((panel_x, 0, panel_x + 6, CANVAS[1]), fill=RED)
+    draw.rectangle((panel_x, 0, CANVAS[0], CANVAS[1]), fill=(12, 19, 27))
+    draw.rectangle((panel_x, 0, panel_x + 7, CANVAS[1]), fill=ORANGE)
 
     x = 812
-    right = 1165
+    right = 1170
     content_width = right - x
-    draw.text((x, 34), "TIRE  /  PRODUCT FILE", font=font(10, bold=True), fill=(112, 124, 134))
+
+    draw.text((x, 24), "LOSTPROJECT", font=font(15, bold=True), fill=WHITE)
+    draw.text((x, 46), "PRODUCT FILE     /     TIRES", font=font(8, bold=True), fill=ORANGE)
+    draw.line((x, 67, right, 67), fill=(54, 69, 83), width=1)
 
     brand = (meta.get("brand_name") or "TIRE").upper()
-    draw.text((x, 59), brand, font=font(17, bold=True), fill=RED)
+    draw.text((x, 82), brand, font=font(16, bold=True), fill=ORANGE)
 
     title = model_title(meta)
-    title_face = font(31, bold=True)
+    title_face = font(29, bold=True)
     title_lines = wrap_lines(draw, title, title_face, content_width, max_lines=2)
     if len(title_lines) > 2:
-        title_face = font(27, bold=True)
+        title_face = font(25, bold=True)
         title_lines = wrap_lines(draw, title, title_face, content_width, max_lines=2)
     if len(title_lines) > 2:
-        title_face = font(24, bold=True)
+        title_face = font(22, bold=True)
         title_lines = wrap_lines(draw, title, title_face, content_width, max_lines=2)
-    title_y = 99
+
+    title_y = 111
     for line in title_lines[:2]:
-        draw.text((x, title_y), line, font=title_face, fill=(20, 29, 38))
-        title_y += title_face.size + 8
+        draw.text((x, title_y), line, font=title_face, fill=WHITE)
+        title_y += title_face.size + 7
 
     sku = meta.get("sku", "").strip()
     if sku:
-        draw.text((x, title_y + 1), "SKU  " + sku, font=font(10, bold=True), fill=(118, 130, 140))
+        draw.text((x, title_y + 1), "SKU  " + sku, font=font(9, bold=True), fill=(145, 158, 170))
 
-    chip_y = max(177, title_y + (23 if sku else 10))
+    chip_y = max(190, title_y + (20 if sku else 8))
     size_line = meta.get("tire_size", "").strip()
     load_speed = meta.get("load_speed", "").strip()
     next_x = x
     if size_line:
         next_x = draw_chip(draw, next_x, chip_y, size_line, font(14, bold=True))
-    if load_speed and next_x + 100 < right:
+    if load_speed and next_x + 110 < right:
         draw_chip(draw, next_x, chip_y, load_speed, font(14, bold=True))
 
-    divider_y = chip_y + 48
-    draw.line((x, divider_y, right, divider_y), fill=(207, 214, 220), width=1)
-
-    # Price has its own dark module: one focal block, clear source provenance,
-    # and enough negative space for both short and long Vietnamese currency values.
-    price_top = divider_y + 24
-    price_bottom = price_top + 165
-    draw.rounded_rectangle((x, price_top, right, price_bottom), radius=10, fill=(15, 24, 33))
-    draw.rounded_rectangle((x, price_top, x + 6, price_bottom), radius=3, fill=RED)
-    draw.text((x + 22, price_top + 18), "GIÁ BÁN THAM KHẢO", font=font(12, bold=True), fill=(191, 200, 208))
-    draw.text((x + 22, price_top + 39), "MỖI LỐP", font=font(9, bold=True), fill=(133, 146, 156))
+    divider_y = chip_y + 45
+    draw.line((x, divider_y, right, divider_y), fill=(54, 69, 83), width=1)
 
     price = format_price(meta.get("price_vnd", ""))
+    price_top = divider_y + 17
+    price_bottom = price_top + 145
+    draw.rounded_rectangle(
+        (x, price_top, right, price_bottom),
+        radius=9,
+        fill=(18, 28, 38),
+        outline=ORANGE,
+        width=2,
+    )
+    draw.rectangle((x, price_top + 1, x + 6, price_bottom - 1), fill=ORANGE)
+    draw.text((x + 20, price_top + 15), "GIÁ BÁN THAM KHẢO", font=font(11, bold=True), fill=(206, 215, 223))
+    draw.text((x + 20, price_top + 34), "MỖI LỐP", font=font(8, bold=True), fill=(139, 153, 166))
+
     if price:
-        price_face = font(44, bold=True)
-        while text_width(draw, price, price_face) > content_width - 48 and price_face.size > 32:
+        price_face = font(42, bold=True)
+        while text_width(draw, price, price_face) > content_width - 44 and price_face.size > 30:
             price_face = font(price_face.size - 1, bold=True)
-        price_y = price_top + 73
-        draw.text((x + 22, price_y), price, font=price_face, fill=(250, 251, 252))
+        draw.text((x + 20, price_top + 62), price, font=price_face, fill=ORANGE)
         source = meta.get("price_source") or "Nguồn đối chiếu"
         date = format_date(meta.get("snapshot_at", ""))
-        source_line = source + (("   ·   CẬP NHẬT " + date) if date else "")
-        draw.text((x + 22, price_bottom - 27), source_line, font=font(10), fill=(172, 183, 191))
+        source_line = source + (("   ·   " + date) if date else "")
+        draw.text((x + 20, price_bottom - 23), source_line, font=font(9), fill=(176, 188, 198))
     else:
-        draw.text((x + 22, price_top + 69), "LIÊN HỆ", font=font(44, bold=True), fill=(250, 251, 252))
-        draw.text((x + 22, price_bottom - 27), "ĐỂ XÁC NHẬN GIÁ HIỆN TẠI", font=font(10), fill=(172, 183, 191))
+        draw.text((x + 20, price_top + 59), "LIÊN HỆ", font=font(39, bold=True), fill=ORANGE)
+        draw.text((x + 20, price_bottom - 23), "ĐỂ XÁC NHẬN GIÁ HIỆN TẠI", font=font(9), fill=(176, 188, 198))
 
     stock, stock_color = status_text(meta.get("stock_status", ""))
-    stock_y = price_bottom + 17
-    status_box = rounded_label(
+    stock_fill = (28, 56, 43) if stock_color == GREEN else (68, 48, 29) if stock_color == AMBER else (38, 49, 60)
+    stock_ink = (120, 220, 157) if stock_color == GREEN else (242, 190, 119) if stock_color == AMBER else (183, 195, 205)
+    rounded_label(
         draw,
-        (x, stock_y),
+        (x, price_bottom + 14),
         stock,
-        (226, 239, 231) if stock_color == GREEN else (242, 235, 222) if stock_color == AMBER else (229, 233, 236),
-        font(10, bold=True),
-        (42, 111, 72) if stock_color == GREEN else (136, 91, 37) if stock_color == AMBER else (85, 98, 108),
+        stock_fill,
+        font(9, bold=True),
+        stock_ink,
         11,
-        7,
+        6,
     )
 
-    footer_y = 548
-    draw.line((x, footer_y, right, footer_y), fill=(207, 214, 220), width=1)
-    draw.text((x, footer_y + 16), "LOSTPROJECT", font=font(13, bold=True), fill=(21, 31, 40))
-    draw.text(
-        (x, footer_y + 38),
-        "Giá và tồn kho cần được xác nhận trước khi mua.",
-        font=font(9),
-        fill=(110, 122, 132),
+    # Hotline CTA: number is included in every generated product share card.
+    phone_top = 501
+    phone_bottom = 594
+    draw.rounded_rectangle(
+        (x, phone_top, right, phone_bottom),
+        radius=9,
+        fill=ORANGE,
     )
+    draw.text((x + 17, phone_top + 13), "HOTLINE  /  TƯ VẤN LỐP", font=font(9, bold=True), fill=(45, 31, 20))
+    draw.text((x + 17, phone_top + 39), CONTACT_PHONE, font=font(27, bold=True), fill=(15, 22, 29))
+    draw.text((x + 18, phone_top + 72), "Giá và tồn kho cần xác nhận trước khi mua.", font=font(7), fill=(66, 48, 32))
 
     destination.parent.mkdir(parents=True, exist_ok=True)
-    canvas.convert("RGB").save(destination, format="JPEG", quality=90, optimize=True, progressive=True)
+    canvas.convert("RGB").save(destination, format="JPEG", quality=91, optimize=True, progressive=True)
     with Image.open(destination) as check:
         if check.size != CANVAS or check.format != "JPEG":
             raise ValueError(f"{destination}: invalid output dimensions or format")
