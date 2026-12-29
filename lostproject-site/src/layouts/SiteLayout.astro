@@ -15,6 +15,18 @@ interface Props {
   imageType?: string;
   socialTitle?: string;
   socialDescription?: string;
+  shareCard?: {
+    productName: string;
+    brandName: string;
+    tireSize: string;
+    loadSpeed: string;
+    sku: string;
+    sourceImage: string;
+    priceVnd: number | null;
+    priceSource: string;
+    snapshotAt: string;
+    stockStatus: string;
+  };
   type?: 'website' | 'article';
   knowledgeCategory?: string;
   knowledgeTopicGroup?: string;
@@ -33,6 +45,7 @@ const {
   imageType,
   socialTitle,
   socialDescription,
+  shareCard,
   type = 'website',
   knowledgeCategory,
   knowledgeTopicGroup,
@@ -80,6 +93,17 @@ const resolvedSocialDescription = socialDescription ?? description;
     <meta name="twitter:description" content={resolvedSocialDescription} />
     <meta name="twitter:image" content={resolvedImageUrl} />
     <meta name="twitter:image:alt" content={imageAlt ?? resolvedSocialDescription} />
+    {shareCard && <meta name="lp:share-card" content="product" />}
+    {shareCard && <meta name="lp:share-product-name" content={shareCard.productName} />}
+    {shareCard && <meta name="lp:share-brand-name" content={shareCard.brandName} />}
+    {shareCard && <meta name="lp:share-tire-size" content={shareCard.tireSize} />}
+    {shareCard && <meta name="lp:share-load-speed" content={shareCard.loadSpeed} />}
+    {shareCard && <meta name="lp:share-sku" content={shareCard.sku} />}
+    {shareCard && <meta name="lp:share-source-image" content={shareCard.sourceImage} />}
+    {shareCard && <meta name="lp:share-price-vnd" content={shareCard.priceVnd === null ? '' : String(shareCard.priceVnd)} />}
+    {shareCard && <meta name="lp:share-price-source" content={shareCard.priceSource} />}
+    {shareCard && <meta name="lp:share-snapshot-at" content={shareCard.snapshotAt} />}
+    {shareCard && <meta name="lp:share-stock-status" content={shareCard.stockStatus} />}
     <link rel="icon" type="image/svg+xml" href={`${base}assets/brand/lostproject-favicon.svg`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
