@@ -1,7 +1,7 @@
 ---
 title: "Primacy 5, Turanza 6, UC7 và Ventus Prime4: bốn dòng lốp đường trường (touring) khác nhau thế nào?"
 slug: "so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4"
-description: "Bảng đối chiếu bốn dòng touring phổ biến theo mục tiêu hãng, công nghệ, dữ liệu cần kiểm tra và kiểu người dùng phù hợp."
+description: "Bảng đối chiếu bốn dòng lốp đường trường (touring) phổ biến theo định hướng nhà sản xuất, công nghệ, dữ liệu cần kiểm tra và nhóm người dùng phù hợp."
 category: tires
 topicGroup: selection
 status: published
