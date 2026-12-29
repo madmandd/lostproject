@@ -1,7 +1,7 @@
 ---
 title: "Đo công suất ô tô: công suất tại bánh xe (WHP), công suất động cơ (BHP) và cách đọc kết quả băng thử (dyno)"
 slug: "do-cong-suat-o-to-whp-bhp-dyno"
-description: "Phân biệt engine dyno và chassis dyno, inertia và load-control, hiểu các đường công suất/mô-men, hệ số hiệu chỉnh, sai số và cách lập phép so sánh trước – sau có thể lặp lại."
+description: "Phân biệt băng thử động cơ (engine dyno) và băng thử tại bánh xe (chassis dyno), máy đo quán tính và máy kiểm soát tải; hiểu đường công suất/mô-men, hệ số hiệu chỉnh, sai số và cách so sánh trước–sau có thể lặp lại."
 category: maintenance
 topicGroup: performance
 status: published
