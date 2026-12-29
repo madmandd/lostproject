@@ -4,7 +4,7 @@
     "slug": "detail-wash",
     "group": "autocare",
     "category": "AUTOCARE",
-    "summary": "Thông tin về quy trình làm sạch ngoại thất và các khu vực thường tích tụ bụi bẩn.",
+    "summary": "Làm sạch ngoại thất theo thứ tự kiểm soát bụi bẩn, hóa chất, tiếp xúc và làm khô; lựa chọn thao tác theo tình trạng sơn, film bảo vệ và loại chất bẩn.",
     "coverImage": "assets/images/autocare/autocare-exterior-wash.webp",
     "coverAlt": "Xe được phủ bọt trong quy trình rửa",
     "availabilityStatus": "information",
@@ -13,36 +13,171 @@
       "Chú ý các khu vực dễ tích tụ bụi bẩn như khe, mép và bánh xe."
     ],
     "limitations": [
-      "Không thay thế xử lý khuyết điểm sơn hoặc hiệu chỉnh bề mặt.",
-      "Quy trình và hoá chất cần phụ thuộc vật liệu, tình trạng xe và hướng dẫn sản phẩm."
+      "Rửa xe không loại bỏ được mọi vết xước, etching, cặn khoáng bám chặt hoặc hư hỏng lớp phủ.",
+      "Không có một tỷ lệ pha hoặc thời gian dwell dùng chung cho mọi foam/shampoo.",
+      "Không áp lực cao trực tiếp vào mép film, chi tiết điện hoặc vùng hư hỏng; tuân thủ hướng dẫn của xe và vật liệu bảo vệ."
     ],
-    "description": "Rửa xe chi tiết không chỉ là xịt nước và lau khô. Việc lựa chọn dụng cụ, hoá chất, thứ tự thao tác và cách hạn chế kéo lê bụi bẩn đều ảnh hưởng tới bề mặt sơn."
+    "description": "Rửa xe chi tiết là quy trình làm sạch có kiểm soát, không phải tăng áp lực nước hay tạo thật nhiều bọt. Cần phân biệt bụi đất, màng bẩn đường, cặn khoáng và chất bẩn hữu cơ; mỗi nhóm có thể cần phương pháp khác nhau.",
+    "processStages": [
+      {
+        "title": "Kiểm tra trước khi rửa",
+        "detail": "Ghi nhận bề mặt sơn, film/PPF hoặc coating nếu biết rõ, vết nứt/hở mép, khu vực sơn sửa, mức độ bẩn và chi tiết nhạy cảm."
+      },
+      {
+        "title": "Loại bỏ bụi rời",
+        "detail": "Xả trôi chất bẩn rời theo hướng hạn chế kéo hạt cát qua bề mặt. Không dùng tia nước để cố làm sạch vết bẩn bám chặt."
+      },
+      {
+        "title": "Pre-wash và làm sạch hóa học",
+        "detail": "Chọn dung dịch theo loại bẩn, vật liệu và hướng dẫn TDS/nhãn. Tỷ lệ pha, dwell time và giới hạn bề mặt là thông số riêng từng sản phẩm; không để hóa chất khô."
+      },
+      {
+        "title": "Rửa tiếp xúc có kiểm soát",
+        "detail": "Chỉ tiếp xúc sau khi đã giảm lượng hạt bẩn rời; dùng dụng cụ sạch, phân vùng thân xe/bánh xe và thay hoặc xả sạch dụng cụ khi nhiễm bẩn."
+      },
+      {
+        "title": "Xả, làm khô và nghiệm thu",
+        "detail": "Xả kỹ các khe, viền và vị trí tích hóa chất; dùng khăn sạch hoặc phương pháp làm khô tương thích, sau đó kiểm tra vệt nước, cặn và dư lượng."
+      }
+    ],
+    "prechecks": [
+      "Xác định bề mặt có PPF, coating, vinyl wrap hoặc lớp sơn sửa hay không; không suy ra chỉ từ độ bóng hay hiệu ứng kỵ nước.",
+      "Kiểm tra xe còn nóng, đỗ dưới nắng, có cặn khoáng hoặc chất bẩn hữu cơ bám lâu ngày.",
+      "Kiểm tra nhãn/SDS/TDS của hóa chất và xác nhận tương thích với lớp phủ."
+    ],
+    "qualityChecks": [
+      "Không còn đất cát rời hoặc màng hóa chất nhìn thấy ở các khe và mép.",
+      "Không để dung dịch khô trên panel; không xuất hiện vệt hóa chất mới sau khi làm khô.",
+      "Kiểm tra lại các vùng sơn tối, bề mặt ngang và khu vực gần mép film."
+    ],
+    "stopConditions": [
+      "Dừng nếu không rõ vật liệu/lớp phủ hoặc hướng dẫn hóa chất không xác nhận tương thích.",
+      "Dừng rửa tiếp xúc nếu bề mặt còn cát/đất rời, xe quá nóng hoặc dụng cụ đã nhiễm bẩn.",
+      "Chuyển sang quy trình chẩn đoán riêng nếu gặp cặn khoáng bám chặt, etching, phân chim/nhựa cây đã khô hoặc vết xước."
+    ],
+    "relatedArticleSlugs": [
+      "rua-xe-dung-quy-trinh-tranh-xuoc-son",
+      "bot-tuyet-surfactant-ty-le-pha-dwell-time",
+      "water-spot-can-khoang-vs-clearcoat-etching"
+    ],
+    "relatedServices": [
+      "interior-care",
+      "paint-protection",
+      "wheel-and-tire-care"
+    ],
+    "references": [
+      {
+        "title": "Koch-Chemie — Active Foam: hướng dẫn sử dụng và tương thích",
+        "url": "https://www.koch-chemie.com/en/products/active_foam",
+        "supports": "Ví dụ tài liệu hãng về vùng ứng dụng, khuyến nghị pha riêng, giới hạn thời gian và cảnh báo không để khô/kiểm tra tương thích; các con số chỉ áp dụng cho đúng Active Foam."
+      },
+      {
+        "title": "XPEL — Product Care Instructions",
+        "url": "https://www.xpel.com/product-care",
+        "supports": "Hướng dẫn chăm sóc film của XPEL: tránh phun áp lực vào mép film, tránh hóa chất/abrasive không được chấp thuận và làm khô bề mặt để giảm cặn nước; chỉ áp dụng theo phạm vi sản phẩm XPEL tương ứng."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bọt càng dày có đồng nghĩa làm sạch tốt hơn?",
+        "answer": "Không. Bọt thể hiện đặc tính tạo bọt và cách phủ dung dịch, không tự đo lượng chất bẩn đã tách. Xem thêm bài về surfactant, pha loãng và dwell time."
+      },
+      {
+        "question": "Có thể dùng một loại hóa chất cho mọi xe?",
+        "answer": "Không nên. Cần biết loại bề mặt, lớp phủ, loại chất bẩn và hướng dẫn của sản phẩm cụ thể trước khi sử dụng."
+      }
+    ]
   },
   {
     "name": "Vệ sinh nội thất",
     "slug": "interior-care",
     "group": "autocare",
     "category": "AUTOCARE",
-    "summary": "Thông tin chăm sóc ghế, bề mặt và các khu vực tiếp xúc thường xuyên trong cabin.",
+    "summary": "Làm sạch cabin theo đúng vật liệu và lớp hoàn thiện: da phủ, da aniline, vinyl/PU, textile, nhựa mềm, kính và màn hình không dùng chung một quy trình.",
     "coverImage": "assets/images/autocare/autocare-interior-seat.webp",
-    "coverAlt": "Vệ sinh ghế ô tô bằng khăn chuyên dụng",
+    "coverAlt": "Thao tác làm sạch ghế nội thất ô tô bằng khăn và dụng cụ chuyên dụng",
     "availabilityStatus": "information",
     "scope": [
       "Đánh giá vật liệu và tình trạng bề mặt trước khi làm sạch.",
       "Làm sạch các khu vực nội thất theo phương pháp phù hợp từng vật liệu."
     ],
     "limitations": [
-      "Không dùng chung một hoá chất cho da, nhựa, vải và màn hình.",
-      "Cần thử ở vùng khuất khi sản phẩm yêu cầu và tránh làm ướt quá mức các chi tiết điện."
+      "Không dùng một cleaner cho da, vinyl, PU, textile, headliner, kính và màn hình.",
+      "Khuyến nghị của hãng cleaner là product-specific; ví dụ XPEL Interior Cleaner ghi rõ không dùng cho vải và yêu cầu thử vùng khuất.",
+      "Vệ sinh không khôi phục lớp phủ đã bong, da nứt, foam hỏng hoặc vết nhuộm đã thấm sâu."
     ],
-    "description": "Vệ sinh nội thất cần phân biệt da, nỉ, nhựa, cao su, kính và màn hình. Mục tiêu là làm sạch đúng vật liệu, không để lại bề mặt bóng nhờn hoặc gây hư hại."
+    "description": "Vệ sinh nội thất bắt đầu từ nhận diện vật liệu, không phải chọn một chai cleaner rồi dùng cho toàn cabin. Hai bề mặt nhìn giống nhau có thể có lớp phủ và khả năng chịu ẩm/hóa chất khác nhau.",
+    "processStages": [
+      {
+        "title": "Nhận diện vật liệu và lớp hoàn thiện",
+        "detail": "Đối chiếu sổ tay xe hoặc thông tin nhà sản xuất; phân biệt da có lớp phủ, da aniline, vinyl/PU, vải dệt, alcantara/suede, nhựa, kính và màn hình."
+      },
+      {
+        "title": "Loại bỏ bụi và chất rời",
+        "detail": "Hút bụi với đầu hút phù hợp, dùng cọ mềm ở khe và đường may; không chà hạt cát vào bề mặt."
+      },
+      {
+        "title": "Thử tương thích ở vùng khuất",
+        "detail": "Đọc nhãn/SDS/TDS; thử lượng nhỏ theo đúng hướng dẫn sản phẩm và quan sát đổi màu, loang, nhám hoặc chuyển lớp phủ trước khi mở rộng."
+      },
+      {
+        "title": "Làm sạch theo từng vùng nhỏ",
+        "detail": "Dùng lượng ẩm tối thiểu cần thiết, đưa hóa chất lên khăn nếu hướng dẫn cho phép, không phun trực tiếp vào công tắc, khe điện, màn hình hoặc lỗ thông gió."
+      },
+      {
+        "title": "Loại bỏ dư lượng và làm khô",
+        "detail": "Lau lại theo hướng dẫn, tránh để chất tẩy/conditioner đọng trong đường may; kiểm tra mùi, độ trơn, đổi màu và độ ẩm còn lại."
+      }
+    ],
+    "prechecks": [
+      "Xác định vật liệu bằng hướng dẫn xe/nhãn nhà sản xuất; không phân loại da thật hay da tổng hợp chỉ bằng cảm giác tay.",
+      "Kiểm tra nứt, bong lớp phủ, nhuộm màu không bền, đường may hở, màn hình có lớp chống chói và thiết bị điện.",
+      "Kiểm tra thành phần hóa chất có được phép dùng trên đúng vật liệu hay không; một sản phẩm dành cho bề mặt không vải không mặc định an toàn cho textile."
+    ],
+    "qualityChecks": [
+      "Không còn bụi/dư lượng nhìn thấy, không để bề mặt trơn nhờn hoặc quá ẩm.",
+      "Không đổi màu, loang, bong finish, xù sợi hoặc để lại vệt trên kính/màn hình.",
+      "Kiểm tra lại đường may, khe ghế, các nút điều khiển và điểm tiếp xúc thường xuyên."
+    ],
+    "stopConditions": [
+      "Dừng nếu không nhận diện được vật liệu, bề mặt bị bong/nứt hoặc khăn thử có màu hoàn thiện chuyển sang.",
+      "Không dùng hơi nước, dung môi mạnh hoặc extraction ướt nếu chưa có hướng dẫn cho đúng vật liệu và cấu trúc.",
+      "Dừng và chuyển chuyên gia khi có mốc sâu, chất lỏng ngấm vào module điện, mùi hóa chất/vi sinh kéo dài hoặc hư hỏng cần tháo lắp."
+    ],
+    "relatedArticleSlugs": [],
+    "relatedServices": [
+      "detail-wash",
+      "paint-protection"
+    ],
+    "references": [
+      {
+        "title": "XPEL — Interior Cleaner: phạm vi bề mặt và test ẩn",
+        "url": "https://www.xpel.com/shop/xpel-interior-cleaner",
+        "supports": "Trang sản phẩm nêu cleaner không dùng cho vải và yêu cầu thử ở vùng khuất; đây là giới hạn của chính sản phẩm XPEL."
+      },
+      {
+        "title": "XPEL — Product Care Instructions",
+        "url": "https://www.xpel.com/product-care",
+        "supports": "Hướng dẫn của hãng phân biệt nội thất bề mặt không vải và vải; khuyến nghị hút bụi vải, lau khăn microfiber và thử vùng kín trước khi dùng cleaner."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Có thể dùng dung dịch vệ sinh da cho mọi ghế màu đen?",
+        "answer": "Không. Màu sắc không xác định vật liệu hay lớp hoàn thiện. Cần xác minh theo tài liệu xe và sản phẩm."
+      },
+      {
+        "question": "Có nên dùng hơi nước để vệ sinh mọi vị trí nội thất?",
+        "answer": "Không. Vật liệu, keo, lớp phủ và thiết bị điện có giới hạn khác nhau; chỉ sử dụng khi nhà sản xuất xe/vật liệu cho phép."
+      }
+    ]
   },
   {
     "name": "Hiệu chỉnh sơn",
     "slug": "paint-correction",
     "group": "autocare",
     "category": "AUTOCARE",
-    "summary": "Kiến thức về đánh giá khuyết điểm sơn và lựa chọn mức độ hiệu chỉnh phù hợp.",
+    "summary": "Đánh giá defect dưới ánh sáng phù hợp, xác định loại sơn/nền, đo coating bằng thiết bị đúng nguyên lý và chọn mức can thiệp tối thiểu sau test spot.",
     "coverImage": "assets/images/autocare/autocare-paint-correction.webp",
     "coverAlt": "Máy đánh bóng bề mặt sơn xe",
     "availabilityStatus": "information",
@@ -51,48 +186,259 @@
       "Lựa chọn tổ hợp pad, máy và dung dịch theo thử nghiệm trên vùng nhỏ."
     ],
     "limitations": [
-      "Không phải vết xước nào cũng có thể xử lý bằng đánh bóng.",
-      "Không nên cam kết loại bỏ toàn bộ khuyết điểm nếu chưa đánh giá độ dày và tình trạng lớp sơn."
+      "Không có một ngưỡng độ dày tổng áp dụng cho mọi xe để quyết định đánh bóng an toàn.",
+      "Gauge kim loại phổ thông thường đo tổng hệ sơn tới nền kim loại, không tự tách clearcoat; đo nhựa cần thiết bị phù hợp.",
+      "PPG ghi nhận áp lực/tốc độ máy, compound quá thô và polishing trước khi sơn đủ cứng có thể gây polishing marks."
     ],
-    "description": "Hiệu chỉnh sơn là quá trình xử lý có kiểm soát các khuyết điểm bề mặt. Cần đánh giá trước và chọn phương án vừa đủ, tránh loại bỏ vật liệu sơn không cần thiết."
+    "description": "Hiệu chỉnh sơn là quá trình loại bỏ có kiểm soát một phần lớp phủ để giảm khuyết điểm phù hợp. Trước khi đánh bóng cần biết vết đang ở trên bề mặt, trong clearcoat hay sâu tới lớp màu/nền.",
+    "processStages": [
+      {
+        "title": "Làm sạch và soi khuyết điểm",
+        "detail": "Rửa và loại bỏ chất bẩn trước; dùng ánh sáng kiểm tra để phân biệt swirl, haze, hologram, cặn, etch và vết xước sâu."
+      },
+      {
+        "title": "Xác định nền và hệ sơn",
+        "detail": "Kiểm tra panel thép, nhôm, nhựa hoặc vật liệu khác; nhận diện vùng sơn sửa, bả matit, cạnh/gờ và dấu hiệu clearcoat hư hỏng."
+      },
+      {
+        "title": "Đo và lập bản đồ",
+        "detail": "Dùng gauge tương thích với nền. Máy đo từ tính/dòng điện xoáy trên kim loại thường đọc tổng khoảng cách tới nền kim loại; thiết bị siêu âm phù hợp một số nền phi kim và có giới hạn đo riêng."
+      },
+      {
+        "title": "Test spot với phương án ít xâm lấn",
+        "detail": "Thử tổ hợp pad/compound/máy trên vùng nhỏ; so mức cải thiện, độ hoàn thiện và lượng vật liệu bị loại bỏ trước khi áp dụng rộng."
+      },
+      {
+        "title": "Kiểm tra sau xử lý",
+        "detail": "Lau sạch residue, soi lại dưới ánh sáng, đo lại nếu có thể và ghi nhận defect còn lại; không đánh đồng nhìn bóng hơn với lớp phủ còn đủ an toàn."
+      }
+    ],
+    "prechecks": [
+      "Xác định bề mặt nguyên bản hay đã sơn sửa; lưu ý panel thay thế và vùng đã bả.",
+      "Chọn máy đo theo vật liệu: thép, nhôm và nhựa có thể cần nguyên lý/probe khác nhau.",
+      "Ghi nhận vết xước, etch, bong clearcoat, cạnh sơn và lịch sử đánh bóng nếu có."
+    ],
+    "qualityChecks": [
+      "Defect sau xử lý được mô tả đúng: giảm, còn lại hay không thể xử lý; không cam kết loại bỏ 100%.",
+      "Không xuất hiện polishing marks, haze/hologram, burn-through, đổi màu hoặc lộ lớp nền.",
+      "Lưu số đo theo vị trí, thiết bị và điều kiện; số đo tổng không được gọi là chiều dày clearcoat nếu thiết bị không tách được lớp."
+    ],
+    "stopConditions": [
+      "Dừng nếu clearcoat bong, nứt, đã mỏng/không đồng đều bất thường hoặc vết xước xuyên tới basecoat/primer.",
+      "Dừng khi kết quả đo không ổn định, không rõ nền hoặc không có căn cứ để ước lượng lượng vật liệu có thể loại bỏ.",
+      "Chuyển chuyên gia sơn/đồng sơn với vết sâu, ăn mòn, sửa chữa cũ bất thường hoặc cần chà nhám ướt."
+    ],
+    "relatedArticleSlugs": [
+      "water-spot-can-khoang-vs-clearcoat-etching"
+    ],
+    "relatedServices": [
+      "detail-wash",
+      "paint-protection"
+    ],
+    "references": [
+      {
+        "title": "DeFelsko — Paint Thickness Gauges for Automotive Detailing",
+        "url": "https://www.defelsko.com/resources/how-to-use-paint-thickness-gauges-for-better-automotive-detailing",
+        "supports": "Giải thích khác nhau giữa đo trên thép/nhôm và nhựa; nhiều gauge đo tổng coating system chứ không tự động chỉ đo clearcoat; nêu giới hạn phép đo và nguy cơ polishing."
+      },
+      {
+        "title": "PPG — Polishing Marks: Causes, Prevention and Rectification",
+        "url": "https://www.ppg.com/en-GB/automotive-refinish/common-paint-defects-guide/polishing-marks",
+        "supports": "Nguồn hãng sơn về polishing marks do đánh bóng trước khi sơn cứng, áp lực/tốc độ quá mức, compound/pad sai; các biện pháp phòng ngừa và giới hạn sửa chữa."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Máy đo độ dày sơn cho biết còn bao nhiêu clearcoat?",
+        "answer": "Không phải máy nào cũng làm được. Nhiều gauge đo tổng coating trên nền kim loại; muốn phân lớp cần thiết bị và phương pháp phù hợp với vật liệu."
+      },
+      {
+        "question": "Mọi vết xước có thể đánh bóng hết?",
+        "answer": "Không. Vết sâu, hư hỏng clearcoat hoặc xuyên lớp màu có thể cần sửa sơn thay vì tiếp tục mài."
+      }
+    ]
   },
   {
     "name": "Phủ bảo vệ sơn",
     "slug": "paint-protection",
     "group": "autocare",
     "category": "AUTOCARE",
-    "summary": "Thông tin về các lớp phủ bảo vệ bề mặt và cách phân biệt quảng cáo với điều kiện sử dụng thực tế.",
-    "coverImage": "assets/images/autocare/autocare-paint-correction.webp",
-    "coverAlt": "Chăm sóc bề mặt sơn xe bằng máy chuyên dụng",
+    "summary": "So sánh wax, sealant, ceramic coating và PPF theo chức năng, điều kiện thi công, thời gian đóng rắn và hướng dẫn bảo dưỡng riêng của sản phẩm.",
+    "coverImage": "assets/images/knowledge/photography/water-spot-surface-drops.webp",
+    "coverAlt": "Giọt nước trên bề mặt sơn bóng, ảnh tư liệu minh họa chăm sóc lớp bảo vệ",
     "availabilityStatus": "information",
     "scope": [
       "Làm rõ bề mặt cần chuẩn bị trước khi phủ.",
       "Phân biệt các nhóm sản phẩm bảo vệ và yêu cầu bảo dưỡng của nhà sản xuất."
     ],
     "limitations": [
-      "Không mặc định mọi lớp phủ đều có cùng thời gian bảo vệ.",
-      "Không đưa ra cam kết tuổi thọ nếu chưa có sản phẩm, điều kiện thi công và chế độ chăm sóc cụ thể."
+      "Không có mốc curing hoặc thời gian chờ rửa dùng chung cho mọi coating/PPF; ví dụ XPEL và Ceramic Pro đưa hướng dẫn khác nhau theo sản phẩm/gói.",
+      "Không mô tả ceramic coating như film chống đá văng, không mô tả PPF như vật liệu không thể bị xước hay rách.",
+      "Tài liệu 3M cho một hệ film cụ thể yêu cầu bề mặt không có ceramic coating trước khi lắp; không biến điều này thành quy tắc cho mọi hãng film."
     ],
-    "description": "Các sản phẩm phủ bảo vệ khác nhau về thành phần, cách thi công và yêu cầu bảo dưỡng. Cần đọc đúng tài liệu kỹ thuật thay vì chỉ dựa vào thời gian quảng cáo."
+    "description": "Bảo vệ sơn không phải một công nghệ duy nhất. Wax/sealant, coating và PPF khác nhau về vật liệu, cơ chế, khả năng chịu tác động và yêu cầu thi công; không nên quy tất cả thành lời hứa “chống xước” hoặc số năm bảo vệ.",
+    "processStages": [
+      {
+        "title": "Xác định mục tiêu bảo vệ",
+        "detail": "Làm rõ người dùng cần độ bóng/dễ vệ sinh, khả năng chống bám bẩn hóa học hay lớp film vật lý bảo vệ sơn khỏi một số tác động cơ học."
+      },
+      {
+        "title": "Đánh giá nền sơn và lớp cũ",
+        "detail": "Kiểm tra sơn nguyên bản/sơn sửa, coating cũ, wax/sealant, vết etch và điều kiện bề mặt; tài liệu của một số hãng PPF yêu cầu loại bỏ một số lớp phủ trước khi dán."
+      },
+      {
+        "title": "Chọn đúng hệ vật liệu",
+        "detail": "Đối chiếu wax/sealant, ceramic coating hoặc PPF với mục tiêu, substrate, TDS/SDS, điều kiện thi công và khả năng chăm sóc sau đó."
+      },
+      {
+        "title": "Chuẩn bị và thi công theo tài liệu",
+        "detail": "Làm sạch, decontamination và hiệu chỉnh nếu cần; tuân theo độ ẩm/nhiệt độ, vật liệu phụ trợ, phương pháp đặt film hoặc phủ, thời gian chờ và curing của đúng hãng."
+      },
+      {
+        "title": "Kiểm tra và bàn giao hướng dẫn",
+        "detail": "Kiểm tra độ phủ, mép film, vệt/đốm, lỗi bám dính; ghi lại model vật liệu, ngày thi công, thời điểm được rửa và cách bảo dưỡng theo hãng."
+      }
+    ],
+    "prechecks": [
+      "Xác định panel đã sơn sửa hay chưa và xác nhận khả năng tương thích của hệ film/coating.",
+      "Đọc TDS/SDS/installation guide đúng sản phẩm, đặc biệt là chuẩn bị bề mặt, dung dịch lắp, nhiệt độ, độ ẩm và curing.",
+      "Xác nhận khách hiểu giới hạn bảo vệ: không có lớp phủ nào làm bề mặt miễn nhiễm mọi vết xước, va đập, đá văng hay etching."
+    ],
+    "qualityChecks": [
+      "Lớp bảo vệ đúng sản phẩm/biến thể, không đánh đồng coating với PPF.",
+      "Kiểm tra mép, đường nối, bụi/bọt, vùng cong và bề mặt sau thi công theo checklist nhà sản xuất.",
+      "Có hướng dẫn sau thi công ghi rõ khi nào được rửa và hóa chất nào tương thích."
+    ],
+    "stopConditions": [
+      "Dừng nếu nền sơn bong, rỉ, nứt hoặc sơn sửa không có đủ thông tin tương thích.",
+      "Dừng nếu điều kiện môi trường, dụng cụ, vật liệu hoặc người thi công không đáp ứng installation guide.",
+      "Không dán PPF lên lớp ceramic/đã phủ khác khi hướng dẫn của hệ film yêu cầu bề mặt không có lớp phủ; cần xử lý theo đúng hướng dẫn hãng."
+    ],
+    "relatedArticleSlugs": [
+      "water-spot-can-khoang-vs-clearcoat-etching",
+      "rua-xe-dung-quy-trinh-tranh-xuoc-son"
+    ],
+    "relatedServices": [
+      "detail-wash",
+      "paint-correction"
+    ],
+    "references": [
+      {
+        "title": "3M — Protection Wrap Film Installation Guide, Revision C (January 2026)",
+        "url": "https://multimedia.3m.com/mws/media/2413086O/3m-protection-wrap-film-install-guide-ra-pdf-pdf.pdf",
+        "supports": "Hướng dẫn chuẩn bị/thi công một sản phẩm film của 3M; nhấn mạnh nền sơn OEM, xử lý khuyết điểm, vật liệu và quy trình riêng của film."
+      },
+      {
+        "title": "3M — Paint Protection Film Installation Guideline",
+        "url": "https://multimedia.3m.com/mws/media/2319229O/3m-paint-protection-film-installation-guideline.pdf",
+        "supports": "Một hướng dẫn PPF của 3M yêu cầu xác nhận lớp phủ ceramic trước khi lắp và thực hiện chuẩn bị bề mặt theo chỉ dẫn cụ thể; không áp sang mọi dòng film."
+      },
+      {
+        "title": "XPEL — Product Care Instructions",
+        "url": "https://www.xpel.com/product-care",
+        "supports": "Chăm sóc PPF XPEL và các giới hạn ở mép film, hóa chất, thời gian sau lắp và bảo dưỡng; hướng dẫn cụ thể theo loại film."
+      },
+      {
+        "title": "Ceramic Pro — Coatings Aftercare",
+        "url": "https://ceramicpro.com/aftercare/aftercare-ceramic-coatings/",
+        "supports": "Ví dụ hướng dẫn curing/aftercare của hãng coating; các mốc thời gian và sản phẩm bảo dưỡng chỉ áp dụng Ceramic Pro theo điều kiện hãng nêu."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ceramic coating có chống đá văng như PPF không?",
+        "answer": "Không nên xem hai loại là tương đương. Coating là lớp phủ bề mặt; PPF là film vật lý. Cần so theo đúng tài liệu sản phẩm và mục tiêu bảo vệ."
+      },
+      {
+        "question": "Bao lâu sau khi phủ mới được rửa xe?",
+        "answer": "Tùy sản phẩm và điều kiện thi công. Chỉ dùng thời gian trong TDS/aftercare của đúng coating hoặc film đã lắp."
+      }
+    ]
   },
   {
     "name": "Chăm sóc mâm và lốp",
     "slug": "wheel-and-tire-care",
     "group": "autocare",
     "category": "AUTOCARE",
-    "summary": "Thông tin làm sạch mâm, chăm sóc hông lốp và quan sát tình trạng bánh xe.",
-    "coverImage": "assets/images/tires/tires-tread.webp",
-    "coverAlt": "Cận cảnh bề mặt gai lốp ô tô",
+    "summary": "Vệ sinh mâm theo lớp hoàn thiện, loại bỏ bụi phanh bằng hóa chất tương thích và quan sát tình trạng lốp mà không nhầm với kiểm định an toàn.",
+    "coverImage": "assets/images/knowledge/photography/wheel-detail.webp",
+    "coverAlt": "Cận cảnh mâm hợp kim và bánh xe ô tô",
     "availabilityStatus": "information",
     "scope": [
       "Làm sạch bề mặt mâm bằng sản phẩm phù hợp lớp hoàn thiện.",
       "Quan sát hông lốp, gai lốp và dấu hiệu hư hỏng nhìn thấy được."
     ],
     "limitations": [
-      "Không dùng hoá chất không rõ tương thích với lớp phủ hoặc vật liệu mâm.",
-      "Vệ sinh không thay thế kiểm tra kỹ thuật về nứt, phồng, độ mòn hoặc áp suất."
+      "Hướng dẫn Ford cho mâm nhôm phủ clearcoat khuyến nghị không dùng hóa chất trên mâm nóng và tránh acid/kiềm mạnh; chủ xe vẫn phải ưu tiên tài liệu của chính xe/mâm.",
+      "Bụi phanh không phải lúc nào cũng loại bỏ an toàn bằng một dung dịch trung tính; cần chọn theo loại finish và sản phẩm.",
+      "Quan sát ngoại quan không kết luận được cấu trúc bên trong lốp hoặc khả năng chịu tải."
     ],
-    "description": "Mâm và lốp cần được chăm sóc riêng theo vật liệu và tình trạng. Khi thấy phồng, nứt sâu hoặc lộ bố, cần chuyển sang đánh giá an toàn thay vì chỉ làm sạch."
+    "description": "Mâm hợp kim có thể sơn, phủ clearcoat, đánh bóng, anodize hoặc để trần; hông lốp là vật liệu khác với mặt lốp và bề mặt phanh. Một hóa chất/brush không phù hợp có thể làm xỉn, ăn mòn hoặc hỏng finish.",
+    "processStages": [
+      {
+        "title": "Nhận diện finish và tình trạng bánh",
+        "detail": "Xác định mâm sơn/clearcoat, polished, anodized hay bề mặt kim loại trần; kiểm tra mâm nóng, lớp phủ bong và dấu hiệu ăn mòn."
+      },
+      {
+        "title": "Làm mát và loại bỏ bụi rời",
+        "detail": "Chỉ làm sạch khi mâm đã nguội; xả trôi bùn/cát trước khi dùng bàn chải hoặc sản phẩm hóa chất."
+      },
+      {
+        "title": "Chọn hóa chất và dụng cụ tương thích",
+        "detail": "Đối chiếu hướng dẫn của xe/mâm và nhãn sản phẩm; tránh acid/kiềm mạnh hoặc vật liệu mài nếu chưa được finish cho phép."
+      },
+      {
+        "title": "Làm sạch và xả kỹ",
+        "detail": "Làm từng bánh, dùng dụng cụ tách riêng khỏi thân xe; không để hóa chất khô và xả kỹ các vùng nan hoa, lòng mâm và ốc."
+      },
+      {
+        "title": "Làm sạch hông lốp và kiểm tra quan sát",
+        "detail": "Không đưa dressing lên mặt gai, đĩa phanh hoặc má phanh; quan sát hông/gai lốp để nhận diện phồng, nứt, lộ bố hoặc mòn bất thường."
+      }
+    ],
+    "prechecks": [
+      "Xác nhận loại finish mâm và quy trình của nhà sản xuất xe/mâm.",
+      "Đảm bảo bánh/mâm nguội; kiểm tra bụi phanh bám dày, ăn mòn, lớp phủ tróc hoặc mâm đã sửa.",
+      "Tách dụng cụ mâm khỏi khăn/mitt dùng cho sơn."
+    ],
+    "qualityChecks": [
+      "Không còn hóa chất đọng ở lòng mâm, chân van và khe nan hoa.",
+      "Không xuất hiện đổi màu, mờ/đục, xước mới hoặc hư finish.",
+      "Hông lốp được làm sạch nhưng mặt gai và bề mặt phanh không dính dressing."
+    ],
+    "stopConditions": [
+      "Dừng nếu không xác định được finish hoặc nhãn hóa chất không nêu tương thích.",
+      "Dừng nếu mâm nóng, finish bị bong/nứt hoặc có dấu hiệu ăn mòn sâu.",
+      "Chuyển sang kiểm tra kỹ thuật nếu lốp phồng, nứt cấu trúc, lộ bố, mòn tới giới hạn hoặc có dị vật nguy hiểm; rửa không thay thế kiểm tra an toàn."
+    ],
+    "relatedArticleSlugs": [
+      "rua-xe-dung-quy-trinh-tranh-xuoc-son"
+    ],
+    "relatedServices": [
+      "detail-wash"
+    ],
+    "references": [
+      {
+        "title": "Ford Performance — Wheel Cleaning Procedures",
+        "url": "https://performanceparts.ford.com/download/pdfs/WheelTech_CleaningProcedures.pdf",
+        "supports": "Hướng dẫn Ford cho một số mâm nhôm phủ clearcoat: để nguội trước khi làm sạch, tránh acid/kiềm mạnh và vật liệu mài; cần xem handbook của đúng xe."
+      },
+      {
+        "title": "XPEL — Product Care Instructions",
+        "url": "https://www.xpel.com/product-care",
+        "supports": "Tham chiếu chăm sóc bề mặt PPF/coating; tránh hóa chất không được phê duyệt và không phun trực tiếp vào mép film."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Có thể dùng chất tẩy mâm acid cho tất cả mâm?",
+        "answer": "Không. Finish và lớp bảo vệ khác nhau; hãy dùng tài liệu của mâm/xe và nhãn sản phẩm để xác nhận tương thích."
+      },
+      {
+        "question": "Đánh bóng hoặc bôi dưỡng lốp có thay thế kiểm tra lốp?",
+        "answer": "Không. Các bước chăm sóc bề mặt không thay thế kiểm tra phồng, nứt, lộ bố, độ mòn, áp suất hoặc hư hỏng bên trong."
+      }
+    ]
   },
   {
     "name": "Thay dầu động cơ",
