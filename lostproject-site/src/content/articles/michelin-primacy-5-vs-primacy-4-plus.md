@@ -14,13 +14,13 @@ readingTime: "10 phút đọc"
 tags: ["Michelin", "Primacy 5", "Primacy 4+", "phanh ướt", "tuổi thọ lốp"]
 featured: false
 facebookCopy: |
-  Primacy 5 có đáng nâng cấp từ Primacy 4+?
-
+  Primacy 5 có đáng để nâng cấp từ Primacy 4+?
+  
   Michelin công bố tuổi thọ tăng 18%, lực cản lăn cải thiện khoảng 5% và kết quả phanh ướt tốt hơn trong các phép thử do TÜV SÜD và DEKRA thực hiện theo yêu cầu của Michelin.
-
-  Nhưng các phép thử dùng hai kích thước và hai xe khác nhau cho từng hạng mục. Đây không phải cam kết số kilomet, mức tiết kiệm nhiên liệu hay quãng đường phanh cho mọi xe.
-
-  #LostProject #Michelin #Primacy5 #Primacy4Plus
+  
+  Tuy nhiên, các hạng mục sử dụng hai kích thước lốp và hai mẫu xe khác nhau. Đây không phải cam kết về số ki-lô-mét sử dụng, mức tiết kiệm nhiên liệu hay quãng đường phanh cho mọi xe.
+  
+  #LOSTPROJECT #Michelin #Primacy5 #Primacy4Plus
 sources:
   - title: "Michelin – Primacy 5 product announcement and test footnotes"
     url: "https://www.michelin.com/en/publications/products-and-services/michelin-primacy5-tire-saloons-suv"
