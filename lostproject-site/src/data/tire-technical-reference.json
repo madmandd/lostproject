@@ -805,28 +805,175 @@
         "PRIMACY 5"
       ],
       "title": "Công nghệ Michelin Primacy 5",
-      "badge": "PRIMACY 5 · COMFORT / WET SAFETY",
-      "summary": "Michelin công bố Primacy 5 tập trung an toàn đường ướt, tuổi thọ, giảm ồn và hiệu quả năng lượng cho sedan/SUV.",
+      "badge": "PRIMACY 5 · TOURING / WET SAFETY / LONGEVITY",
+      "summary": "Michelin Primacy 5 là lốp mùa hè touring hướng đến cân bằng phanh ướt, tuổi thọ, độ êm và lực cản lăn. Công nghệ được hãng công bố gồm EverTread, EverGrip, Silent Rib Gen-3 và MaxTouch; mức hiệu năng thực tế cần đọc theo đúng cỡ lốp và bài thử.",
       "points": [
-        "EverTread: pattern mới và rãnh sâu hơn được hãng mô tả nhằm tối ưu thoát nước.",
-        "EverGrip: functional elastomers thế hệ mới hỗ trợ duy trì wet braking trong suốt vòng đời gai.",
-        "Silent Rib Gen-3 dùng multi-zoning void tuning và intermediate ribs để giảm rung/ồn.",
-        "MaxTouch tối ưu vùng tiếp xúc và phân phối lực tăng tốc, phanh, vào cua đều hơn."
+        "EverTread: Michelin mô tả thiết kế gai mới với độ sâu rãnh tăng 10% so với Primacy 4+; tài liệu Michelin Africa còn công bố void ratio tăng hơn 13% và tối ưu cạnh rãnh ngang để đẩy nước. Hai con số mô tả hai thuộc tính hình học khác nhau, không nên nhập làm một.",
+        "EverGrip kết hợp thiết kế mặt gai với functional elastomers thế hệ mới nhằm duy trì phanh ướt trong vòng đời lốp theo công bố của Michelin; công thức compound và tỷ lệ thành phần không được công bố đầy đủ.",
+        "Silent Rib Gen-3 dùng multi-zoning void tuning và intermediate ribs để hạn chế kích thích rung/ồn từ mẫu gai. Đây là mô tả cơ chế của nhà sản xuất, không phải số dB áp dụng cho mọi xe.",
+        "MaxTouch tối ưu vùng tiếp xúc và phân phối lực tăng tốc, phanh, vào cua đều hơn nhằm hỗ trợ mòn gai đồng đều và tuổi thọ.",
+        "Michelin định vị Primacy 5 cho sedan, crossover và SUV, bao gồm xe động cơ đốt trong, hybrid và điện ở các cấu hình phù hợp. Điều này không thay thế yêu cầu đúng kích thước, LI/SI, tải và phê duyệt OE của xe."
       ],
-      "evidenceNote": "Tài liệu Michelin công bố các con số cải thiện wet braking/lifespan/rolling resistance trong các phép thử cụ thể với size và xe thử ghi rõ. Không đưa phần trăm đó lên sản phẩm nếu chưa trùng đúng kích cỡ, xe và phương pháp thử.",
+      "evidenceNote": "Hồ sơ tổng hợp công nghệ hãng công bố và kết quả thử nghiệm theo từng setup. ADAC 2026 trên 225/50 R17 ghi nhận tuổi thọ/abrasion/efficiency mạnh nhưng chấm Fahrsicherheit 3,2 và wet 2,8 (thang ADAC: số thấp hơn tốt hơn); aquaplaning và handling chỉ đạt mức befriedigend. UTAC/Aftonbladet 2025 trên 225/45 R17 cho Primacy 5 thắng tổng thể và phanh ướt tốt nhất, nhưng phanh khô đứng thứ 8/14. Đây là hai bài thử, hai kích thước và phương pháp khác nhau; không được gộp thành một kết luận chung hoặc suy rộng cho toàn bộ 924 SKU.",
       "sources": [
         {
-          "label": "Michelin — Primacy 5: technology and product development",
-          "url": "https://www.michelin.com/en/publications/products-and-services/michelin-primacy5-tire-saloons-suv"
+          "label": "Michelin Việt Nam — Primacy 5: công nghệ, phân khúc và điều kiện thử sedan/SUV",
+          "url": "https://www.michelin.vn/auto/tyres/michelin-primacy-5",
+          "supports": "Trang sản phẩm tại Việt Nam xác nhận lốp mùa hè, Silent Rib Gen-3 và các kết quả TUV Rheinland, DEKRA, Thailand Automotive Institute theo đúng kích thước/xe/điều kiện được ghi trong chú thích pháp lý."
         },
         {
-          "label": "Michelin Africa — Primacy 5 EverTread, EverGrip, Silent Rib Gen-3 and MaxTouch",
-          "url": "https://africa.michelin.com/en/auto/michelin-primacy-5-launches-in-africa"
+          "label": "Michelin Africa — EverTread, EverGrip, Silent Rib Gen-3 và MaxTouch",
+          "url": "https://africa.michelin.com/en/auto/michelin-primacy-5-launches-in-africa",
+          "supports": "Nguồn nhà sản xuất giải thích void ratio tăng hơn 13%, cạnh rãnh ngang, functional elastomers, multi-zoning void tuning, intermediate ribs và MaxTouch; các số liệu hiệu suất so sánh là tuyên bố của Michelin."
+        },
+        {
+          "label": "ADAC — Michelin Primacy 5, Sommerreifentest 2026, 225/50 R17",
+          "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/225-50-r17-2026/michelin-primacy-5-id-5134/",
+          "supports": "Nguồn thử nghiệm độc lập cho điểm tổng, Fahrsicherheit, wet/dry, environmental balance, predicted mileage, abrasion, aquaplaning và kết luận handling."
+        },
+        {
+          "label": "Tyre Reviews — phân tích bài thử UTAC/Aftonbladet 2025, 225/45 R17",
+          "url": "https://www.tyrereviews.com/Tyre-Tests/2025-Summer-and-All-Season-Combined-Tyre-Test.htm",
+          "supports": "Phân tích kết quả 14 lốp do UTAC thử: thứ hạng tổng, phanh khô, phanh ướt, wet handling, aquaplaning, noise và rolling resistance; đây không phải bài thử ADAC."
         }
       ],
       "cardHighlights": [
-        "EverGrip · EverTread",
-        "Silent Rib Gen-3 · MaxTouch"
+        "EverTread · EverGrip",
+        "Silent Rib Gen-3 · MaxTouch",
+        "ADAC 2026 · UTAC 2025 evidence"
+      ],
+      "segment": "Lốp mùa hè touring cho sedan, crossover và SUV tùy kích thước được phân phối",
+      "designIntent": "Michelin định vị Primacy 5 là lốp touring đường nhựa cho sử dụng hằng ngày và hành trình dài, ưu tiên phanh ướt, độ êm, tuổi thọ và hiệu quả năng lượng. Đây là ý đồ thiết kế do hãng công bố; không đồng nghĩa Primacy 5 dẫn đầu mọi tiêu chí hoặc phù hợp cho mọi loại xe/khí hậu.",
+      "engineeringBreakdown": [
+        {
+          "system": "Hình học gai và thoát nước",
+          "title": "EverTread · rãnh sâu và cạnh rãnh ngang",
+          "mechanism": "Michelin mô tả thiết kế gai mới có độ sâu rãnh tăng 10% so với Primacy 4+. Tài liệu Michelin Africa công bố void ratio tăng hơn 13% so với thế hệ trước và tối ưu cạnh rãnh ngang để cải thiện khả năng sơ tán nước. Độ sâu rãnh và tỷ lệ khoảng rỗng là hai đại lượng hình học riêng biệt; nguồn công khai không cung cấp bản vẽ CAD hay số đo tiết diện theo từng SKU.",
+          "practicalMeaning": "Rãnh dọc và rãnh ngang tạo đường dẫn để nước rời vùng tiếp xúc, qua đó giảm lượng nước bị giữ giữa gai và mặt đường. Rãnh không loại bỏ hydroplaning: độ sâu nước, tốc độ, áp suất nguội, tải trục, độ sâu gai còn lại và bề mặt đường vẫn chi phối."
+        },
+        {
+          "system": "Hợp chất và bám ướt theo vòng đời",
+          "title": "EverGrip · next-generation functional elastomers",
+          "mechanism": "Michelin cho biết functional elastomers thế hệ mới được tích hợp với thiết kế gai nhằm duy trì hiệu quả phanh ướt trong quá trình mòn. Các trang công khai không công bố đầy đủ công thức polymer, tỷ lệ silica, resin, dầu hóa dẻo hoặc dữ liệu lưu biến của compound Primacy 5.",
+          "practicalMeaning": "Hiệu quả đường ướt phụ thuộc cả compound lẫn hình học rãnh và độ sâu gai. Không thể lấy tên EverGrip để suy ra một quãng phanh cố định, hoặc bảo đảm tính năng giống nhau ở mọi size, xe và độ mòn."
+        },
+        {
+          "system": "Độ ồn và rung truyền vào cabin",
+          "title": "Silent Rib Gen-3 · multi-zoning void tuning",
+          "mechanism": "Michelin mô tả việc điều chỉnh tỷ lệ khoảng rỗng theo nhiều vùng và bố trí intermediate ribs nhằm giảm rung động và tiếng ồn do chu kỳ tiếp xúc của mẫu gai tạo ra. Nguồn mô tả cơ chế nhưng không công bố phổ tần, biên độ rung hay hệ số truyền âm cho từng SKU.",
+          "practicalMeaning": "Mẫu gai có thể tác động đến tiếng ồn do lốp phát sinh, nhưng âm thanh trong cabin còn phụ thuộc mặt đường, áp suất, độ mòn, kích thước, mâm, hệ thống treo và cách âm thân xe. Kết quả cabin-noise trên một mẫu xe không phải số đo dB phổ quát."
+        },
+        {
+          "system": "Vệt tiếp xúc và phân bố lực",
+          "title": "MaxTouch · contact patch force distribution",
+          "mechanism": "Michelin mô tả MaxTouch tối đa hóa vùng tiếp xúc với mặt đường và phân bổ lực tăng tốc, phanh, vào cua đều hơn trên vùng gai. Nguồn sản phẩm không cung cấp phân bố áp suất tiếp xúc dạng bản đồ hoặc dữ liệu mòn thực nghiệm cho từng kích thước.",
+          "practicalMeaning": "Mục tiêu là giảm tập trung ứng suất cục bộ và hỗ trợ mòn đều hơn. Nếu xe mòn lệch vai, mòn răng cưa hoặc mòn nhanh bất thường, vẫn phải kiểm tra áp suất, tải, toe/camber, giảm xóc và tình trạng hệ thống treo."
+        },
+        {
+          "system": "Lực cản lăn và hiệu quả năng lượng",
+          "title": "Low rolling resistance · compound / tread optimization",
+          "mechanism": "Michelin công bố Primacy 5 hướng đến giảm lực cản lăn; tài liệu khu vực Africa nêu mức cải thiện 5% so với Primacy 4+ trong bối cảnh đánh giá vòng đời của hãng. Một phép thử bench do Thailand Automotive Institute thực hiện theo yêu cầu Michelin trên 255/50R17 được hãng công bố có kết quả tốt hơn trung bình 13% so với nhóm lốp premium đối chiếu. Đây là claim có điều kiện thử riêng, không phải con số cho mọi size.",
+          "practicalMeaning": "Lực cản lăn thấp có thể hỗ trợ giảm năng lượng cần để duy trì chuyển động, nhưng mức tiết kiệm thực tế còn chịu ảnh hưởng áp suất, tải, tốc độ, nhiệt độ, mặt đường và hiệu suất xe. Không dùng phần trăm test-bench để dự báo trực tiếp mức giảm nhiên liệu hoặc tăng tầm hoạt động EV."
+        }
+      ],
+      "useProfile": [
+        "Xe sedan/crossover/SUV chạy chủ yếu trên đường nhựa, ưu tiên touring, độ êm và tuổi thọ theo định hướng sản phẩm của Michelin.",
+        "Người lái muốn cân bằng phanh ướt, độ ồn và hiệu quả năng lượng, nhưng cần xem kết quả thử đúng kích thước thay vì chỉ dựa vào tên dòng.",
+        "Xe điện hoặc hybrid chỉ sử dụng khi có đúng kích thước, chỉ số tải/tốc độ và cấu hình được nhà sản xuất xe chấp thuận; không mặc định Primacy 5 là lốp EV chuyên dụng."
+      ],
+      "tradeoffsAndLimits": [
+        "ADAC 2026 thử 225/50 R17 98W: tổng điểm 2,8; Fahrsicherheit 3,2; đường ướt 2,8; environmental balance 1,8. Thang ADAC có điểm càng thấp càng tốt. ADAC ghi nhận phanh ướt tốt nhưng aquaplaning và handling chỉ ở mức befriedigend, grip trung bình và phản ứng ở giới hạn chưa đủ chính xác; kết luận là khuyến nghị mua có điều kiện.",
+        "Cùng bài ADAC 2026 dự báo tuổi thọ 56.000 km đến giới hạn gai pháp lý và độ mài mòn 54 mg/km/t, là các kết quả của bài thử, không phải cam kết tuổi thọ cho người mua.",
+        "UTAC/Aftonbladet 2025 thử 14 lốp ở 225/45 R17, dữ liệu trung bình qua nhiều môi trường nhiệt độ: Primacy 5 đứng đầu tổng thể, phanh ướt 33,0 m tốt nhất, aquaplaning thẳng 79,4 km/h tốt nhất; nhưng phanh khô 36,0 m đứng thứ 8/14. Bài thử này không đồng nhất với ADAC 2026 và không chứng minh kết quả tương tự ở size khác.",
+        "TUV Rheinland Thailand và DEKRA được Michelin ghi là đơn vị thử nghiệm bên thứ ba nhưng các phép thử được thực hiện theo yêu cầu của Michelin. Các mức cải thiện 8%, 16%, 24% phải được trình bày cùng đúng size, xe, tiêu chí, nhóm đối chiếu và trạng thái lốp; không chuyển thành lời hứa cho khách hàng.",
+        "Michelin xác định Primacy 5 là lốp mùa hè. Không mô tả đây là lốp mùa đông hoặc lốp all-season nếu không có phân loại chính thức cho đúng SKU/thị trường.",
+        "Nguồn công khai không tiết lộ đầy đủ công thức cao su, tỷ lệ vật liệu, cấu trúc ply/belt, thông số chế tạo hay bản đồ áp suất tiếp xúc. Không tự điền các dữ liệu này từ suy đoán hoặc từ công nghệ của model Michelin khác."
+      ],
+      "fitmentChecks": [
+        "Đọc đầy đủ size, LI, SI, XL/Extra Load, cấu hình đơn/kép và mã OE trên hông lốp; đối chiếu nhãn áp suất/size của xe, sách hướng dẫn và danh mục theo thị trường.",
+        "Không suy rộng số liệu sedan 225/50R17 hoặc 205/55R16 sang SUV 265/60R18. Tài liệu Michelin ghi SUV test riêng trên Toyota Fortuner 2.4 Leader MY2025; chỉ dùng kết quả đó khi đúng setup và tiêu chí.",
+        "Nếu xe yêu cầu homologation/OE marking, xác minh marking và mã sản phẩm cụ thể; cùng tên thương mại không đồng nghĩa mọi phiên bản có cùng cấu trúc.",
+        "Không lấy nhãn tiếng ồn ngoài xe theo EU làm dB cabin; phải kiểm tra loại phép đo và phương pháp trước khi tư vấn độ êm.",
+        "Sau khi lắp, đặt áp suất nguội theo nhà sản xuất xe và tải thực tế; kiểm tra rung, lệch lái, mòn không đều, cân bằng và góc đặt bánh trong quá trình sử dụng."
+      ],
+      "variantScope": "Hồ sơ áp dụng cho Michelin Primacy 5 đúng tên model. Không gộp với Primacy 5 Energy, Primacy 4+, Primacy SUV+ hoặc e.Primacy ST. Các kết quả sedan và SUV được lưu riêng theo size/xe/đơn vị thử; không tự suy diễn tính tương đương về cấu trúc hay hiệu năng giữa các biến thể.",
+      "testEvidence": [
+        {
+          "evidenceType": "Thử nghiệm độc lập của tổ chức kiểm nghiệm",
+          "organization": "ADAC — Sommerreifentest 2026",
+          "year": 2026,
+          "dimension": "225/50 R17 98W",
+          "setup": "Bài thử lốp mùa hè 2026 của ADAC. Điểm số theo thang ADAC, trong đó điểm thấp hơn là tốt hơn. ADAC chấm trọng số Fahrsicherheit 70% và Umweltbilanz 30%.",
+          "findings": [
+            "Điểm tổng 2,8; Fahrsicherheit 3,2; đường khô 3,2; đường ướt 2,8; Umweltbilanz 1,8.",
+            "Trong Umweltbilanz: Laufleistung 1,4; Reifenabrieb 1,6; Effizienz 1,6; Geräusch 2,9.",
+            "ADAC ghi nhận phanh trên đường ướt tốt nhưng aquaplaning dọc/ngang và handling chỉ ở mức befriedigend; grip trung bình, xe có xu hướng understeer/oversteer sớm và độ chính xác điều khiển chưa cao.",
+            "Tuổi thọ dự báo 56.000 km đến giới hạn gai pháp lý; mài mòn 54 mg/km/t; phanh 80–0 km/h trên bê tông ướt 38,8 m; aquaplaning dọc 76,5 km/h."
+          ],
+          "limitations": "Chỉ áp dụng cho kích thước 225/50 R17 98W và quy trình ADAC 2026. Tuổi thọ là dự báo theo bài thử, không phải bảo hành mileage. ADAC kết luận khuyến nghị mua có điều kiện do tiêu chí an toàn/handling không đạt mức tốt. Không dùng số liệu để xếp hạng Primacy 5 ở kích thước khác.",
+          "sourceLabel": "ADAC — Michelin Primacy 5 im Test, Sommerreifentest 2026",
+          "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/225-50-r17-2026/michelin-primacy-5-id-5134/"
+        },
+        {
+          "evidenceType": "Thử nghiệm so sánh do tổ chức thử nghiệm thực hiện; được Tyre Reviews phân tích độc lập",
+          "organization": "UTAC / Aftonbladet — 2025 Summer and All Season Combined Tyre Test",
+          "year": 2025,
+          "dimension": "225/45 R17",
+          "setup": "14 lốp được thử ở nhiều môi trường nhiệt độ. Phanh ướt đo từ 80 xuống 5 km/h tại +17°C trên đường thử và +2°C, +7°C, +12°C trong cơ sở thử trong nhà; báo cáo công bố số liệu trung bình. Tyre Reviews ghi rõ UTAC không liên kết và không bảo chứng cho Tyre Reviews; đây là phân tích biên tập từ dữ liệu bài thử.",
+          "findings": [
+            "Primacy 5 đứng thứ nhất tổng thể trong 14 lốp, đạt 9,1 điểm theo cách tổng hợp của bài phân tích.",
+            "Phanh ướt 80–5 km/h đạt 33,0 m, đứng thứ nhất trong bài thử; aquaplaning đường thẳng 79,4 km/h, cũng đứng thứ nhất.",
+            "Wet handling 77,4 giây, xếp thứ tư; rolling resistance 7,74 kg/t, xếp thứ hai; đánh giá chủ quan tiếng ồn trong cabin đạt 10 điểm.",
+            "Phanh khô 100–5 km/h đạt 36,0 m, đứng thứ tám trong 14 lốp."
+          ],
+          "limitations": "Kích thước 225/45 R17, nhóm 14 sản phẩm và phương pháp thử nhiều nhiệt độ của UTAC/Aftonbladet. Dữ liệu nhiều nhiệt độ được trình bày dưới dạng trung bình, không phải từng phép đo thô ở mọi nhiệt độ. Kết quả tổng thể của bài thử không thay thế ADAC 2026 và không đại diện cho mọi thị trường/kích thước.",
+          "sourceLabel": "Tyre Reviews — 2025 Summer and All Season Combined Tyre Test (UTAC/Aftonbladet)",
+          "sourceUrl": "https://www.tyrereviews.com/Tyre-Tests/2025-Summer-and-All-Season-Combined-Tyre-Test.htm"
+        },
+        {
+          "evidenceType": "Thử nghiệm bên thứ ba theo yêu cầu của nhà sản xuất",
+          "organization": "DEKRA Test Center — commissioned by Michelin",
+          "year": 2024,
+          "dimension": "205/55 R16",
+          "vehicle": "Volkswagen Golf VIII 5 cửa",
+          "setup": "Michelin Việt Nam công bố thử nghiệm tại DEKRA Test Center, Pháp vào tháng 7/2024, trên Golf VIII 5 cửa, so tuổi thọ Primacy 5 với mức trung bình của nhóm lốp premium cạnh tranh.",
+          "findings": [
+            "Michelin công bố Primacy 5 có tuổi thọ cao hơn trung bình 24% so với nhóm lốp premium cạnh tranh trong thử nghiệm này."
+          ],
+          "limitations": "Phép thử bên thứ ba được thực hiện theo yêu cầu Michelin. Trang công bố tại Việt Nam không hiển thị toàn bộ dữ liệu thô, mẫu đối thủ và chi tiết chu kỳ chạy; không diễn giải +24% thành tuổi thọ bảo đảm hoặc áp sang size/xe khác.",
+          "sourceLabel": "Michelin Việt Nam — legal test notes, Sedan 2 / DEKRA, July 2024",
+          "sourceUrl": "https://www.michelin.vn/auto/tyres/michelin-primacy-5"
+        },
+        {
+          "evidenceType": "Thử nghiệm bên thứ ba theo yêu cầu của nhà sản xuất",
+          "organization": "TÜV Rheinland Thailand Ltd — commissioned by Michelin",
+          "year": 2024,
+          "dimension": "225/50 R17",
+          "vehicle": "Honda Accord e:HEV MY2022",
+          "setup": "Thử phanh ướt từ 80–0 km/h tại trung tâm thử nghiệm ở Chachoengsao, Thái Lan, tháng 11/2024. So sánh Primacy 5 lốp mới và lốp mòn máy đến 2 mm gai còn lại với nhóm thương hiệu premium cạnh tranh.",
+          "findings": [
+            "Michelin công bố khoảng cách phanh ướt trung bình ngắn hơn 8% so với nhóm lốp premium cạnh tranh trong phép thử cụ thể."
+          ],
+          "limitations": "Tổ chức thử nghiệm là bên thứ ba nhưng phép thử được thực hiện theo yêu cầu Michelin. Lốp mòn 2 mm là trạng thái được mài bằng máy để thử, không phải ngưỡng khuyến nghị tiếp tục sử dụng. Kết quả chỉ thuộc 225/50 R17 trên Honda Accord e:HEV MY2022.",
+          "sourceLabel": "Michelin Việt Nam — legal test notes, Sedan 3 / TÜV Rheinland Thailand, November 2024",
+          "sourceUrl": "https://www.michelin.vn/auto/tyres/michelin-primacy-5"
+        },
+        {
+          "evidenceType": "Thử nghiệm bên thứ ba theo yêu cầu của nhà sản xuất",
+          "organization": "TÜV Rheinland Thailand Ltd — commissioned by Michelin",
+          "year": 2025,
+          "dimension": "265/60 R18",
+          "vehicle": "Toyota Fortuner 2.4 Leader MY2025",
+          "setup": "Các thử nghiệm SUV do TÜV Rheinland Thailand thực hiện tháng 11/2025. Chú thích Michelin Việt Nam tách riêng phép thử tiếng ồn cabin, xử lý đường ướt và phanh ướt trên cùng cỡ lốp/xe.",
+          "findings": [
+            "Đối với phép đo tiếng ồn cabin trên xe/size nêu trên, Michelin công bố mức thấp hơn 3% hoặc 1,4 dB so với nhóm lốp premium cạnh tranh.",
+            "Trong phép thử phanh ướt 80–0 km/h, Michelin công bố lốp mới có quãng đường ngắn hơn trung bình 16% so với nhóm lốp premium cạnh tranh.",
+            "Thử xử lý đường ướt gồm vào cua ở 50 km/h và wet moose test ở 60 km/h; Michelin công bố kết quả tốt nhất trong so sánh của hãng."
+          ],
+          "limitations": "Các kết quả là claim thử nghiệm cụ thể do Michelin công bố từ tổ chức bên thứ ba được Michelin yêu cầu thực hiện. Kết quả tiếng ồn cabin, handling và phanh là các phép thử khác nhau, không được gộp thành một chỉ số duy nhất. Chỉ áp dụng cho 265/60 R18 trên Toyota Fortuner 2.4 Leader MY2025 và nhóm đối chiếu được sử dụng.",
+          "sourceLabel": "Michelin Việt Nam — legal test notes, SUV 1–3 / TÜV Rheinland Thailand, November 2025",
+          "sourceUrl": "https://www.michelin.vn/auto/tyres/michelin-primacy-5"
+        }
       ]
     },
     {
@@ -4596,9 +4743,9 @@
     }
   ],
   "researchMetadata": {
-    "lastResearchedAt": "2026-12-28",
-    "expandedModelProfiles": 30,
-    "researchBatch": "Model-level research batches 1–10",
-    "note": "Added e.Primacy ST with six Michelin technologies, manufacturer-commissioned Applus rolling-resistance tests and separately scoped independent ADAC 2023 wet-braking/wear results; ST suffix meaning and Acoustic fitment remain unconfirmed."
+    "lastResearchedAt": "2026-12-29",
+    "expandedModelProfiles": 32,
+    "researchBatch": "Model-level research batches 1–11",
+    "note": "Added a deep Michelin Primacy 5 dossier with EverTread, EverGrip, Silent Rib Gen-3 and MaxTouch mechanisms. Independent ADAC 2026 (225/50 R17) and UTAC/Aftonbladet 2025 (225/45 R17) evidence are kept separate; manufacturer-commissioned DEKRA/TÜV tests retain their exact size/vehicle scope and are not treated as universal performance guarantees."
   }
 }
