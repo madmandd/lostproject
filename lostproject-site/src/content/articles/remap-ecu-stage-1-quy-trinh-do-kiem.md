@@ -14,13 +14,13 @@ readingTime: "12 phút đọc"
 tags: ["remap ECU", "Stage 1", "động cơ turbo", "dyno", "wideband lambda"]
 featured: false
 facebookCopy: |
-  Stage 1 không phải một chuẩn công suất chung cho mọi chiếc xe.
-
-  Trước khi remap, cần kiểm tra tình trạng cơ khí, lưu lỗi nền, ghi log các thông số target/actual, xác nhận nhiên liệu và hộp số, sau đó đo/đối chiếu trước – sau trong cùng điều kiện.
-
-  Một bản tune tốt không chỉ tạo con số cao; nó phải ổn định, phù hợp phần cứng và không vô hiệu hóa các hệ thống bảo vệ hay kiểm soát khí thải.
-
-  #LOSTPROJECT #ECUTuning #Stage1
+  Stage 1 không phải một chuẩn công suất chung có thể áp dụng cho mọi chiếc xe.
+  
+  Trước khi hiệu chỉnh bộ điều khiển động cơ (ECU), cần kiểm tra tình trạng cơ khí, lưu lại mã lỗi ban đầu, ghi dữ liệu vận hành mục tiêu/thực tế, xác nhận nhiên liệu và hộp số, sau đó đo và đối chiếu trước–sau trong cùng điều kiện.
+  
+  Một bản hiệu chỉnh tốt không chỉ tạo ra con số công suất cao. Nó phải ổn định, phù hợp phần cứng và không vô hiệu hóa hệ thống bảo vệ hay kiểm soát khí thải.
+  
+  #LOSTPROJECT #HieuChinhECU #Stage1
 sources:
   - title: "Garrett Motion – Turbo System Optimization"
     url: "https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/turbo-system-optimization/"
