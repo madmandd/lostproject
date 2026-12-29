@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
 <title id="title">LOSTPROJECT</title>
-<rect width="64" height="64" rx="12" fill="#080B10"/>
-<path d="M22 12H38L25 52H9Z" fill="#E12635"/>
-<path d="M44 12H60L47 52H31Z" fill="#E12635" opacity=".65"/>
+<rect width="64" height="64" rx="12" fill="#090B0D"/>
+<path d="M22 12H38L25 52H9Z" fill="#D72635"/>
+<path d="M44 12H60L47 52H31Z" fill="#D72635" opacity=".65"/>
 </svg>
