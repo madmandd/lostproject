@@ -1,7 +1,7 @@
 ---
 title: "Chọn lốp theo thương hiệu hay theo đúng mã sản phẩm?"
 slug: "dung-chon-lop-chi-vi-thuong-hieu"
-description: "Cách xác minh mã lốp, fitment, tải/tốc độ, XL, Run Flat và dấu OE trước khi so thương hiệu hoặc chốt đơn."
+description: "Cách xác minh mã lốp, khả năng tương thích lắp đặt, tải/tốc độ, cấu hình tải trọng tăng cường (XL), lốp tự chạy khi mất áp (run-flat) và dấu phê duyệt theo xe (OE) trước khi so thương hiệu hoặc đặt mua."
 category: tires
 topicGroup: selection
 status: published
