@@ -388,9 +388,9 @@ const legacyRoutesExcludedFromSitemap = legacyRoutePaths.every((route) =>
 );
 const checks=[
  ['brand name',/LostProject/i.test(home)],
- ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
+ ['brand promise headline',/Good cars\./i.test(home)&&/Good people\./i.test(home)&&/Better life\./i.test(home)],
  ['reduced motion support',/prefers-reduced-motion/.test(css)],
- ['four main domains',/TIRES[\s\S]*AUTOCARE[\s\S]*MAINTENANCE[\s\S]*PROJECTS/i.test(home)],
+ ['five content pillars',/TIRES[\s\S]*CAR CARE[\s\S]*MAINTENANCE[\s\S]*KNOWLEDGE[\s\S]*PROJECTS/i.test(home)],
  ['published articles match generated routes',articleDirs===publishedSourceCount],
  ['search index contains metadata for every published article',articleSearchDocs.length===publishedSourceCount],
  ['every published article has valid taxonomy, 3+ claim-scoped sources, photo cover, unique photo collage and complete social metadata',taxonomyErrors.length===0],
