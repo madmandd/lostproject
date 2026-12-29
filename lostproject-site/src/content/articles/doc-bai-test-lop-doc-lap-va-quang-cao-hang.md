@@ -14,11 +14,13 @@ readingTime: "11 phút đọc"
 tags: ["bài test lốp", "thử nghiệm độc lập", "dữ liệu nhà sản xuất", "ADAC", "so sánh lốp"]
 featured: false
 facebookCopy: |
-  Đọc bài test lốp không chỉ nhìn thứ hạng.
-
-  Cần xem đúng kích thước, xe thử, cách mua mẫu, phép đo, điều kiện thử và trọng số chấm điểm. Một tuyên bố của hãng có thể giải thích công nghệ, nhưng không thay thế bài so sánh nhiều sản phẩm dưới cùng điều kiện.
-
-  #LostProject #TyreTest #TireReview
+  Đọc bài thử lốp không nên chỉ nhìn thứ hạng cuối cùng.
+  
+  Cần xem đúng kích thước, xe thử, cách lấy mẫu, phép đo, điều kiện thử và trọng số chấm điểm. Tuyên bố của nhà sản xuất có thể giúp giải thích công nghệ, nhưng không thay thế bài so sánh nhiều sản phẩm dưới cùng điều kiện.
+  
+  Hãy đọc phương pháp thử trước khi tin vào một bảng xếp hạng.
+  
+  #LOSTPROJECT #ThuNghiemLop #DanhGiaLop
 sources:
   - title: "ADAC – Summer Tyre Test 225/50 R17 (2026), transferability and method"
     url: "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/225-50-r17-2026/"
