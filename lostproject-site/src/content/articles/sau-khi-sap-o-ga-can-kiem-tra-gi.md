@@ -1,7 +1,7 @@
 ---
 title: "Sau khi sập ổ gà: cần kiểm tra lốp, mâm và góc đặt bánh gì?"
 slug: "sau-khi-sap-o-ga-can-kiem-tra-gi"
-description: "Phân biệt phồng hông, tụt áp, cong/nứt mâm, rung, lệch lái và hư hỏng treo sau va đập; xác định thứ tự kiểm tra và khi nào phải dừng xe."
+description: "Phân biệt phồng hông, tụt áp, mâm cong/nứt, rung, lệch lái và hư hỏng hệ thống treo sau va đập; xác định thứ tự kiểm tra và thời điểm phải dừng xe."
 category: tires
 topicGroup: condition
 status: published
