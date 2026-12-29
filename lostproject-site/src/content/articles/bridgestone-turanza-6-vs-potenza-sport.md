@@ -14,13 +14,13 @@ readingTime: "7 phút đọc"
 tags: ["Bridgestone Turanza 6", "Bridgestone Potenza Sport", "touring", "UHP", "so sánh lốp"]
 featured: false
 facebookCopy: |
-  Bridgestone Turanza 6 và Potenza Sport không phải hai mẫu lốp cùng mục tiêu.
-
-  Turanza 6 hướng đến touring: êm, giảm ồn và hiệu quả sử dụng. Potenza Sport là lốp hiệu năng cao, tập trung độ bám, phanh và khả năng xử lý khi lái thể thao.
-
-  Không nên lấy điểm Potenza Sport trong bài test UHP so thẳng với Turanza 6 trong bài test touring khác kích thước. Hãy chọn theo chiếc xe và cách chạy.
-
-  #LostProject #Turanza6 #PotenzaSport
+  Bridgestone Turanza 6 và Potenza Sport không được thiết kế cho cùng một mục tiêu.
+  
+  Turanza 6 thuộc nhóm lốp đường trường (touring), chú trọng sự êm ái, giảm tiếng ồn và hiệu quả sử dụng. Potenza Sport là lốp hiệu năng cao, tập trung vào độ bám, khả năng phanh và phản hồi khi lái thể thao.
+  
+  Không nên lấy điểm của Potenza Sport trong một bài thử lốp hiệu năng cao để so trực tiếp với Turanza 6 trong bài thử lốp touring khác kích thước. Hãy chọn theo đúng xe và cách sử dụng.
+  
+  #LOSTPROJECT #Bridgestone #Turanza6 #PotenzaSport
 sources:
   - title: "Bridgestone Việt Nam – The new Turanza 6"
     url: "https://www.bridgestone.com.vn/en/about/news/press-release/2025/the-new-bridgestone-turanza-6"
