@@ -93,6 +93,8 @@ The displayed price and stock state are a dated supplier snapshot, not live inve
 
 ## Technical specification and model technology layer · 29 December 2026
 
+Specification audit and field-interpretation rules: [tire-specification-audit.md](tire-specification-audit.md).
+
 The current feature branch \`feat/tire-specs-manufacturing-knowledge\` adds a normalized technical reference and connects it to the 924 R2 product detail routes. This work is not production until its PR is merged and GitHub Pages deployment succeeds.
 
 ### 1. Standardized service-rating decoding
