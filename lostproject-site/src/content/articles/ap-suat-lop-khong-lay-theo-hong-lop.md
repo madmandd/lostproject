@@ -1,7 +1,7 @@
 ---
 title: "Bơm lốp bao nhiêu PSI? Lấy đúng áp suất trên xe, không lấy trên hông lốp"
 slug: "ap-suat-lop-khong-lay-theo-hong-lop"
-description: "Đọc tem áp suất theo tải trọng và trục xe, hiểu định nghĩa lốp nguội, cách đo, ảnh hưởng của nhiệt độ và giới hạn của TPMS để không bơm theo cảm tính."
+description: "Cách đọc tem áp suất theo tải trọng và từng trục xe; hiểu khái niệm lốp nguội, ảnh hưởng của nhiệt độ, cách đo đúng và giới hạn của hệ thống theo dõi áp suất lốp (TPMS)."
 category: tires
 topicGroup: pressure
 status: published
