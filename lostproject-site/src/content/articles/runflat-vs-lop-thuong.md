@@ -1,7 +1,7 @@
 ---
 title: "Lốp tự chạy khi mất áp suất (run-flat) và lốp thông thường: sự tiện lợi có đáng đánh đổi?"
 slug: "runflat-vs-lop-thuong"
-description: "So sánh cấu trúc tự hỗ trợ, yêu cầu TPMS/mâm/OEM, giới hạn di chuyển khi mất áp, khả năng sửa chữa, cảm giác lái và bài toán lốp dự phòng."
+description: "So sánh cấu trúc tự hỗ trợ của lốp run-flat, yêu cầu về TPMS/mâm/xe, giới hạn di chuyển khi mất áp suất, khả năng sửa chữa, cảm giác lái và phương án lốp dự phòng."
 category: tires
 topicGroup: selection
 status: published
