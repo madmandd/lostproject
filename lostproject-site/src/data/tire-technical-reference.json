@@ -5263,6 +5263,6 @@
     "lastResearchedAt": "2026-12-29",
     "expandedModelProfiles": 36,
     "researchBatch": "Model-level research batches 1–15",
-    "note": "Added standard Bridgestone Potenza RE050A for exact R2 SKU BST000020 (175/55R15 77V TL). Bridgestone Thailand lists precisely this size and service description on its RE050A page; official US, Singapore and Brazil product pages describe the tread mechanisms. The R2 record is TL, not RFT, so RE050A RFT claims are not applied. No independent comparison test specific to 175/55R15 was found; no test scores were fabricated."
+    "note": "Added standard Bridgestone Potenza RE050A dossier for exact R2 SKU BST000020: 175/55R15 77V TL. Bridgestone Thailand lists that exact size and service description on its RE050A page; US, Singapore and Brazil manufacturer pages describe stabilized center blocks/tie-bar rib, slanted mid-grooves, wide circumferential grooves, solid centre rib and alternating block dimensions. The R2 product is standard tubeless, not RE050A RFT. No independent 175/55R15 comparison test was identified. Exact page matcher against current R2 metadata: 863/924 products (93.4%), 259 deep dossier matches and 604 basic profile matches; 61 remain unmatched (Bridgestone 25, Yokohama 24, Michelin 10, Kumho 2)."
   }
 }
