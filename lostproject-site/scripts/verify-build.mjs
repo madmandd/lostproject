@@ -450,6 +450,31 @@ const deepTireResearchValid = deepTireResearchProfiles.length >= 31 &&
   tireDetailTemplateSource.includes('ts-tech-scope') &&
   tireDetailTemplateSource.includes('source.supports');
 
+const primacy5ResearchProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'michelin' && profile.tokens.includes('PRIMACY 5')
+);
+const primacy5ResearchValid = Boolean(
+  primacy5ResearchProfile &&
+  primacy5ResearchProfile.engineeringBreakdown?.length >= 5 &&
+  primacy5ResearchProfile.sources.length >= 4 &&
+  primacy5ResearchProfile.sources.every(source => source.supports) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('ADAC') && test.year === 2026 && test.dimension.includes('225/50 R17')
+  ) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('UTAC') && test.year === 2025 && test.dimension.includes('225/45 R17')
+  ) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('DEKRA') && test.year === 2024 && test.dimension.includes('205/55 R16')
+  ) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('TÜV Rheinland Thailand') && test.year === 2024 && test.dimension.includes('225/50 R17')
+  ) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('TÜV Rheinland Thailand') && test.year === 2025 && test.dimension.includes('265/60 R18')
+  )
+);
+
 const tireTestEvidenceProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.testEvidence) && profile.testEvidence.length > 0
 );
@@ -522,6 +547,7 @@ const checks=[
  ['manufacturer technology claims are restricted to the exact size supported by the source evidence',tireTechnologyScopeValid],
  ['manufacturer technology library contains 20+ sourced model profiles and expected high-volume models',technologyProfilesValid],
  ['deep model research includes engineering mechanisms, practical meaning, limitations, fitment checks and variant gates',deepTireResearchValid],
+ ['Michelin Primacy 5 has five engineering mechanisms and separately scoped ADAC, UTAC, DEKRA and TÜV test evidence',primacy5ResearchValid],
  ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
  ['model dossiers separate third-party tests from manufacturer benchmarks with exact test size and limitations',tireTestEvidenceValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
