@@ -3,8 +3,8 @@
 <desc id="desc">Full LOSTPROJECT wordmark and the brand line Good Cars. Good People. Better Life.</desc>
 <path d="M10 24H42L20 66H-12Z" fill="#B51F2E"/>
 <path d="M48 24H80L58 66H26Z" fill="#B51F2E" opacity=".7"/>
-<text x="98" y="123" fill="#121820" font-family="Barlow Condensed, Impact, sans-serif" font-size="116" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
-<path d="M100 145H1080" stroke="#D8DEE5" stroke-width="2"/>
-<text x="102" y="184" fill="#56616D" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">GOOD CARS. GOOD PEOPLE. BETTER LIFE.</text>
+<text x="98" y="123" fill="#111619" font-family="Barlow Condensed, Impact, sans-serif" font-size="116" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
+<path d="M100 145H1080" stroke="#D5CEC2" stroke-width="2"/>
+<text x="102" y="184" fill="#5C666A" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">GOOD CARS. GOOD PEOPLE. BETTER LIFE.</text>
 <path d="M102 201H210" stroke="#B51F2E" stroke-width="5"/>
 </svg>
