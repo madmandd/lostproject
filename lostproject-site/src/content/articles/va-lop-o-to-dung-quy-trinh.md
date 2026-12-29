@@ -14,11 +14,13 @@ readingTime: "10 phút đọc"
 tags: ["vá lốp", "thủng lốp", "sửa chữa lốp", "an toàn lốp", "USTMA"]
 featured: false
 facebookCopy: |
-  Không phải lỗ thủng nào cũng vá được.
-
-  Vị trí, đường kính, góc xuyên và tình trạng bên trong lốp đều quan trọng. Quy trình sửa chữa đúng cần tháo lốp khỏi mâm, kiểm tra mặt trong và dùng phương pháp sửa phù hợp với hướng dẫn của nhà sản xuất.
-
-  #LostProject #VaLop #TireSafety
+  Không phải lỗ thủng nào trên lốp cũng có thể sửa chữa.
+  
+  Vị trí, đường kính, góc xuyên và tình trạng mặt trong lốp đều quan trọng. Quy trình đúng cần tháo lốp khỏi mâm, kiểm tra toàn bộ mặt trong và chọn phương pháp sửa phù hợp với hướng dẫn của nhà sản xuất.
+  
+  Không nên chỉ bơm hơi hoặc xử lý từ bên ngoài rồi mặc định lốp đã an toàn.
+  
+  #LOSTPROJECT #VaLop #SuaChuaLop
 sources:
   - title: "USTMA – Tire Repair Basics"
     url: "https://www.ustires.org/tire-care-safety/tire-repair-basics"
