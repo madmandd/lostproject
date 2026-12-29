@@ -125,6 +125,21 @@
   color: #ff9d4b;
 }
 
+/* Render the consent control exactly like its neighbouring footer links. */
+.footer-links .footer-privacy-settings {
+  color: #d3d8de;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0;
+  transition: color .2s;
+}
+
+.footer-links .footer-privacy-settings:hover {
+  color: var(--red);
+}
+
 @media (max-width: 700px) {
   .lp-analytics-consent {
     bottom: calc(10px + env(safe-area-inset-bottom, 0px));
