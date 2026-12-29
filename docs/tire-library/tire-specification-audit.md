@@ -41,3 +41,48 @@ The R2 v2 snapshot contains 924 product records. The existing source audit ident
 - Source flags are not represented as manufacturer-confirmed facts.
 - PR is explicitly defined as distinct from physical ply count.
 - No raw R2 values are overwritten.
+
+
+## Follow-up batch — Facebook sharing and Bridgestone Alenza AL01 SKU evidence
+
+**Target product:** Bridgestone 255/50R20 109V JP Alenza AL01, R2 SKU `BST000188`, route `/lop-xe/bridgestone-255-50-r20-109v-jp-alenza-al01-bst000188-9f381040/`.
+
+### Restored product sharing
+
+- Product detail templates now expose a Facebook sharer URL built from the page's canonical URL, plus a copy-canonical-link action.
+- The same share actions are present on all 924 generated tire detail routes.
+- Existing Open Graph and Twitter Card metadata remains the preview source; the share anchor does not substitute for metadata.
+- The share action opens Facebook's sharer endpoint in a separate tab. It does not auto-post or access the visitor's Facebook account.
+
+### Exact-SKU facts verified from Bridgestone sources
+
+| Field | Manufacturer-published value |
+|---|---|
+| Product / pattern | ALENZA 001 / AL01 |
+| Size / service description | 255/50R20 109V XL |
+| Manufacturer Japan product code | PSR14928 |
+| Bridgestone Vietnam catalogue code | 255/50R20-AL01-JP-T |
+| Tubeless | Yes |
+| Rim Guard | Yes |
+| Tread | Asymmetric, non-directional; follow INSIDE / OUTSIDE |
+| Overall diameter | 764 mm |
+| Section width | 260 mm |
+| Standard measuring rim | 8 inch |
+| Japan-market labels | Rolling resistance A; wet grip a; low external noise / low-fuel-consumption product labels |
+
+The service description LI 109 corresponds to 1,030 kg per tyre in the standard LI table and SI V is 240 km/h. These are rating references, not vehicle payload, axle capacity or a recommended driving speed. XL requires the applicable load–inflation table and OEM pressure/fitment instructions.
+
+### Model engineering, bounded to the evidence
+
+The exact-SKU panel records six manufacturer-described design areas: Multi-Round Block (MRB), chamfered tread-block edges, M-shaped 3D grooves, Nano Pro-Tech compound, four circumferential grooves, and asymmetric/non-directional tread architecture. It deliberately does not invent compound percentages, silica content, carcass/belt ply counts, measured braking distances, wet-grip test scores, or a manufacturing country.
+
+The Japanese-market labels are not converted into EU tyre-label grades. The `JP` suffix is retained as the source catalogue code; it is not a guarantee that an individual tyre was manufactured in Japan. Bridgestone Japan's product page notes that production country/region cannot be specified for an individual item.
+
+### Source records
+
+- [Bridgestone Japan — exact ALENZA 001 255/50R20 109V XL specification, product code PSR14928](https://tire-onlinestore.bridgestone.co.jp/product/PSR14928.html)
+- [Bridgestone Australia — Alenza 001 255/50R20 109V, XL, TL, OD and product features](https://www.bridgestone.com.au/tyres/au/bridgestone/alenza/001/11004054)
+- [Bridgestone Vietnam — ALENZA 001 MRB, chamfered edges and M-shaped 3D grooves](https://www.bridgestone.com.vn/vi/tire/alenza-001)
+- [Bridgestone Vietnam — Q1 2026 applied-product catalogue, AL01 255/50R20 JP](https://www.bridgestone.com.vn/content/dam/bridgestone/consumer/bst/PDF/danh-sach-san-pham-khoi-loc-khai-xuan-q1-2026.pdf)
+
+The exact-SKU facts are stored in `tire-technical-reference.json` under the Alenza profile's `verifiedSkus.BST000188`. The raw R2 product record is not overwritten.
