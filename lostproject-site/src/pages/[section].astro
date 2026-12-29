@@ -34,55 +34,55 @@ const redirectUrl = base + sectionSlug + '/';
 const heroBySection = {
   tires: {
     title: 'Chọn đúng lốp.<br/><em>Hiểu rõ chiếc xe.</em>',
-    eyebrow: '01 / TIRES',
+    eyebrow: '01 / LỐP XE',
     description: 'Tìm hiểu thương hiệu, cấu trúc, thông số và đặc tính sản phẩm để lựa chọn phù hợp với chiếc xe và cách sử dụng.',
     image: 'assets/images/tires/tires-tread.webp',
     imageAlt: 'Cận cảnh gai lốp ô tô',
   },
   autocare: {
     title: 'Chăm sóc xe.<br/><em>Không làm qua loa.</em>',
-    eyebrow: '02 / AUTOCARE',
+    eyebrow: '02 / CHĂM SÓC XE',
     description: 'Từ rửa xe chi tiết đến chăm sóc nội thất và hiệu chỉnh bề mặt sơn. Mỗi hạng mục cần có quy trình, phạm vi và giới hạn rõ ràng.',
     image: 'assets/images/autocare/autocare-exterior-wash.webp',
     imageAlt: 'Quy trình chăm sóc bề mặt xe',
   },
   maintenance: {
     title: 'Bảo dưỡng đúng.<br/><em>Yên tâm trên đường.</em>',
-    eyebrow: '03 / MAINTENANCE',
+    eyebrow: '03 / BẢO DƯỠNG',
     description: 'Những hạng mục bảo dưỡng cơ bản cần được thực hiện theo khuyến nghị của nhà sản xuất, đúng vật tư và ghi nhận rõ ràng.',
     image: 'assets/images/maintenance/maintenance-oil-change.webp',
     imageAlt: 'Thao tác thay dầu động cơ',
   },
   projects: {
     title: 'Không chỉ ngắm xe.<br/><em>Hãy hiểu chiếc xe.</em>',
-    eyebrow: '04 / PROJECTS',
-    description: 'Projects là nơi ghi lại các quá trình, thử nghiệm, chăm sóc và nâng cấp xe. Chỉ những dự án có hình ảnh và thông tin thực tế mới được xuất bản.',
+    eyebrow: '04 / DỰ ÁN',
+    description: 'Dự án là nơi ghi lại các quá trình, thử nghiệm, chăm sóc và nâng cấp xe. Chỉ những dự án có hình ảnh và thông tin thực tế mới được xuất bản.',
     image: 'assets/images/projects/projects-night-drive.webp',
     imageAlt: 'Vệt sáng xe trên đường đô thị về đêm',
   },
   knowledge: {
     title: 'Biết trước khi làm.<br/><em>Hiểu trước khi chọn.</em>',
-    eyebrow: '05 / KNOWLEDGE',
+    eyebrow: '05 / KIẾN THỨC',
     description: 'Thư viện kiến thức thực tế về sản phẩm, quy trình, bảo dưỡng và trải nghiệm sử dụng xe. Thông tin cần có nguồn, bối cảnh và giới hạn.',
   },
   about: {
     title: 'Một dự án bắt đầu<br/><em>từ sự tò mò.</em>',
-    eyebrow: 'ABOUT LOSTPROJECT',
+    eyebrow: 'GIỚI THIỆU / LOSTPROJECT',
     description: brand.description,
   },
   contact: {
     title: 'Trao đổi rõ ràng.<br/><em>Đi đúng nhu cầu.</em>',
-    eyebrow: 'CONTACT / ENQUIRY',
+    eyebrow: 'LIÊN HỆ / TRAO ĐỔI',
     description: 'Khu vực liên hệ sẽ cung cấp kênh tư vấn chính thức cho lốp xe, chăm sóc xe và bảo dưỡng. Tài khoản và lịch tiếp nhận sẽ được công bố sau khi xác nhận.',
   },
   privacy: {
     title: 'Quyền riêng tư.<br/><em>Thông tin minh bạch.</em>',
-    eyebrow: 'POLICY / PRIVACY',
+    eyebrow: 'CHÍNH SÁCH / QUYỀN RIÊNG TƯ',
     description: 'Thông tin về dữ liệu, cookie và cách LOSTPROJECT xử lý tương tác trên website.',
   },
   terms: {
     title: 'Điều khoản.<br/><em>Phạm vi sử dụng.</em>',
-    eyebrow: 'POLICY / TERMS',
+    eyebrow: 'ĐIỀU KHOẢN / SỬ DỤNG',
     description: 'Quy định sử dụng nội dung và giới hạn của thông tin kỹ thuật được đăng trên LOSTPROJECT.',
   },
 };
@@ -225,7 +225,7 @@ const tirePageSchema = {
   ) : (
   <div class={section === 'tires' ? 'page-wrap tire-page' : 'page-wrap'}>
     {section === 'tires'
-      ? <SectionIntro eyebrow="01 / TIRES" title="Tìm đúng bộ lốp.<br/><em>Đối chiếu trước khi chọn.</em>" description="Duyệt hồ sơ sản phẩm theo thương hiệu và thông số, xem bộ ảnh riêng ở từng trang chi tiết. Giá và tình trạng cung cấp được ghép từ nguồn nhà cung cấp khi định danh sản phẩm khớp duy nhất; dữ liệu snapshot không thay thế việc xác nhận thực tế." image="assets/images/tires/tires-tread.webp" imageAlt="Cận cảnh các rãnh và khối gai trên mặt lốp ô tô" />
+      ? <SectionIntro eyebrow="01 / LỐP XE" title="Tìm đúng bộ lốp.<br/><em>Đối chiếu trước khi chọn.</em>" description="Duyệt hồ sơ sản phẩm theo thương hiệu và thông số, xem bộ ảnh riêng ở từng trang chi tiết. Giá và tình trạng cung cấp được ghép từ nguồn nhà cung cấp khi định danh sản phẩm khớp duy nhất; dữ liệu snapshot không thay thế việc xác nhận thực tế." image="assets/images/tires/tires-tread.webp" imageAlt="Cận cảnh các rãnh và khối gai trên mặt lốp ô tô" />
       : <SectionIntro {...page} />}
     {section === 'tires' && <>
       <script type="application/ld+json" set:html={JSON.stringify(tirePageSchema)}></script>
@@ -347,13 +347,13 @@ const tirePageSchema = {
       </section>
     </>}
     {['autocare','maintenance'].includes(section) && <section class="content-panel">
-      <div class="section-heading"><div><p class="eyebrow">SERVICE AREAS</p><h2>{section === 'autocare' ? 'Các nhóm chăm sóc' : 'Hạng mục cơ bản'}</h2></div></div>
+      <div class="section-heading"><div><p class="eyebrow">NHÓM DỊCH VỤ</p><h2>{section === 'autocare' ? 'Các nhóm chăm sóc' : 'Hạng mục cơ bản'}</h2></div></div>
       <div class="service-grid">{selectedServices.map((service) => <ServiceCard {...service} />)}</div>
       <p class="service-disclaimer">Các thẻ hiện mô tả nhóm dịch vụ. Quy trình chi tiết, bảng giá, thời gian và khả năng nhận xe sẽ được cập nhật sau khi chốt điều kiện vận hành.</p>
     </section>}
     {section === 'knowledge' && <section class="knowledge-library" data-reveal>
       <div class="knowledge-intro-row">
-        <div><p class="eyebrow">KNOWLEDGE / LIBRARY</p><h2>Thư viện kiến thức<br/><em>tra cứu theo vấn đề.</em></h2><p>Danh mục rõ ràng, nhãn cụ thể và tìm kiếm theo từ khóa. Chỉ hiển thị nội dung đã qua biên tập.</p></div>
+        <div><p class="eyebrow">KIẾN THỨC / THƯ VIỆN</p><h2>Thư viện kiến thức<br/><em>tra cứu theo vấn đề.</em></h2><p>Danh mục rõ ràng, nhãn cụ thể và tìm kiếm theo từ khóa. Chỉ hiển thị nội dung đã qua biên tập.</p></div>
         <a class="button button-ghost" href={`${base}tim-kiem/`}>TÌM TRÊN TOÀN WEBSITE <span>↗</span></a>
       </div>
       <div class="knowledge-categories">
@@ -362,7 +362,7 @@ const tirePageSchema = {
 
       {featuredArticles.length > 0 && <section class="featured-knowledge" aria-labelledby="featured-knowledge-title">
         <div class="featured-knowledge-heading">
-          <div><p class="eyebrow">EDITOR'S SELECTION</p><h2 id="featured-knowledge-title">Nội dung nổi bật</h2><p>Các bài được chọn làm điểm bắt đầu cho từng chủ đề quan trọng.</p></div>
+          <div><p class="eyebrow">TUYỂN CHỌN BIÊN TẬP</p><h2 id="featured-knowledge-title">Nội dung nổi bật</h2><p>Các bài được chọn làm điểm bắt đầu cho từng chủ đề quan trọng.</p></div>
           <span>{featuredArticles.length} BÀI CHỌN LỌC</span>
         </div>
         <div class="article-grid featured-knowledge-grid">
@@ -386,7 +386,7 @@ const tirePageSchema = {
       </section>}
       <section class="knowledge-browser content-panel" data-knowledge-browser data-default-category="all" data-page-size="9">
         <div class="knowledge-browser-head">
-          <div><p class="eyebrow">FIND / FILTER / READ</p><h2>Tìm đúng nội dung</h2><p>Từ khóa có thể kết hợp với danh mục, nhóm chủ đề và tag. Tìm kiếm không phân biệt dấu tiếng Việt.</p></div>
+          <div><p class="eyebrow">TÌM KIẾM / LỌC / ĐỌC</p><h2>Tìm đúng nội dung</h2><p>Từ khóa có thể kết hợp với danh mục, nhóm chủ đề và tag. Tìm kiếm không phân biệt dấu tiếng Việt.</p></div>
           <span class="knowledge-total">{publishedArticles.length} BÀI ĐÃ XUẤT BẢN</span>
         </div>
         <div class="knowledge-search-row">
@@ -411,7 +411,7 @@ const tirePageSchema = {
           </div>
         </div>
         <details class="knowledge-filter-group knowledge-tag-filter">
-          <summary><span>TAGS / NHÃN NỘI DUNG</span><small>{knowledgeTags.length} nhãn phổ biến · tag khác vẫn tìm bằng từ khóa</small></summary>
+          <summary><span>CHỦ ĐỀ / NHÃN NỘI DUNG</span><small>{knowledgeTags.length} nhãn phổ biến · tag khác vẫn tìm bằng từ khóa</small></summary>
           <div class="knowledge-filter-chips">
             {knowledgeTags.map((tag) => <button type="button" class="filter-chip" data-tag-filter={tag} aria-pressed="false">{tag}</button>)}
           </div>
@@ -440,7 +440,7 @@ const tirePageSchema = {
       </section>
     </section>}
     {section === 'projects' && <section class="project-empty content-panel" data-reveal>
-      <span class="empty-index">FIELD NOTES / 001</span>
+      <span class="empty-index">GHI CHÉP DỰ ÁN / 001</span>
       <h2>Những dự án đầu tiên<br/><em>đang được chuẩn bị.</em></h2>
       <p>Không tạo case study giả để lấp đầy giao diện. Khi có dự án thực tế, mỗi trang sẽ lưu lại tình trạng ban đầu, công việc đã thực hiện, hình ảnh và kết quả quan sát.</p>
       <a class="button button-ghost" href={`${base}kien-thuc/`}>Khám phá kiến thức <span>↗</span></a>
@@ -477,7 +477,7 @@ const tirePageSchema = {
       <p class="service-disclaimer">Cập nhật: 29/12/2026. Nội dung này mô tả cách vận hành kỹ thuật hiện tại và không thay thế tư vấn pháp lý.</p>
     </section>}
     {section === 'terms' && <section class="policy-content content-panel" data-reveal>
-      <p class="eyebrow">TERMS / DISCLAIMER</p>
+      <p class="eyebrow">ĐIỀU KHOẢN / MIỄN TRỪ TRÁCH NHIỆM</p>
       <h2>Điều khoản sử dụng</h2>
       <h3>Mục đích thông tin</h3>
       <p>Nội dung trên LOSTPROJECT nhằm cung cấp kiến thức tham khảo về lốp xe, chăm sóc xe, bảo dưỡng và trải nghiệm ô tô. Nội dung không thay thế tài liệu kỹ thuật của nhà sản xuất hoặc đánh giá trực tiếp từ kỹ thuật viên đủ năng lực.</p>
