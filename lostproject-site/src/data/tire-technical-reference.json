@@ -1565,12 +1565,10 @@
       "badge": "ALENZA AL01 · LUXURY SUV",
       "summary": "Bridgestone Việt Nam xác nhận AL01 thuộc dòng Alenza. Tài liệu hãng mô tả MRB, chamfered edges và rãnh 3D chữ M; Bridgestone Australia bổ sung cấu trúc 4 rãnh vòng, gai bất đối xứng, Nano Pro-Tech và Extra Load. Dữ liệu hình học/XL/TL dưới đây chỉ áp dụng cho SKU đã xác minh.",
       "points": [
-        "Multi-Round Block (MRB): các cạnh bo tròn trên sống gai được Bridgestone mô tả là làm tăng áp suất tiếp xúc, hỗ trợ phản hồi lái, ổn định, bám ướt và phanh.",
-        "Chamfered edges: vát cạnh hạn chế khối gai bị gập khi phanh, giúp duy trì diện tích tiếp xúc; hãng mô tả lợi ích cho phanh khô và ướt.",
-        "M-shaped 3D grooves: thiết kế rãnh 3D chữ M kết hợp hợp chất mới nhằm hạn chế chuyển động mặt gai và mòn không đều. Hãng công bố mức tăng độ bền đến 11% so với các dòng SUV Bridgestone khác; đây là tuyên bố so sánh của hãng, không phải kết quả độc lập cho mọi size.",
-        "4 circumferential grooves và chamfering blocks: Bridgestone Australia liên hệ thiết kế này với hiệu năng phanh/độ an toàn trên đường khô và ướt; không có dữ liệu khoảng cách phanh riêng cho SKU BST000188.",
-        "Nano Pro-Tech compound: hãng mô tả khả năng chịu nhiệt và chống mài mòn để giảm hao mòn, hỗ trợ tuổi thọ. Công thức, tỷ lệ silica/polymer và thông số compound không được công bố trong nguồn sản phẩm.",
-        "Asymmetric tread với multi-round block design: hướng tới sự thoải mái và độ chính xác đánh lái. Đây là gai bất đối xứng, không có chiều quay bắt buộc; lắp theo ký hiệu INSIDE/OUTSIDE trên hông."
+        "Multi-Round Block (MRB) tối ưu các cạnh bo tròn trên sống gai để tăng áp suất tiếp xúc, phản hồi lái và độ bám đường ướt.",
+        "Chamfered edges hạn chế khối gai cong gập khi phanh, giúp duy trì diện tích tiếp xúc trên đường khô và ướt.",
+        "M-shaped 3D grooves và compound mới được hãng mô tả giúp giảm chuyển động mặt gai và hạn chế mòn không đều.",
+        "Trang Bridgestone Australia mô tả bốn rãnh vòng, gai bất đối xứng, compound Nano Pro-Tech và Extra Load; đặc điểm chi tiết phải đọc theo đúng kích cỡ."
       ],
       "evidenceNote": "Bridgestone Việt Nam liệt kê mã gai AL01 thuộc dòng Alenza trong danh mục sản phẩm; trang sản phẩm Việt Nam mô tả Alenza 001, và trang khu vực chính thức của Bridgestone gọi pattern là AL01. Công nghệ được trình bày theo dòng Alenza 001/AL01, không áp sang AL01+ nếu không có xác nhận biến thể.",
       "sources": [
@@ -1598,44 +1596,6 @@
       "cardHighlights": [
         "Multi-Round Block · MRB",
         "M-shaped 3D grooves · chamfered edges"
-      ],
-      "engineeringBreakdown": [
-        {
-          "system": "TREAD BLOCK / CONTACT",
-          "title": "Multi-Round Block (MRB)",
-          "mechanism": "Bridgestone mô tả việc tối ưu các cạnh bo tròn trên sống khối gai để tăng áp suất tiếp xúc tại vùng thiết kế. Đây là mô tả thiết kế của hãng; không có bản đồ áp suất tiếp xúc hay số liệu độc lập cho SKU này.",
-          "practicalMeaning": "Mục tiêu là giữ tiếp xúc và phản hồi lái ổn định hơn khi chịu lực ngang/dọc. Không diễn giải thành bảo đảm bám đường trên mọi mặt đường."
-        },
-        {
-          "system": "BRAKING / BLOCK STABILITY",
-          "title": "Chamfered edges",
-          "mechanism": "Cạnh khối gai được vát để hạn chế mép gai gập vào trong khi phanh, giúp duy trì vùng tiếp xúc hữu hiệu theo mô tả Bridgestone Việt Nam.",
-          "practicalMeaning": "Hãng liên hệ thiết kế với hiệu năng phanh khô và ướt. Không có khoảng cách phanh theo mét hoặc phép thử độc lập cho cỡ 255/50R20 trong nguồn đã xem."
-        },
-        {
-          "system": "TREAD RIGIDITY / WEAR",
-          "title": "M-shaped 3D grooves",
-          "mechanism": "Rãnh 3D hình chữ M kết hợp hợp chất mới được hãng mô tả là giảm chuyển động tương đối của mặt gai, qua đó hạn chế mòn không đều.",
-          "practicalMeaning": "Giữ ổn định khối gai là mục tiêu thiết kế; không suy ra tuổi thọ cụ thể nếu thiếu điều kiện sử dụng và kết quả thử cho đúng size."
-        },
-        {
-          "system": "COMPOUND / THERMAL & ABRASION",
-          "title": "Nano Pro-Tech compound",
-          "mechanism": "Trang Bridgestone Australia mô tả compound Nano Pro-Tech có khả năng chịu nhiệt và chống mài mòn, nhằm giảm hao mòn và hỗ trợ tuổi thọ. Công thức hóa học, tỷ lệ silica và quy trình phối trộn không được công bố.",
-          "practicalMeaning": "Không gán phần trăm silica, loại polymer hoặc nhiệt độ vận hành cụ thể khi nhà sản xuất không cung cấp."
-        },
-        {
-          "system": "WET / DRAINAGE & TREAD LAYOUT",
-          "title": "Four circumferential grooves",
-          "mechanism": "Bridgestone Australia liệt kê bốn rãnh vòng và liên hệ cấu hình này với an toàn/phanh trên đường khô và ướt. Nguồn không cung cấp tiết diện rãnh hoặc lưu lượng thoát nước cho SKU.",
-          "practicalMeaning": "Có thể mô tả đây là đặc điểm cấu trúc gai; không đưa ra ngưỡng tốc độ chống hydroplaning hay hiệu suất định lượng."
-        },
-        {
-          "system": "TREAD ARCHITECTURE / STEERING & COMFORT",
-          "title": "Asymmetric, non-directional tread",
-          "mechanism": "Hãng xác nhận gai bất đối xứng và không quy định chiều quay; hông lốp có ký hiệu INSIDE/OUTSIDE. Multi-round block được hãng liên hệ với comfort và steering performance.",
-          "practicalMeaning": "Lắp đúng mặt trong/ngoài là bắt buộc theo marking; không xoay ngẫu nhiên theo chiều quay như lốp directional."
-        }
       ],
       "designIntent": "Lốp mùa hè cho SUV hạng sang, định hướng cân bằng phanh/bám khô-ướt, độ êm, độ bền gai và phản hồi lái. Đây là định vị thiết kế của Bridgestone, không phải xếp hạng độc lập.",
       "segment": "Premium SUV / Summer touring-performance",
@@ -1674,7 +1634,7 @@
           "manufacturerProductCode": "PSR14928",
           "vnCatalogueCode": "255/50R20-AL01-JP-T",
           "marketSuffix": "JP",
-          "scope": "Chỉ áp dụng cho SKU BST000188 khi R2 record đồng thời khớp Bridgestone, AL01, 255/50R20 và 109V. Suffix JP trong danh mục là mã phân loại nguồn; Bridgestone Nhật lưu ý không thể chỉ định quốc gia/vùng sản xuất của từng chiếc.",
+          "scope": "Chỉ áp dụng cho SKU BST000188 khi R2 identity đồng thời khớp Bridgestone, AL01, 255/50R20 và 109V. Suffix JP trong danh mục là mã phân loại nguồn; Bridgestone Nhật lưu ý không thể chỉ định quốc gia/vùng sản xuất của từng chiếc.",
           "sources": [
             {
               "label": "Bridgestone Japan — exact SKU size/service and technical specification",
@@ -1687,6 +1647,44 @@
             {
               "label": "Bridgestone Vietnam — Q1 2026 AL01 product list",
               "url": "https://www.bridgestone.com.vn/content/dam/bridgestone/consumer/bst/PDF/danh-sach-san-pham-khoi-loc-khai-xuan-q1-2026.pdf"
+            }
+          ],
+          "engineeringBreakdown": [
+            {
+              "system": "TREAD BLOCK / CONTACT",
+              "title": "Multi-Round Block (MRB)",
+              "mechanism": "Bridgestone mô tả việc tối ưu các cạnh bo tròn trên sống khối gai để tăng áp suất tiếp xúc tại vùng thiết kế. Đây là mô tả thiết kế của hãng; không có bản đồ áp suất tiếp xúc hay số liệu độc lập cho SKU này.",
+              "practicalMeaning": "Mục tiêu là giữ tiếp xúc và phản hồi lái ổn định hơn khi chịu lực ngang/dọc. Không diễn giải thành bảo đảm bám đường trên mọi mặt đường."
+            },
+            {
+              "system": "BRAKING / BLOCK STABILITY",
+              "title": "Chamfered edges",
+              "mechanism": "Cạnh khối gai được vát để hạn chế mép gai gập vào trong khi phanh, giúp duy trì vùng tiếp xúc hữu hiệu theo mô tả Bridgestone Việt Nam.",
+              "practicalMeaning": "Hãng liên hệ thiết kế với hiệu năng phanh khô và ướt. Không có khoảng cách phanh theo mét hoặc phép thử độc lập cho cỡ 255/50R20 trong nguồn đã xem."
+            },
+            {
+              "system": "TREAD RIGIDITY / WEAR",
+              "title": "M-shaped 3D grooves",
+              "mechanism": "Rãnh 3D hình chữ M kết hợp hợp chất mới được hãng mô tả là giảm chuyển động tương đối của mặt gai, qua đó hạn chế mòn không đều.",
+              "practicalMeaning": "Giữ ổn định khối gai là mục tiêu thiết kế; không suy ra tuổi thọ cụ thể nếu thiếu điều kiện sử dụng và kết quả thử cho đúng size."
+            },
+            {
+              "system": "COMPOUND / THERMAL & ABRASION",
+              "title": "Nano Pro-Tech compound",
+              "mechanism": "Trang Bridgestone Australia mô tả compound Nano Pro-Tech có khả năng chịu nhiệt và chống mài mòn, nhằm giảm hao mòn và hỗ trợ tuổi thọ. Công thức hóa học, tỷ lệ silica và quy trình phối trộn không được công bố.",
+              "practicalMeaning": "Không gán phần trăm silica, loại polymer hoặc nhiệt độ vận hành cụ thể khi nhà sản xuất không cung cấp."
+            },
+            {
+              "system": "WET / DRAINAGE & TREAD LAYOUT",
+              "title": "Four circumferential grooves",
+              "mechanism": "Bridgestone Australia liệt kê bốn rãnh vòng và liên hệ cấu hình này với an toàn/phanh trên đường khô và ướt. Nguồn không cung cấp tiết diện rãnh hoặc lưu lượng thoát nước cho SKU.",
+              "practicalMeaning": "Có thể mô tả đây là đặc điểm cấu trúc gai; không đưa ra ngưỡng tốc độ chống hydroplaning hay hiệu suất định lượng."
+            },
+            {
+              "system": "TREAD ARCHITECTURE / STEERING & COMFORT",
+              "title": "Asymmetric, non-directional tread",
+              "mechanism": "Trang Bridgestone Nhật xác nhận gai bất đối xứng và không quy định chiều quay; hông lốp có ký hiệu INSIDE/OUTSIDE. Multi-round block được hãng liên hệ với comfort và steering performance.",
+              "practicalMeaning": "Lắp đúng mặt trong/ngoài là bắt buộc theo marking; không xoay ngẫu nhiên theo chiều quay như lốp directional."
             }
           ]
         }
