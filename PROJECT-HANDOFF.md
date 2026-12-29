@@ -547,3 +547,22 @@ Key safety rule for workshop content: exact torque, pressure, fill quantity, ser
 - Batch 6 PR #17 merged and deployed on `3f4f30d890d82d2094124d336bcd74dc486d4dc1`; PR CI [51832148241](https://github.com/madmandd/lostproject/actions/runs/51832148241), post-merge LOSTPROJECT CI [51832298808](https://github.com/madmandd/lostproject/actions/runs/51832298808), combined deployment [51832298869](https://github.com/madmandd/lostproject/actions/runs/51832298869) and GitHub Pages [51832297235](https://github.com/madmandd/lostproject/actions/runs/51832297235) all passed. Next working branch: `content/technical-depth-batch-7`.
 
 Use source-specific limits: Michelin, Continental and NHTSA rotation-mileage examples are not a universal Vietnam interval; AWD mismatch limits are vehicle-specific; EU external noise label is not cabin noise; acoustic-foam puncture repair is manufacturer/model-specific.
+
+
+
+## Operational update · 28 December 2026 — tire product image audit
+
+A read-only R2 and source-inventory audit is recorded in [`docs/tire-library/product-image-audit-2026-12-28.md`](docs/tire-library/product-image-audit-2026-12-28.md), on branch `audit/tire-product-images-2026-12-28`. This branch does not modify production `main`, the source image files, R2 objects, or the product metadata.
+
+Verified against bucket `lostproject-assets`:
+- 924 product records; 6,235 unique image IDs and metadata paths; all 6,235 expected R2 objects exist under `assets/images/tires/catalog/`, all are WebP. Missing object paths: 0; orphan objects: 0.
+- Every record has 4–24 gallery references (average 6.75). This is storage/path integrity, **not** proof that every image visually depicts the named product.
+- The source workbook's 6,235 image rows resolve to 926 image directories. Two are nested `New folder` children (five images each) under the Bridgestone BST000079 and Kumho KUH2267913 product directories; their images are already included in the respective parent galleries. The remaining 924 product-level source directories map to 924 metadata `source_folder_path` records. The workbook's 925 Products rows include two duplicated multi-brand Firestone classification rows (BST000010 and BST000040); the 925 row count must not be treated as a raw unique-directory count. The raw OneDrive root directory listing is still unavailable, so an empty/no-image directory cannot be ruled out absolutely.
+- Two high-confidence filename/SKU/size gallery conflicts were identified: Kumho KUH2267913 PS31 215/45 ZR18 contains nine HS51 KUH2273963 235/45 R18 files; Michelin MCL384716 225/65 R17 contains five MCL670871 225/60 R16 files. The MCL384716 five files also have matching R2 ETags to the second MCL670871 record's five objects. Both affected products currently have `review_required=false`; revise the review pipeline/flags when the metadata can be safely regenerated.
+- Eight product identity collision groups (16 records) exist by brand + SKU + size + load index + speed symbol. Three pairs (Goodyear GOY20-26550, Michelin MCL703681, Michelin MCL036314) have all five gallery objects matched by ETag. Other groups include market/model variants or cross-classified source folders and must not be merged automatically.
+- Three records have a source top-level brand-folder mismatch (Goodyear stored under YOKOHAMA; Michelin MCL703681 and MCL036314 under KUMHO). Two Bridgestone directory records contain Firestone product names and remain brand-review cases.
+
+The product detail template sorts each product's images by `display_order`, renders the full gallery, chooses `display_order === 1` as primary and includes all gallery paths in Product JSON-LD. Its page note already says the primary image has not been visually approved. Consequently, the identified mapping errors can affect the public gallery, primary image and structured data.
+
+**Stage 1 status: technical path/identity audit completed; visual review and data remediation remain open.** No image or product metadata changes were made. Do not proceed to product-page redesign/SEO or treat the image stage as complete until all 6,235 images have been visually reviewed or explicitly classified as illustrative/missing, the two cross-SKU galleries are corrected, and the SKU/brand-folder collisions are dispositioned. Do not delete R2 objects or merge duplicate records until original-source ownership is confirmed.
+
