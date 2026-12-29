@@ -1,7 +1,7 @@
 ---
 title: "Đảo lốp định kỳ: khi nào cần và quy trình nào đúng?"
 slug: "dao-lop-dinh-ky-khi-nao-va-the-nao"
-description: "Cách xác định lịch đảo, chọn sơ đồ FWD/RWD/AWD, đọc kiểu gai, đo độ mòn và nghiệm thu sau khi đổi vị trí lốp."
+description: "Cách xác định lịch đảo lốp, chọn sơ đồ theo dẫn động cầu trước/cầu sau/bốn bánh (FWD/RWD/AWD), đọc kiểu gai, đo độ mòn và nghiệm thu sau khi đổi vị trí."
 category: tires
 topicGroup: tire-maintenance
 status: published
