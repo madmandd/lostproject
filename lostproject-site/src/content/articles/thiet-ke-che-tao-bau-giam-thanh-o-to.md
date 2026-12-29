@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế bầu giảm thanh ô tô: âm học, áp suất ngược và chất lượng gia công"
 slug: "thiet-ke-che-tao-bau-giam-thanh-o-to"
-description: "Quy trình kỹ thuật từ yêu cầu xe, nguyên lý tiêu âm, mô phỏng, chọn vật liệu và gia công đến đo Transmission Loss, Insertion Loss, sụt áp và nghiệm thu trên xe."
+description: "Quy trình kỹ thuật từ yêu cầu của xe, nguyên lý tiêu âm, mô phỏng, chọn vật liệu và gia công đến đo suy hao truyền âm, mức giảm âm lắp trên xe, tổn thất áp suất và nghiệm thu."
 category: maintenance
 topicGroup: exhaust
 status: published
