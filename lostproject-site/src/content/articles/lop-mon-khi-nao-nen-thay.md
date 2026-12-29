@@ -1,7 +1,7 @@
 ---
 title: "Lốp mòn, lão hóa hay hư hỏng: khi nào phải thay?"
 slug: "lop-mon-khi-nao-nen-thay"
-description: "Cách đo gai ở nhiều vị trí, đọc TWI và DOT/TIN, phân biệt mòn đều – mòn lệch – hư hỏng cấu trúc và xác định khi nào phải ngừng sử dụng."
+description: "Cách đo độ sâu gai ở nhiều vị trí, đọc vạch báo mòn TWI và mã DOT/TIN, phân biệt mòn đều, mòn lệch và hư hỏng kết cấu để xác định khi nào phải ngừng sử dụng."
 category: tires
 topicGroup: condition
 status: published
