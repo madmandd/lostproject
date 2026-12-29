@@ -2,20 +2,20 @@
 <title id="title">LOSTPROJECT — Good Cars. Good People. Better Life.</title>
 <desc id="desc">Automotive culture cover with full LOSTPROJECT wordmark, the new brand line and a real workshop photograph.</desc>
 <defs>
-  <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B10" stop-opacity=".94"/><stop offset=".55" stop-color="#080B10" stop-opacity=".62"/><stop offset="1" stop-color="#080B10" stop-opacity=".18"/></linearGradient>
-  <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 52L52 0M-13 13L13-13M39 65L65 39" stroke="#F1F3F5" stroke-opacity=".06" stroke-width="1"/></pattern>
+  <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090B0D" stop-opacity=".94"/><stop offset=".55" stop-color="#090B0D" stop-opacity=".62"/><stop offset="1" stop-color="#090B0D" stop-opacity=".18"/></linearGradient>
+  <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 52L52 0M-13 13L13-13M39 65L65 39" stroke="#F2EEE7" stroke-opacity=".06" stroke-width="1"/></pattern>
 </defs>
 <image href="../images/hero/hero-workshop.webp" x="0" y="0" width="1200" height="630" preserveAspectRatio="xMidYMid slice"/>
 <rect width="1200" height="630" fill="url(#shade)"/><rect width="1200" height="630" fill="url(#grain)"/>
-<rect x="0" y="0" width="14" height="630" fill="#E12635"/>
-<path d="M920 -40H1000L730 670H650Z" fill="#E12635" opacity=".82"/>
-<path d="M82 104H1118" stroke="#F1F3F5" stroke-opacity=".26" stroke-width="1"/>
-<path d="M82 104H230" stroke="#E12635" stroke-width="6"/>
-<path d="M92 158H127L105 202H70Z" fill="#E12635"/><path d="M134 158H169L147 202H112Z" fill="#E12635" opacity=".68"/>
-<text x="190" y="249" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="126" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
-<text x="196" y="305" fill="#F1F3F5" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3.5">GOOD CARS. GOOD PEOPLE. BETTER LIFE.</text>
-<path d="M196 344H740" stroke="#A3ACB7" stroke-opacity=".55" stroke-width="2"/>
-<text x="196" y="394" fill="#F1F3F5" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="600" letter-spacing="2">TIRES / CAR CARE / KNOWLEDGE / PROJECTS / CULTURE</text>
+<rect x="0" y="0" width="14" height="630" fill="#D72635"/>
+<path d="M920 -40H1000L730 670H650Z" fill="#D72635" opacity=".82"/>
+<path d="M82 104H1118" stroke="#F2EEE7" stroke-opacity=".26" stroke-width="1"/>
+<path d="M82 104H230" stroke="#D72635" stroke-width="6"/>
+<path d="M92 158H127L105 202H70Z" fill="#D72635"/><path d="M134 158H169L147 202H112Z" fill="#D72635" opacity=".68"/>
+<text x="190" y="249" fill="#F2EEE7" font-family="Barlow Condensed, Impact, sans-serif" font-size="126" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
+<text x="196" y="305" fill="#F2EEE7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3.5">GOOD CARS. GOOD PEOPLE. BETTER LIFE.</text>
+<path d="M196 344H740" stroke="#A9B0B3" stroke-opacity=".55" stroke-width="2"/>
+<text x="196" y="394" fill="#F2EEE7" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="600" letter-spacing="2">TIRES / CAR CARE / KNOWLEDGE / PROJECTS / CULTURE</text>
 <text x="196" y="446" fill="#D7DCE1" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20">Văn hóa xe bắt đầu từ sự tò mò và được tạo nên bởi con người.</text>
-<text x="84" y="588" fill="#F1F3F5" fill-opacity=".72" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="3">UNDERSTAND THE CAR · RESPECT THE CRAFT · ENJOY THE JOURNEY</text>
+<text x="84" y="588" fill="#F2EEE7" fill-opacity=".72" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="3">UNDERSTAND THE CAR · RESPECT THE CRAFT · ENJOY THE JOURNEY</text>
 </svg>
