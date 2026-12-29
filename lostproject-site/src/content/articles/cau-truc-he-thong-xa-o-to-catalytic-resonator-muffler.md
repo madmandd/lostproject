@@ -1,5 +1,5 @@
 ---
-title: "Cấu trúc hệ thống xả ô tô: catalytic, resonator và muffler khác nhau thế nào?"
+title: "Cấu trúc hệ thống xả ô tô: bộ xúc tác khí thải (catalytic converter), bầu cộng hưởng (resonator) và bầu giảm thanh (muffler) khác nhau thế nào?"
 slug: "cau-truc-he-thong-xa-o-to-catalytic-resonator-muffler"
 description: "Phân biệt đường dẫn khí, catalyst/DPF/SCR, cảm biến lambda, resonator và muffler; hiểu luồng chức năng, dữ liệu chẩn đoán và thứ tự kiểm tra khi hệ thống xả có lỗi."
 category: maintenance
