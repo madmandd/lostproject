@@ -1,10 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
-<title id="title">LOSTPROJECT post template 1080 × 1350</title><desc id="desc">Editorial post template with image area, subject label and headline.</desc>
-<defs><pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0H0V54" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern></defs>
-<rect width="1080" height="1350" fill="#080B10"/><rect width="1080" height="1350" fill="url(#grid)"/>
-<g transform="translate(72 62)"><rect width="52" height="52" rx="9" fill="#11161D" stroke="#343B45" stroke-width="2"/><path d="M13 13V40H24M29 40V13H36C44 13 44 27 36 27H29" fill="none" stroke="#F1F3F5" stroke-width="4.5"/><path d="M9 10L15 4H24L18 10Z" fill="#E12635"/></g>
-<text x="144" y="95" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="36" font-weight="900">LOSTPROJECT</text><text x="1005" y="92" text-anchor="end" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700">TIRES / AUTOCARE / PROJECTS</text>
-<rect x="72" y="164" width="936" height="650" rx="12" fill="#11161D" stroke="#343B45" stroke-width="2" stroke-dasharray="9 9"/><text x="540" y="474" text-anchor="middle" fill="#737E8A" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="24" font-weight="700">ĐẶT ẢNH CHỦ ĐỀ TẠI ĐÂY</text>
-<text x="72" y="890" fill="#E12635" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="3">01 / CHỦ ĐỀ</text><text x="72" y="978" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="76" font-weight="900">TIÊU ĐỀ NỘI DUNG</text>
-<text x="72" y="1030" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="22">Một câu mô tả ngắn, rõ thông tin và không phóng đại.</text><path d="M72 1090H1008" stroke="#343B45" stroke-width="2"/><path d="M72 1090H216" stroke="#E12635" stroke-width="6"/>
-<text x="72" y="1164" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">UNDERSTAND THE CAR. VERIFY THE DETAILS.</text><text x="1008" y="1248" text-anchor="end" fill="#737E8A" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15">LOSTPROJECT · AUTOMOTIVE CULTURE &amp; KNOWLEDGE</text></svg>
+<title id="title">LOSTPROJECT editorial feed template</title>
+<desc id="desc">Photo-first editorial post with full brand wordmark, subject label, headline and a concise information line.</desc>
+<defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#090B0D" stop-opacity="0"/><stop offset="1" stop-color="#090B0D" stop-opacity=".95"/></linearGradient><pattern id="texture" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#F2EEE7" stroke-opacity=".04"/></pattern></defs>
+<rect width="1080" height="1350" fill="#090B0D"/>
+<image href="../../lostproject-site/public/assets/images/autocare/autocare-paint-correction.webp" x="0" y="0" width="1080" height="790" preserveAspectRatio="xMidYMid slice"/>
+<rect x="0" y="0" width="1080" height="790" fill="url(#fade)"/><rect x="0" y="0" width="1080" height="1350" fill="url(#texture)"/>
+<path d="M64 66H1016" stroke="#F2EEE7" stroke-opacity=".25" stroke-width="1"/>
+<path d="M65 97H93L75 142H47Z" fill="#D72635"/><path d="M103 97H131L113 142H85Z" fill="#D72635" opacity=".66"/>
+<text x="151" y="143" fill="#F2EEE7" font-family="Barlow Condensed, Impact, sans-serif" font-size="56" font-style="italic" font-weight="900">LOSTPROJECT</text>
+<text x="68" y="694" fill="#F2EEE7" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="700" letter-spacing="3">[SERIES] / [TOPIC]</text>
+<rect x="0" y="790" width="1080" height="560" fill="#090B0D"/>
+<rect x="68" y="846" width="8" height="230" fill="#D72635"/>
+<text x="105" y="900" fill="#A9B0B3" font-family="IBM Plex Mono, monospace" font-size="14" letter-spacing="2">01 / THE SUBJECT</text>
+<text x="105" y="1002" fill="#F2EEE7" font-family="Barlow Condensed, Impact, sans-serif" font-size="78" font-weight="900">TIÊU ĐỀ NỘI DUNG</text>
+<text x="105" y="1065" fill="#C4C9C7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20">Một câu dẫn ngắn, rõ thông tin và không phóng đại.</text>
+<path d="M68 1134H1012" stroke="#3A4348" stroke-width="2"/>
+<text x="68" y="1200" fill="#A9B0B3" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2">GOOD CARS. GOOD PEOPLE. BETTER LIFE.</text>
+<text x="1012" y="1280" text-anchor="end" fill="#D72635" font-family="Barlow Condensed, Impact, sans-serif" font-size="22" font-style="italic" font-weight="900">LOSTPROJECT</text>
+</svg>
