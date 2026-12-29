@@ -547,6 +547,22 @@ const bridgestoneDueler684AResearchValid = Boolean(
   bridgestoneDueler684AProfile.evidenceNote.includes('không tách riêng cấu trúc')
 );
 
+const bridgestonePotenzaRe050aProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('RE050A') &&
+  profile.requiredIdentityStrings?.includes('050A') &&
+  profile.exactTireSizes?.includes('175/55R15')
+);
+const bridgestonePotenzaRe050aResearchValid = Boolean(
+  bridgestonePotenzaRe050aProfile &&
+  bridgestonePotenzaRe050aProfile.engineeringBreakdown?.length >= 5 &&
+  bridgestonePotenzaRe050aProfile.sources.length >= 4 &&
+  bridgestonePotenzaRe050aProfile.sources.every(source => source.supports) &&
+  bridgestonePotenzaRe050aProfile.variantScope.includes('RE050A RFT') &&
+  bridgestonePotenzaRe050aProfile.variantScope.includes('175/55R15') &&
+  bridgestonePotenzaRe050aProfile.evidenceNote.includes('chưa tìm thấy thử nghiệm so sánh độc lập')
+);
+
 const tireTestEvidenceProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.testEvidence) && profile.testEvidence.length > 0
 );
@@ -623,6 +639,7 @@ const checks=[
  ['Kumho Majesty 9 Solus TA91 standard has its own dossier and remains separate from TA91 EV',kumhoTa91ResearchValid],
  ['Kumho Solus TA51 standard has its own dossier and remains separate from TA51a',kumhoTa51ResearchValid],
  ['Bridgestone Dueler H/T 684A has a code-scoped dossier with model-family limits',bridgestoneDueler684AResearchValid],
+ ['Bridgestone Potenza RE050A matches only the verified 175/55R15 77V standard TL SKU, not RFT',bridgestonePotenzaRe050aResearchValid],
  ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
  ['model dossiers separate third-party tests from manufacturer benchmarks with exact test size and limitations',tireTestEvidenceValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
