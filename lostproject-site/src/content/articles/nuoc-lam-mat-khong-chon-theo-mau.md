@@ -1,7 +1,7 @@
 ---
 title: "Chọn nước làm mát: màu sắc không cho biết có tương thích hay không"
 slug: "nuoc-lam-mat-khong-chon-theo-mau"
-description: "Hiểu chức năng glycol và phụ gia chống ăn mòn, phân biệt coolant pha sẵn/cô đặc, tiêu chuẩn ASTM với phê duyệt OEM và quy trình xử lý khi mức dung dịch giảm."
+description: "Hiểu chức năng của glycol và phụ gia chống ăn mòn, phân biệt dung dịch làm mát pha sẵn/đậm đặc, tiêu chuẩn ASTM với phê duyệt của nhà sản xuất xe (OEM), và cách xử lý khi mức dung dịch giảm."
 category: maintenance
 topicGroup: coolant
 status: published
