@@ -1581,3 +1581,10 @@
   line-height: 1.6;
 }
 .tire-page .ts-tech-crosslinks a:hover { background: #f3f6f8; border-color: #aebbc5; }
+
+.tire-page .ts-rating-warning {
+  margin-top: 9px;
+  border-left-color: #a76b1f;
+  background: #fff8ed;
+  color: #755b38;
+}
