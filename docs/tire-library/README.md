@@ -135,6 +135,16 @@ On each \`/lop-xe/{product}/\` detail page, the technical layer displays the ava
 
 The Product JSON-LD \`additionalProperty\` list reflects the supported fields and omits unavailable values. Do not add unsupported compound percentages, ply counts, belt architecture, origin, warranty or test scores to a product record.
 
+
+
+### 3A. Exact-SKU evidence and share actions
+
+Product pages now include a Facebook sharer link and a copy-canonical-link action. The Facebook URL is generated from the product's canonical URL; Open Graph/Twitter metadata remains responsible for the share preview. The feature is part of the shared product detail template and is verified across all 924 generated tire routes.
+
+A SKU-specific manufacturer-evidence layer is available for `BST000188` — Bridgestone Alenza 001 / AL01, 255/50R20 109V XL. It records the exact Bridgestone Japan product code PSR14928, Bridgestone Vietnam catalogue code 255/50R20-AL01-JP-T, Tubeless, Rim Guard, asymmetric/non-directional tread, 764 mm overall diameter, 260 mm section width, 8-inch standard measuring rim, and Japan-market label fields. Six engineering mechanisms are attached only to this exact SKU rather than being widened to every Alenza size.
+
+The source suffix `JP` is not treated as proof of the individual tyre's manufacturing country. Japanese-market efficiency/wet-grip labels are not converted to EU label grades. Bridgestone's exact product page is the primary source for dimensions and product code; the Australian product page and Vietnam catalogue provide cross-market identity checks. See [tire-specification-audit.md](tire-specification-audit.md) for the full claim scope and sources.
+
 ### 4. Manufacturing engineering Knowledge article and internal links
 
 New article:
