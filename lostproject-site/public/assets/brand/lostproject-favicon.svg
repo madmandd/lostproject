@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect x="1" y="1" width="62" height="62" rx="12" fill="#080B10" stroke="#343B45" stroke-width="2"/>
-<path d="M16 17V47H27" fill="none" stroke="#F1F3F5" stroke-width="5.5" stroke-linecap="square"/><path d="M34 47V17H42C52 17 52 31 42 31H34" fill="none" stroke="#F1F3F5" stroke-width="5.5" stroke-linecap="square"/>
-<path d="M9 13L16 6H27L20 13Z" fill="#E12635"/><path d="M13 54H51" stroke="#E12635" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">LOSTPROJECT</title>
+<rect width="64" height="64" rx="12" fill="#080B10"/>
+<path d="M22 12H38L25 52H9Z" fill="#E12635"/>
+<path d="M44 12H60L47 52H31Z" fill="#E12635" opacity=".65"/>
+</svg>
