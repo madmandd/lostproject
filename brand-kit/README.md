@@ -1,14 +1,15 @@
 # LOSTPROJECT — Brand Kit
 
-**Version 1.0 · 27.12.2026**
+**Version 2.0 · 29.12.2026**
 
-Đây là thư mục tài nguyên thương hiệu độc lập để lấy logo master, biểu tượng, social graphics, template, token và quy chuẩn sử dụng. Không cần tìm asset rải rác trong mã nguồn website.
+Đây là thư mục tài nguyên thương hiệu độc lập để lấy logo master, biểu tượng, social graphics, template, token và quy chuẩn sử dụng.
 
 ## Tải và sử dụng
 
 - [Mở thư mục brand-kit trên GitHub](https://github.com/madmandd/lostproject/tree/main/brand-kit)
 - [Brand Guidelines](./BRAND-GUIDELINES.md)
 - [Brand tokens JSON](./brand-tokens.json)
+- [Social Brand Kit — JDM Carwork Edition](./social/README.md)
 
 ## Logo master
 
@@ -25,11 +26,18 @@
 
 ## Social assets
 
-- [Avatar 1080 × 1080](./social/avatar-1080.svg)
-- [Facebook cover 1640 × 624](./social/facebook-cover-1640x624.svg)
-- [Open Graph 1200 × 630](./social/open-graph-1200x630.svg)
-- [Post 1080 × 1350](./social/post-template-1080x1350.svg)
-- [Story 1080 × 1920](./social/story-template-1080x1920.svg)
+Bộ social hiện dùng art direction **JDM Carwork / Garage Archive**. Xem danh mục đầy đủ và hướng dẫn sử dụng trong [social/README.md](./social/README.md).
+
+- [Avatar](./social/avatar-1080.svg)
+- [Facebook cover](./social/facebook-cover-1640x624.svg)
+- [Open Graph](./social/open-graph-1200x630.svg)
+- [Feed post](./social/post-template-1080x1350.svg)
+- [Story](./social/story-template-1080x1920.svg)
+- [Garage Notes](./social/garage-notes-1080x1350.svg)
+- [Build Log](./social/build-log-1080x1350.svg)
+- [Tech File](./social/tech-file-1080x1350.svg)
+- [Night Run](./social/night-run-1080x1350.svg)
+- [Carousel content](./social/carousel-content-1080x1350.svg)
 
 ## Cách sử dụng
 
