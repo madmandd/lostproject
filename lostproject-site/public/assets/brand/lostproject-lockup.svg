@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 210" role="img" aria-labelledby="title desc">
 <title id="title">LOSTPROJECT primary lockup</title>
 <desc id="desc">Full LOSTPROJECT wordmark and the brand line Good Cars. Good People. Better Life.</desc>
-<path d="M10 24H42L20 66H-12Z" fill="#E12635"/>
-<path d="M48 24H80L58 66H26Z" fill="#E12635" opacity=".65"/>
-<text x="98" y="123" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="116" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
-<path d="M100 145H1080" stroke="#343B45" stroke-width="2"/>
-<text x="102" y="184" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">GOOD CARS. GOOD PEOPLE. BETTER LIFE.</text>
-<path d="M102 201H210" stroke="#E12635" stroke-width="5"/>
+<path d="M10 24H42L20 66H-12Z" fill="#D72635"/>
+<path d="M48 24H80L58 66H26Z" fill="#D72635" opacity=".65"/>
+<text x="98" y="123" fill="#F2EEE7" font-family="Barlow Condensed, Impact, sans-serif" font-size="116" font-style="italic" font-weight="900" letter-spacing="-2">LOSTPROJECT</text>
+<path d="M100 145H1080" stroke="#3A4348" stroke-width="2"/>
+<text x="102" y="184" fill="#A9B0B3" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">GOOD CARS. GOOD PEOPLE. BETTER LIFE.</text>
+<path d="M102 201H210" stroke="#D72635" stroke-width="5"/>
 </svg>
