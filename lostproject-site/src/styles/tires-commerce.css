@@ -2936,3 +2936,27 @@ body.brand-v2 .tire-page.ts-detail-page .ts-share-debugger:focus-visible {
     font-size: 7px;
   }
 }
+
+
+/* Readable, copyable share caption below the product share controls */
+body.brand-v2 .tire-page.ts-detail-page .ts-share-caption {
+  flex-basis: 100%;
+  width: 100%;
+  margin: 4px 0 0;
+  padding: 13px 15px;
+  border-left: 2px solid #E12635;
+  background: #11161D;
+  color: #C7D0D8;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  font-size: 10px;
+  line-height: 1.8;
+}
+body.brand-v2 .tire-page.ts-detail-page .ts-share-hint {
+  flex-basis: 100%;
+  width: 100%;
+  margin: 0;
+  color: #87919C;
+  font-size: 9px;
+  line-height: 1.7;
+}
