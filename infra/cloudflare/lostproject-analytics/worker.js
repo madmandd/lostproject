@@ -97,7 +97,7 @@ function vietnamDay(date) {
   }).formatToParts(date);
 
   const values = Object.fromEntries(parts.map((part) => [part.type, part.value]));
-  return \`${values.year}-${values.month}-${values.day}\`;
+  return values.year + "-" + values.month + "-" + values.day;
 }
 
 export default {
@@ -166,22 +166,15 @@ export default {
     const lastSeenAt = now.toISOString();
 
     try {
-      await env.DB.prepare(\`
-        INSERT INTO page_view_daily (
-          day_vn,
-          page_path,
-          page_title,
-          referrer_host,
-          views,
-          last_seen_at
-        )
-        VALUES (?, ?, ?, ?, 1, ?)
-        ON CONFLICT (day_vn, page_path, referrer_host)
-        DO UPDATE SET
-          page_title = excluded.page_title,
-          views = page_view_daily.views + 1,
-          last_seen_at = excluded.last_seen_at
-      \`)
+      const statement = [
+        "INSERT INTO page_view_daily (day_vn, page_path, page_title, referrer_host, views, last_seen_at)",
+        "VALUES (?, ?, ?, ?, 1, ?)",
+        "ON CONFLICT (day_vn, page_path, referrer_host)",
+        "DO UPDATE SET page_title = excluded.page_title,",
+        "views = page_view_daily.views + 1,",
+        "last_seen_at = excluded.last_seen_at"
+      ].join(" ");
+      await env.DB.prepare(statement)
         .bind(day, pagePath, pageTitle, referrerHost, lastSeenAt)
         .run();
 
