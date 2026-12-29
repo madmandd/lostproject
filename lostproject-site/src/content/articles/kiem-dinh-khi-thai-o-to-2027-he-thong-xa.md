@@ -14,11 +14,11 @@ readingTime: "11 phút đọc"
 tags: ["kiểm định khí thải", "QCVN 85:2025", "đăng kiểm ô tô", "catalytic converter", "DPF"]
 featured: false
 facebookCopy: |
-  Từ 01/01/2027, theo lộ trình hiện hành, ô tô sản xuất 2017–2021 lưu thông tại Hà Nội và TP.HCM chuyển sang mức khí thải 4.
-
-  Hãy xác định đúng năm sản xuất và địa bàn áp dụng. Trước đăng kiểm, cần xử lý lỗi động cơ, rò hệ thống xả và các vấn đề ở thiết bị xử lý khí thải — không xóa lỗi để che cảnh báo.
-
-  #LOSTPROJECT #KiemDinhKhiThai #QCVN852025
+  Từ ngày 01/01/2027, theo lộ trình hiện hành, ô tô sản xuất giai đoạn 2017–2021 lưu thông tại Hà Nội và TP.HCM chuyển sang mức khí thải 4.
+  
+  Hãy xác định đúng năm sản xuất và địa bàn áp dụng cho xe của mình. Trước khi kiểm định, cần xử lý lỗi động cơ, rò rỉ hệ thống xả và các vấn đề ở thiết bị xử lý khí thải. Không xóa lỗi chỉ để che cảnh báo.
+  
+  #LOSTPROJECT #KiemDinhKhiThai #BaoDuongOTo
 sources:
   - title: "Bộ Xây dựng – Lộ trình kiểm định khí thải ô tô từ 01/03/2026"
     url: "https://moc.gov.vn/vn/Pages/chitiettin.aspx?ChuyenmucID=1184&IDNews=91780"
