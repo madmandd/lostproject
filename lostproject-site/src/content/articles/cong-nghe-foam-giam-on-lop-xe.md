@@ -1,5 +1,5 @@
 ---
-title: "Foam chống ồn trong lốp: giảm tiếng vọng cabin như thế nào?"
+title: "Mút giảm ồn trong lốp: giảm tiếng vọng trong cabin như thế nào?"
 slug: "cong-nghe-foam-giam-on-lop-xe"
 description: "Giải thích cộng hưởng khoang lốp, foam polyurethane, giới hạn giảm ồn, cách xác minh sản phẩm và quy trình kiểm tra/sửa chữa theo từng hãng."
 category: tires
