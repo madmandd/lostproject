@@ -4880,6 +4880,82 @@
     {
       "brandId": "bridgestone",
       "tokens": [
+        "B-SERIES B390",
+        "B390"
+      ],
+      "requiredIdentityStrings": [
+        "B390"
+      ],
+      "exactTireSizes": [
+        "205/65R15"
+      ],
+      "title": "Bridgestone B-Series B390 · OE passenger comfort",
+      "badge": "B-SERIES B390 · OE / COMFORT",
+      "segment": "Passenger-car OE tyre for compact and mid-size applications",
+      "summary": "Bridgestone B-Series B390 là lốp xe du lịch định hướng OE, kết hợp độ êm, phản hồi lái, phanh khô/ướt và độ bền. Bridgestone mô tả gai trung tâm liền (solid centre rib) nhằm hỗ trợ ổn định hướng và phản hồi lái; thiết kế gai được tối ưu tiếng ồn và wear life. R2 có một SKU B390 205/65R15 94S, khớp với danh mục chính hãng Việt Nam.",
+      "designIntent": "B390 được Bridgestone định vị là lốp OE cho xe du lịch phổ thông, ưu tiên một tổ hợp cơ bản giữa steering response, ride comfort, braking và tread life. Đây không phải dòng UHP, all-terrain hoặc lốp chuyên dụng cho xe tải nặng.",
+      "points": [
+        "Solid centre rib: gân trung tâm liền giúp tăng ổn định hướng và phản hồi lái theo mô tả của Bridgestone Việt Nam, Mỹ và Australia.",
+        "Noise-optimised tread design: thiết kế mẫu gai được hãng mô tả nhằm giảm tiếng ồn đường và mang lại hành trình êm ái; nguồn công khai không công bố pitch sequence hoặc mức dB.",
+        "Dynamic tread design: Bridgestone Australia liên hệ thiết kế gai động với độ bền và tuổi thọ gai; không có số liệu mileage bảo đảm trong tài liệu được rà soát.",
+        "Bridgestone định vị B390 cho khả năng phanh khô/ướt và tuổi thọ lốp; trang sản phẩm Việt Nam nói đây là thuộc tính thiết kế tổng quát, không phải bảng kết quả đo độc lập."
+      ],
+      "evidenceNote": "Bridgestone Việt Nam xác nhận B-Series B390 và size 205/65R15; bảng giá chính hãng ghi SKU 205/65R15, LI 94, SI S, xuất xứ Indonesia. Bridgestone Australia nêu solid centre rib, steering response, directional stability và dynamic tread design cho độ bền. Tài liệu công khai không cung cấp thành phần compound, cấu trúc ply/belt hoặc bài thử định lượng đúng 205/65R15; vì vậy hồ sơ này là model-level source profile, không được nâng thành deep engineering dossier.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — B-Series B390 product page",
+          "url": "https://www.bridgestone.com.vn/vi/tire/b-series-b390",
+          "supports": "Nguồn nhà sản xuất xác nhận tên model B-Series B390, OE positioning, solid centre tread design, directional stability, steering response, noise reduction và danh sách cỡ 205/65R15."
+        },
+        {
+          "label": "Bridgestone Australia — B Series B390",
+          "url": "https://www.bridgestone.com.au/tyres/au/bridgestone/b_series/b390",
+          "supports": "Nguồn nhà sản xuất xác nhận solid centre rib cho steering response/directional stability và dynamic tread design cho durability/long wear life; nêu OE application trên Toyota Tarago."
+        },
+        {
+          "label": "Bridgestone Việt Nam — official retail price list, B390 SKU",
+          "url": "https://www.bridgestone.com.vn/vi/khuyen-mai/bang-gia-ban-le-lop-xe-du-lich-bridgestone",
+          "supports": "Bảng giá chính hãng ghi 205/65R15-B390-IN-T, load index 094, speed symbol S, B-series, xuất xứ Indonesia. Dữ liệu xác nhận service description cho thị trường Việt Nam."
+        },
+        {
+          "label": "Bridgestone India — B and S Series pattern/size catalogue",
+          "url": "https://www.bridgestone.co.in/content/dam/website/bs-ind/psr-pdf-files/B_and_S_Series.pdf",
+          "supports": "Catalogue chính hãng liệt kê B-Series B390 ở các kích thước 205/65R15 và 205/65R16, xác nhận tên pattern và size range trong khu vực."
+        },
+        {
+          "label": "Bridgestone US — B-Series B390 product page",
+          "url": "https://www.bridgestone.com.vn/en/tire/b-series-b390",
+          "supports": "Nguồn nhà sản xuất xác nhận OE positioning, comfort, steering response, braking wet/dry and wear life as general model claims, not measured performance values."
+        }
+      ],
+      "cardHighlights": [
+        "Solid centre rib · directional stability",
+        "Noise-optimised tread · ride comfort",
+        "205/65R15 94S · Indonesia-market SKU"
+      ],
+      "useProfile": [
+        "Xe du lịch được nhà sản xuất phê duyệt kích thước 205/65R15 và service description tương ứng.",
+        "Người dùng ưu tiên hành trình êm, phản hồi lái cơ bản và một lốp OE định hướng sử dụng hàng ngày.",
+        "Sử dụng đường nhựa thông thường; không xem B390 là lốp UHP hoặc off-road."
+      ],
+      "tradeoffsAndLimits": [
+        "Nguồn hãng mô tả lợi ích ở mức định tính, không công bố quãng phanh ướt/khô, noise dB, rolling resistance hoặc treadwear đúng SKU R2.",
+        "Solid centre rib và dynamic tread design là thông tin được Bridgestone mô tả; không suy ra cấu tạo compound, vật liệu bố/đai hoặc công nghệ silica khi hãng không nêu.",
+        "OE application thay đổi theo xe/thị trường. Việc B390 được ghi là OE không xác nhận nó phù hợp với mọi xe sử dụng cỡ 205/65R15.",
+        "Chỉ áp dụng cho B390, không gộp với B-Series B250, B290, B800 hoặc các mã pattern B-Series khác."
+      ],
+      "fitmentChecks": [
+        "R2 SKU BST000036: 205/65R15 94S, xuất xứ Indonesia. Đối chiếu chính xác LI 94/SI S với nhãn xe và tài liệu nhà sản xuất xe.",
+        "Kiểm tra vành 15 inch, approved rim width, tải trục, áp suất nguội và service description trước khi lắp.",
+        "Không mặc định OE fitment của Toyota Tarago tại Australia là homologation cho xe khác tại Việt Nam.",
+        "Sau lắp kiểm tra cân bằng, độ đồng tâm, độ mòn và alignment nếu phát sinh rung hoặc kéo lái."
+      ],
+      "variantScope": "Chỉ áp dụng cho Bridgestone B-Series B390 trong R2, exact size 205/65R15. Tài liệu B390 công khai được dùng ở mức model family; thông số 94S và xuất xứ Indonesia được đối chiếu theo bảng giá chính hãng Việt Nam. Không áp dụng cho B250, B290, B800 hoặc các size B390 khác khi chưa xác minh riêng.",
+      "testEvidence": []
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
         "DUELER H/T 684A",
         "DUELER 684A",
         "684A"
@@ -5261,8 +5337,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 36,
-    "researchBatch": "Model-level research batches 1–15",
-    "note": "Added standard Bridgestone Potenza RE050A dossier for exact R2 SKU BST000020: 175/55R15 77V TL. Bridgestone Thailand lists that exact size and service description on its RE050A page; US, Singapore and Brazil manufacturer pages describe stabilized center blocks/tie-bar rib, slanted mid-grooves, wide circumferential grooves, solid centre rib and alternating block dimensions. The R2 product is standard tubeless, not RE050A RFT. No independent 175/55R15 comparison test was identified. Exact page matcher against current R2 metadata: 863/924 products (93.4%), 259 deep dossier matches and 604 basic profile matches; 61 remain unmatched (Bridgestone 25, Yokohama 24, Michelin 10, Kumho 2)."
+    "expandedModelProfiles": 37,
+    "researchBatch": "Model-level research batches 1–16",
+    "note": "Added Bridgestone B-Series B390 as an exact size-gated model profile for R2 BST000036 (205/65R15 94S, Indonesia). Official Bridgestone sources confirm a solid centre rib, noise-reduced tread design, steering response and dynamic tread durability; public material is too limited for a deep engineering breakdown, so it is intentionally counted as a source-backed model profile, not a deep dossier. Exact product matcher coverage before CI: 864/924 (93.5%)."
   }
 }
