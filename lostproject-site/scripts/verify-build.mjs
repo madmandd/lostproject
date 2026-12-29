@@ -172,9 +172,9 @@ if (catalogErrors.length) {
   console.error('OTOTA catalog validation failed:', catalogErrors);
   process.exit(1);
 }
-const tireCatalogPage = fs.readFileSync(path.join(root, 'tires/index.html'), 'utf8');
+const tireCatalogPage = fs.readFileSync(path.join(root, 'lop-xe/index.html'), 'utf8');
 const tireCatalogClient = fs.readFileSync(path.resolve('src/layouts/SiteLayout.astro'), 'utf8');
-const tireLibrarySource = fs.readFileSync(path.resolve('src/pages/tires/catalog.astro'), 'utf8');
+const tireLibrarySource = fs.readFileSync(path.resolve('src/pages/lop-xe/thu-vien-san-pham.astro'), 'utf8');
 const tireCatalogUiChecks = [
   ['primary tire catalogue renders the R2 image product library', tireCatalogPage.includes('data-tire-store') && tireCatalogPage.includes('ts-product-card')],
   ['primary catalogue keeps product search and brand filters', tireCatalogPage.includes('data-store-query') && tireCatalogPage.includes('data-store-brand-select')],
@@ -329,7 +329,7 @@ const checks=[
  ['robots points to sitemap',robots.includes('/lostproject/sitemap.xml')],
  ['Vietnamese canonical routes preserve working noindex meta-refresh aliases for legacy URLs',routeAliasChecks],
  ['legacy English routes are excluded from sitemap',legacyRoutesExcludedFromSitemap],
- ['sitemap generated routes',sitemapCount===htmlFiles.filter((file)=>file!=='404.html'&&!/name="robots" content="noindex/i.test(fs.readFileSync(file,'utf8'))).length],
+ ['sitemap generated routes',sitemapCount===htmlFiles.filter((file)=>!file.endsWith(path.sep+'404.html')&&!/name="robots" content="noindex/i.test(fs.readFileSync(file,'utf8'))).length],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
