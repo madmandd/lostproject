@@ -206,6 +206,12 @@ const socialMetaValue = (html, attribute, name) => {
   const tag = [...html.matchAll(/<meta\b[^>]*>/gi)].map((match) => match[0]).find((item) => item.includes(selector));
   return tag?.match(/\bcontent="([^"]*)"/i)?.[1] ?? '';
 };
+const decodeSocialText = (value) => value
+  .replace(/&amp;/g, '&')
+  .replace(/&quot;/g, '"')
+  .replace(/&#39;/g, "'")
+  .replace(/&lt;/g, '<')
+  .replace(/&gt;/g, '>');
 for (const article of publishedArticles) {
   if (!['tires', 'maintenance', 'autocare', 'projects'].includes(article.category)) taxonomyErrors.push(`${article.file}: invalid category ${article.category}`);
   if (!validTopicGroups.has(article.topicGroup)) taxonomyErrors.push(`${article.file}: unknown topicGroup ${article.topicGroup}`);
@@ -249,6 +255,10 @@ for (const article of publishedArticles) {
     if (!ogAlt || !twitterAlt) taxonomyErrors.push(article.file + ': social preview image alt text is missing');
     if (twitterCard !== 'summary_large_image' || twitterImage !== socialAbsolute || twitterTitle !== ogTitle || twitterDescription !== ogDescription) taxonomyErrors.push(article.file + ': Twitter/X large-image metadata is missing or mismatched');
     if (!ogTitle || !ogDescription || ogCanonical !== articleCanonical) taxonomyErrors.push(article.file + ': title, description or canonical Open Graph metadata is missing or mismatched');
+    if (decodeSocialText(ogTitle) !== article.title || decodeSocialText(ogDescription) !== article.description) taxonomyErrors.push(article.file + ': Facebook title/description must exactly match the Vietnamese article title and summary');
+    const captionHtml = articleHtml.match(/<p[^>]*id="facebook-copy"[^>]*>([\s\S]*?)<\/p>/i)?.[1] ?? '';
+    const captionText = decodeSocialText(captionHtml.replace(/<[^>]*>/g, '')).trim();
+    if (!captionText || !captionText.includes(articleCanonical)) taxonomyErrors.push(article.file + ': copyable Facebook caption must contain content and its canonical article URL');
     const canonicalCopyButtons = [...articleHtml.matchAll(/data-copy-target="article-share-canonical"/g)].length;
     if (!articleHtml.includes('facebook.com/sharer/sharer.php?u=') || !articleHtml.includes('developers.facebook.com/tools/debug/?q=') || !articleHtml.includes('data-copy-target="facebook-copy"') || canonicalCopyButtons !== 2 || !articleHtml.includes('id="article-share-canonical"')) {
       taxonomyErrors.push(article.file + ': Facebook share, caption, post-link, comment-link or debugger controls are missing');
