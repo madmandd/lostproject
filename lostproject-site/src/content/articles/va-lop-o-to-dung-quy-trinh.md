@@ -1,7 +1,7 @@
 ---
 title: "Vá lốp ô tô: vết đinh nào có thể sửa và khi nào phải thay?"
 slug: "va-lop-o-to-dung-quy-trinh"
-description: "Phân biệt vùng sửa chữa, đường kính và góc xuyên của vết thủng; hiểu vì sao phải tháo lốp kiểm tra mặt trong, khi nào một miếng vá ngoài không đủ và lúc nào phải thay."
+description: "Phân biệt vùng sửa chữa, đường kính và góc xuyên của vết thủng; hiểu vì sao phải tháo lốp để kiểm tra mặt trong, khi nào miếng vá bên ngoài không đủ và trường hợp cần thay lốp."
 category: tires
 topicGroup: condition
 status: published
