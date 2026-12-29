@@ -1,17 +1,17 @@
 /* Route-only visual system for /tires/. All selectors are scoped to .tire-page. */
 .tire-page {
-  --tire-bg: #f3f5f7;
-  --tire-surface: #ffffff;
-  --tire-surface-soft: #f8fafb;
-  --tire-ink: #17232e;
-  --tire-muted: #566572;
-  --tire-subtle: #778590;
-  --tire-line: #dce3e8;
-  --tire-accent: #b52232;
-  --tire-accent-dark: #8e1c29;
-  --tire-success: #216a46;
-  --tire-warning: #94611b;
-  color-scheme: light;
+  --tire-bg: #080B10;
+  --tire-surface: #11161D;
+  --tire-surface-soft: #191F27;
+  --tire-ink: #F1F3F5;
+  --tire-muted: #A3ACB7;
+  --tire-subtle: #7F8995;
+  --tire-line: rgba(241,243,245,.14);
+  --tire-accent: #E12635;
+  --tire-accent-dark: #B91D2A;
+  --tire-success: #75C69A;
+  --tire-warning: #E7B86B;
+  color-scheme: dark;
   width: 100%;
   max-width: none;
   margin: 0;
@@ -1625,5 +1625,153 @@
 
   .tire-page .tire-brand-share-badge {
     font-size: 8px;
+  }
+}
+
+
+/* LOSTPROJECT Brand Kit v2.0 — dark editorial surface system.
+   Deliberately scoped to the tire route; catalogue behavior and data are untouched. */
+.tire-page {
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(225,38,53,.075), transparent 34%),
+    linear-gradient(180deg, #080B10 0%, #0B1016 54%, #080B10 100%);
+  color: #F1F3F5;
+}
+.tire-page .section-intro {
+  border-color: rgba(241,243,245,.16);
+  background: linear-gradient(112deg, rgba(17,22,29,.98) 0%, rgba(17,22,29,.94) 56%, rgba(25,31,39,.88) 100%);
+  box-shadow: 0 20px 55px rgba(0,0,0,.3);
+}
+.tire-page .section-intro .eyebrow {
+  border-color: rgba(225,38,53,.42);
+  border-radius: 2px;
+  background: rgba(225,38,53,.1);
+  color: #F06A76;
+}
+.tire-page .section-intro h1,
+.tire-page .tire-section-heading h2,
+.tire-page .tire-pathway-heading h2 { color: #F1F3F5; }
+.tire-page .section-intro h1 em,
+.tire-page .tire-section-heading h2 em,
+.tire-page .tire-pathway-heading h2 em { color: #E12635; }
+.tire-page .section-intro-text,
+.tire-page .tire-section-heading>div>p:last-child,
+.tire-page .tire-pathway-heading>p { color: #A3ACB7; }
+.tire-page .section-intro-image:after {
+  background: linear-gradient(90deg, #11161D 0%, rgba(17,22,29,.94) 8%, rgba(17,22,29,.28) 62%, rgba(17,22,29,0) 100%);
+}
+.tire-page .tire-quick-nav a {
+  border-color: rgba(241,243,245,.16);
+  border-radius: 2px;
+  background: rgba(17,22,29,.88);
+  color: #D6DCE2;
+}
+.tire-page .tire-quick-nav a span { color: #F06A76; }
+.tire-page .tire-quick-nav a:hover,
+.tire-page .tire-quick-nav a:focus-visible {
+  border-color: #E12635;
+  background: #191F27;
+  color: #fff;
+}
+.tire-page .content-panel,
+.tire-page .tire-catalog-panel,
+.tire-page .tire-catalog-compare {
+  border-color: rgba(241,243,245,.14);
+  border-radius: 3px;
+  background: #11161D;
+  box-shadow: 0 16px 40px rgba(0,0,0,.2);
+}
+.tire-page .tire-pathway,
+.tire-page .tire-brand-card,
+.tire-page .tire-content-section .article-card,
+.tire-page .tire-product-card,
+.tire-page .tire-catalog-compare,
+.tire-page .tire-compare-selected-item,
+.tire-page .tire-compare-table-wrap,
+.tire-page .tire-catalog-empty {
+  border-color: rgba(241,243,245,.14);
+  background: #11161D;
+  color: #F1F3F5;
+}
+.tire-page .tire-steps article,
+.tire-page .tire-product-specs span,
+.tire-page .tire-product-size,
+.tire-page .tire-catalog-filters,
+.tire-page .tire-catalog-empty,
+.tire-page .tire-compare-table thead th,
+.tire-page .tire-compare-table tbody th {
+  border-color: rgba(241,243,245,.1);
+  background: #191F27;
+  color: #D9DEE4;
+}
+.tire-page .tire-catalog-filters input,
+.tire-page .tire-catalog-filters select {
+  border-color: rgba(241,243,245,.18);
+  background: #080B10;
+  color: #F1F3F5;
+}
+.tire-page .tire-catalog-filters input::placeholder { color: #7F8995; }
+.tire-page .tire-product-card h3,
+.tire-page .tire-content-section .article-copy h3,
+.tire-page .tire-content-section .article-copy h3 a,
+.tire-page .tire-brand-card>strong,
+.tire-page .tire-steps h3,
+.tire-page .tire-faq summary,
+.tire-page .tire-compare-table th,
+.tire-page .tire-compare-table td { color: #F1F3F5; }
+.tire-page .tire-product-specs,
+.tire-page .tire-product-specs span,
+.tire-page .tire-product-price-note,
+.tire-page .tire-product-card .tire-product-meta,
+.tire-page .tire-content-section .article-copy .article-summary,
+.tire-page .tire-brand-card>p,
+.tire-page .tire-steps p,
+.tire-page .tire-faq details p,
+.tire-page .tire-compare-disclaimer,
+.tire-page .tire-catalog-disclaimer { color: #A3ACB7; }
+.tire-page .tire-product-card:hover,
+.tire-page .tire-brand-card:hover,
+.tire-page .tire-content-section .article-card:hover {
+  border-color: rgba(225,38,53,.65);
+  background: #151B23;
+}
+.tire-page .tire-product-compare,
+.tire-page .tire-compare-clear,
+.tire-page .tire-compare-remove,
+.tire-page .tire-catalog-page {
+  border-color: rgba(241,243,245,.18);
+  background: #191F27;
+  color: #E5E9ED;
+}
+.tire-page .tire-product-compare:hover,
+.tire-page .tire-product-compare[aria-pressed="true"],
+.tire-page .tire-compare-clear:hover,
+.tire-page .tire-compare-remove:hover,
+.tire-page .tire-catalog-page[aria-current="page"] {
+  border-color: #E12635;
+  background: #E12635;
+  color: #fff;
+}
+.tire-page .tire-compare-table { background: #11161D; }
+.tire-page .tire-compare-table tbody td { border-color: rgba(241,243,245,.1); background: #11161D; }
+.tire-page .tire-faq details { border-color: rgba(241,243,245,.14); background: #11161D; }
+.tire-page .tire-faq details[open] { border-color: rgba(225,38,53,.45); }
+.tire-page .tire-pathway-actions .button-ghost {
+  border-color: rgba(241,243,245,.2);
+  background: #191F27;
+  color: #F1F3F5;
+}
+.tire-page .tire-pathway-actions .button-ghost:hover {
+  border-color: #E12635;
+  background: rgba(225,38,53,.12);
+}
+.tire-page .tire-catalog-source,
+.tire-page .service-disclaimer { color: #A3ACB7; }
+.tire-page .tire-catalog-source { border-color: rgba(241,243,245,.12); background: #191F27; }
+.tire-page a:focus-visible,
+.tire-page button:focus-visible { outline-color: rgba(225,38,53,.7); }
+@media (max-width: 780px) {
+  .tire-page .section-intro-image:after {
+    background: linear-gradient(90deg, rgba(17,22,29,.96), rgba(17,22,29,.8) 48%, rgba(17,22,29,.62));
   }
 }
