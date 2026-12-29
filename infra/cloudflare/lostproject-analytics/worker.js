@@ -6,7 +6,7 @@ const MAX_PAGE_TITLE_LENGTH = 180;
 const corsHeaders = {
   "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
   "Access-Control-Allow-Methods": "POST, OPTIONS, GET",
-  "Access-Control-Allow-Headers": "Content-Type",
+  "Access-Control-Allow-Headers": "Content-Type, Authorization",
   "Access-Control-Max-Age": "86400",
   "Vary": "Origin",
 };
@@ -31,6 +31,17 @@ function json(body, status = 200, withCors = true) {
 
 function validOrigin(request) {
   return request.headers.get("Origin") === ALLOWED_ORIGIN;
+}
+
+function constantTimeEqual(candidate, expected) {
+  const left = new TextEncoder().encode(String(candidate || ""));
+  const right = new TextEncoder().encode(String(expected || ""));
+  let difference = left.length ^ right.length;
+  const length = Math.max(left.length, right.length);
+  for (let index = 0; index < length; index += 1) {
+    difference |= (left[index] || 0) ^ (right[index] || 0);
+  }
+  return difference === 0;
 }
 
 function normalizePagePath(value) {
@@ -100,6 +111,73 @@ function vietnamDay(date) {
   return values.year + "-" + values.month + "-" + values.day;
 }
 
+function vietnamDayOffset(day, offset) {
+  const date = new Date(day + "T00:00:00+07:00");
+  date.setUTCDate(date.getUTCDate() - offset);
+  return vietnamDay(date);
+}
+
+async function adminSummary(request, env) {
+  if (!validOrigin(request)) {
+    return json({ error: "origin_not_allowed" }, 403, false);
+  }
+
+  if (request.method !== "GET") {
+    return json({ error: "method_not_allowed" }, 405);
+  }
+
+  const expectedToken = env.ANALYTICS_ADMIN_TOKEN;
+  if (typeof expectedToken !== "string" || expectedToken.length < 32) {
+    return json({ error: "admin_auth_not_configured" }, 503);
+  }
+
+  const authorization = request.headers.get("Authorization") || "";
+  const suppliedToken = authorization.startsWith("Bearer ")
+    ? authorization.slice(7).trim()
+    : "";
+  if (!constantTimeEqual(suppliedToken, expectedToken)) {
+    return json({ error: "unauthorized" }, 401);
+  }
+
+  const url = new URL(request.url);
+  const requestedDays = Number.parseInt(url.searchParams.get("days") || "30", 10);
+  const allowedDays = new Set([7, 30, 90, 365]);
+  const days = allowedDays.has(requestedDays) ? requestedDays : 30;
+  const today = vietnamDay(new Date());
+  const from = vietnamDayOffset(today, days - 1);
+
+  try {
+    const [totalsResult, dailyResult, pagesResult, referrersResult] = await Promise.all([
+      env.DB.prepare(
+        "SELECT COALESCE(SUM(views), 0) AS total_views, COUNT(DISTINCT page_path) AS unique_pages, COUNT(DISTINCT day_vn) AS active_days FROM page_view_daily WHERE day_vn BETWEEN ? AND ?"
+      ).bind(from, today).first(),
+      env.DB.prepare(
+        "SELECT day_vn AS day, SUM(views) AS views FROM page_view_daily WHERE day_vn BETWEEN ? AND ? GROUP BY day_vn ORDER BY day_vn ASC"
+      ).bind(from, today).all(),
+      env.DB.prepare(
+        "SELECT page_path AS page_path, MAX(page_title) AS page_title, SUM(views) AS views FROM page_view_daily WHERE day_vn BETWEEN ? AND ? GROUP BY page_path ORDER BY views DESC, page_path ASC LIMIT 20"
+      ).bind(from, today).all(),
+      env.DB.prepare(
+        "SELECT referrer_host AS referrer_host, SUM(views) AS views FROM page_view_daily WHERE day_vn BETWEEN ? AND ? GROUP BY referrer_host ORDER BY views DESC, referrer_host ASC LIMIT 20"
+      ).bind(from, today).all(),
+    ]);
+
+    return json({
+      range: { days, from, to: today },
+      totals: {
+        pageViews: Number(totalsResult?.total_views || 0),
+        pages: Number(totalsResult?.unique_pages || 0),
+        activeDays: Number(totalsResult?.active_days || 0),
+      },
+      daily: dailyResult.results || [],
+      topPages: pagesResult.results || [],
+      referrers: referrersResult.results || [],
+    });
+  } catch {
+    return json({ error: "analytics_read_failed" }, 503);
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -113,13 +191,18 @@ export default {
       }
     }
 
-    if (url.pathname !== "/v1/page-view") {
+    const supportedPaths = new Set(["/v1/page-view", "/v1/admin/summary"]);
+    if (!supportedPaths.has(url.pathname)) {
       return json({ error: "not_found" }, 404, validOrigin(request));
     }
 
     if (request.method === "OPTIONS") {
       if (!validOrigin(request)) return response(null, 403);
       return response(null, 204, corsHeaders);
+    }
+
+    if (url.pathname === "/v1/admin/summary") {
+      return adminSummary(request, env);
     }
 
     if (request.method !== "POST") {
