@@ -17,7 +17,7 @@ from urllib.request import Request, urlopen
 import re
 import sys
 
-from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parents[2]
 DIST = ROOT / "lostproject-site" / "dist"
@@ -218,21 +218,56 @@ def draw_chip(
 
 
 def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, source_is_exact: bool) -> None:
-    # A full-bleed photo preserves more of the original 16:9 product artwork;
-    # the information panel overlays the right side instead of forcing a
-    # narrow, heavily cropped portrait-style image.
-    canvas = ImageOps.fit(
+    # Preserve the complete product artwork at its native aspect ratio.
+    # A blurred, low-contrast extension fills the photo zone without cropping
+    # catalogue labels or hiding the model/size printed in the source image.
+    photo_area_width = 770
+    canvas = Image.new("RGB", CANVAS, (16, 22, 29))
+    blurred = ImageOps.fit(
         photo,
-        CANVAS,
+        (photo_area_width, CANVAS[1]),
         method=Image.Resampling.LANCZOS,
-        centering=(0.46, 0.50),
+        centering=(0.50, 0.50),
     )
-    canvas = ImageEnhance.Contrast(canvas).enhance(1.05)
-    canvas = ImageEnhance.Color(canvas).enhance(0.90)
+    blurred = blurred.filter(ImageFilter.GaussianBlur(24))
+    blurred = ImageEnhance.Brightness(blurred).enhance(0.52)
+    blurred = ImageEnhance.Color(blurred).enhance(0.58)
+    canvas.paste(blurred, (0, 0))
 
-    # Light, even grading preserves the supplier photo while reducing harsh contrast.
-    shade = Image.new("RGBA", CANVAS, (5, 8, 12, 24))
-    canvas = Image.alpha_composite(canvas.convert("RGBA"), shade)
+    # Keep the entire original photo visible inside an editorial 16:9 frame.
+    photo_frame = ImageOps.contain(
+        photo,
+        (photo_area_width - 36, 450),
+        method=Image.Resampling.LANCZOS,
+    )
+    photo_frame = ImageEnhance.Contrast(photo_frame).enhance(1.03)
+    photo_frame = ImageEnhance.Color(photo_frame).enhance(0.94)
+    photo_x = (photo_area_width - photo_frame.width) // 2
+    photo_y = (CANVAS[1] - photo_frame.height) // 2
+
+    shadow = Image.new("RGBA", CANVAS, (0, 0, 0, 0))
+    shadow_draw = ImageDraw.Draw(shadow)
+    shadow_draw.rounded_rectangle(
+        (photo_x - 5, photo_y + 8, photo_x + photo_frame.width + 5, photo_y + photo_frame.height + 8),
+        radius=10,
+        fill=(0, 0, 0, 120),
+    )
+    shadow = shadow.filter(ImageFilter.GaussianBlur(12))
+    canvas = Image.alpha_composite(canvas.convert("RGBA"), shadow)
+
+    photo_mask = Image.new("L", photo_frame.size, 0)
+    ImageDraw.Draw(photo_mask).rounded_rectangle(
+        (0, 0, photo_frame.width - 1, photo_frame.height - 1),
+        radius=7,
+        fill=255,
+    )
+    canvas.paste(photo_frame.convert("RGBA"), (photo_x, photo_y), photo_mask)
+    ImageDraw.Draw(canvas).rounded_rectangle(
+        (photo_x - 1, photo_y - 1, photo_x + photo_frame.width, photo_y + photo_frame.height),
+        radius=8,
+        outline=(246, 248, 250, 230),
+        width=2,
+    )
 
     draw = ImageDraw.Draw(canvas)
 
