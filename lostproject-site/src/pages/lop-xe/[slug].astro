@@ -340,8 +340,11 @@ const jsonLd = {
         </article>
       </div>
       <p class="ts-rating-note">LI là mã tải tham chiếu của một lốp ở áp suất và điều kiện quy định. Nếu có hai chỉ số tải, giá trị thứ nhất thường là tải đơn, giá trị thứ hai là tải kép. SI biểu thị cấp tốc độ trong điều kiện tiêu chuẩn, không phải khuyến nghị lái xe. LI tối đa không mặc nhiên được phép sử dụng tại mọi tốc độ; có thể phải giảm tải ở cấp tốc độ cao. Luôn đối chiếu nhãn áp suất, tài liệu xe và phê duyệt OEM.</p>
+      {((product.load_index === null || product.load_index === undefined) || (product.speed_symbol === null || product.speed_symbol === undefined || product.speed_symbol === '')) && (
+        <p class="ts-rating-note ts-rating-warning" role="note">Hồ sơ R2 hiện thiếu Load Index hoặc Speed Symbol. LOSTPROJECT không suy ra hai chỉ số này từ kích thước lốp; hãy kiểm tra marking trên hông lốp và tài liệu kỹ thuật của đúng mã sản phẩm trước khi chọn hoặc lắp.</p>
+      )}
 
-      <section class="ts-technology-profile" aria-labelledby="ts-technology-title">
+      <section class="ts-technology-profile" aria-labelledby="ts-technology-title" data-technology-status={technologyProfile ? "matched" : "unverified"} data-technology-profile={technologyProfile?.title ?? "unverified"} data-product-brand={product.brand_id} data-product-id={product.id}>
         <p class="eyebrow">MODEL TECHNOLOGY / SOURCE-VERIFIED</p>
         <h3 id="ts-technology-title">{technologyProfile?.title || 'Công nghệ riêng của model chưa có tài liệu xác nhận'}</h3>
         <p>{technologyProfile?.summary || 'LOSTPROJECT chưa có nguồn kỹ thuật từ nhà sản xuất để xác nhận công nghệ hợp chất cao su, cấu trúc lớp bố/đai hoặc thiết kế gai riêng cho model/biến thể này. Không suy diễn công nghệ từ tên thương hiệu.'}</p>
