@@ -457,6 +457,73 @@
       "variantScope": "Áp dụng riêng Ecopia EP150. Không tự alias EP15 thành EP150: catalogue Bridgestone Việt Nam liệt kê EP15 như một mã pattern khác; cần kiểm tra đúng SKU/sidewall trước khi gắn profile. ENLITEN chỉ được khẳng định cho OE application có tài liệu xác nhận."
     },
     {
+      "brandId": "bridgestone",
+      "tokens": [
+        "EP15",
+        "ECOPIA EP15"
+      ],
+      "requiredIdentityStrings": [
+        "EP15"
+      ],
+      "exactTireSizes": [
+        "185/60R15",
+        "195/60R16",
+        "205/55R16",
+        "205/55R17",
+        "205/65R16"
+      ],
+      "title": "Bridgestone Ecopia EP15 · pattern-code verified profile",
+      "badge": "ECOPIA EP15 · PATTERN IDENTITY VERIFIED",
+      "segment": "Ecopia passenger tyre · model-specific technical details not publicly confirmed",
+      "summary": "Bridgestone Việt Nam liệt kê Ecopia EP15 như một mã gai riêng trong dòng Ecopia và xác nhận các size 185/60R15, 195/60R16, 205/55R16, 205/55R17 và 205/65R16 trong danh mục bán lẻ. Hồ sơ này chỉ xác nhận model/pattern identity và các service descriptions theo danh mục; tài liệu chính hãng công khai đã rà soát chưa đủ để mô tả cấu trúc, compound hoặc công nghệ kỹ thuật riêng của EP15.",
+      "designIntent": "Chỉ có thể xác nhận EP15 được Bridgestone Việt Nam thương mại hóa dưới dòng Ecopia ở các kích cỡ được liệt kê. Không suy diễn mục tiêu rolling-resistance, wet braking hoặc tread-life của EP150 sang EP15 khi hãng không công bố tài liệu tương ứng cho EP15.",
+      "points": [
+        "Pattern identity: EP15 là mã gai được Bridgestone Việt Nam ghi riêng trong bảng giá, song song với EP30, EP150 và các pattern Ecopia khác. Mã gai phải được giữ nguyên khi định danh SKU.",
+        "Product scope: hồ sơ chỉ nhận diện các cỡ EP15 được bảng giá hãng xác nhận; không đại diện cho toàn bộ các size Ecopia hoặc các pattern EP150/EP30.",
+        "No transferable technology claims: chưa có nguồn công khai đã rà soát mô tả riêng hợp chất, silica, cấu trúc bố/đai, rãnh gai hoặc các công nghệ xử lý lực cản lăn của EP15."
+      ],
+      "evidenceNote": "Bảng giá Bridgestone Việt Nam 2026 xác nhận pattern EP15 cùng size/LI/SI và xuất xứ cho các SKU; một bảng chương trình chính hãng 2024 cũng ghi các size EP15. Bridgestone Japan có các thông cáo dùng chính tên Ecopia EP150 cho một số xe OE, chứng minh EP150 là pattern được hãng đặt tên riêng; các thông tin NanoPro-Tech/rolling resistance trong thông cáo EP150 không được áp sang EP15. Không tìm thấy tài liệu kỹ thuật riêng hoặc thử nghiệm độc lập EP15 đủ điều kiện để tạo engineeringBreakdown/testEvidence.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — official retail price list, effective 3 March 2026",
+          "url": "https://www.bridgestone.com.vn/vi/khuyen-mai/bang-gia-ban-le-lop-xe-du-lich-bridgestone",
+          "supports": "Bảng giá chính hãng ghi các mã EP15/Ecopia theo size và service description, bao gồm 185/60R15 84H VN, 195/60R16 89H VN, 205/55R16 91V IN, 205/55R17 91V IN và 205/65R16 95H IN/VN."
+        },
+        {
+          "label": "Bridgestone Việt Nam — official 2024 retail promotion product list",
+          "url": "https://www.bridgestone.com.vn/vi/khuyen-mai1/chuong-trinh-khuyen-mai-lop-xe-du-lich-bridgeston-tang-ngay-1-can-nhot-4l-khi-thay-lop-bridgestone1",
+          "supports": "Danh sách sản phẩm chính hãng dùng các SKU mang mã EP15, gồm 185/60R15, 195/60R16, 205/55R16, 205/65R16 và 205/55R17; dùng để đối chiếu model code/size qua snapshot chương trình."
+        },
+        {
+          "label": "Bridgestone Japan — official Ecopia EP150 original-equipment press release, 5 September 2013",
+          "url": "https://www.bridgestone.co.jp/corporate/news/2013090501.html",
+          "supports": "Thông cáo chính hãng ghi đích danh ECOPIA EP150, size 185/60R15 84H và NanoPro-Tech low-rolling-resistance compound. Đây là nguồn để khẳng định EP150 là pattern riêng; các claims về EP150 không được dùng làm mô tả kỹ thuật của EP15."
+        }
+      ],
+      "cardHighlights": [
+        "Pattern EP15 verified by Bridgestone Vietnam",
+        "Exact size / LI / SI scope retained",
+        "EP15 ≠ EP150 · no technology inheritance"
+      ],
+      "useProfile": [
+        "Dùng để tra cứu và định danh các SKU mang pattern EP15 đúng kích cỡ và service description được Bridgestone Việt Nam liệt kê.",
+        "Khi tư vấn người mua, cần đọc đúng mã gai, kích cỡ, LI/SI, xuất xứ và xác nhận thêm tài liệu kỹ thuật nếu cần so sánh hiệu năng."
+      ],
+      "tradeoffsAndLimits": [
+        "Chưa có tài liệu công khai được xác minh mô tả cấu trúc hoặc compound riêng của EP15; không mô tả nó bằng công nghệ EP150.",
+        "Mã EP15 trong bảng giá xác nhận danh tính thương mại, không xác nhận các chỉ tiêu phanh, mòn, rolling resistance hoặc ồn.",
+        "Các R2 product folders có SKU collision/multiple SKU-like codes ở BST000053 và BST000060; profile chỉ gắn identity model, không giải quyết xung đột nguồn ảnh/SKU. Cần giữ review flags gốc.",
+        "Không gộp EP15 với EP150, EP30 hoặc EP4A."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu exact size, LI/SI, xuất xứ và mã pattern trên hông lốp; các product rows EP15 đã kiểm tra gồm 185/60R15 84H, 195/60R16 89H, 205/55R16 91V, 205/55R17 91V và 205/65R16 95H.",
+        "Các bản ghi SKU collision/multiple SKU-like code vẫn phải được xác minh với nguồn folder/nhãn hông; không coi profile match là đã giải quyết duplicate SKU.",
+        "Chọn lốp theo nhãn xe, tải trục và áp suất nguội; không suy ra fitment chỉ từ việc size xuất hiện trong bảng giá."
+      ],
+      "variantScope": "Chỉ áp dụng cho Bridgestone Ecopia EP15 với exact sizes 185/60R15, 195/60R16, 205/55R16, 205/55R17 và 205/65R16 được Bridgestone Vietnam liệt kê. Không gộp hoặc chuyển công nghệ từ EP150, EP30 hay EP4A. Hồ sơ này là model identity/reference profile, không phải deep technical dossier và không chứa kết quả thử nghiệm.",
+      "testEvidence": []
+    },
+    {
       "brandId": "kumho",
       "tokens": [
         "CRUGEN HP71",
@@ -5442,8 +5509,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 38,
-    "researchBatch": "Model-level research batches 1–17",
-    "note": "Added a deep Bridgestone Techno TEC dossier for the exact two R2 Thailand-market TL SKUs: 155/65R13 73T (BST000002) and 165/65R13 77H (BST000003). Official Bridgestone Vietnam pages support block-size combination, optimized sipe angle/lug pattern, chamfered edge and reinforced casing. Bridgestone's internal test news mentions a 3 m shorter wet stop and up to 62,000 km but does not disclose enough size/vehicle/protocol detail to apply either number to these R2 SKUs; no numeric performance claims were added to testEvidence. Exact page matcher against current R2 v2: 866/924 products (93.7%), 261 deep dossier matches and 605 basic model-profile matches; 58 unmatched (Bridgestone 22, Yokohama 24, Michelin 10, Kumho 2)."
+    "expandedModelProfiles": 39,
+    "researchBatch": "Model-level research batches 1–18",
+    "note": "Added a basic identity-only Bridgestone Ecopia EP15 profile for five officially listed sizes: 185/60R15, 195/60R16, 205/55R16, 205/55R17 and 205/65R16. Bridgestone Vietnam's current 2026 retail price list and official 2024 promotion list identify EP15 pattern codes and size/service descriptions. Public sources reviewed did not reveal EP15-specific compound, carcass, tread mechanism or performance tests; EP150 NanoPro-Tech/wet/fuel claims are explicitly not inherited. Exact page matcher coverage pre-CI is expected to rise by seven R2 EP15 product records; profile is basic, not deep."
   }
 }
