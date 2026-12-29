@@ -1,7 +1,7 @@
 ---
 title: "Ký hiệu phê duyệt theo xe (OE) trên hông lốp: dấu sao BMW, MO, AO, N có ý nghĩa gì?"
 slug: "ky-hieu-oe-homologation-lop-xe"
-description: "Phân biệt lốp OE-tuned với lốp thay thế thông thường; đọc dấu BMW star, MO, AO, Porsche N và xác minh đúng mã, size, tải, tốc độ theo xe."
+description: "Phân biệt lốp được phát triển theo yêu cầu hãng xe nguyên bản (OE) với lốp thay thế thông thường; đọc dấu sao BMW, MO, AO, Porsche N và xác minh đúng mã, kích thước, tải/tốc độ theo xe."
 category: tires
 topicGroup: fitment
 status: published
