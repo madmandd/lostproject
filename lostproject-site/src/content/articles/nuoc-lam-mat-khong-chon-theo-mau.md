@@ -15,12 +15,12 @@ tags: ["nước làm mát", "coolant", "phê duyệt OEM", "hệ thống làm m�
 featured: false
 facebookCopy: |
   Nước làm mát màu xanh không có nghĩa chai màu xanh nào cũng phù hợp với xe của bạn.
-
-  Màu không xác định được công nghệ phụ gia hoặc phê duyệt kỹ thuật. Hãy tra đúng specification của xe, phân biệt dung dịch pha sẵn với concentrate và tìm nguyên nhân nếu mức nước giảm lặp lại.
-
-  Không mở nắp bình khi động cơ nóng.
-
-  #LostProject #Coolant #BaoDuongOTo
+  
+  Màu sắc không xác định được công nghệ phụ gia hay phê duyệt kỹ thuật. Hãy tra đúng tiêu chuẩn dung dịch làm mát mà xe yêu cầu, phân biệt dung dịch pha sẵn với dung dịch đậm đặc và tìm nguyên nhân nếu mức nước giảm lặp lại.
+  
+  Không mở nắp bình khi động cơ còn nóng.
+  
+  #LOSTPROJECT #NuocLamMat #BaoDuongOTo
 sources:
   - title: "BASF GLYSANTIN – Usage and Maintenance FAQ"
     url: "https://www.basf.com/eastafrica/en/products/campaign/coolant"
