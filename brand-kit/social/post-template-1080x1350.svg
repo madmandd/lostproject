@@ -1,10 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
-<title id="title">LOSTPROJECT post template 1080 × 1350</title><desc id="desc">Editorial post template with image area, subject label and headline.</desc>
-<defs><pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0H0V54" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern></defs>
+<title id="title">LOSTPROJECT JDM carwork feed post template</title>
+<desc id="desc">An editorial workshop post layout with a large photo window, race-number indexing, service label and technical footer.</desc>
+<defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#A3ACB7" stroke-opacity=".055"/></pattern><pattern id="hazard" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="24" fill="#E12635"/><rect x="12" width="12" height="24" fill="#080B10"/></pattern></defs>
 <rect width="1080" height="1350" fill="#080B10"/><rect width="1080" height="1350" fill="url(#grid)"/>
-<g transform="translate(72 62)"><rect width="52" height="52" rx="9" fill="#11161D" stroke="#343B45" stroke-width="2"/><path d="M13 13V40H24M29 40V13H36C44 13 44 27 36 27H29" fill="none" stroke="#F1F3F5" stroke-width="4.5"/><path d="M9 10L15 4H24L18 10Z" fill="#E12635"/></g>
-<text x="144" y="95" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="36" font-weight="900">LOSTPROJECT</text><text x="1005" y="92" text-anchor="end" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700">TIRES / AUTOCARE / PROJECTS</text>
-<rect x="72" y="164" width="936" height="650" rx="12" fill="#11161D" stroke="#343B45" stroke-width="2" stroke-dasharray="9 9"/><text x="540" y="474" text-anchor="middle" fill="#737E8A" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="24" font-weight="700">ĐẶT ẢNH CHỦ ĐỀ TẠI ĐÂY</text>
-<text x="72" y="890" fill="#E12635" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="3">01 / CHỦ ĐỀ</text><text x="72" y="978" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="76" font-weight="900">TIÊU ĐỀ NỘI DUNG</text>
-<text x="72" y="1030" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="22">Một câu mô tả ngắn, rõ thông tin và không phóng đại.</text><path d="M72 1090H1008" stroke="#343B45" stroke-width="2"/><path d="M72 1090H216" stroke="#E12635" stroke-width="6"/>
-<text x="72" y="1164" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">UNDERSTAND THE CAR. VERIFY THE DETAILS.</text><text x="1008" y="1248" text-anchor="end" fill="#737E8A" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15">LOSTPROJECT · AUTOMOTIVE CULTURE &amp; KNOWLEDGE</text></svg>
+<rect x="0" y="0" width="1080" height="12" fill="#E12635"/>
+<g transform="translate(66 54)"><rect width="54" height="54" rx="7" fill="#11161D" stroke="#56616D" stroke-width="2"/><path d="M14 13V42H25M31 42V13H39C48 13 48 26 39 26H31" fill="none" stroke="#F1F3F5" stroke-width="4"/><path d="M9 10L16 3H27L20 10Z" fill="#E12635"/></g>
+<text x="138" y="91" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="39" font-weight="900">LOSTPROJECT</text>
+<text x="1008" y="88" text-anchor="end" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="14" letter-spacing="2">GARAGE ARCHIVE / 001</text>
+<path d="M66 132H1014" stroke="#56616D" stroke-width="2"/><path d="M66 132H234" stroke="#E12635" stroke-width="6"/>
+<rect x="66" y="176" width="948" height="622" fill="#151C24" stroke="#56616D" stroke-width="2"/>
+<path d="M66 176H1014V798H66Z" fill="none" stroke="#A3ACB7" stroke-opacity=".25" stroke-width="1" stroke-dasharray="8 12"/>
+<path d="M90 200H260M90 200V340M990 774H820M990 774V634" fill="none" stroke="#E12635" stroke-width="5"/>
+<text x="540" y="472" text-anchor="middle" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="19" letter-spacing="3">DROP YOUR OWN VEHICLE / WORKSHOP PHOTO</text>
+<text x="540" y="512" text-anchor="middle" fill="#6F7B87" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">KEEP THE SUBJECT LARGE — NO STOCK COLLAGE</text>
+<rect x="66" y="842" width="150" height="42" fill="#E12635"/><text x="141" y="870" text-anchor="middle" fill="#080B10" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="800">01 / GARAGE</text>
+<text x="240" y="870" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="14" letter-spacing="2">SERIES / JDM CARWORK</text>
+<text x="66" y="976" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="82" font-weight="900">HEADLINE GOES HERE.</text>
+<text x="68" y="1033" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="21">Một câu dẫn ngắn: chi tiết nào đáng chú ý, vì sao nó quan trọng?</text>
+<path d="M66 1092H1014" stroke="#56616D" stroke-width="2"/>
+<g transform="translate(66 1130)"><rect width="190" height="66" fill="#11161D" stroke="#343B45"/><text x="16" y="24" fill="#6F7B87" font-family="IBM Plex Mono, monospace" font-size="11">CHASSIS</text><text x="16" y="49" fill="#F1F3F5" font-family="IBM Plex Mono, monospace" font-size="15">[CODE]</text></g>
+<g transform="translate(270 1130)"><rect width="190" height="66" fill="#11161D" stroke="#343B45"/><text x="16" y="24" fill="#6F7B87" font-family="IBM Plex Mono, monospace" font-size="11">WORK TYPE</text><text x="16" y="49" fill="#F1F3F5" font-family="IBM Plex Mono, monospace" font-size="15">[SERVICE]</text></g>
+<g transform="translate(474 1130)"><rect width="190" height="66" fill="#11161D" stroke="#343B45"/><text x="16" y="24" fill="#6F7B87" font-family="IBM Plex Mono, monospace" font-size="11">STATUS</text><text x="16" y="49" fill="#F1F3F5" font-family="IBM Plex Mono, monospace" font-size="15">[CHECKED]</text></g>
+<text x="1014" y="1170" text-anchor="end" fill="#E12635" font-family="Barlow Condensed, Impact, sans-serif" font-size="28" font-weight="900">LP / WORK LOG</text>
+<rect x="66" y="1240" width="116" height="10" fill="url(#hazard)"/>
+<text x="200" y="1250" fill="#6F7B87" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">UNDERSTAND THE CAR. VERIFY THE DETAILS.</text>
+<text x="1014" y="1300" text-anchor="end" fill="#A3ACB7" font-family="Barlow Condensed, Impact, sans-serif" font-size="19" font-weight="800" letter-spacing="3">LOSTPROJECT</text>
+</svg>
