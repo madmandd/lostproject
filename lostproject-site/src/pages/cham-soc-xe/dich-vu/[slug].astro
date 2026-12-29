@@ -1,35 +1,204 @@
 ---
+import { getCollection } from 'astro:content';
 import SiteLayout from '../../../layouts/SiteLayout.astro';
 import SectionIntro from '../../../components/SectionIntro.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
 import serviceData from '../../../data/services.json';
 import { SERVICE_ROUTES, servicePath } from '../../../data/routes';
+import { formatKnowledgeDate, getKnowledgeFreshness } from '../../../data/knowledge-status';
+import { getTopicGroupLabel } from '../../../data/knowledge-taxonomy';
+import { articleCategoryLabels } from '../../../data/site';
 
 export async function getStaticPaths() {
-  return serviceData.filter((service) => service.group === 'autocare').map((service) => ({
-    params: { slug: SERVICE_ROUTES[service.slug] ?? service.slug },
-    props: { service },
-  }));
+  const articles = await getCollection('articles', ({ data }) => data.status === 'published');
+  return serviceData.filter((service) => service.group === 'autocare').map((service) => {
+    const relatedArticles = (service.relatedArticleSlugs ?? [])
+      .map((slug) => articles.find((post) => post.data.slug === slug))
+      .filter((post) => post !== undefined);
+    const relatedServices = (service.relatedServices ?? [])
+      .map((slug) => serviceData.find((item) => item.slug === slug && item.group === 'autocare'))
+      .filter((item) => item !== undefined);
+    return {
+      params: { slug: SERVICE_ROUTES[service.slug] ?? service.slug },
+      props: { service, relatedArticles, relatedServices },
+    };
+  });
 }
-const { service } = Astro.props;
+
+const { service, relatedArticles, relatedServices } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const canonical = new URL(base + servicePath(service.group, service.slug), Astro.site ?? 'https://madmandd.github.io').toString();
+const pageTitle = service.name + ' ô tô: quy trình và giới hạn kỹ thuật | LOSTPROJECT';
+const pageDescription = service.metaDescription ?? service.summary;
+const relatedArticleProps = (post) => {
+  const freshness = getKnowledgeFreshness(post.data.pubDate, post.data.updatedAt);
+  return {
+    category: articleCategoryLabels[post.data.category],
+    categoryKey: post.data.category,
+    topicGroup: post.data.topicGroup,
+    topicGroupLabel: getTopicGroupLabel(post.data.category, post.data.topicGroup),
+    title: post.data.title,
+    summary: post.data.description,
+    date: formatKnowledgeDate(post.data.pubDate),
+    image: post.data.coverImage,
+    alt: post.data.coverAlt,
+    href: base + 'bai-viet/' + post.data.slug + '/',
+    tags: post.data.tags,
+    freshnessLabel: freshness.label,
+    freshnessKind: freshness.kind,
+    updatedDate: post.data.updatedAt ? formatKnowledgeDate(post.data.updatedAt) : '',
+    featured: post.data.featured,
+  };
+};
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: pageTitle,
+  description: pageDescription,
+  url: canonical,
+  inLanguage: 'vi-VN',
+  about: {
+    '@type': 'Thing',
+    name: service.name,
+    description: service.description,
+  },
+  breadcrumb: {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: 'https://madmandd.github.io/lostproject/' },
+      { '@type': 'ListItem', position: 2, name: 'Chăm sóc xe', item: 'https://madmandd.github.io/lostproject/cham-soc-xe/' },
+      { '@type': 'ListItem', position: 3, name: service.name, item: canonical },
+    ],
+  },
+};
 ---
-<SiteLayout title={`${service.name} | Chăm sóc xe | LOSTPROJECT`} description={service.summary} canonical={canonical}>
-  <div class="page-wrap">
-    <SectionIntro eyebrow={`AUTOCARE / ${service.name.toUpperCase()}`} title={`${service.name}<br/><em>Hiểu đúng trước khi làm.</em>`} description={service.description} image={service.coverImage} imageAlt={service.coverAlt} />
-    <section class="content-panel" data-reveal>
-      <p class="eyebrow">SCOPE / WHAT TO CONSIDER</p><h2>Phạm vi tham khảo</h2>
-      <ul class="service-detail-list">{service.scope.map((item) => <li>{item}</li>)}</ul>
+<SiteLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical={canonical}
+  image={service.coverImage}
+  imageAlt={service.coverAlt}
+  socialTitle={service.name + ' | Chăm sóc xe | LOSTPROJECT'}
+  socialDescription={pageDescription}
+>
+  <div class="page-wrap autocare-service-page">
+    <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+    <nav class="autocare-breadcrumb" aria-label="Breadcrumb">
+      <a href={base}>Trang chủ</a><span>/</span><a href={base + 'cham-soc-xe/'}>Chăm sóc xe</a><span>/</span><span>{service.name}</span>
+    </nav>
+
+    <SectionIntro
+      eyebrow={'AUTOCARE / ' + service.name.toUpperCase()}
+      title={service.name + '<br/><em>Hiểu đúng trước khi làm.</em>'}
+      description={service.description}
+      image={service.coverImage}
+      imageAlt={service.coverAlt}
+    />
+
+    <section class="autocare-service-summary content-panel">
+      <div>
+        <p class="eyebrow">SERVICE SCOPE / INFORMATION ONLY</p>
+        <h2>Hạng mục này giải quyết điều gì?</h2>
+        <p>{service.summary}</p>
+      </div>
+      <span class="autocare-info-status">TRANG THÔNG TIN</span>
     </section>
-    <section class="content-panel" data-reveal>
-      <p class="eyebrow">LIMITS / SAFETY</p><h2>Điều cần lưu ý</h2>
-      <ul class="service-detail-list">{service.limitations.map((item) => <li>{item}</li>)}</ul>
+
+    <section class="autocare-detail-section" aria-labelledby="autocare-process-title">
+      <div class="autocare-section-heading">
+        <div><p class="eyebrow">PROCESS / 01</p><h2 id="autocare-process-title">Trình tự tham khảo</h2><p>Các bước cần điều chỉnh theo vật liệu, tình trạng thực tế, xe và tài liệu kỹ thuật của sản phẩm được sử dụng.</p></div>
+      </div>
+      <div class="autocare-process-grid">
+        {service.processStages.map((stage, index) => (
+          <article>
+            <span>{String(index + 1).padStart(2, '0')}</span>
+            <div><h3>{stage.title}</h3><p>{stage.detail}</p></div>
+          </article>
+        ))}
+      </div>
     </section>
-    <section class="service-status-panel">
+
+    <div class="autocare-detail-columns">
+      <section class="content-panel" aria-labelledby="autocare-precheck-title">
+        <p class="eyebrow">PRE-CHECK / 02</p>
+        <h2 id="autocare-precheck-title">Trước khi bắt đầu</h2>
+        <ul class="autocare-check-list">{service.prechecks.map((item) => <li>{item}</li>)}</ul>
+      </section>
+      <section class="content-panel" aria-labelledby="autocare-quality-title">
+        <p class="eyebrow">VERIFICATION / 03</p>
+        <h2 id="autocare-quality-title">Điểm kiểm tra sau xử lý</h2>
+        <ul class="autocare-check-list">{service.qualityChecks.map((item) => <li>{item}</li>)}</ul>
+      </section>
+    </div>
+
+    <section class="autocare-stop-panel content-panel" aria-labelledby="autocare-stop-title">
+      <p class="eyebrow">STOP CONDITIONS / SAFETY BOUNDARY</p>
+      <h2 id="autocare-stop-title">Khi nào phải dừng?</h2>
+      <p>Không tiếp tục tăng lực, tăng nồng độ hóa chất hoặc mài thêm khi chưa xác định nguyên nhân và giới hạn vật liệu.</p>
+      <ul class="autocare-check-list">{service.stopConditions.map((item) => <li>{item}</li>)}</ul>
+    </section>
+
+    <section class="autocare-limits-section" aria-labelledby="autocare-limits-title">
+      <div class="autocare-section-heading">
+        <div><p class="eyebrow">SCOPE / 04</p><h2 id="autocare-limits-title">Giới hạn và điều kiện áp dụng</h2><p>Những điểm không được suy rộng thành quy tắc chung cho mọi xe, hóa chất hoặc vật liệu.</p></div>
+      </div>
+      <ul class="autocare-limits-list">{service.limitations.map((item) => <li>{item}</li>)}</ul>
+    </section>
+
+    <section class="autocare-reference-panel content-panel" aria-labelledby="autocare-reference-title">
+      <p class="eyebrow">SOURCE NOTES / 05</p>
+      <h2 id="autocare-reference-title">Tài liệu kỹ thuật đối chiếu</h2>
+      <p>Các tài liệu dưới đây hỗ trợ những lưu ý được nêu trên trang. Hướng dẫn sản phẩm chỉ áp dụng cho đúng hệ vật liệu/phiên bản mà nhà sản xuất mô tả; không thay thế sổ tay của xe hoặc SDS/TDS của hóa chất đang dùng.</p>
+      <div class="autocare-reference-list">
+        {service.references.map((reference) => (
+          <article>
+            <a href={reference.url} target="_blank" rel="noopener noreferrer">{reference.title} ↗</a>
+            <p>{reference.supports}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    {relatedArticles.length > 0 ? (
+      <section class="autocare-related-section" aria-labelledby="autocare-articles-title">
+        <div class="autocare-section-heading">
+          <div><p class="eyebrow">RELATED KNOWLEDGE / 06</p><h2 id="autocare-articles-title">Đọc sâu hơn trước khi làm</h2></div>
+          <a class="text-arrow" href={base + 'kien-thuc/cham-soc-xe/'}>TẤT CẢ KIẾN THỨC <b>↗</b></a>
+        </div>
+        <div class="article-grid autocare-article-grid">{relatedArticles.map((post) => <ArticleCard {...relatedArticleProps(post)} />)}</div>
+      </section>
+    ) : (
+      <section class="autocare-related-empty content-panel">
+        <p class="eyebrow">KNOWLEDGE COVERAGE</p>
+        <h2>Chủ đề chuyên sâu đang được bổ sung</h2>
+        <p>Hiện chưa có bài Knowledge chuyên biệt đủ nguồn để liên kết trực tiếp với hạng mục này. Không gắn bài không liên quan chỉ để tạo liên kết nội bộ.</p>
+        <a class="text-arrow" href={base + 'kien-thuc/cham-soc-xe/'}>Xem thư viện chăm sóc xe <b>↗</b></a>
+      </section>
+    )}
+
+    {relatedServices.length > 0 && (
+      <section class="autocare-related-services content-panel">
+        <div class="autocare-section-heading">
+          <div><p class="eyebrow">RELATED AREAS / 07</p><h2>Hạng mục có liên quan</h2></div>
+        </div>
+        <div class="autocare-service-links">
+          {relatedServices.map((item) => <a href={base + servicePath(item.group, item.slug)}><span>{item.name}</span><b>↗</b><small>{item.summary}</small></a>)}
+        </div>
+      </section>
+    )}
+
+    {service.faq?.length > 0 && (
+      <section class="autocare-faq content-panel" aria-labelledby="autocare-detail-faq">
+        <p class="eyebrow">FAQ / 08</p><h2 id="autocare-detail-faq">Câu hỏi thường gặp</h2>
+        {service.faq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}
+      </section>
+    )}
+
+    <section class="service-status-panel autocare-status-panel">
       <span class="status-marker">INFORMATION ONLY</span>
       <h2>Trang thông tin dịch vụ</h2>
-      <p>Trang này mô tả kiến thức và phạm vi tham khảo. Chưa xác nhận lịch tiếp nhận, giá, thời gian thực hiện hoặc khả năng đặt lịch trực tuyến.</p>
-      <a class="text-arrow" href={base + "lien-he/"}>Thông tin liên hệ <b>↗</b></a>
+      <p>Trang này mô tả phạm vi kỹ thuật và kiến thức tham khảo. LOSTPROJECT chưa xác nhận lịch tiếp nhận, bảng giá, thời gian thực hiện hoặc khả năng đặt lịch trực tuyến.</p>
+      <a class="text-arrow" href={base + 'cham-soc-xe/'}>Quay lại danh mục chăm sóc xe <b>↗</b></a>
     </section>
   </div>
 </SiteLayout>
