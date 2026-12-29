@@ -133,3 +133,20 @@ Autocare Knowledge coverage is now **4 published articles**:
 4. Interior material identification and safe cleaning
 
 The next gaps are paint-correction defect diagnosis, PPF/coating versus wax/sealant and wheel-finish/chemical compatibility. Do not link generic or unrelated articles just to make every service card have a Knowledge link.
+
+
+## Final verification — PR #40, 29 December 2026
+
+Latest verified branch head: \`d3b1185b918a60277ba75bca6e3e80777092959b\`.
+
+GitHub Actions PR CI [run 52459693091](https://github.com/madmandd/lostproject/actions/runs/52459693091) completed successfully:
+- 1,964 HTML pages built;
+- 1,007 canonical sitemap URLs;
+- 1,004 search documents;
+- 50 published articles with unique photographic collages and dedicated social previews;
+- 206 required file/output checks;
+- 39 verification checks;
+- zero broken internal links;
+- photo collage/social generation, Astro build, verify and combined Pages staging all passed.
+
+The fifth service page, all five localized service canonicals, the Autocare CollectionPage/WebPage structured data, the four Autocare Knowledge article routes and reciprocal Interior Care → material guide link are part of this passing head. PR #40 remains open, unmerged and undeployed. This build verifies a staging artifact only; it does not change the live Pages site.
