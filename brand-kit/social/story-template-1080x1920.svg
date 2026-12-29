@@ -1,11 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
-<title id="title">LOSTPROJECT story template 1080 × 1920</title><desc id="desc">Vertical story template with media zone, headline and takeaway panel.</desc>
-<defs><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern></defs>
+<title id="title">LOSTPROJECT JDM carwork vertical story template</title>
+<desc id="desc">A vertical garage-story layout with an image slot, vertical inspection rail, numbered sequence and vehicle detail panel.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A3ACB7" stroke-opacity=".05"/></pattern><pattern id="hazard" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="24" fill="#E12635"/><rect x="12" width="12" height="24" fill="#080B10"/></pattern></defs>
 <rect width="1080" height="1920" fill="#080B10"/><rect width="1080" height="1920" fill="url(#grid)"/>
-<g transform="translate(72 86)"><rect width="58" height="58" rx="10" fill="#11161D" stroke="#343B45" stroke-width="2"/><path d="M15 15V44H27M33 44V15H41C50 15 50 30 41 30H33" fill="none" stroke="#F1F3F5" stroke-width="5"/><path d="M10 11L17 4H27L20 11Z" fill="#E12635"/></g>
-<text x="150" y="126" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="39" font-weight="900">LOSTPROJECT</text><text x="1008" y="122" text-anchor="end" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700">01 / KNOWLEDGE</text>
-<rect x="72" y="218" width="936" height="760" rx="14" fill="#11161D" stroke="#343B45" stroke-width="2" stroke-dasharray="10 10"/><text x="540" y="616" text-anchor="middle" fill="#737E8A" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="24" font-weight="700">ĐẶT ẢNH / VIDEO CHÍNH</text>
-<text x="72" y="1080" fill="#E12635" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="3">THE DETAILS MATTER</text><text x="72" y="1175" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="82" font-weight="900">TIÊU ĐỀ STORY</text>
-<text x="72" y="1232" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="22">Nội dung chính — một ý, một thông tin, một kết luận.</text><path d="M72 1320H1008" stroke="#343B45" stroke-width="2"/><path d="M72 1320H232" stroke="#E12635" stroke-width="6"/>
-<rect x="72" y="1390" width="936" height="260" rx="12" fill="#11161D" stroke="#343B45" stroke-width="2"/><text x="112" y="1460" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="2">KEY TAKEAWAY</text><text x="112" y="1535" fill="#F1F3F5" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="28" font-weight="700">Một kết luận dễ nhớ, có cơ sở.</text>
-<text x="72" y="1800" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">TIRES / AUTOCARE / MAINTENANCE / PROJECTS</text><text x="1008" y="1800" text-anchor="end" fill="#E12635" font-family="Barlow Condensed, Impact, sans-serif" font-size="23" font-weight="900">LOSTPROJECT</text></svg>
+<rect width="1080" height="12" fill="#E12635"/>
+<g transform="translate(64 70)"><rect width="58" height="58" rx="8" fill="#11161D" stroke="#56616D" stroke-width="2"/><path d="M15 14V45H27M33 45V14H42C51 14 51 29 42 29H33" fill="none" stroke="#F1F3F5" stroke-width="4.5"/><path d="M10 11L17 4H28L21 11Z" fill="#E12635"/></g>
+<text x="140" y="111" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="42" font-weight="900">LOSTPROJECT</text>
+<text x="1008" y="105" text-anchor="end" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2">NIGHT SHIFT / 01</text>
+<path d="M64 160H1016" stroke="#56616D" stroke-width="2"/><path d="M64 160H240" stroke="#E12635" stroke-width="6"/>
+<rect x="64" y="202" width="952" height="820" fill="#151C24" stroke="#56616D" stroke-width="2"/>
+<path d="M88 226H250M88 226V360M992 998H830M992 998V864" fill="none" stroke="#E12635" stroke-width="5"/>
+<text x="540" y="608" text-anchor="middle" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="20" letter-spacing="3">PHOTO / VIDEO FRAME</text>
+<text x="540" y="648" text-anchor="middle" fill="#6F7B87" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2">VERTICAL 9:16 — SUBJECT IN THE SAFE AREA</text>
+<text x="64" y="1090" fill="#E12635" font-family="IBM Plex Mono, monospace" font-size="17" font-weight="800" letter-spacing="3">GARAGE NOTE / 001</text>
+<text x="64" y="1202" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="96" font-weight="900">THE WORK</text>
+<text x="64" y="1290" fill="#F1F3F5" font-family="Barlow Condensed, Impact, sans-serif" font-size="96" font-weight="900">IS IN THE</text>
+<text x="64" y="1378" fill="#E12635" font-family="Barlow Condensed, Impact, sans-serif" font-size="96" font-weight="900">DETAIL.</text>
+<text x="66" y="1440" fill="#A3ACB7" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="22">Một ý chính, một chi tiết kiểm tra, một kết luận có căn cứ.</text>
+<rect x="64" y="1510" width="952" height="190" fill="#11161D" stroke="#56616D" stroke-width="2"/>
+<rect x="64" y="1510" width="12" height="190" fill="#E12635"/>
+<text x="104" y="1564" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="14" letter-spacing="3">CHECKPOINT / TAKEAWAY</text>
+<text x="104" y="1628" fill="#F1F3F5" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="27" font-weight="700">[Điều cần nhớ hoặc thao tác cần làm]</text>
+<text x="104" y="1668" fill="#6F7B87" font-family="IBM Plex Mono, monospace" font-size="13">SOURCE / CONDITION / DATE — WHEN RELEVANT</text>
+<path d="M64 1762H1016" stroke="#56616D" stroke-width="2"/>
+<rect x="64" y="1808" width="116" height="10" fill="url(#hazard)"/>
+<text x="200" y="1819" fill="#A3ACB7" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2">TIRES / DETAILING / MECHANICAL / BUILDS</text>
+<text x="1016" y="1872" text-anchor="end" fill="#E12635" font-family="Barlow Condensed, Impact, sans-serif" font-size="28" font-weight="900" letter-spacing="3">LOSTPROJECT</text>
+</svg>
