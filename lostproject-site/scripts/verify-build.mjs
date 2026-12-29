@@ -577,6 +577,22 @@ const bridgestoneB390ProfileValid = Boolean(
   bridgestoneB390Profile.evidenceNote.includes('không được nâng thành deep engineering dossier')
 );
 
+const bridgestoneTechnoTecProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('TECHNO') &&
+  profile.requiredIdentityStrings?.includes('TEC')
+);
+const bridgestoneTechnoTecResearchValid = Boolean(
+  bridgestoneTechnoTecProfile &&
+  bridgestoneTechnoTecProfile.exactTireSizes?.includes('155/65R13') &&
+  bridgestoneTechnoTecProfile.exactTireSizes?.includes('165/65R13') &&
+  bridgestoneTechnoTecProfile.engineeringBreakdown?.length >= 4 &&
+  bridgestoneTechnoTecProfile.sources.length >= 4 &&
+  bridgestoneTechnoTecProfile.sources.every(source => source.supports) &&
+  bridgestoneTechnoTecProfile.variantScope.includes('Techno Sports') &&
+  bridgestoneTechnoTecProfile.evidenceNote.includes('không được dùng làm thông số hiệu năng của SKU')
+);
+
 const tireTestEvidenceProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.testEvidence) && profile.testEvidence.length > 0
 );
@@ -655,6 +671,7 @@ const checks=[
  ['Bridgestone Dueler H/T 684A has a code-scoped dossier with model-family limits',bridgestoneDueler684AResearchValid],
  ['Bridgestone Potenza RE050A matches only the verified 175/55R15 77V standard TL SKU, not RFT',bridgestonePotenzaRe050aResearchValid],
  ['Bridgestone B-Series B390 is mapped only to the verified 205/65R15 SKU and remains an evidence-limited model profile',bridgestoneB390ProfileValid],
+ ['Bridgestone Techno TEC has exact 155/65R13 and 165/65R13 scope, documented mechanisms and no unsupported test values',bridgestoneTechnoTecResearchValid],
  ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
  ['model dossiers separate third-party tests from manufacturer benchmarks with exact test size and limitations',tireTestEvidenceValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
