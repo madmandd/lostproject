@@ -1071,7 +1071,8 @@
     {
       "brandId": "michelin",
       "tokens": [
-        "PILOT SPORT 4 SUV"
+        "PILOT SPORT 4 SUV",
+        "PILOT 4 SUV"
       ],
       "title": "Công nghệ Michelin Pilot Sport 4 SUV",
       "badge": "PILOT SPORT 4 SUV · HIGH-PERFORMANCE SUV",
@@ -1092,7 +1093,8 @@
       "cardHighlights": [
         "Dual Sport Tread",
         "Dynamic Response · MaxTouch"
-      ]
+      ],
+      "variantScope": "Áp dụng cho đúng Pilot Sport 4 SUV. Trong thư viện R2 có một tên ghi tắt “Pilot 4 SUV”; tên này được đối chiếu với trang tìm lốp Michelin Việt Nam cho 285/50R20 116W thuộc Pilot Sport 4 SUV. Alias chỉ gắn trong ngữ cảnh size/service đã được hãng liệt kê; không áp cho Pilot Sport EV hoặc các dòng Pilot Sport khác."
     },
     {
       "brandId": "michelin",
@@ -5483,6 +5485,419 @@
         "Energy Passive Compound · Slim Belt",
         "U-Shape Groove · MaxTouch Construction"
       ]
+    },
+    {
+      "brandId": "bridgestone",
+      "tokens": [
+        "ECOPIA EP850",
+        "EP850",
+        "ECOPIA 850"
+      ],
+      "exactTireSizes": [
+        "225/55R18"
+      ],
+      "title": "Công nghệ Bridgestone Ecopia EP850",
+      "badge": "ECOPIA EP850 · FUEL EFFICIENCY / WET SAFETY",
+      "summary": "Bridgestone mô tả Ecopia EP850 là lốp SUV/CUV thiên về tiết kiệm nhiên liệu, phản hồi lái, phanh ướt và độ bền. Hồ sơ này được giới hạn cho bản 225/55R18 mà hãng liệt kê cùng chỉ số 98V.",
+      "points": [
+        "Hợp chất Ecopia dùng silica kết hợp chất kết dính; Bridgestone mô tả sự phân bố thành phần hợp chất giúp giảm lực cản lăn.",
+        "Rãnh gai 3D được hãng nêu là hỗ trợ độ bám và phản hồi lái.",
+        "Rãnh gai ngắn và hẹp được thiết kế nhằm giảm tiếng ồn phát sinh từ mặt gai.",
+        "Cạnh các khối gai được bố trí tối ưu để hạn chế hao mòn và tăng độ bền."
+      ],
+      "evidenceNote": "Bảng hiệu suất tổng quát trên trang hãng được mô tả là hướng dẫn so sánh dựa trên công nghệ, không phải dữ liệu thử nghiệm. Tuyên bố giảm 20% lực cản lăn và tiết kiệm tới 3,6% nhiên liệu không được coi là kết quả kiểm nghiệm độc lập hoặc bảo đảm cho từng xe. Hồ sơ chỉ khớp size 225/55R18; Bridgestone Vietnam công bố đúng size này với 98V và pattern EP850. Không mở rộng sang Ecopia H/L001 hoặc mã gai EHL1.",
+      "sources": [
+        {
+          "label": "Bridgestone Việt Nam — Ecopia EP850 225/55R18, compound, rãnh 3D và cạnh khối gai",
+          "url": "https://www.bridgestone.com.vn/vi/tire/ecopia-ep850/225-55r18",
+          "supports": "Mô tả silica + chất kết dính, rãnh gai 3D, rãnh ngắn/hẹp giảm ồn, cạnh khối gai tối ưu và giới hạn của bảng hiệu suất."
+        },
+        {
+          "label": "Bridgestone Việt Nam — bảng kích cỡ 225/55R18, Ecopia EP850",
+          "url": "https://www.bridgestone.com.vn/vi/catalog/225/55/18",
+          "supports": "Xác nhận Ecopia EP850 được cung cấp ở kích thước 225/55R18."
+        },
+        {
+          "label": "Bridgestone Việt Nam — bảng giá 2026: 225/55R18-850-TL-T, 98V",
+          "url": "https://www.bridgestone.com.vn/vi/khuyen-mai/bang-gia-ban-le-lop-xe-du-lich-bridgestone",
+          "supports": "Đối chiếu pattern 850, dòng Ecopia, size 225/55R18 và service description 98V."
+        },
+        {
+          "label": "Bridgestone Việt Nam — lựa chọn lốp 225/55R18 và Ecopia EP850 98V",
+          "url": "https://www.bridgestone.com.vn/vi/thong-tin-huu-ich/chia-se-ve-lop/lop-225-55r18-co-nhung-dac-diem-noi-troi-nao",
+          "supports": "Nguồn thương hiệu nêu đúng tổ hợp size/service 225/55R18 98V EP850 và mô tả thiết kế gai/rãnh."
+        }
+      ],
+      "cardHighlights": [
+        "Silica + binder · low rolling resistance",
+        "3D grooves · noise control"
+      ],
+      "designIntent": "Lốp SUV/CUV đường nhựa, cân bằng lực cản lăn, phản hồi lái, phanh ướt và độ bền theo định vị của Bridgestone.",
+      "engineeringBreakdown": [
+        {
+          "system": "Hợp chất mặt gai",
+          "title": "Silica + bonding agent",
+          "mechanism": "Bridgestone mô tả silica cùng chất kết dính cải thiện sự phân bố các thành phần trong hợp chất, giúp giảm lực cản lăn.",
+          "practicalMeaning": "Hãng không công bố tỷ lệ silica, loại polymer hay công thức định lượng của SKU 225/55R18."
+        },
+        {
+          "system": "Bám đường và điều khiển",
+          "title": "3D tread grooves",
+          "mechanism": "Rãnh gai 3D được hãng mô tả nhằm tăng độ bám và cải thiện phản hồi đánh lái.",
+          "practicalMeaning": "Không suy ra quãng đường phanh cụ thể nếu không có phép thử đúng size, xe và điều kiện."
+        },
+        {
+          "system": "Tiếng ồn lốp",
+          "title": "Short and narrow grooves",
+          "mechanism": "Kết hợp các rãnh ngắn và hẹp để giảm tiếng ồn bề mặt phát sinh khi gai tiếp xúc mặt đường.",
+          "practicalMeaning": "Đây là mục tiêu giảm ồn pattern, không phải dữ liệu dB cabin hay nhãn tiếng ồn EU."
+        },
+        {
+          "system": "Độ bền gai",
+          "title": "Optimised tread-block edges",
+          "mechanism": "Cạnh khối gai được phân bố tối ưu để giảm hao mòn theo mô tả nhà sản xuất.",
+          "practicalMeaning": "Độ mòn thực tế còn phụ thuộc áp suất, tải, căn chỉnh góc đặt bánh, mặt đường và thói quen lái."
+        }
+      ],
+      "variantScope": "Chỉ áp dụng cho Ecopia EP850 225/55R18. Không gán sang Ecopia H/L001, EHL1, EP150 hoặc các pattern Ecopia khác."
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "LATITUDE TOUR HP"
+      ],
+      "requiredIdentityStrings": [
+        "ZP",
+        "DT"
+      ],
+      "exactTireSizes": [
+        "255/50R19"
+      ],
+      "title": "Công nghệ Michelin Latitude Tour HP · 255/50R19 ZP DT",
+      "badge": "LATITUDE TOUR HP · SUV / ZP",
+      "summary": "Michelin định vị Latitude Tour HP cho SUV/Crossover và xe 4x4 đường thường, tập trung phanh ướt, khả năng chống mài mòn, giảm ồn và sự thoải mái. Michelin Việt Nam liệt kê size 255/50R19 107H ZP DT.",
+      "points": [
+        "Hoa văn rãnh gai cứng cáp được Michelin mô tả giúp phân bố áp lực đều hơn và tối ưu diện tích tiếp xúc trên đường.",
+        "Hãng nêu khả năng phanh đường ướt và gai chống mài mòn là những mục tiêu chính của Latitude Tour HP.",
+        "Thiết kế hướng tới giảm tiếng ồn và tạo sự thoải mái khi vận hành SUV/Crossover.",
+        "Biến thể 255/50R19 107H được Michelin liệt kê với marking ZP DT; không suy diễn thông số quãng đường/tốc độ run-flat khi nguồn không nêu."
+      ],
+      "evidenceNote": "Trang Michelin Vietnam liệt kê chính xác 255/50R19 107H ZP DT trong dải size của Latitude Tour HP. Tài liệu sản phẩm mô tả các đặc tính ở cấp dòng lốp nhưng không công bố công thức compound, cấu trúc bố/đai chi tiết hoặc giới hạn run-flat cụ thể trong nguồn đã đối chiếu. DT không được tự giải mã thành một công nghệ riêng.",
+      "sources": [
+        {
+          "label": "Michelin Việt Nam — Latitude Tour HP: 255/50R19 107H ZP DT, wet braking, wear and noise",
+          "url": "https://www.michelin.vn/auto/tyres/michelin-latitude-tour-hp",
+          "supports": "Nguồn chính thức xác nhận size/service/marking và các tính năng đường ướt, chống mòn, giảm ồn, comfort."
+        },
+        {
+          "label": "Michelin Việt Nam — tìm lốp 255/50R19 107H",
+          "url": "https://www.michelin.vn/auto/browse-tyres/by-dimension/255/50/19/107/H",
+          "supports": "Đối chiếu đúng tổ hợp 255/50R19 107H ZP DT ở cấp kích thước."
+        },
+        {
+          "label": "Michelin Việt Nam — Latitude Tour HP, wet-road contact and tread design",
+          "url": "https://www.michelin.vn/auto/tyres/michelin-latitude-tour-hp",
+          "supports": "Mô tả rãnh gai cứng cáp, phân bố áp lực và diện tích tiếp xúc; đây là tuyên bố của nhà sản xuất, không phải phép thử độc lập."
+        }
+      ],
+      "cardHighlights": [
+        "Wet-road contact",
+        "ZP · SUV touring"
+      ],
+      "designIntent": "Lốp SUV/Crossover đường thường và địa hình nhẹ, ưu tiên sự thoải mái, phanh ướt và tuổi thọ gai theo định vị Michelin.",
+      "useProfile": [
+        "SUV/Crossover dùng đường nhựa và hành trình gia đình.",
+        "Người ưu tiên touring comfort, wet braking và tuổi thọ gai hơn định hướng thể thao thuần túy."
+      ],
+      "tradeoffsAndLimits": [
+        "Trang hãng không cung cấp quãng đường run-flat hoặc tốc độ tối đa sau khi mất áp suất cho size này trong nguồn đã rà soát.",
+        "Không dùng nhận xét người dùng hoặc điểm đánh giá sao làm kết quả thử nghiệm kỹ thuật.",
+        "Không áp đặc tính của Latitude Sport hoặc Primacy SUV sang Latitude Tour HP."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu ZP, áp suất nguội, giới hạn vận hành sau mất áp suất và hướng dẫn TPMS từ đúng xe/hãng lốp.",
+        "Xác nhận marking ZP/DT trên lốp thực tế trước khi kết luận phiên bản."
+      ],
+      "variantScope": "Bị giới hạn cho 255/50R19 107H ZP DT. Không tự động gán cho các size Latitude Tour HP không có ZP hoặc cho Latitude Sport 3."
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PILOT SPORT EV"
+      ],
+      "requiredIdentityStrings": [
+        "ACOUSTIC"
+      ],
+      "exactTireSizes": [
+        "255/45R20"
+      ],
+      "title": "Công nghệ Michelin Pilot Sport EV · biến thể Acoustic 255/45R20",
+      "badge": "PILOT SPORT EV · ELECTRIC PERFORMANCE",
+      "summary": "Michelin định vị Pilot Sport EV cho xe thể thao điện với khả năng kiểm soát lái, bám ướt và giảm tiếng ồn. Michelin Việt Nam có danh mục size 255/45R20 105W Acoustic trùng marking của hồ sơ R2.",
+      "points": [
+        "ElectricGrip Compound được Michelin mô tả kết hợp với khối gai trung tâm có độ cứng cao nhằm truyền mô-men xoắn của xe điện hiệu quả.",
+        "Michelin mô tả cấu hình này hướng tới độ cứng khi vào cua, khả năng kiểm soát lái ở tốc độ cao và wet grip bền vững.",
+        "Trang sản phẩm đề cập giảm tiếng ồn và sự yên tĩnh; tuy nhiên nguồn công khai đã rà soát không nêu cấu trúc foam, vật liệu acoustic hoặc thông số giảm dB cho đúng SKU này."
+      ],
+      "evidenceNote": "Hồ sơ R2 ghi 255/45R20 105W Pilot Sport EV Acoustic. Danh mục kích thước Michelin Việt Nam và trang gợi ý theo xe xác nhận đúng size/service với hậu tố Acoustic. Trang công nghệ Pilot Sport EV mô tả ElectricGrip và khối gai trung tâm cứng. Không gán kết cấu foam, độ dày foam hoặc khả năng sửa chữa đặc thù chỉ từ chữ Acoustic; những nội dung đó cần tài liệu sửa chữa/technical sheet của đúng SKU.",
+      "sources": [
+        {
+          "label": "Michelin Việt Nam — Pilot Sport EV: ElectricGrip, central tread block, wet grip and noise",
+          "url": "https://www.michelin.vn/auto/tyres/michelin-pilot-sport-ev",
+          "supports": "Nguồn chính cho compound ElectricGrip, khối gai trung tâm cứng, xử lý lái và wet grip."
+        },
+        {
+          "label": "Michelin Việt Nam — kích thước 255/45R20 105W Acoustic",
+          "url": "https://www.michelin.vn/auto/browse-tyres/by-dimension/255/45/20/105/W",
+          "supports": "Xác nhận Pilot Sport EV được liệt kê ở 255/45R20 105W Acoustic."
+        },
+        {
+          "label": "Michelin Việt Nam — cấu hình lốp theo xe 255/45R20 105W Acoustic",
+          "url": "https://www.michelin.vn/auto/browse-tyres/by-vehicle/mercedes-benz/glc/glc-200-4matic/2026/2.0-d-163/255---45-R-20-105W",
+          "supports": "Đối chiếu thêm size/service Acoustic 255/45R20 105W; không phải xác nhận xe này là đối tượng duy nhất của SKU."
+        }
+      ],
+      "cardHighlights": [
+        "ElectricGrip compound",
+        "EV torque · wet grip"
+      ],
+      "designIntent": "Lốp mùa hè hiệu suất cao dành cho xe điện, kết hợp kiểm soát mô-men xoắn, wet grip và độ ồn thấp theo định hướng Michelin.",
+      "engineeringBreakdown": [
+        {
+          "system": "Hợp chất mặt gai",
+          "title": "ElectricGrip Compound",
+          "mechanism": "Michelin mô tả hợp chất ElectricGrip hướng tới bám đường ướt bền vững cho EV; công thức hóa học và tỷ lệ thành phần không được công bố trên trang sản phẩm.",
+          "practicalMeaning": "Không thể suy ra một tỷ lệ silica hay hệ polymer cụ thể chỉ từ tên compound."
+        },
+        {
+          "system": "Truyền mô-men xoắn",
+          "title": "High-stiffness central tread blocks",
+          "mechanism": "Khối gai trung tâm có độ cứng cao được Michelin liên hệ với việc truyền mô-men xoắn và hỗ trợ điều khiển khi tăng tốc.",
+          "practicalMeaning": "Tuyên bố này là định hướng thiết kế của hãng, không phải kết quả dyno hoặc braking test độc lập của LOSTPROJECT."
+        }
+      ],
+      "useProfile": [
+        "EV hiệu suất cao sử dụng lốp mùa hè và kích thước được OEM cho phép."
+      ],
+      "tradeoffsAndLimits": [
+        "Mức cải thiện độ cứng khi vào cua 15% là tuyên bố hãng nhưng nguồn trang sản phẩm không nêu rõ baseline so sánh trong phần mô tả được đối chiếu; không hiển thị như một số liệu đã được xác lập độc lập.",
+        "Không suy diễn chữ Acoustic thành foam polyurethane hoặc ContiSilent/Michelin Acoustic insert nếu chưa có tài liệu xác nhận đúng SKU.",
+        "Không áp dụng các tuyên bố của Pilot Sport EV cho Pilot Sport 5 Energy hoặc Pilot Sport 4 SUV."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng 255/45R20 105W Acoustic và phê duyệt xe.",
+        "Nếu cần sửa chữa lốp có cấu trúc Acoustic, phải tra quy trình Michelin đúng SKU; không tự cắt foam hoặc áp hướng dẫn hãng khác."
+      ],
+      "variantScope": "Chỉ hiển thị với token Pilot Sport EV, hậu tố Acoustic và size 255/45R20. Hồ sơ xác nhận công nghệ cơ bản của Pilot Sport EV; không xác nhận cấu trúc vật liệu acoustic riêng."
+    },
+    {
+      "brandId": "michelin",
+      "tokens": [
+        "PRIMACY 4 MO"
+      ],
+      "requiredIdentityStrings": [
+        "MO"
+      ],
+      "exactTireSizes": [
+        "245/40R18"
+      ],
+      "title": "Công nghệ Michelin Primacy 4 MO · 245/40R18",
+      "badge": "PRIMACY 4 MO · EVERGRIP / COMFORT",
+      "summary": "Michelin Car Service Việt Nam xác nhận Primacy 4 MO ở 245/40R18 97Y và mô tả các công nghệ EverGrip, hợp chất cao su–silica cùng Silent Rib thế hệ thứ hai. MO được giữ như marking của phiên bản; không tự suy diễn thêm phê duyệt xe ngoài nguồn.",
+      "points": [
+        "EverGrip tăng khoảng trống rãnh gai theo mô tả Michelin, giúp thoát nước và duy trì wet grip khi gai mòn.",
+        "Hợp chất cao su–silica được hãng mô tả với mức phân bố đồng đều hơn, giúp phân tán nhiệt tại vùng tiếp xúc.",
+        "Silent Rib thế hệ thứ hai dùng các nẹp cao su tự khóa giữa các khối gai để hạn chế tiếng ồn do hiệu ứng bơm.",
+        "Michelin công bố thử nghiệm TÜV Rheinland Thailand trên size 225/50R17 Honda Accord; size thử không phải 245/40R18."
+      ],
+      "evidenceNote": "Hồ sơ chỉ khớp Primacy 4 MO 245/40R18 97Y. Không áp cho Primacy 4 SUV Acoustic, Primacy 3 ST, Primacy 5 hoặc các biến thể ZP. Kết quả phanh và comfort được Michelin công bố từ thử nghiệm do Michelin yêu cầu; điều kiện thử là 225/50R17 Honda Accord, không phải SKU 245/40R18.",
+      "sources": [
+        {
+          "label": "Michelin Car Service Vietnam — Primacy 4 MO 245/40R18 97Y",
+          "url": "https://carservice.michelin.vn/tyre/michelin/primacy-4/858941-245-40-r18-97-y--mo",
+          "supports": "Xác nhận đúng phiên bản/size/service; mô tả EverGrip, silica compound, Silent Rib gen-2 và legal notes của thử nghiệm TÜV."
+        },
+        {
+          "label": "Michelin Việt Nam — Primacy 4 product technology",
+          "url": "https://www.michelin.vn/auto/tyres/michelin-primacy-4",
+          "supports": "Đối chiếu tính năng an toàn đường ướt, EverGrip và định vị comfort của dòng Primacy 4."
+        },
+        {
+          "label": "Michelin Car Service Vietnam — Primacy 4, wet-grip and TÜV test context",
+          "url": "https://carservice.michelin.vn/tyre/michelin/primacy-4/858941-245-40-r18-97-y--mo",
+          "supports": "Nguồn hãng nêu điều kiện thử TÜV Rheinland Thailand tháng 1/2018 trên 225/50R17 Honda Accord; không áp số liệu sang size của SKU."
+        }
+      ],
+      "cardHighlights": [
+        "EverGrip wet grip",
+        "2nd-gen Silent Rib"
+      ],
+      "segment": "Lốp du lịch touring mùa hè",
+      "designIntent": "Primacy 4 ưu tiên an toàn đường ướt xuyên suốt vòng đời gai và sự thoải mái khi vận hành.",
+      "engineeringBreakdown": [
+        {
+          "system": "Thoát nước / wet grip",
+          "title": "Michelin EverGrip",
+          "mechanism": "Michelin mô tả tăng khoảng trống trên mặt gai nhằm cải thiện khả năng thoát nước và duy trì tiếp xúc khi gai mòn.",
+          "practicalMeaning": "Tuyên bố hiệu năng phải được gắn với điều kiện thử Michelin; không chuyển thành cam kết phanh cho mọi xe hoặc size."
+        },
+        {
+          "system": "Hợp chất gai",
+          "title": "Silica compound dispersion",
+          "mechanism": "Nguồn Michelin nói về sự phân bố đồng đều hơn giữa thành phần cao su và silica, giúp nhiệt tại vùng tiếp xúc được phân tán đều hơn.",
+          "practicalMeaning": "Không có dữ liệu công khai về tỷ lệ silica hoặc công thức compound của SKU."
+        },
+        {
+          "system": "Tiếng ồn",
+          "title": "Second-generation Silent Rib",
+          "mechanism": "Các nẹp cao su tự khóa giữa khối gai được mô tả nhằm hạn chế hiệu ứng bơm không khí và tiếng ồn do pattern.",
+          "practicalMeaning": "Đây là biện pháp giảm tiếng ồn mặt gai, không thay thế phép đo cabin cùng xe/mặt đường."
+        }
+      ],
+      "testEvidence": [
+        {
+          "evidenceType": "Thử nghiệm bên thứ ba do nhà sản xuất yêu cầu",
+          "organization": "TÜV Rheinland Thailand Ltd.",
+          "year": 2018,
+          "dimension": "225/50R17",
+          "vehicle": "Honda Accord",
+          "setup": "Michelin cho biết thử phanh ướt từ 80–0 km/h và đánh giá tiếng ồn/comfort ở các dải tốc độ 50–70 km/h và 30–50 km/h, thực hiện tháng 1/2018 theo yêu cầu Michelin.",
+          "findings": [
+            "Michelin công bố quãng phanh ngắn hơn 2,5 m khi lốp mới và 5,1 m khi lốp mòn trong phép so sánh được hãng mô tả.",
+            "Bài thử tiếng ồn/comfort được dùng để so sánh Primacy 4 với bốn thương hiệu premium khác."
+          ],
+          "limitations": "Không phải phép thử độc lập do LOSTPROJECT đặt hàng; Michelin là bên yêu cầu thử và chọn nhóm so sánh. Chỉ áp dụng size 225/50R17, Honda Accord và phương pháp nêu trên; không chuyển số liệu sang 245/40R18 hoặc mọi Primacy 4 MO.",
+          "sourceLabel": "Michelin Car Service Vietnam — Primacy 4 MO technical and TÜV test notes",
+          "sourceUrl": "https://carservice.michelin.vn/tyre/michelin/primacy-4/858941-245-40-r18-97-y--mo"
+        }
+      ],
+      "useProfile": [
+        "Xe du lịch mùa hè dùng kích thước đã được OEM phê duyệt."
+      ],
+      "tradeoffsAndLimits": [
+        "Tài liệu Primacy 4 MO được ghép với nền công nghệ Primacy 4; marking MO không tự chứng minh toàn bộ cấu trúc OE của từng xe.",
+        "Không suy rộng bài thử 225/50R17 Honda Accord sang 245/40R18.",
+        "Không dùng profile này cho Primacy 4 SUV Acoustic hoặc Primacy 3."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu marking MO, size, LI/SI và danh mục lốp được phê duyệt cho xe.",
+        "Kiểm tra áp suất nguội theo placard xe, không theo giá trị tối đa trên hông."
+      ],
+      "variantScope": "Chỉ áp dụng Primacy 4 MO 245/40R18. Mẫu 235/60R18 Primacy 4 MO trong R2 vẫn chưa khớp hồ sơ này vì chưa xác minh được MO cùng exact service description từ nguồn đã lưu."
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "GEOLANDAR A/T G31",
+        "GEOLANDAR G31A",
+        "G31A"
+      ],
+      "requiredIdentityStrings": [
+        "G31A"
+      ],
+      "exactTireSizes": [
+        "265/65R18"
+      ],
+      "title": "Yokohama GEOLANDAR A/T G31 · pattern G31A",
+      "badge": "GEOLANDAR A/T G31 · ALL TERRAIN",
+      "summary": "Yokohama xác nhận Geolandar A/T G31 là lốp all-terrain được trang bị OE ở kích thước 265/65R18 114V. Hãng định hướng cân bằng hiệu năng địa hình với hiệu quả nhiên liệu, độ yên tĩnh và ổn định lái.",
+      "points": [
+        "G31 được Yokohama phân loại là lốp all-terrain hướng tới cả khả năng vận hành ngoài đường nhựa và sử dụng đa dụng.",
+        "Yokohama mô tả mục tiêu cân bằng lực cản lăn, tiếng ồn ngoài xe và hiệu quả nhiên liệu cùng khả năng ổn định lái.",
+        "Bảng OE của Yokohama liệt kê pattern G31A cho Lexus LX ở size 265/65R18 114V; đây là đối chiếu phù hợp với hồ sơ R2 G31A."
+      ],
+      "evidenceNote": "Nguồn phát hành của Yokohama xác nhận G31 có cấu hình 265/65R18 114V trên Toyota Land Cruiser 250; bảng OE toàn cầu liệt kê G31A ở cùng size/service cho Lexus LX. R2 cũng ghi G31A, 265/65R18 114V. Không có tài liệu được đối chiếu công bố công thức cao su, số lớp bố hoặc thiết kế gai chi tiết cho đúng G31A, nên không tự thêm các thông số đó.",
+      "sources": [
+        {
+          "label": "Yokohama Rubber — GEOLANDAR A/T G31 for Toyota Land Cruiser 250, 265/65R18 114V",
+          "url": "https://www.y-yokohama.com/release/?id=4278&lang=en",
+          "supports": "Xác nhận model G31, size/service 265/65R18 114V và định hướng all-terrain, fuel efficiency, silence, steering stability, reduced rolling resistance/exterior noise."
+        },
+        {
+          "label": "Yokohama Global — 2026 OE catalogue: Lexus LX, GEOLANDAR A/T G31, 265/65R18 114V, pattern G31A",
+          "url": "https://www.y-yokohama.com/global/product/tire/pdf/tires/oe/2026_latin_america_Catalog_OriginalEquipment.pdf",
+          "supports": "Đối chiếu pattern G31A cùng size 265/65R18 114V."
+        },
+        {
+          "label": "Yokohama Global — Original Equipment tyre listings",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/oe/",
+          "supports": "Nguồn OE của nhà sản xuất, liệt kê model, size, pattern và dấu hiệu OE theo từng xe."
+        }
+      ],
+      "cardHighlights": [
+        "All-terrain",
+        "Fuel · stability · exterior noise"
+      ],
+      "designIntent": "Lốp A/T cho SUV/pickup, cân bằng vận hành đường trường và khả năng sử dụng ngoài đường nhựa.",
+      "useProfile": [
+        "SUV/pickup dùng đa dụng trên đường nhựa và địa hình vừa phải, theo fitment OEM."
+      ],
+      "tradeoffsAndLimits": [
+        "Nguồn xác nhận model OE, không công bố kết quả thử hiệu suất đối đầu hoặc thông số sâu của từng thành phần.",
+        "Không áp kết luận của G31 cho G94, G015, G056 hoặc G018 chỉ vì cùng tên GEOLANDAR."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu đúng G31A, 265/65R18 114V và phê duyệt xe.",
+        "Không suy ra 3PMSF hoặc xếp hạng tuyết từ ký hiệu M+S ở nguồn OE."
+      ],
+      "variantScope": "Chỉ áp dụng cho pattern G31A ở kích thước 265/65R18. Không áp dụng cho các pattern G31 khác nếu mã gai hoặc cấu hình không khớp."
+    },
+    {
+      "brandId": "yokohama",
+      "tokens": [
+        "ASPEC A349",
+        "A349A",
+        "A349"
+      ],
+      "exactTireSizes": [
+        "215/60R17"
+      ],
+      "requiredIdentityStrings": [
+        "A349"
+      ],
+      "title": "Yokohama ASPEC A349 · hồ sơ pattern 215/60R17",
+      "badge": "ASPEC A349 · PASSENGER SUMMER",
+      "summary": "Yokohama xác nhận ASPEC A349 là lốp mùa hè cho xe du lịch và được chọn làm OE cho Honda Odyssey ở size 215/60R17 96H. Hãng mô tả mục tiêu là độ ổn định lái, độ cứng vững và sự thoải mái.",
+      "points": [
+        "Yokohama định vị ASPEC A349 là lốp mùa hè dành cho xe du lịch.",
+        "Thông cáo chính thức của hãng xác nhận cấu hình 215/60R17 96H A349 được trang bị OE cho Honda Odyssey tại Nhật Bản.",
+        "Hãng mô tả A349 hướng tới driving/safety performance, stability, high rigidity và comfort; chưa công bố cơ chế compound hoặc kết cấu cụ thể trong nguồn đối chiếu."
+      ],
+      "evidenceNote": "Hồ sơ R2 ghi 215/60R17 96H A349, trùng size/service với cấu hình OE Honda Odyssey do Yokohama công bố. Bản ghi R2 không xác nhận xe ứng dụng hoặc mã OE A349A, vì vậy trang chỉ trình bày nhận diện pattern và mô tả thiết kế cấp model; không khẳng định sản phẩm của kho là lốp OE cho Honda Odyssey.",
+      "sources": [
+        {
+          "label": "Yokohama Rubber — ASPEC A349 OE for Honda Odyssey, 215/60R17 96H",
+          "url": "https://www.y-yokohama.com/release/?id=4177&lang=en",
+          "supports": "Xác nhận model ASPEC A349, size/service 215/60R17 96H, ứng dụng OE cho Honda Odyssey và định hướng driving/safety, stability, high rigidity, comfort."
+        },
+        {
+          "label": "Yokohama Global — 2025 passenger-car OE catalogue: ASPEC A349 pattern entries",
+          "url": "https://www.y-yokohama.com/global/product/tire/pdf/tires/catalogue/Passenger_Car_Tire_Catalogue_Middle_East2025_02.pdf",
+          "supports": "Đối chiếu A349/A349A trong danh mục OE theo kích thước và xe."
+        },
+        {
+          "label": "Yokohama Global — Original Equipment tyre listings",
+          "url": "https://www.y-yokohama.com/global/product/tire/tires/oe/",
+          "supports": "Nguồn danh mục OE để kiểm tra pattern code và kích cỡ được hãng công bố."
+        }
+      ],
+      "cardHighlights": [
+        "Passenger summer",
+        "Stability · rigidity · comfort"
+      ],
+      "designIntent": "Lốp mùa hè cho xe du lịch, thiên về ổn định và thoải mái theo định vị của Yokohama.",
+      "useProfile": [
+        "Xe du lịch dùng đúng kích thước 215/60R17 96H nếu được OEM cho phép."
+      ],
+      "tradeoffsAndLimits": [
+        "Nguồn công khai đã đối chiếu không cung cấp công thức hợp chất, cấu trúc lớp bố/đai hoặc kết quả thử định lượng cho A349.",
+        "Không gán A349 với các dòng BluEarth/ADVAN hoặc các pattern G-series."
+      ],
+      "fitmentChecks": [
+        "Đối chiếu size, LI/SI, mã gai và phê duyệt OE thực tế của xe.",
+        "Không suy ra các tính năng chống mòn, wet braking định lượng hoặc độ ồn cabin khi nguồn không công bố."
+      ],
+      "variantScope": "Chỉ áp dụng cho tên/pattern A349 trong size 215/60R17. R2 không ghi rõ mã OE A349A hoặc xe gốc."
     }
   ],
   "ratingReferences": [
@@ -5509,8 +5924,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 39,
-    "researchBatch": "Model-level research batches 1–18",
-    "note": "Added a basic identity-only Bridgestone Ecopia EP15 profile for five manufacturer-listed sizes: 185/60R15, 195/60R16, 205/55R16, 205/55R17 and 205/65R16. Bridgestone Vietnam's 2026 retail list and 2024 product promotion list identify EP15 pattern codes and service descriptions; Bridgestone Japan's separate EP150 press release shows EP150 is a distinct pattern identity. No EP150 NanoPro-Tech or other EP150 features are transferred to EP15. The profile is intentionally not a deep dossier, and original R2 SKU collision/review flags remain unchanged. Exact product matcher against current R2 v2: 873/924 products (94.5%), 261 deep dossier matches and 612 basic profile matches; 51 unmatched (Bridgestone 15, Yokohama 24, Michelin 10, Kumho 2)."
+    "expandedModelProfiles": 45,
+    "researchBatch": "Model-level research batches 1–20",
+    "note": "Expanded with official size/pattern-scoped profiles for Bridgestone Ecopia EP850 (225/55R18 98V), Michelin Latitude Tour HP (255/50R19 107H ZP DT), Michelin Pilot Sport EV Acoustic (255/45R20 105W), Michelin Primacy 4 MO (245/40R18 97Y), Yokohama GEOLANDAR A/T G31 pattern G31A (265/65R18 114V), and Yokohama ASPEC A349 (215/60R17 96H). Added a narrowly scoped official Michelin catalog alias for the R2 short name 'Pilot 4 SUV' at 285/50R20 116W. Exact matcher is to be recalculated against current R2 during CI/audit. Identical size alone is not enough when OE variant indicators conflict; Yokohama AE50/V107E remain unresolved where official OE sources indicate XL but current R2 flags do not. Do not transfer SilentFoam, Acoustic, ZP, MO, or run-flat technology to variants without exact product evidence."
   }
 }
