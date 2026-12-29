@@ -218,7 +218,7 @@ const productShareCaption = [
   'Mã sản phẩm: ' + (product.sku || product.id),
   ...(priceMatch?.priceVnd ? [
     'Giá tham khảo: ' + formatPrice(priceMatch.priceVnd) + '/lốp',
-    'Nguồn giá: OTOTA · ghi nhận ngày ' + new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN'),
+    ...(priceMatch.snapshotAt ? ['Nguồn giá: OTOTA · ghi nhận ngày ' + new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN')] : []),
     stockLabel,
   ] : ['Giá bán: chưa có nguồn khớp chính xác để xác minh.']),
   'Hãy đối chiếu kích thước, tải trọng, cấp tốc độ và yêu cầu của nhà sản xuất xe trước khi lựa chọn.',
