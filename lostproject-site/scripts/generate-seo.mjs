@@ -20,7 +20,7 @@ walk(dist);
 const toRoute = (filePath) => {
   let relative = path.relative(dist, filePath).split(path.sep).join('/');
   if (relative === 'index.html') return '/';
-  if (relative === '404.html') return null;
+  if (relative === '404.html' || relative === 'googlea6080f35eff25b09.html') return null;
   if (relative.endsWith('/index.html')) relative = relative.slice(0, -'index.html'.length);
   else relative = relative.replace(/\.html$/, '/');
   return relative.startsWith('/') ? relative : `/${relative}`;

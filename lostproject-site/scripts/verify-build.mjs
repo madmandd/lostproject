@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const root = path.resolve('dist');
 const required = [
-  'index.html','tires/index.html','tires/catalog/index.html','tires/brands/index.html','tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
+  'index.html','googlea6080f35eff25b09.html','tires/index.html','tires/catalog/index.html','tires/brands/index.html','tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html',
   'tires/brands/michelin/index.html','tires/brands/bridgestone/index.html','tires/brands/continental/index.html','tires/brands/goodyear/index.html','tires/brands/pirelli/index.html','tires/brands/hankook/index.html','tires/brands/kumho/index.html','tires/brands/yokohama/index.html',
   'autocare/services/detail-wash/index.html','autocare/services/interior-care/index.html','autocare/services/paint-correction/index.html','autocare/services/paint-protection/index.html','autocare/services/wheel-and-tire-care/index.html',
   'maintenance/services/engine-oil/index.html','maintenance/services/filters/index.html','maintenance/services/general-inspection/index.html',
@@ -253,6 +253,410 @@ if (linkErrors.length) {
 }
 
 const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const googleVerificationFile = fs.readFileSync(path.join(root, 'googlea6080f35eff25b09.html'), 'utf8');
+const googleVerificationFileValid = googleVerificationFile.trim() === 'google-site-verification: googlea6080f35eff25b09.html';
+const googleVerificationMetaValid = socialMetaValue(home, 'name', 'google-site-verification') === 'zPqkdtQAnCudNmKTeI7jyfAGJVuhfWmzO4_Mu-qHxdc';
+const tireSocialRelative = 'assets/images/tires/social/bridgestone-bst000169-e07af406.jpg';
+const tireSocialAbsolute = 'https://madmandd.github.io/lostproject/' + tireSocialRelative;
+const tireSocialFile = path.join(root, tireSocialRelative);
+const tireSocialPagePath = path.join(root, 'tires/bridgestone-235-55-r19-101v-tl-ecopia-ehl1-bst000169-e07af406/index.html');
+const tireSocialPage = fs.existsSync(tireSocialPagePath) ? fs.readFileSync(tireSocialPagePath, 'utf8') : '';
+const tireSocialFileValid = fs.existsSync(tireSocialFile) && fs.statSync(tireSocialFile).size >= 10_000 && fs.statSync(tireSocialFile).size <= 650_000;
+const tireSocialMetadataValid = tireSocialPage &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image') === tireSocialAbsolute &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image:secure_url') === tireSocialAbsolute &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image:type') === 'image/jpeg' &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image:width') === '1200' &&
+  socialMetaValue(tireSocialPage, 'property', 'og:image:height') === '630' &&
+  socialMetaValue(tireSocialPage, 'name', 'twitter:card') === 'summary_large_image' &&
+  socialMetaValue(tireSocialPage, 'name', 'twitter:image') === tireSocialAbsolute;
+const tireTechnicalReference = JSON.parse(fs.readFileSync(path.resolve('src/data/tire-technical-reference.json'), 'utf8'));
+const tireRatingTablesValid = tireTechnicalReference.loadIndexKg['0'] === 45 &&
+  tireTechnicalReference.loadIndexKg['60'] === 250 &&
+  tireTechnicalReference.loadIndexKg['101'] === 825 &&
+  tireTechnicalReference.loadIndexKg['126'] === 1700 &&
+  tireTechnicalReference.speedSymbolKmh['V'] === 240 &&
+  tireTechnicalReference.speedSymbolKmh['Y'] === 300;
+const tireTechnicalPageChecks = {
+  load: tireSocialPage.includes('825 kg/lốp'),
+  speed: tireSocialPage.includes('V · 240 km/h'),
+  radial: tireSocialPage.includes('Radial (bố tỏa tròn)'),
+  tubeless: tireSocialPage.includes('Tubeless'),
+  technologyTitle: tireSocialPage.includes('Công nghệ được công bố cho Bridgestone Ecopia H/L001'),
+  nanoProTech: tireSocialPage.includes('Nano Pro-Tech'),
+  liTable: tireTechnicalReference.loadIndexKg['101'] === 825,
+  siTable: tireTechnicalReference.speedSymbolKmh['V'] === 240,
+};
+const tireTechnicalPageValid = Object.values(tireTechnicalPageChecks).every(Boolean);
+const tireTechnicalGenerator = fs.readFileSync(path.resolve('scripts/build-tire-social-previews.py'), 'utf8');
+const tireSocialCardChecks = {
+  load: tireTechnicalGenerator.includes('TẢI ĐƠN'),
+  speed: tireTechnicalGenerator.includes('CẤP TỐC ĐỘ (SI)'),
+  technology: tireTechnicalGenerator.includes('CÔNG NGHỆ THEO HỒ SƠ NHÀ SẢN XUẤT'),
+  loadLookup: tireTechnicalGenerator.includes('capacity_for_load_index'),
+  speedLookup: tireTechnicalGenerator.includes('speed_for_symbol'),
+  highlightField: tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' && profile.tokens.includes('EHL1') && profile.cardHighlights?.length > 0),
+};
+const tireSocialCardTechnicalValid = Object.values(tireSocialCardChecks).every(Boolean);
+const auditedGalleryBlocks = [
+  'kumho-kuh2267913-c9fe82bc',
+  'michelin-mcl384716-eff085af',
+  'kumho-kuh2285693-9dee48ca',
+  'kumho-kuh2285693-0ef011d6',
+  'bridgestone-bst000010-9f22f853',
+  'bridgestone-bst000040-67a4d25c',
+];
+const tireSocialImageSafetyValid = auditedGalleryBlocks.every((id) => tireTechnicalGenerator.includes(id)) &&
+  tireTechnicalGenerator.includes('photo_used_in_card = create_card') &&
+  tireTechnicalGenerator.includes('draw_tire_placeholder');
+const tireDetailTemplateSource = fs.readFileSync(path.resolve('src/pages/tires/[slug].astro'), 'utf8');
+const tireTechnologyScopeValid = tireDetailTemplateSource.includes('profile.exactTireSizes.includes(normalizedTireSize)') &&
+  tireDetailTemplateSource.includes('profile.requiredIdentityStrings.every') &&
+  tireTechnicalGenerator.includes('tire_size not in profile["exactTireSizes"]') &&
+  tireTechnicalGenerator.includes('required_identity_strings and not all') &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('EHL1') && profile.exactTireSizes?.includes('235/55R19'));
+const technologyProfilesValid = tireTechnicalReference.profiles.length >= 53 &&
+  tireTechnicalReference.profiles.every(profile =>
+    profile.brandId && Array.isArray(profile.tokens) && profile.tokens.length > 0 &&
+    profile.title && profile.badge && profile.summary && profile.evidenceNote &&
+    Array.isArray(profile.points) && profile.points.length > 0 &&
+    Array.isArray(profile.sources) && profile.sources.length > 0 &&
+    profile.sources.every(source => source.label && /^https:\/\//.test(source.url)) &&
+    Array.isArray(profile.cardHighlights) && profile.cardHighlights.length > 0
+  ) &&
+  ['TURANZA T005A','TURANZA ER33','TURANZA ER30','DUELER H/T D840','DUELER H/T D689','CRUGEN HP71','ECSTA PS71','ECOWING ES31','ROAD VENTURE AT52','ROAD VENTURE AT51','GEOLANDAR A/T G015','GEOLANDAR A/T4','GEOLANDAR H/T4','ADVAN SPORT V107','ADVAN SPORT V105','ADVAN V61','ADVAN DB V553','BLUEARTH-GT AE51','BLUEARTH-ES ES32','BLUEARTH-XT AE61','ALL-TERRAIN T/A KO3','EFFICIENTGRIP SUV','ECOPIA EP30','PRIMACY 5','PRIMACY 3 ST','PILOT SPORT 5','PILOT SPORT 4S','PILOT SPORT 4 SUV','ENERGY XM 2+','MH15','AGILIS 3','LTX FORCE','LTX TRAIL','GEOLANDAR G018','GEOLANDAR G062','CRUGEN KL33','SOLUS KL21','GEOLANDAR CV G058','DUELER H/T 470'].every(token =>
+    tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
+  ) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('PRIMACY SUV+') && profile.requiredIdentityStrings?.includes('SUV+')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('PRIMACY SUV') && !profile.requiredIdentityStrings?.includes('SUV+') &&
+    profile.engineeringBreakdown?.some(item => item.title.includes('FlexMax 2.0')) &&
+    profile.testEvidence?.some(test => test.organization.includes('CATARC') && test.year === 2015)) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('E PRIMACY ST') && profile.requiredIdentityStrings?.includes('ST') &&
+    profile.engineeringBreakdown?.length >= 6 &&
+    profile.testEvidence?.some(test => test.organization.includes('ADAC') && test.year === 2023) &&
+    profile.testEvidence?.some(test => test.organization.includes('Applus IDIADA') && test.year === 2020) &&
+    profile.variantScope.includes('không định nghĩa') &&
+    profile.cardHighlights?.length >= 2) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('D400 RUNFLAT') && profile.requiredIdentityStrings?.includes('RUNFLAT'));
+const deepTireResearchProfiles = tireTechnicalReference.profiles.filter(profile =>
+  Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 2
+);
+const deepTireResearchValid = deepTireResearchProfiles.length >= 31 &&
+  deepTireResearchProfiles.every(profile =>
+    profile.designIntent && profile.segment &&
+    Array.isArray(profile.useProfile) && profile.useProfile.length > 0 &&
+    Array.isArray(profile.tradeoffsAndLimits) && profile.tradeoffsAndLimits.length > 0 &&
+    Array.isArray(profile.fitmentChecks) && profile.fitmentChecks.length > 0 &&
+    profile.variantScope &&
+    profile.engineeringBreakdown.every(item => item.system && item.title && item.mechanism && item.practicalMeaning) &&
+    profile.sources.length >= 3 &&
+    profile.sources.every(source => source.supports)
+  ) &&
+  ['DURAVIS R623','BLUEARTH-VAN RY55','ADVAN NEOVA AD09','PORTRAN KC53','MAJESTY 9 SOLUS TA91 EV'].every(token =>
+    tireTechnicalReference.profiles.some(profile => profile.tokens.includes(token))
+  ) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('TA91 EV') && profile.requiredIdentityStrings?.includes('EV')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('PRIMACY 3') && profile.requiredIdentityStrings?.includes('ZP')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('DURAVIS R623')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('TURANZA 6') && profile.tokens.includes('TURANZA T06')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
+    profile.tokens.includes('GEOLANDAR X-CV G057') &&
+    ['G057B','G057M'].every(token => profile.tokens.includes(token)) &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
+    profile.tokens.includes('ADVAN V61') &&
+    ['V61A','V61F'].every(token => profile.tokens.includes(token)) &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ECSTA HS51') && profile.tokens.includes('HS51')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'michelin' &&
+    profile.tokens.includes('PRIMACY SUV') && !profile.requiredIdentityStrings?.includes('SUV+') &&
+    Array.isArray(profile.engineeringBreakdown) && profile.engineeringBreakdown.length >= 4 &&
+    profile.cardHighlights?.length >= 2) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('TURANZA T005A') && profile.tokens.includes('T05A')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
+    profile.tokens.includes('ADVAN SPORT V107') && profile.tokens.includes('ADVAN V107')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('SOLUS TA51A') && profile.tokens.includes('TA51A') &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ROAD VENTURE MT71') && profile.tokens.includes('MT71') &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('PORTRAN KC55') && profile.tokens.includes('KC55') &&
+    profile.engineeringBreakdown?.length >= 3) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'marshal' &&
+    profile.tokens.includes('ROAD VENTURE AT51') && profile.tokens.includes('AT51') &&
+    profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'marshal' &&
+    profile.tokens.includes('ROAD VENTURE KL51') && profile.tokens.includes('KL51') &&
+    profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'marshal' &&
+    profile.tokens.includes('MU12') && profile.brandId !== 'kumho' &&
+    profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'yokohama' &&
+    profile.tokens.includes('DELIVERY STAR RY818') && profile.tokens.includes('RY818') &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('SOLUS HS63') && profile.tokens.includes('HS63') &&
+    profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('SOLUS TA31') && profile.tokens.includes('TA31') &&
+    profile.engineeringBreakdown?.length >= 3) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ROAD VENTURE RT') && profile.tokens.includes('RT51') &&
+    profile.engineeringBreakdown?.length >= 5) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ECSTA PA31') && profile.tokens.includes('PA31') &&
+    profile.engineeringBreakdown?.length >= 5 &&
+    profile.sources.some(source => source.url.includes('ecsta-pa31'))) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bfgoodrich' &&
+    profile.tokens.includes('ALL-TERRAIN T/A KO2') && profile.tokens.includes('KO2') &&
+    profile.engineeringBreakdown?.length >= 5 &&
+    profile.sources.some(source => source.url.includes('bfgoodrichtires.com'))) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ECSTA PA51') && profile.tokens.includes('PA51') &&
+    profile.engineeringBreakdown?.length >= 5 &&
+    profile.sources.some(source => source.url.includes('ecsta-pa51'))) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('DURAVIS R630') && profile.tokens.includes('R630') &&
+    profile.engineeringBreakdown?.length >= 3) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('DURAVIS R624') && profile.tokens.includes('R624') &&
+    profile.engineeringBreakdown?.length >= 4) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('ECOPIA EP150') && profile.engineeringBreakdown?.length >= 5 &&
+    profile.variantScope.includes('EP15')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'bridgestone' &&
+    profile.tokens.includes('TURANZA ER37') && profile.tokens.includes('ER37') &&
+    profile.engineeringBreakdown?.length >= 3 &&
+    profile.variantScope.includes('ER370')) &&
+  tireTechnicalReference.profiles.some(profile => profile.brandId === 'kumho' &&
+    profile.tokens.includes('ECSTA PA31') &&
+    profile.variantScope.includes('directional') &&
+    profile.tokens.includes('PA31')) &&
+  tireDetailTemplateSource.includes('ts-tech-engineering-grid') &&
+  tireDetailTemplateSource.includes('ts-tech-lists') &&
+  tireDetailTemplateSource.includes('ts-tech-scope') &&
+  tireDetailTemplateSource.includes('source.supports');
+
+const primacy5ResearchProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'michelin' && profile.tokens.includes('PRIMACY 5')
+);
+const primacy5ResearchValid = Boolean(
+  primacy5ResearchProfile &&
+  primacy5ResearchProfile.engineeringBreakdown?.length >= 5 &&
+  primacy5ResearchProfile.sources.length >= 4 &&
+  primacy5ResearchProfile.sources.every(source => source.supports) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('ADAC') && test.year === 2026 && test.dimension.includes('225/50 R17')
+  ) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('UTAC') && test.year === 2025 && test.dimension.includes('225/45 R17')
+  ) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('DEKRA') && test.year === 2024 && test.dimension.includes('205/55 R16')
+  ) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('TÜV Rheinland Thailand') && test.year === 2024 && test.dimension.includes('225/50 R17')
+  ) &&
+  primacy5ResearchProfile.testEvidence?.some(test =>
+    test.organization.includes('TÜV Rheinland Thailand') && test.year === 2025 && test.dimension.includes('265/60 R18')
+  )
+);
+
+const kumhoTa91StandardProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'kumho' &&
+  profile.tokens.includes('MAJESTY 9 SOLUS TA91') &&
+  profile.requiredIdentityStrings?.includes('TA91') &&
+  !profile.requiredIdentityStrings?.includes('EV')
+);
+const kumhoTa91EvIndex = tireTechnicalReference.profiles.findIndex(profile =>
+  profile.brandId === 'kumho' && profile.tokens.includes('TA91 EV')
+);
+const kumhoTa91StandardIndex = tireTechnicalReference.profiles.findIndex(profile =>
+  profile.brandId === 'kumho' && profile.tokens.includes('MAJESTY 9 SOLUS TA91')
+);
+const kumhoTa91ResearchValid = Boolean(
+  kumhoTa91StandardProfile &&
+  kumhoTa91StandardProfile.engineeringBreakdown?.length >= 5 &&
+  kumhoTa91StandardProfile.sources.length >= 4 &&
+  kumhoTa91StandardProfile.sources.every(source => source.supports) &&
+  kumhoTa91StandardProfile.variantScope.includes('không có hậu tố EV') &&
+  kumhoTa91StandardProfile.testEvidence?.some(test =>
+    test.organization.includes('Tire Rack') && test.year === 2020 && test.dimension.includes('225/50R17')
+  ) &&
+  kumhoTa91StandardProfile.testEvidence?.some(test =>
+    test.organization.includes('Tire Rack') && test.year === 2024 && test.dimension.includes('215/55R17')
+  ) &&
+  kumhoTa91EvIndex >= 0 &&
+  kumhoTa91StandardIndex > kumhoTa91EvIndex
+);
+
+const kumhoTa51StandardProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'kumho' &&
+  profile.tokens.includes('SOLUS TA51') &&
+  profile.requiredIdentityStrings?.includes('TA51') &&
+  !profile.tokens.includes('SOLUS TA51A')
+);
+const kumhoTa51StandardIndex = tireTechnicalReference.profiles.findIndex(profile =>
+  profile.brandId === 'kumho' && profile.tokens.includes('SOLUS TA51')
+);
+const kumhoTa51aIndex = tireTechnicalReference.profiles.findIndex(profile =>
+  profile.brandId === 'kumho' && profile.tokens.includes('SOLUS TA51A')
+);
+const kumhoTa51ResearchValid = Boolean(
+  kumhoTa51StandardProfile &&
+  kumhoTa51StandardProfile.engineeringBreakdown?.length >= 5 &&
+  kumhoTa51StandardProfile.sources.length >= 4 &&
+  kumhoTa51StandardProfile.sources.every(source => source.supports) &&
+  kumhoTa51StandardProfile.variantScope.includes('không có hậu tố a') &&
+  kumhoTa51StandardProfile.testEvidence?.some(test =>
+    test.organization.includes('AutoView') && test.year === 2021 &&
+    test.dimension.includes('Không công bố')
+  ) &&
+  kumhoTa51StandardProfile.testEvidence?.some(test =>
+    test.organization.includes('AutoView') && test.year === 2023 &&
+    test.dimension.includes('245/45R18')
+  ) &&
+  kumhoTa51StandardIndex >= 0 &&
+  kumhoTa51aIndex > kumhoTa51StandardIndex
+);
+
+const bridgestoneDueler684AProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('DUELER 684A') &&
+  profile.requiredIdentityStrings?.includes('684A')
+);
+const bridgestoneDueler684AResearchValid = Boolean(
+  bridgestoneDueler684AProfile &&
+  bridgestoneDueler684AProfile.engineeringBreakdown?.length >= 4 &&
+  bridgestoneDueler684AProfile.sources.length >= 4 &&
+  bridgestoneDueler684AProfile.sources.every(source => source.supports) &&
+  bridgestoneDueler684AProfile.variantScope.includes('684 II') &&
+  bridgestoneDueler684AProfile.evidenceNote.includes('không tách riêng cấu trúc')
+);
+
+const bridgestonePotenzaRe050aProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('RE050A') &&
+  profile.requiredIdentityStrings?.includes('050A') &&
+  profile.exactTireSizes?.includes('175/55R15')
+);
+const bridgestonePotenzaRe050aResearchValid = Boolean(
+  bridgestonePotenzaRe050aProfile &&
+  bridgestonePotenzaRe050aProfile.engineeringBreakdown?.length >= 5 &&
+  bridgestonePotenzaRe050aProfile.sources.length >= 4 &&
+  bridgestonePotenzaRe050aProfile.sources.every(source => source.supports) &&
+  bridgestonePotenzaRe050aProfile.variantScope.includes('RE050A RFT') &&
+  bridgestonePotenzaRe050aProfile.variantScope.includes('175/55R15') &&
+  bridgestonePotenzaRe050aProfile.evidenceNote.toLowerCase().includes('chưa tìm thấy thử nghiệm so sánh độc lập')
+);
+
+const bridgestoneB390Profile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('B390') &&
+  profile.requiredIdentityStrings?.includes('B390') &&
+  profile.exactTireSizes?.includes('205/65R15')
+);
+const bridgestoneB390ProfileValid = Boolean(
+  bridgestoneB390Profile &&
+  bridgestoneB390Profile.sources.length >= 4 &&
+  bridgestoneB390Profile.sources.every(source => source.supports) &&
+  bridgestoneB390Profile.variantScope.includes('205/65R15') &&
+  bridgestoneB390Profile.evidenceNote.includes('không được nâng thành deep engineering dossier')
+);
+
+const bridgestoneTechnoTecProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('TECHNO') &&
+  profile.requiredIdentityStrings?.includes('TEC')
+);
+const bridgestoneTechnoTecResearchValid = Boolean(
+  bridgestoneTechnoTecProfile &&
+  bridgestoneTechnoTecProfile.exactTireSizes?.includes('155/65R13') &&
+  bridgestoneTechnoTecProfile.exactTireSizes?.includes('165/65R13') &&
+  bridgestoneTechnoTecProfile.engineeringBreakdown?.length >= 4 &&
+  bridgestoneTechnoTecProfile.sources.length >= 4 &&
+  bridgestoneTechnoTecProfile.sources.every(source => source.supports) &&
+  bridgestoneTechnoTecProfile.variantScope.includes('Techno Sports') &&
+  bridgestoneTechnoTecProfile.evidenceNote.includes('không được dùng làm thông số hiệu năng của SKU')
+);
+
+const bridgestoneEcopiaEp15Profile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('EP15') &&
+  profile.requiredIdentityStrings?.includes('EP15')
+);
+const bridgestoneEcopiaEp150Profile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('EP150')
+);
+const bridgestoneEcopiaEp15ResearchValid = Boolean(
+  bridgestoneEcopiaEp15Profile &&
+  bridgestoneEcopiaEp15Profile.exactTireSizes?.includes('185/60R15') &&
+  bridgestoneEcopiaEp15Profile.exactTireSizes?.includes('205/65R16') &&
+  bridgestoneEcopiaEp15Profile.sources.length >= 3 &&
+  bridgestoneEcopiaEp15Profile.sources.every(source => source.supports) &&
+  !bridgestoneEcopiaEp15Profile.engineeringBreakdown?.length &&
+  bridgestoneEcopiaEp15Profile.variantScope.includes('Không gộp hoặc chuyển công nghệ từ EP150') &&
+  bridgestoneEcopiaEp150Profile &&
+  bridgestoneEcopiaEp15Profile.tokens.includes('EP15') &&
+  !bridgestoneEcopiaEp15Profile.tokens.includes('EP150')
+);
+
+const tireTestEvidenceProfiles = tireTechnicalReference.profiles.filter(profile =>
+  Array.isArray(profile.testEvidence) && profile.testEvidence.length > 0
+);
+const tireTestEvidenceValid = tireTestEvidenceProfiles.length >= 3 &&
+  tireTestEvidenceProfiles.every(profile =>
+    profile.testEvidence.every(test =>
+      test.evidenceType && test.organization && test.dimension &&
+      Array.isArray(test.findings) && test.findings.length > 0 &&
+      test.limitations && test.sourceLabel && /^https:\/\//.test(test.sourceUrl) &&
+      profile.sources.some(source => source.url === test.sourceUrl)
+    )
+  ) &&
+  tireTestEvidenceProfiles.some(profile => profile.tokens.includes('ECSTA HS51') &&
+    profile.testEvidence.some(test => test.organization.includes('ADAC'))) &&
+  tireTestEvidenceProfiles.some(profile => profile.tokens.includes('PRIMACY SUV') &&
+    profile.testEvidence.some(test => test.organization.includes('CATARC'))) &&
+  tireTestEvidenceProfiles.some(profile => profile.tokens.includes('TURANZA 6') &&
+    profile.testEvidence.some(test => test.organization.includes('Bridgestone'))) &&
+  tireDetailTemplateSource.includes('ts-tech-tests-grid') &&
+  tireDetailTemplateSource.includes('test.limitations') &&
+  tireDetailTemplateSource.includes('test.sourceUrl');
+const tireProductGeometryValid =
+  tireDetailTemplateSource.includes('product.width * product.aspect_ratio / 100') &&
+  tireDetailTemplateSource.includes('product.rim_diameter_in * 25.4') &&
+  tireDetailTemplateSource.includes('nominalRimDiameterMm + 2 * nominalSidewallHeightMm') &&
+  tireDetailTemplateSource.includes('ts-size-interpretation-grid') &&
+  tireDetailTemplateSource.includes('ts-service-interpretation') &&
+  Number(((235 * 55 / 100) * 2 + 19 * 25.4).toFixed(1)) === 741.1;
+const tireProductJsonLdMatch = tireSocialPage.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
+const tireProductJsonLd = tireProductJsonLdMatch ? JSON.parse(tireProductJsonLdMatch[1]) : null;
+const tireJsonLdProperties = new Map((tireProductJsonLd?.additionalProperty || []).map(property => [property.name, property.value]));
+const tireStructuredDataValid = tireProductJsonLd?.['@type'] === 'Product' &&
+  tireJsonLdProperties.get('Kích thước lốp') === '235/55 R19' &&
+  tireJsonLdProperties.get('Bề rộng danh nghĩa') === '235 mm' &&
+  tireJsonLdProperties.get('Tỷ lệ chiều cao hông') === '55%' &&
+  tireJsonLdProperties.get('Chỉ số tải (LI)') === 101 &&
+  tireJsonLdProperties.get('Tải tham chiếu theo LI') === '825 kg/lốp' &&
+  tireJsonLdProperties.get('Ký hiệu tốc độ (SI)') === 'V' &&
+  tireJsonLdProperties.get('Cấp tốc độ theo SI') === 'V · 240 km/h' &&
+  tireJsonLdProperties.get('Đường kính vành') === '19 inch' &&
+  tireJsonLdProperties.get('Tubeless') === 'Có' &&
+  tireJsonLdProperties.get('Mã SKU') === 'BST000169';
 const cssDir=path.join(root,'_astro');
 const cssFiles=fs.existsSync(cssDir)?fs.readdirSync(cssDir).filter(n=>n.endsWith('.css')):[];
 const css=cssFiles.map(n=>fs.readFileSync(path.join(cssDir,n),'utf8')).join('\n');
@@ -270,11 +674,31 @@ const tireProductDirs=fs.readdirSync(path.join(root,'tires'),{withFileTypes:true
 const tireSampleDetail=fs.readFileSync(path.join(root,'tires/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html'),'utf8');
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 const sitemapCount=(sitemap.match(/<loc>/g)??[]).length;
-const canonicalMissing=htmlFiles.filter(file=>file.endsWith('404.html')?false:!(/rel="canonical"/.test(fs.readFileSync(file,'utf8'))));
+const canonicalMissing=htmlFiles.filter(file=>(file.endsWith('404.html')||file.endsWith('googlea6080f35eff25b09.html'))?false:!(/rel="canonical"/.test(fs.readFileSync(file,'utf8'))));
 const articleDirs=fs.readdirSync(path.join(root,'bai-viet'),{withFileTypes:true}).filter(x=>x.isDirectory()).length;
 const sourceArticleFiles=fs.readdirSync(path.resolve('src/content/articles'),{withFileTypes:true}).filter(x=>x.isFile()&&x.name.endsWith('.md'));
 const publishedSourceCount=sourceArticleFiles.filter(file=>/^status: *published *$/m.test(fs.readFileSync(path.resolve('src/content/articles',file.name),'utf8'))).length;
 const checks=[
+ ['Google Search Console homepage meta verification tag is present',googleVerificationMetaValid],
+ ['Google Search Console HTML verification file is preserved unchanged',googleVerificationFileValid],
+ ['BST000169 has a dedicated accessible 1200x630 product social JPEG',tireSocialFileValid&&tireSocialMetadataValid],
+ ['BST000169 publishes verified 101 = 825 kg / V = 240 km/h, radial/Tubeless and qualified Ecopia family technology',tireTechnicalPageValid&&tireSocialCardTechnicalValid],
+ ['LI 0–126 and standard SI reference mappings include the expected boundary and 101/V values',tireRatingTablesValid],
+ ['manufacturer technology claims are restricted to the exact size supported by the source evidence',tireTechnologyScopeValid],
+ ['manufacturer technology library contains 20+ sourced model profiles and expected high-volume models',technologyProfilesValid],
+ ['deep model research includes engineering mechanisms, practical meaning, limitations, fitment checks and variant gates',deepTireResearchValid],
+ ['Michelin Primacy 5 has five engineering mechanisms and separately scoped ADAC, UTAC, DEKRA and TÜV test evidence',primacy5ResearchValid],
+ ['Kumho Majesty 9 Solus TA91 standard has its own dossier and remains separate from TA91 EV',kumhoTa91ResearchValid],
+ ['Kumho Solus TA51 standard has its own dossier and remains separate from TA51a',kumhoTa51ResearchValid],
+ ['Bridgestone Dueler H/T 684A has a code-scoped dossier with model-family limits',bridgestoneDueler684AResearchValid],
+ ['Bridgestone Potenza RE050A matches only the verified 175/55R15 77V standard TL SKU, not RFT',bridgestonePotenzaRe050aResearchValid],
+ ['Bridgestone B-Series B390 is mapped only to the verified 205/65R15 SKU and remains an evidence-limited model profile',bridgestoneB390ProfileValid],
+ ['Bridgestone Techno TEC has exact 155/65R13 and 165/65R13 scope, documented mechanisms and no unsupported test values',bridgestoneTechnoTecResearchValid],
+ ['Bridgestone Ecopia EP15 remains an identity-only, size-gated profile separate from EP150',bridgestoneEcopiaEp15ResearchValid],
+ ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
+ ['model dossiers separate third-party tests from manufacturer benchmarks with exact test size and limitations',tireTestEvidenceValid],
+ ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
+ ['audited cross-model and brand-ambiguous product galleries use safe fallback illustrations',tireSocialImageSafetyValid],
  ['brand name',/LostProject/i.test(home)],
  ['hero headline',/Làm tới nơi tới chốn/i.test(home)],
  ['reduced motion support',/prefers-reduced-motion/.test(css)],
@@ -288,7 +712,7 @@ const checks=[
  ['every published article has one local three-photo collage with alt text and caption',publishedArticles.every(article=>article.inlineImageCount===1&&article.bodyImage&&article.bodyAlt&&article.hasFigureCaption)],
  ['Knowledge archive and category archives include pagination controls',htmlFiles.filter(file=>file==='knowledge/index.html'||/^knowledge\/(?:tires|maintenance|autocare|projects)\/index\.html$/.test(file)).every(file=>fs.readFileSync(file,'utf8').includes('knowledge-pagination'))],
  ['robots points to sitemap',robots.includes('/lostproject/sitemap.xml')],
- ['sitemap generated routes',sitemapCount===htmlFiles.length-1],
+ ['sitemap generated routes exclude the 404 page and Google ownership verification file',sitemapCount===htmlFiles.length-2],
  ['404 excluded from sitemap',!sitemap.includes('/404.html')],
  ['all indexable pages have canonical',canonicalMissing.length===0],
  ['tire catalog has size-type and stock filters plus side-by-side comparison controls',tireCatalogUiChecks.every(([,passed])=>passed)],
@@ -306,5 +730,16 @@ const checks=[
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
 const failed=checks.filter(([,passed])=>!passed);
-if(failed.length){console.error('Build checks failed:',failed.map(([name])=>name));if(canonicalMissing.length)console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));console.error('Sitemap URLs:',sitemapCount);process.exit(1);}
+if(failed.length){
+  console.error('Build checks failed:',failed.map(([name])=>name));
+  if(!tireTechnicalPageValid) console.error('BST000169 technical page subchecks:', tireTechnicalPageChecks);
+  if(!tireSocialCardTechnicalValid) console.error('Tire social card technical subchecks:', tireSocialCardChecks);
+  if(!tireTechnologyScopeValid) console.error('Technology scope subchecks: inspect exact-size gate and source profile.');
+  if(!tireTechnologyScopeValid) console.error('Technology profile count:', tireTechnicalReference.profiles.length);
+  if(!tireStructuredDataValid) console.error('BST000169 Product JSON-LD properties:', Object.fromEntries(tireJsonLdProperties));
+  if(!technologyProfilesValid) console.error('Manufacturer technology profile library failed structure/source/token validation.');
+  if(canonicalMissing.length) console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));
+  console.error('Sitemap URLs:',sitemapCount);
+  process.exit(1);
+}
 console.log(`Build verification passed: ${required.length} required files, ${publishedSourceCount} published articles with unique photographic collages and social previews, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs, ${checks.length} checks and zero broken internal links.`);

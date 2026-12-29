@@ -83,6 +83,9 @@ jobs:
       - name: Generate editorial collages and social thumbnails
         run: python lostproject-site/scripts/build-knowledge-photo-collages.py
 
+      - name: Generate product-specific tire Open Graph cards
+        run: python lostproject-site/scripts/build-tire-social-previews.py
+
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:

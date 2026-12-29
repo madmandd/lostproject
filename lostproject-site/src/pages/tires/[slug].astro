@@ -12,6 +12,7 @@ import {
   type TireProduct,
 } from '../../data/tire-library';
 import { getOtotaPriceMatch, type OtotaPriceMatch } from '../../data/otota-price-lookup';
+import technicalReference from '../../data/tire-technical-reference.json';
 
 export async function getStaticPaths() {
   const library = await getTireLibrary();
@@ -81,9 +82,124 @@ const loadIndex = [product.load_index, product.secondary_load_index]
 const loadSpeed = loadIndex.length
   ? loadIndex.join('/') + (product.speed_symbol || '')
   : product.speed_symbol || 'Chưa phân tích';
+const loadIndexTable = technicalReference.loadIndexKg as Record<string, number>;
+const speedSymbolTable = technicalReference.speedSymbolKmh as Record<string, number>;
+const loadCapacityFor = (value: number | string | null | undefined): number | null => {
+  const key = String(value ?? '').trim();
+  return key ? (loadIndexTable[key] ?? null) : null;
+};
+const primaryLoadCapacityKg = loadCapacityFor(product.load_index);
+const secondaryLoadCapacityKg = loadCapacityFor(product.secondary_load_index);
+const loadCapacityLabel = primaryLoadCapacityKg && secondaryLoadCapacityKg
+  ? 'Đơn ' + primaryLoadCapacityKg + ' kg / kép ' + secondaryLoadCapacityKg + ' kg mỗi lốp'
+  : primaryLoadCapacityKg
+    ? primaryLoadCapacityKg + ' kg/lốp'
+    : 'Chưa quy đổi được từ LI';
+const normalizedSpeedSymbol = String(product.speed_symbol || '').trim().toUpperCase();
+const speedKmh = speedSymbolTable[normalizedSpeedSymbol] ?? null;
+const speedLabel = speedKmh
+  ? normalizedSpeedSymbol + ' · ' + speedKmh + ' km/h'
+  : normalizedSpeedSymbol === '(Y)'
+    ? '(Y) · trên 300 km/h'
+    : normalizedSpeedSymbol === '(W)'
+      ? '(W) · trên 270 km/h'
+      : ['Z', 'ZR'].includes(normalizedSpeedSymbol)
+        ? normalizedSpeedSymbol + ' · trên 240 km/h; cần ký hiệu SI bổ sung để xác định cấp cụ thể'
+        : 'Chưa quy đổi được từ SI';
+const nominalSidewallHeightMm = product.width && product.aspect_ratio
+  ? Number((product.width * product.aspect_ratio / 100).toFixed(1))
+  : null;
+const nominalRimDiameterMm = product.rim_diameter_in
+  ? Number((product.rim_diameter_in * 25.4).toFixed(1))
+  : null;
+const nominalOverallDiameterMm = nominalSidewallHeightMm !== null && nominalRimDiameterMm !== null
+  ? Number((nominalRimDiameterMm + 2 * nominalSidewallHeightMm).toFixed(1))
+  : null;
+const rawConstruction = String(product.construction || '').trim();
+const constructionLabel = /bias|diagonal/i.test(rawConstruction)
+  ? 'Bias (bố chéo)'
+  : /radial|^r$/i.test(rawConstruction) || /R\d{2}/i.test(String(product.tire_size || ''))
+    ? 'Radial (bố tỏa tròn)'
+    : rawConstruction || 'Chưa xác định';
+const productIdentity = [product.name, product.sku, product.id].filter(Boolean).join(' ').toUpperCase();
+const normalizedModelIdentity = productIdentity.replace(/[^A-Z0-9]+/g, ' ').trim();
+const normalizedTireSize = String(product.tire_size || '').replace(/\s+/g, '').toUpperCase();
+const matchesModelToken = (identity: string, token: string) => {
+  const normalizedToken = token.toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim();
+  return (' ' + identity + ' ').includes(' ' + normalizedToken + ' ');
+};
+const technologyProfile = technicalReference.profiles.find((profile) =>
+  profile.brandId === product.brand_id &&
+  profile.tokens.some((token) => matchesModelToken(normalizedModelIdentity, token)) &&
+  (!profile.requiredIdentityStrings?.length || profile.requiredIdentityStrings.every((required) => productIdentity.includes(required.toUpperCase()))) &&
+  (!profile.exactTireSizes?.length || profile.exactTireSizes.includes(normalizedTireSize))
+);
+type TireTechnologyDetails = {
+  segment?: string;
+  designIntent?: string;
+  engineeringBreakdown?: Array<{
+    system: string;
+    title: string;
+    mechanism: string;
+    practicalMeaning?: string;
+  }>;
+  useProfile?: string[];
+  tradeoffsAndLimits?: string[];
+  fitmentChecks?: string[];
+  variantScope?: string;
+  sources?: Array<{ label: string; url: string; supports?: string }>;
+  testEvidence?: Array<{
+    evidenceType: string;
+    organization: string;
+    year?: string | number;
+    dimension?: string;
+    vehicle?: string;
+    setup?: string;
+    findings: string[];
+    limitations: string;
+    sourceLabel: string;
+    sourceUrl: string;
+  }>;
+};
+const technologyDetails = technologyProfile as unknown as TireTechnologyDetails | undefined;
+const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as Record<string, { tubeless?: boolean }>;
+const verifiedSkuFacts = verifiedSkuFactsBySku[String(product.sku || '').toUpperCase()] ?? {};
+const tubelessConfirmed = product.tubeless === true || (product.tubeless == null && verifiedSkuFacts.tubeless === true);
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
-const description = product.name + ' – thông số ' + (product.tire_size || 'chưa xác định') +
-  ', bộ ảnh tham chiếu riêng và dữ liệu giá từ nguồn cung cấp khi có đối chiếu sản phẩm chính xác.';
+const productSocialImage = base + 'assets/images/tires/social/' + product.id + '.jpg';
+const specSummary = [
+  product.tire_size ? 'Kích thước ' + product.tire_size : '',
+  loadSpeed !== 'Chưa phân tích' ? 'Chỉ số tải/tốc độ ' + loadSpeed : '',
+  primaryLoadCapacityKg ? 'Tải tối đa ' + loadCapacityLabel : '',
+  speedLabel !== 'Chưa quy đổi được từ SI' ? 'Cấp tốc độ ' + speedLabel : '',
+  constructionLabel !== 'Chưa xác định' ? constructionLabel : '',
+  tubelessConfirmed ? 'Tubeless' : '',
+  product.xl === true ? 'XL / Extra Load' : '',
+  product.run_flat === true ? 'Run-flat' : '',
+  technologyProfile?.badge || '',
+  product.sku ? 'SKU ' + product.sku : '',
+].filter(Boolean).join(' · ');
+const matchedPriceText = priceMatch?.priceVnd ? 'Giá nguồn ' + formatPrice(priceMatch.priceVnd) + '.' : '';
+const description = product.name + '. ' + specSummary + '. Chỉ số tải/tốc độ là giới hạn theo điều kiện tiêu chuẩn; cần đối chiếu áp suất và thông số OEM trước khi lắp.';
+const socialDescription = [product.name, specSummary, matchedPriceText, 'Ảnh tham chiếu · LOSTPROJECT'].filter(Boolean).join(' · ');
+const additionalProperties = [
+  { '@type': 'PropertyValue', name: 'Kích thước lốp', value: product.tire_size || undefined },
+  { '@type': 'PropertyValue', name: 'Bề rộng danh nghĩa', value: product.width ? product.width + ' mm' : undefined },
+  { '@type': 'PropertyValue', name: 'Tỷ lệ chiều cao hông', value: product.aspect_ratio ? product.aspect_ratio + '%' : undefined },
+  { '@type': 'PropertyValue', name: 'Kết cấu lốp', value: constructionLabel !== 'Chưa xác định' ? constructionLabel : undefined },
+  { '@type': 'PropertyValue', name: 'Đường kính vành', value: product.rim_diameter_in ? product.rim_diameter_in + ' inch' : undefined },
+  { '@type': 'PropertyValue', name: 'Chỉ số tải (LI)', value: product.load_index ?? undefined },
+  { '@type': 'PropertyValue', name: 'Chỉ số tải kép (LI)', value: product.secondary_load_index ?? undefined },
+  { '@type': 'PropertyValue', name: 'Tải tham chiếu theo LI', value: primaryLoadCapacityKg ? loadCapacityLabel : undefined },
+  { '@type': 'PropertyValue', name: 'Ký hiệu tốc độ (SI)', value: normalizedSpeedSymbol || undefined },
+  { '@type': 'PropertyValue', name: 'Cấp tốc độ theo SI', value: speedLabel !== 'Chưa quy đổi được từ SI' ? speedLabel : undefined },
+  { '@type': 'PropertyValue', name: 'XL / Extra Load', value: product.xl === true ? 'Có' : product.xl === false ? 'Không' : undefined },
+  { '@type': 'PropertyValue', name: 'Run-flat', value: product.run_flat === true ? 'Có' : product.run_flat === false ? 'Không' : undefined },
+  { '@type': 'PropertyValue', name: 'Tubeless', value: tubelessConfirmed ? 'Có' : product.tubeless === false ? 'Không' : undefined },
+  { '@type': 'PropertyValue', name: 'Ply Rating', value: product.ply_rating ?? undefined },
+  { '@type': 'PropertyValue', name: 'Mã SKU', value: product.sku || undefined },
+  { '@type': 'PropertyValue', name: 'Công nghệ dòng sản phẩm', value: technologyProfile?.summary },
+].filter((property) => property.value !== undefined && property.value !== null && property.value !== '');
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Product',
@@ -93,21 +209,20 @@ const jsonLd = {
   image: images.map((image) => getTireImageUrl(assetBaseUrl, image)),
   description,
   category: 'Automotive Tires',
-  additionalProperty: [
-    { '@type': 'PropertyValue', name: 'Kích thước', value: product.tire_size || 'Chưa xác định' },
-    { '@type': 'PropertyValue', name: 'Chỉ số tải / tốc độ', value: loadSpeed },
-    { '@type': 'PropertyValue', name: 'Đường kính mâm', value: product.rim_diameter_in ? 'R' + product.rim_diameter_in : 'Chưa xác định' },
-  ],
+  additionalProperty: additionalProperties,
 };
 ---
 <SiteLayout
   title={product.name + ' | Thông số và bộ ảnh lốp | LOSTPROJECT'}
   description={description}
   canonical={canonical}
-  image={primaryImageUrl || 'assets/images/tires/tires-stack.webp'}
-  imageAlt={product.name + ' – ảnh lốp tham chiếu'}
-  socialTitle={product.name + ' | LOSTPROJECT'}
-  socialDescription={priceMatch?.priceVnd ? "Bộ ảnh và thông số tham chiếu; có giá nguồn cung cấp được ghép theo định danh sản phẩm." : "Bộ ảnh và thông số tham chiếu; kiểm tra nguồn giá nếu có đối chiếu chính xác."}
+  image={productSocialImage}
+  imageAlt={product.name + ' – ảnh lốp tham chiếu và bảng thông số sản phẩm'}
+  imageWidth={1200}
+  imageHeight={630}
+  imageType="image/jpeg"
+  socialTitle={product.name + ' | ' + (product.tire_size || 'Lốp xe') + ' | LOSTPROJECT'}
+  socialDescription={socialDescription}
 >
   <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id}>
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
@@ -198,17 +313,146 @@ const jsonLd = {
       <div class="ts-spec-grid">
         <article><span>KÍCH THƯỚC</span><strong>{product.tire_size || 'Chưa xác định'}</strong></article>
         <article><span>CHỈ SỐ TẢI / TỐC ĐỘ</span><strong>{loadSpeed}</strong></article>
+        <article><span>TẢI TỐI ĐA THEO LI</span><strong>{loadCapacityLabel}</strong></article>
+        <article><span>CẤP TỐC ĐỘ THEO SI</span><strong>{speedLabel}</strong></article>
+        <article><span>KẾT CẤU BỐ</span><strong>{constructionLabel}</strong></article>
         <article><span>BỀ RỘNG</span><strong>{product.width ? product.width + ' mm' : 'Chưa xác định'}</strong></article>
         <article><span>TỶ LỆ HÔNG</span><strong>{product.aspect_ratio ? product.aspect_ratio + '%' : 'Chưa xác định'}</strong></article>
         <article><span>KẾT CẤU</span><strong>{product.construction || 'Chưa xác định'}</strong></article>
         <article><span>ĐƯỜNG KÍNH MÂM</span><strong>{product.rim_diameter_in ? 'R' + product.rim_diameter_in : 'Chưa xác định'}</strong></article>
         <article><span>XL / EXTRA LOAD</span><strong>{product.xl === true ? 'Có ghi nhận' : product.xl === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
         <article><span>RUN-FLAT</span><strong>{product.run_flat === true ? 'Có ghi nhận' : product.run_flat === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
-        <article><span>TUBELESS</span><strong>{product.tubeless === true ? 'Có ghi nhận' : product.tubeless === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
+        <article><span>TUBELESS</span><strong>{tubelessConfirmed ? 'Có xác nhận' : product.tubeless === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
         <article><span>PLY RATING</span><strong>{product.ply_rating || 'Chưa xác định'}</strong></article>
         <article><span>SKU</span><strong>{product.sku || 'Chưa có mã SKU'}</strong></article>
         <article><span>SỐ ẢNH</span><strong>{images.length} ảnh WebP</strong></article>
       </div>
+      {nominalOverallDiameterMm !== null && (
+        <section class="ts-size-interpretation" aria-labelledby="ts-size-interpretation-title">
+          <header>
+            <p class="eyebrow">SIZE CODE / NOMINAL GEOMETRY</p>
+            <h3 id="ts-size-interpretation-title">Giải mã kích thước của chính sản phẩm này</h3>
+            <p>Các số dưới đây được tính từ kích thước danh nghĩa trong catalog; đây không phải bán kính lăn khi có tải hoặc phép đo thực tế của lốp.</p>
+          </header>
+          <div class="ts-size-interpretation-grid">
+            <article><span>CHIỀU CAO HÔNG DANH NGHĨA</span><strong>{nominalSidewallHeightMm} mm</strong><small>{product.width} × {product.aspect_ratio}%</small></article>
+            <article><span>ĐƯỜNG KÍNH MÂM DANH NGHĨA</span><strong>{nominalRimDiameterMm} mm</strong><small>{product.rim_diameter_in} inch × 25,4</small></article>
+            <article><span>ĐƯỜNG KÍNH NGOÀI LÝ THUYẾT</span><strong>{nominalOverallDiameterMm} mm</strong><small>Mâm + 2 × chiều cao hông</small></article>
+          </div>
+          <p class="ts-size-interpretation-note">Công thức: chiều cao hông ≈ bề rộng × tỷ lệ hông; đường kính ngoài lý thuyết ≈ đường kính mâm + hai lần chiều cao hông. Kích thước thực đo có thể khác do thiết kế hãng, chiều rộng mâm đo chuẩn, áp suất, tải, gai và dung sai sản xuất. Không dùng phép tính này để thay thế kiểm tra khoảng hở hoặc phê duyệt fitment.</p>
+        </section>
+      )}
+      <div class="ts-service-interpretation">
+        <article>
+          <span>LOAD INDEX / LI</span>
+          <strong>{product.load_index ?? 'Chưa xác định'}{primaryLoadCapacityKg ? ' · ' + primaryLoadCapacityKg + ' kg/lốp' : ''}</strong>
+          <p>{secondaryLoadCapacityKg ? 'Bản ghi có hai chỉ số tải: tải đơn ' + primaryLoadCapacityKg + ' kg/lốp và tải kép ' + secondaryLoadCapacityKg + ' kg/lốp trong điều kiện quy định.' : primaryLoadCapacityKg ? 'Mức tải tham chiếu tối đa của một lốp ở điều kiện áp suất/tốc độ quy định; không phải tải cho phép của cả trục hoặc tải trọng xe.' : 'Chưa đủ dữ liệu để quy đổi LI thành tải tham chiếu.'}</p>
+        </article>
+        <article>
+          <span>SPEED SYMBOL / SI</span>
+          <strong>{normalizedSpeedSymbol || 'Chưa xác định'}{speedKmh ? ' · ' + speedKmh + ' km/h' : ''}</strong>
+          <p>{speedKmh ? 'Đây là cấp tốc độ kiểm nghiệm/định danh của lốp trong điều kiện quy định, không phải tốc độ lái xe được khuyến nghị. Tải cho phép có thể bị giới hạn theo tốc độ.' : 'Cần tra bảng tốc độ riêng của hãng đối với ký hiệu đặc biệt hoặc ký hiệu chưa được phân tích.'}</p>
+        </article>
+      </div>
+      <p class="ts-rating-note">Chỉ số tải LI là mức tải tham chiếu tối đa của một lốp ở áp suất quy định; nếu có hai chỉ số tải, giá trị thứ nhất là tải đơn và giá trị thứ hai là tải kép. Ký hiệu tốc độ SI biểu thị cấp tốc độ mà lốp chịu được mức tải tương ứng theo điều kiện của nhà sản xuất. Ở tốc độ cao, tải cho phép có thể phải giảm theo bảng quy định riêng của hãng; không hiểu LI và SI là cam kết đồng thời về tải tối đa ở mọi tốc độ, và SI không phải tốc độ lái xe khuyến nghị. Luôn đối chiếu nhãn áp suất, tài liệu xe và thông số OEM.</p>
+
+      <section class="ts-technology-profile" aria-labelledby="ts-technology-title">
+        <p class="eyebrow">TIRE TECHNOLOGY / SOURCE-VERIFIED</p>
+        <h3 id="ts-technology-title">{technologyProfile?.title || 'Công nghệ riêng của model chưa có tài liệu xác nhận'}</h3>
+        <p>{technologyProfile?.summary || 'LOSTPROJECT chưa có nguồn kỹ thuật từ nhà sản xuất để xác nhận công nghệ hợp chất cao su, cấu trúc lớp bố/đai hoặc thiết kế gai riêng cho model này. Không suy diễn công nghệ từ tên thương hiệu.'}</p>
+        {technologyProfile && <ul>{technologyProfile.points.map((point) => <li>{point}</li>)}</ul>}
+        {technologyDetails?.designIntent && (
+          <div class="ts-tech-intro">
+            <div>
+              <span>DESIGN INTENT</span>
+              <strong>Định hướng thiết kế</strong>
+            </div>
+            <p>{technologyDetails.designIntent}</p>
+            {technologyDetails.segment && <small>{technologyDetails.segment}</small>}
+          </div>
+        )}
+        {technologyDetails?.engineeringBreakdown?.length && (
+          <div class="ts-tech-engineering">
+            <header>
+              <span>ENGINEERING / MECHANISM</span>
+              <h4>Phân tích cơ chế kỹ thuật</h4>
+              <p>Diễn giải theo tài liệu của nhà sản xuất; phần “ý nghĩa thực tế” là cách đọc kỹ thuật, không phải kết quả thử nghiệm độc lập.</p>
+            </header>
+            <div class="ts-tech-engineering-grid">
+              {technologyDetails.engineeringBreakdown.map((item, index) => (
+                <article class="ts-tech-engineering-item">
+                  <span class="ts-tech-index">{String(index + 1).padStart(2, '0')} / {item.system}</span>
+                  <h5>{item.title}</h5>
+                  <p>{item.mechanism}</p>
+                  {item.practicalMeaning && <p class="ts-tech-implication"><strong>Ý nghĩa khi sử dụng:</strong> {item.practicalMeaning}</p>}
+                </article>
+              ))}
+            </div>
+          </div>
+        )}
+        {technologyDetails?.testEvidence?.length && (
+          <section class="ts-tech-tests">
+            <header>
+              <span>TEST EVIDENCE / REAL-WORLD VALIDATION</span>
+              <h4>Kết quả kiểm nghiệm và giới hạn áp dụng</h4>
+              <p>Tách riêng thử nghiệm bên thứ ba, thử nghiệm do nhà sản xuất công bố và mô tả công nghệ của hãng.</p>
+            </header>
+            <div class="ts-tech-tests-grid">
+              {technologyDetails.testEvidence.map((test) => (
+                <article class="ts-tech-test-card">
+                  <span>{test.evidenceType}</span>
+                  <h5>{test.organization}{test.year ? ' · ' + test.year : ''}</h5>
+                  {(test.dimension || test.vehicle) && <p class="ts-tech-test-context">{[test.dimension, test.vehicle].filter(Boolean).join(' · ')}</p>}
+                  {test.setup && <p>{test.setup}</p>}
+                  <ul>{test.findings.map((finding) => <li>{finding}</li>)}</ul>
+                  <p class="ts-tech-test-limits"><strong>Giới hạn:</strong> {test.limitations}</p>
+                  <a href={test.sourceUrl} target="_blank" rel="noopener noreferrer">{test.sourceLabel} ↗</a>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
+        {(technologyDetails?.useProfile?.length || technologyDetails?.tradeoffsAndLimits?.length || technologyDetails?.fitmentChecks?.length) && (
+          <div class="ts-tech-lists">
+            {technologyDetails?.useProfile?.length && (
+              <section>
+                <h4>Ứng dụng phù hợp theo định hướng thiết kế</h4>
+                <ul>{technologyDetails.useProfile.map((item) => <li>{item}</li>)}</ul>
+              </section>
+            )}
+            {technologyDetails?.tradeoffsAndLimits?.length && (
+              <section>
+                <h4>Đánh đổi và giới hạn cần hiểu đúng</h4>
+                <ul>{technologyDetails.tradeoffsAndLimits.map((item) => <li>{item}</li>)}</ul>
+              </section>
+            )}
+            {technologyDetails?.fitmentChecks?.length && (
+              <section>
+                <h4>Điểm cần kiểm tra trước khi chọn/lắp</h4>
+                <ul>{technologyDetails.fitmentChecks.map((item) => <li>{item}</li>)}</ul>
+              </section>
+            )}
+          </div>
+        )}
+        {technologyDetails?.variantScope && (
+          <p class="ts-tech-scope"><strong>Phạm vi khớp biến thể:</strong> {technologyDetails.variantScope}</p>
+        )}
+        <p class="ts-technology-evidence">{technologyProfile?.evidenceNote || 'Hồ sơ sẽ được bổ sung khi có catalogue hoặc tài liệu kỹ thuật chính thức đúng model/mã gai.'}</p>
+        {technologyProfile && <div class="ts-technology-sources">
+          <strong>Nguồn công nghệ và phạm vi chứng cứ</strong>
+          {(technologyDetails?.sources ?? []).map((source) => (
+            <div class="ts-source-item">
+              <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a>
+              {source.supports && <small>{source.supports}</small>}
+            </div>
+          ))}
+        </div>}
+        <div class="ts-technology-sources ts-rating-sources">
+          <strong>Chuẩn đọc chỉ số LI / SI</strong>
+          {technicalReference.ratingReferences.map((source) => <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a>)}
+        </div>
+      </section>
+
       {product.review_required && (
         <aside class="ts-review-notes" role="note">
           <strong>Hồ sơ này cần rà soát</strong>
