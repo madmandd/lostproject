@@ -503,6 +503,36 @@ const kumhoTa91ResearchValid = Boolean(
   kumhoTa91StandardIndex > kumhoTa91EvIndex
 );
 
+const kumhoTa51StandardProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'kumho' &&
+  profile.tokens.includes('SOLUS TA51') &&
+  profile.requiredIdentityStrings?.includes('TA51') &&
+  !profile.tokens.includes('SOLUS TA51A')
+);
+const kumhoTa51StandardIndex = tireTechnicalReference.profiles.findIndex(profile =>
+  profile.brandId === 'kumho' && profile.tokens.includes('SOLUS TA51')
+);
+const kumhoTa51aIndex = tireTechnicalReference.profiles.findIndex(profile =>
+  profile.brandId === 'kumho' && profile.tokens.includes('SOLUS TA51A')
+);
+const kumhoTa51ResearchValid = Boolean(
+  kumhoTa51StandardProfile &&
+  kumhoTa51StandardProfile.engineeringBreakdown?.length >= 5 &&
+  kumhoTa51StandardProfile.sources.length >= 4 &&
+  kumhoTa51StandardProfile.sources.every(source => source.supports) &&
+  kumhoTa51StandardProfile.variantScope.includes('không có hậu tố a') &&
+  kumhoTa51StandardProfile.testEvidence?.some(test =>
+    test.organization.includes('AutoView') && test.year === 2021 &&
+    test.dimension.includes('Không công bố')
+  ) &&
+  kumhoTa51StandardProfile.testEvidence?.some(test =>
+    test.organization.includes('AutoView') && test.year === 2023 &&
+    test.dimension.includes('245/45R18')
+  ) &&
+  kumhoTa51StandardIndex >= 0 &&
+  kumhoTa51aIndex > kumhoTa51StandardIndex
+);
+
 const tireTestEvidenceProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.testEvidence) && profile.testEvidence.length > 0
 );
@@ -577,6 +607,7 @@ const checks=[
  ['deep model research includes engineering mechanisms, practical meaning, limitations, fitment checks and variant gates',deepTireResearchValid],
  ['Michelin Primacy 5 has five engineering mechanisms and separately scoped ADAC, UTAC, DEKRA and TÜV test evidence',primacy5ResearchValid],
  ['Kumho Majesty 9 Solus TA91 standard has its own dossier and remains separate from TA91 EV',kumhoTa91ResearchValid],
+ ['Kumho Solus TA51 standard has its own dossier and remains separate from TA51a',kumhoTa51ResearchValid],
  ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
  ['model dossiers separate third-party tests from manufacturer benchmarks with exact test size and limitations',tireTestEvidenceValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
