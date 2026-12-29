@@ -20,8 +20,22 @@ const freshness = getKnowledgeFreshness(article.pubDate, article.updatedAt);
 const base = import.meta.env.BASE_URL;
 const canonical = new URL(base + 'bai-viet/' + article.slug + '/', Astro.site ?? 'https://madmandd.github.io').toString();
 const imageUrl = new URL(base + article.coverImage, Astro.site ?? 'https://madmandd.github.io').toString();
-const socialImageUrl = new URL(base + 'assets/images/social/' + article.slug + '.jpg', Astro.site ?? 'https://madmandd.github.io').toString();
+const socialImage = new URL(base + 'assets/images/social/' + article.slug + '.jpg', Astro.site ?? 'https://madmandd.github.io');
+socialImage.searchParams.set('v', 'lp-knowledge-v2');
+const socialImageUrl = socialImage.toString();
 const socialImageAlt = 'Ảnh xem trước bài viết "' + article.title + '" của LOSTPROJECT, thiết kế trên ảnh tư liệu ô tô.';
+const generatedShareCaption = [
+  article.title,
+  article.description,
+  'Cùng LOSTPROJECT tìm hiểu kỹ hơn trước khi đưa ra quyết định về lốp, chăm sóc và bảo dưỡng xe.',
+  'Đọc bài viết đầy đủ: ' + canonical,
+].join('\n\n');
+const authoredShareCaption = article.facebookCopy?.trim() ?? '';
+const shareCaption = authoredShareCaption
+  ? (authoredShareCaption.includes(canonical) ? authoredShareCaption : authoredShareCaption + '\n\nĐọc bài viết đầy đủ: ' + canonical)
+  : generatedShareCaption;
+const facebookShareUrl = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(canonical);
+const facebookDebuggerUrl = 'https://developers.facebook.com/tools/debug/?q=' + encodeURIComponent(canonical);
 const allPosts = await getCollection('articles', ({ data }) => data.status === 'published');
 const relatedPosts = allPosts
   .filter((item) => item.data.slug !== article.slug && item.data.category === article.category)
@@ -92,12 +106,20 @@ const schema = {
       </ul>
     </section>}
 
-    {article.facebookCopy && <section class="facebook-copy-panel" data-reveal>
+    <section class="facebook-copy-panel article-share-panel" data-reveal aria-labelledby="article-share-title">
       <p class="eyebrow">MẠNG XÃ HỘI / FACEBOOK</p>
-      <h2>Nội dung chia sẻ</h2>
-      <p id="facebook-copy" class="facebook-copy-text">{article.facebookCopy}</p>
-      <button class="button button-primary" type="button" data-copy-target="facebook-copy">Sao chép nội dung</button>
-    </section>}
+      <h2 id="article-share-title">Chia sẻ bài viết này</h2>
+      <div class="article-share-actions">
+        <a class="button button-primary article-share-facebook" href={facebookShareUrl} target="_blank" rel="noopener noreferrer">Chia sẻ lên Facebook</a>
+        <button class="button button-primary" type="button" data-copy-target="facebook-copy">Sao chép nội dung chia sẻ</button>
+        <button class="button button-primary" type="button" data-copy-target="article-share-canonical">Sao chép liên kết bài đăng</button>
+        <button class="button button-primary" type="button" data-copy-target="article-share-canonical">Sao chép liên kết bình luận</button>
+        <a class="button article-share-debugger" href={facebookDebuggerUrl} target="_blank" rel="noopener noreferrer">Làm mới bản xem trước (Facebook Debugger)</a>
+      </div>
+      <p id="facebook-copy" class="facebook-copy-text">{shareCaption}</p>
+      <span id="article-share-canonical" class="article-share-hidden">{canonical}</span>
+      <p class="article-share-note">Facebook không tự điền nội dung vào ô soạn bài. Hãy sao chép nội dung chia sẻ ở trên rồi dán vào bài đăng; dùng cùng liên kết chuẩn khi đặt trong bình luận. Nếu ảnh hoặc tiêu đề xem trước chưa cập nhật, mở công cụ kiểm tra của Facebook và chọn “Scrape Again”.</p>
+    </section>
 
     {relatedPosts.length > 0 && <section class="related-articles">
       <div class="section-heading"><div><p class="eyebrow">ĐỌC TIẾP</p><h2>Nội dung liên quan</h2></div></div>
