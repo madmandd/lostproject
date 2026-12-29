@@ -533,6 +533,20 @@ const kumhoTa51ResearchValid = Boolean(
   kumhoTa51aIndex > kumhoTa51StandardIndex
 );
 
+const bridgestoneDueler684AProfile = tireTechnicalReference.profiles.find(profile =>
+  profile.brandId === 'bridgestone' &&
+  profile.tokens.includes('DUELER 684A') &&
+  profile.requiredIdentityStrings?.includes('684A')
+);
+const bridgestoneDueler684AResearchValid = Boolean(
+  bridgestoneDueler684AProfile &&
+  bridgestoneDueler684AProfile.engineeringBreakdown?.length >= 4 &&
+  bridgestoneDueler684AProfile.sources.length >= 4 &&
+  bridgestoneDueler684AProfile.sources.every(source => source.supports) &&
+  bridgestoneDueler684AProfile.variantScope.includes('684 II') &&
+  bridgestoneDueler684AProfile.evidenceNote.includes('không tách riêng cấu trúc')
+);
+
 const tireTestEvidenceProfiles = tireTechnicalReference.profiles.filter(profile =>
   Array.isArray(profile.testEvidence) && profile.testEvidence.length > 0
 );
@@ -608,6 +622,7 @@ const checks=[
  ['Michelin Primacy 5 has five engineering mechanisms and separately scoped ADAC, UTAC, DEKRA and TÜV test evidence',primacy5ResearchValid],
  ['Kumho Majesty 9 Solus TA91 standard has its own dossier and remains separate from TA91 EV',kumhoTa91ResearchValid],
  ['Kumho Solus TA51 standard has its own dossier and remains separate from TA51a',kumhoTa51ResearchValid],
+ ['Bridgestone Dueler H/T 684A has a code-scoped dossier with model-family limits',bridgestoneDueler684AResearchValid],
  ['each metric product page interprets nominal sidewall height, theoretical diameter and the SKU service description',tireProductGeometryValid],
  ['model dossiers separate third-party tests from manufacturer benchmarks with exact test size and limitations',tireTestEvidenceValid],
  ['target Product JSON-LD includes the detailed, decoded tyre specifications',tireStructuredDataValid],
