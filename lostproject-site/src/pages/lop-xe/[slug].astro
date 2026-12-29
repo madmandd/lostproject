@@ -92,21 +92,41 @@ const loadCapacityFor = (value: number | string | null | undefined): number | nu
 const primaryLoadCapacityKg = loadCapacityFor(product.load_index);
 const secondaryLoadCapacityKg = loadCapacityFor(product.secondary_load_index);
 const normalizedSpeedSymbol = String(product.speed_symbol || '').trim().toUpperCase();
+const compactSpeedSymbol = normalizedSpeedSymbol.replace(/\\s+/g, '');
 const speedKmh = speedSymbolTable[normalizedSpeedSymbol] ?? null;
-const speedLabel = speedKmh
+const speedLabel = speedKmh !== null
   ? normalizedSpeedSymbol + ' · ' + speedKmh + ' km/h'
-  : normalizedSpeedSymbol === '(Y)'
-    ? '(Y) · trên 300 km/h'
-    : normalizedSpeedSymbol === '(W)'
-      ? '(W) · trên 270 km/h'
-      : ['Z', 'ZR'].includes(normalizedSpeedSymbol)
-        ? normalizedSpeedSymbol + ' · trên 240 km/h; cần ký hiệu SI bổ sung để xác định cấp cụ thể'
+  : ['(Y)', 'ZR(Y)'].includes(compactSpeedSymbol)
+    ? (compactSpeedSymbol.startsWith('ZR') ? 'ZR (Y)' : '(Y)') + ' · trên 300 km/h'
+    : ['(W)', 'ZR(W)'].includes(compactSpeedSymbol)
+      ? (compactSpeedSymbol.startsWith('ZR') ? 'ZR (W)' : '(W)') + ' · trên 270 km/h'
+      : ['Z', 'ZR'].includes(compactSpeedSymbol)
+        ? compactSpeedSymbol + ' · trên 240 km/h; cần ký hiệu SI bổ sung để xác định cấp cụ thể'
         : 'Chưa quy đổi được từ SI';
-const loadCapacityLabel = primaryLoadCapacityKg && secondaryLoadCapacityKg
+
+const rawLoadIndex = String(product.load_index ?? '').trim();
+const rawSecondaryLoadIndex = String(product.secondary_load_index ?? '').trim();
+const loadIndexStatus = !rawLoadIndex
+  ? 'missing'
+  : primaryLoadCapacityKg === null || (rawSecondaryLoadIndex !== '' && secondaryLoadCapacityKg === null)
+    ? 'unrecognized'
+    : 'valid';
+const speedSymbolStatus = !normalizedSpeedSymbol
+  ? 'missing'
+  : speedKmh !== null || ['(W)', '(Y)', 'Z', 'ZR', 'ZR(W)', 'ZR(Y)'].includes(compactSpeedSymbol)
+    ? 'valid'
+    : 'unrecognized';
+const ratingCompletenessStatus = loadIndexStatus === 'valid' && speedSymbolStatus === 'valid'
+  ? 'complete'
+  : loadIndexStatus === 'unrecognized' || speedSymbolStatus === 'unrecognized'
+    ? 'unrecognized'
+    : 'missing';
+
+const loadCapacityLabel = primaryLoadCapacityKg !== null && secondaryLoadCapacityKg !== null
   ? 'Đơn ' + primaryLoadCapacityKg + ' kg / kép ' + secondaryLoadCapacityKg + ' kg mỗi lốp'
-  : primaryLoadCapacityKg
+  : primaryLoadCapacityKg !== null
     ? primaryLoadCapacityKg + ' kg/lốp'
-    : secondaryLoadCapacityKg
+    : secondaryLoadCapacityKg !== null
       ? 'Chỉ số tải kép ' + secondaryLoadCapacityKg + ' kg/lốp; thiếu chỉ số tải đơn'
       : 'Chưa quy đổi được từ LI';
 const nominalSidewallHeightMm = product.width && product.aspect_ratio
@@ -167,7 +187,14 @@ type TireTechnologyDetails = {
 const technologyDetails = technologyProfile as unknown as TireTechnologyDetails | undefined;
 const verifiedSkuFactsBySku = (technologyProfile?.verifiedSkus ?? {}) as Record<string, { tubeless?: boolean }>;
 const verifiedSkuFacts = verifiedSkuFactsBySku[String(product.sku || '').toUpperCase()] ?? {};
-const tubelessConfirmed = product.tubeless === true || (product.tubeless == null && verifiedSkuFacts.tubeless === true);
+const tubelessSkuVerified = verifiedSkuFacts.tubeless === true;
+const tubelessStatusLabel = tubelessSkuVerified
+  ? (product.tubeless === false ? 'Đã xác minh theo SKU; cờ R2 trái chiều' : 'Đã xác minh theo SKU')
+  : product.tubeless === true
+    ? 'Có ghi nhận trong hồ sơ R2'
+    : product.tubeless === false
+      ? 'Không thấy cờ trong hồ sơ R2'
+      : 'Chưa xác định';
 const manufacturingArticlePath = base + 'bai-viet/quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa/';
 
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
@@ -192,10 +219,11 @@ const jsonLd = {
     { '@type': 'PropertyValue', name: 'Tải tham chiếu theo LI', value: primaryLoadCapacityKg ? loadCapacityLabel : undefined },
     { '@type': 'PropertyValue', name: 'Ký hiệu tốc độ (SI)', value: normalizedSpeedSymbol || undefined },
     { '@type': 'PropertyValue', name: 'Cấp tốc độ theo SI', value: speedLabel !== 'Chưa quy đổi được từ SI' ? speedLabel : undefined },
-    { '@type': 'PropertyValue', name: 'XL / Extra Load', value: product.xl === true ? 'Có' : product.xl === false ? 'Không' : undefined },
-    { '@type': 'PropertyValue', name: 'Run-flat', value: product.run_flat === true ? 'Có' : product.run_flat === false ? 'Không' : undefined },
-    { '@type': 'PropertyValue', name: 'Tubeless', value: tubelessConfirmed ? 'Có' : product.tubeless === false ? 'Không' : undefined },
-    { '@type': 'PropertyValue', name: 'Ply Rating', value: product.ply_rating ?? undefined },
+    { '@type': 'PropertyValue', name: 'Cờ XL trong hồ sơ nguồn R2', value: product.xl === true ? 'Có ghi nhận' : product.xl === false ? 'Không thấy cờ trong bản ghi' : undefined },
+    { '@type': 'PropertyValue', name: 'Cờ Run-flat trong hồ sơ nguồn R2', value: product.run_flat === true ? 'Có ghi nhận' : product.run_flat === false ? 'Không thấy cờ trong bản ghi' : undefined },
+    { '@type': 'PropertyValue', name: 'Cờ Tubeless trong hồ sơ nguồn R2', value: product.tubeless === true ? 'Có ghi nhận' : product.tubeless === false ? 'Không thấy cờ trong bản ghi' : undefined },
+    { '@type': 'PropertyValue', name: 'Tubeless được xác minh theo SKU', value: tubelessSkuVerified ? 'Có' : undefined },
+    { '@type': 'PropertyValue', name: 'Ply Rating theo hồ sơ nguồn', value: product.ply_rating ?? undefined },
     { '@type': 'PropertyValue', name: 'Mã SKU', value: product.sku || undefined },
     { '@type': 'PropertyValue', name: 'Công nghệ model', value: technologyProfile?.summary },
   ].filter((property) => property.value !== undefined && property.value !== null && property.value !== ''),
@@ -210,7 +238,7 @@ const jsonLd = {
   socialTitle={product.name + ' | LOSTPROJECT'}
   socialDescription={priceMatch?.priceVnd ? "Bộ ảnh và thông số tham chiếu; có giá nguồn cung cấp được ghép theo định danh sản phẩm." : "Bộ ảnh và thông số tham chiếu; kiểm tra nguồn giá nếu có đối chiếu chính xác."}
 >
-  <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id} data-product-brand={product.brand_id} data-rating-completeness={product.load_index !== null && product.load_index !== undefined && product.speed_symbol !== null && product.speed_symbol !== undefined && product.speed_symbol !== "" ? "complete" : "missing"}>
+  <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id} data-product-brand={product.brand_id} data-rating-completeness={ratingCompletenessStatus} data-li-status={loadIndexStatus} data-si-status={speedSymbolStatus}>
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
     <nav class="ts-breadcrumbs" aria-label="Breadcrumb">
       <a href={base}>Trang chủ</a><span>/</span><a href={base + 'lop-xe/'}>Lốp xe</a><span>/</span><span>{product.brand_name}</span>
@@ -305,10 +333,10 @@ const jsonLd = {
         <article><span>BỀ RỘNG DANH NGHĨA</span><strong>{product.width ? product.width + ' mm' : 'Chưa xác định'}</strong></article>
         <article><span>TỶ LỆ HÔNG</span><strong>{product.aspect_ratio ? product.aspect_ratio + '%' : 'Chưa xác định'}</strong></article>
         <article><span>ĐƯỜNG KÍNH MÂM</span><strong>{product.rim_diameter_in ? 'R' + product.rim_diameter_in : 'Chưa xác định'}</strong></article>
-        <article><span>XL / EXTRA LOAD</span><strong>{product.xl === true ? 'Có ghi nhận' : product.xl === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
-        <article><span>RUN-FLAT</span><strong>{product.run_flat === true ? 'Có ghi nhận' : product.run_flat === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
-        <article><span>TUBELESS</span><strong>{tubelessConfirmed ? 'Có xác nhận' : product.tubeless === false ? 'Không ghi nhận' : 'Chưa xác định'}</strong></article>
-        <article><span>PLY RATING</span><strong>{product.ply_rating || 'Chưa xác định'}</strong></article>
+        <article><span>XL / EXTRA LOAD · HỒ SƠ R2</span><strong>{product.xl === true ? 'Có cờ trong dữ liệu R2' : product.xl === false ? 'Không thấy cờ trong dữ liệu R2' : 'Chưa xác định'}</strong></article>
+        <article><span>RUN-FLAT · HỒ SƠ R2</span><strong>{product.run_flat === true ? 'Có cờ trong dữ liệu R2' : product.run_flat === false ? 'Không thấy cờ trong dữ liệu R2' : 'Chưa xác định'}</strong></article>
+        <article><span>TUBELESS</span><strong>{tubelessStatusLabel}</strong></article>
+        <article><span>PLY RATING · THEO HỒ SƠ R2</span><strong>{product.ply_rating || 'Chưa xác định'}</strong></article>
         <article><span>SKU</span><strong>{product.sku || 'Chưa có mã SKU'}</strong></article>
         <article><span>SỐ ẢNH</span><strong>{images.length} ảnh WebP</strong></article>
       </div>
@@ -330,19 +358,38 @@ const jsonLd = {
       <div class="ts-service-interpretation">
         <article>
           <span>LOAD INDEX / LI</span>
-          <strong>{product.load_index ?? 'Chưa xác định'}{primaryLoadCapacityKg ? ' · ' + primaryLoadCapacityKg + ' kg/lốp' : ''}</strong>
-          <p>{secondaryLoadCapacityKg ? 'Bản ghi có hai chỉ số tải: tải đơn ' + primaryLoadCapacityKg + ' kg/lốp và tải kép ' + secondaryLoadCapacityKg + ' kg/lốp trong điều kiện quy định.' : primaryLoadCapacityKg ? 'Mức tải tham chiếu tối đa của một lốp ở điều kiện áp suất và tốc độ quy định; không phải tải cho phép của cả trục hoặc tải trọng xe.' : 'Chưa đủ dữ liệu để quy đổi LI thành tải tham chiếu.'}</p>
+          <strong>{rawLoadIndex || 'Chưa xác định'}{primaryLoadCapacityKg !== null ? ' · ' + primaryLoadCapacityKg + ' kg/lốp' : ''}</strong>
+          <p>{secondaryLoadCapacityKg !== null ? 'Bản ghi có hai chỉ số tải: tải đơn ' + primaryLoadCapacityKg + ' kg/lốp và tải kép ' + secondaryLoadCapacityKg + ' kg/lốp trong điều kiện quy định.' : primaryLoadCapacityKg !== null ? 'Mức tải tham chiếu tối đa của một lốp theo bảng LI, trong điều kiện áp suất và tốc độ quy định; không phải tải cho phép của cả trục hoặc tải trọng xe.' : 'Chưa đủ dữ liệu hợp lệ để quy đổi LI thành tải tham chiếu.'}</p>
         </article>
         <article>
           <span>SPEED SYMBOL / SI</span>
-          <strong>{normalizedSpeedSymbol || 'Chưa xác định'}{speedKmh ? ' · ' + speedKmh + ' km/h' : ''}</strong>
-          <p>{speedKmh ? 'Cấp tốc độ theo điều kiện thử/khai báo của lốp; không phải tốc độ lái xe được khuyến nghị. Tải cho phép có thể phải giảm ở tốc độ cao.' : 'Cần tra ký hiệu đặc biệt hoặc tài liệu của đúng model để xác định giới hạn.'}</p>
+          <strong>{normalizedSpeedSymbol || 'Chưa xác định'}{speedKmh !== null ? ' · ' + speedKmh + ' km/h' : ''}</strong>
+          <p>{speedSymbolStatus === 'valid' ? 'Cấp tốc độ là phân loại khả năng làm việc của lốp theo điều kiện quy định, không phải tốc độ lái xe được khuyến nghị. Quan hệ giữa tải và tốc độ có thể yêu cầu giảm tải ở dải tốc độ cao; phải tra tài liệu áp dụng cho đúng loại lốp.' : speedSymbolStatus === 'missing' ? 'Hồ sơ nguồn chưa có ký hiệu tốc độ. Không suy ra SI từ kích thước hoặc tên model.' : 'Ký hiệu tốc độ trong hồ sơ không nằm trong bảng quy đổi đã xác thực. Cần kiểm tra marking và tài liệu của đúng model trước khi sử dụng.'}</p>
         </article>
       </div>
       <p class="ts-rating-note">LI là mã tải tham chiếu của một lốp ở áp suất và điều kiện quy định. Nếu có hai chỉ số tải, giá trị thứ nhất thường là tải đơn, giá trị thứ hai là tải kép. SI biểu thị cấp tốc độ trong điều kiện tiêu chuẩn, không phải khuyến nghị lái xe. LI tối đa không mặc nhiên được phép sử dụng tại mọi tốc độ; có thể phải giảm tải ở cấp tốc độ cao. Luôn đối chiếu nhãn áp suất, tài liệu xe và phê duyệt OEM.</p>
-      {((product.load_index === null || product.load_index === undefined) || (product.speed_symbol === null || product.speed_symbol === undefined || product.speed_symbol === '')) && (
-        <p class="ts-rating-note ts-rating-warning" role="note">Hồ sơ R2 hiện thiếu Load Index hoặc Speed Symbol. LOSTPROJECT không suy ra hai chỉ số này từ kích thước lốp; hãy kiểm tra marking trên hông lốp và tài liệu kỹ thuật của đúng mã sản phẩm trước khi chọn hoặc lắp.</p>
+      {(loadIndexStatus !== 'valid' || speedSymbolStatus !== 'valid') && (
+        <p class="ts-rating-note ts-rating-warning" role="note">
+          {loadIndexStatus === 'missing' ? 'Hồ sơ R2 thiếu Load Index.' : loadIndexStatus === 'unrecognized' ? 'Load Index hoặc chỉ số tải kép trong hồ sơ R2 không nằm trong bảng quy đổi.' : ''}
+          {speedSymbolStatus === 'missing' ? ' Hồ sơ R2 thiếu Speed Symbol.' : speedSymbolStatus === 'unrecognized' ? ' Speed Symbol trong hồ sơ R2 không nằm trong bảng quy đổi đã xác thực.' : ''}
+          {' '}Không suy ra hoặc tự sửa các mã này từ kích thước/tên model; hãy kiểm tra marking trên hông lốp và tài liệu kỹ thuật của đúng mã sản phẩm.
+        </p>
       )}
+      {product.ply_rating !== null && product.ply_rating !== undefined && String(product.ply_rating).trim() !== '' && (
+        <p class="ts-rating-note" role="note">Ply Rating (PR) là cấp quy ước liên quan đến khả năng chịu tải và giới hạn tải–áp suất của lốp; không nên hiểu PR là số lớp bố vật lý thực tế. Với lốp thương mại, cần đọc PR cùng Load Range và bảng tải–áp suất do nhà sản xuất công bố.</p>
+      )}
+      {tubelessSkuVerified && product.tubeless === false && (
+        <p class="ts-rating-note ts-rating-warning" role="note">Hồ sơ R2 không ghi nhận cờ Tubeless nhưng tài liệu khớp chính xác SKU xác nhận Tubeless. Giữ nguyên dữ liệu nguồn và ưu tiên thông tin xác minh theo đúng SKU; không tự sửa bản ghi nhập.</p>
+      )}
+      <div class="ts-spec-sources" aria-label="Nguồn tiêu chuẩn và hướng dẫn đọc thông số">
+        <span>NGUỒN ĐỐI CHIẾU THÔNG SỐ</span>
+        <a href="https://unece.org/transport/vehicle-regulations/un-regulation-no-30" target="_blank" rel="noopener noreferrer">UNECE Regulation No. 30 ↗</a>
+        <a href="https://energy-efficient-products.ec.europa.eu/product-list/tyres/how-read-tyre-parameters_en" target="_blank" rel="noopener noreferrer">European Commission · tyre parameters ↗</a>
+        <a href="https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-load-rating-speed-rating" target="_blank" rel="noopener noreferrer">Michelin · load & speed rating ↗</a>
+        <a href="https://tires.bridgestone.com/en-us/learn/automotive/tire-terminology" target="_blank" rel="noopener noreferrer">Bridgestone · tire terminology ↗</a>
+        <a href="https://www.ustires.org/sites/default/files/2024-08/Care%20and%20Service%20of%20Commercial%20Truck%20and%20Bus%20Tires%202017%20.pdf" target="_blank" rel="noopener noreferrer">USTMA · commercial tire care ↗</a>
+        <a href="https://www.nhtsa.gov/vehicle-safety/tires" target="_blank" rel="noopener noreferrer">NHTSA · tire pressure & safety ↗</a>
+      </div>
 
       <section class="ts-technology-profile" aria-labelledby="ts-technology-title" data-technology-status={technologyProfile ? "matched" : "unverified"} data-technology-depth={technologyDetails?.engineeringBreakdown?.length ? "deep" : technologyProfile ? "basic" : "unverified"} data-technology-has-tests={technologyDetails?.testEvidence?.length ? "yes" : "no"} data-technology-profile={technologyProfile?.title ?? "unverified"} data-product-brand={product.brand_id} data-product-id={product.id}>
         <p class="eyebrow">MODEL TECHNOLOGY / SOURCE-VERIFIED</p>
