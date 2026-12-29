@@ -1,7 +1,7 @@
 ---
 title: "Lốp cao cấp và tầm trung: tính chi phí mỗi kilomet thế nào?"
 slug: "lop-cao-cap-vs-tam-trung-chi-phi-moi-km"
-description: "Cách tính chi phí lốp theo quãng đường sử dụng thực tế, giá lắp trọn bộ, bảo dưỡng và dữ liệu mòn; phân biệt tuổi thọ dự báo từ test với kilomet của xe cá nhân."
+description: "Cách tính chi phí lốp theo quãng đường sử dụng thực tế, giá lắp trọn bộ, bảo dưỡng và dữ liệu độ mòn; phân biệt tuổi thọ dự báo trong thử nghiệm với số ki-lô-mét của xe cá nhân."
 category: tires
 topicGroup: selection
 status: published
