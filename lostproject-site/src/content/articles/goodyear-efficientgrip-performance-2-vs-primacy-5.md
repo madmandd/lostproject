@@ -1,7 +1,7 @@
 ---
 title: "Goodyear EfficientGrip Performance 2 hay Michelin Primacy 5?"
 slug: "goodyear-efficientgrip-performance-2-vs-primacy-5"
-description: "Đối chiếu ADAC 2026 cùng kích thước 225/50 R17 và bốn chương trình thử chung; phân biệt phanh, aquaplaning, độ mòn và giới hạn dữ liệu."
+description: "Đối chiếu bài thử ADAC 2026 ở cùng kích thước 225/50 R17 và bốn chương trình thử chung; phân biệt kết quả phanh, chống trượt nước, độ mòn và giới hạn của dữ liệu."
 category: tires
 topicGroup: selection
 status: published
