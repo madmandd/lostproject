@@ -1,7 +1,7 @@
 ---
 title: "Mút giảm ồn trong lốp: giảm tiếng vọng trong cabin như thế nào?"
 slug: "cong-nghe-foam-giam-on-lop-xe"
-description: "Giải thích cộng hưởng khoang lốp, foam polyurethane, giới hạn giảm ồn, cách xác minh sản phẩm và quy trình kiểm tra/sửa chữa theo từng hãng."
+description: "Giải thích hiện tượng cộng hưởng trong khoang lốp, mút polyurethane giảm ồn, giới hạn tác dụng, cách xác minh đúng sản phẩm và quy trình kiểm tra hoặc sửa chữa theo hướng dẫn từng hãng."
 category: tires
 topicGroup: performance
 status: published
