@@ -14,13 +14,13 @@ readingTime: "12 phút đọc"
 tags: ["dầu phanh", "DOT", "ABS/ESC", "độ nhớt", "bảo dưỡng phanh"]
 featured: false
 facebookCopy: |
-  DOT 5 và DOT 5.1 không phải cùng một loại dầu.
-
-  DOT 5 là silicone-based. DOT 5.1 là non-silicone-based. Ngoài điểm sôi, hệ thống ABS/ESC còn có thể yêu cầu độ nhớt thấp ở nhiệt độ thấp.
-
-  Đọc đúng thông số nhà sản xuất xe và hiểu cách đo tình trạng dầu trước khi thay; đừng chọn chỉ vì số DOT cao hơn.
-
-  #LostProject #BrakeFluid #HeThongPhanh
+  DOT 5 và DOT 5.1 không phải cùng một loại dầu phanh.
+  
+  DOT 5 sử dụng nền silicone; DOT 5.1 không sử dụng nền silicone. Ngoài điểm sôi, hệ thống chống bó cứng phanh (ABS) và cân bằng điện tử (ESC) còn có thể yêu cầu độ nhớt thấp ở nhiệt độ thấp.
+  
+  Hãy đọc đúng tiêu chuẩn mà nhà sản xuất xe quy định và kiểm tra tình trạng dầu trước khi thay. Không chọn chỉ vì con số DOT cao hơn.
+  
+  #LOSTPROJECT #DauPhanh #HeThongPhanh
 sources:
   - title: "49 CFR § 571.116 – Standard No. 116; Motor vehicle brake fluids"
     url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.116"
