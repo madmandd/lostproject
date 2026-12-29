@@ -140,6 +140,10 @@ const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), {
   const category = raw.match(/^category: *([a-z]+) *$/m)?.[1] ?? '';
   const topicGroup = raw.match(/^topicGroup: *([a-z0-9-]+) *$/m)?.[1] ?? '';
   const slug = raw.match(/^slug: *"([^"]+)" *$/m)?.[1] ?? '';
+  const titleMatch = raw.match(/^title:\s*(?:"([^"]*)"|'([^']*)'|(.+))\s*$/m);
+  const descriptionMatch = raw.match(/^description:\s*(?:"([^"]*)"|'([^']*)'|(.+))\s*$/m);
+  const title = titleMatch?.[1] ?? titleMatch?.[2] ?? titleMatch?.[3]?.trim() ?? '';
+  const description = descriptionMatch?.[1] ?? descriptionMatch?.[2] ?? descriptionMatch?.[3]?.trim() ?? '';
   const tagLine = raw.match(/^tags: *\[([^\]]*)\] *$/m)?.[1] ?? '';
   const tags = [...tagLine.matchAll(/"([^"]+)"/g)].map((match) => match[1]);
   const featured = /^featured: *true *$/m.test(raw);
@@ -152,7 +156,7 @@ const publishedArticles = fs.readdirSync(path.resolve('src/content/articles'), {
   const bodyImage = image.match(/\bsrc="([^"]+)"/i)?.[1] ?? '';
   const bodyAlt = image.match(/\balt="([^"]*)"/i)?.[1]?.trim() ?? '';
   const hasFigureCaption = /<figcaption>[\s\S]*?\S[\s\S]*?<\/figcaption>/i.test(body);
-  return { file: file.name, category, topicGroup, slug, tags, featured, coverImage, sourceCount: sourceTitles.length, sourceUrlCount: sourceUrls.length, sourceSupportCount: sourceSupports.length, sourceUrls, inlineImageCount: inlineImageTags.length, bodyImage, bodyAlt, hasFigureCaption };
+  return { file: file.name, category, topicGroup, slug, title, description, tags, featured, coverImage, sourceCount: sourceTitles.length, sourceUrlCount: sourceUrls.length, sourceSupportCount: sourceSupports.length, sourceUrls, inlineImageCount: inlineImageTags.length, bodyImage, bodyAlt, hasFigureCaption };
 }).filter(Boolean);
 const tireCatalog = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/otota-tires.json'), 'utf8'));
 const catalogErrors = [];
@@ -210,7 +214,8 @@ for (const article of publishedArticles) {
   const normalizedTags = article.tags.map((tag) => tag.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim());
   if (new Set(normalizedTags).size !== normalizedTags.length) taxonomyErrors.push(article.file + ': duplicate or accent-only duplicate tags');
   const socialRelative = 'assets/images/social/' + article.slug + '.jpg';
-  const socialAbsolute = baseOrigin + basePath + '/' + socialRelative;
+  const socialAbsolute = baseOrigin + basePath + '/' + socialRelative + '?v=lp-knowledge-v2';
+  const articleCanonical = baseOrigin + basePath + '/bai-viet/' + article.slug + '/';
   const socialFile = path.join(root, socialRelative);
   if (!fs.existsSync(socialFile)) {
     taxonomyErrors.push(article.file + ': missing dedicated social thumbnail ' + socialRelative);
@@ -225,7 +230,13 @@ for (const article of publishedArticles) {
   } else {
     const articleHtml = fs.readFileSync(articleHtmlPath, 'utf8');
     const ogImage = socialMetaValue(articleHtml, 'property', 'og:image');
+    const ogImageUrl = socialMetaValue(articleHtml, 'property', 'og:image:url');
     const ogSecureImage = socialMetaValue(articleHtml, 'property', 'og:image:secure_url');
+    const ogTitle = socialMetaValue(articleHtml, 'property', 'og:title');
+    const ogDescription = socialMetaValue(articleHtml, 'property', 'og:description');
+    const ogCanonical = socialMetaValue(articleHtml, 'property', 'og:url');
+    const twitterTitle = socialMetaValue(articleHtml, 'name', 'twitter:title');
+    const twitterDescription = socialMetaValue(articleHtml, 'name', 'twitter:description');
     const ogType = socialMetaValue(articleHtml, 'property', 'og:image:type');
     const ogWidth = socialMetaValue(articleHtml, 'property', 'og:image:width');
     const ogHeight = socialMetaValue(articleHtml, 'property', 'og:image:height');
@@ -233,10 +244,18 @@ for (const article of publishedArticles) {
     const twitterCard = socialMetaValue(articleHtml, 'name', 'twitter:card');
     const twitterImage = socialMetaValue(articleHtml, 'name', 'twitter:image');
     const twitterAlt = socialMetaValue(articleHtml, 'name', 'twitter:image:alt');
-    if (ogImage !== socialAbsolute || ogSecureImage !== socialAbsolute) taxonomyErrors.push(article.file + ': Open Graph image must use its unique absolute social JPEG URL');
+    if (ogImage !== socialAbsolute || ogImageUrl !== socialAbsolute || ogSecureImage !== socialAbsolute) taxonomyErrors.push(article.file + ': Open Graph image URLs must use its unique, versioned absolute social JPEG URL');
     if (ogType !== 'image/jpeg' || ogWidth !== '1200' || ogHeight !== '630') taxonomyErrors.push(article.file + ': Open Graph image MIME type or 1200x630 dimensions are missing');
     if (!ogAlt || !twitterAlt) taxonomyErrors.push(article.file + ': social preview image alt text is missing');
-    if (twitterCard !== 'summary_large_image' || twitterImage !== socialAbsolute) taxonomyErrors.push(article.file + ': Twitter/X large-image metadata is missing or mismatched');
+    if (twitterCard !== 'summary_large_image' || twitterImage !== socialAbsolute || twitterTitle !== ogTitle || twitterDescription !== ogDescription) taxonomyErrors.push(article.file + ': Twitter/X large-image metadata is missing or mismatched');
+    if (!ogTitle || !ogDescription || ogCanonical !== articleCanonical) taxonomyErrors.push(article.file + ': title, description or canonical Open Graph metadata is missing or mismatched');
+    const canonicalCopyButtons = [...articleHtml.matchAll(/data-copy-target="article-share-canonical"/g)].length;
+    if (!articleHtml.includes('facebook.com/sharer/sharer.php?u=') || !articleHtml.includes('developers.facebook.com/tools/debug/?q=') || !articleHtml.includes('data-copy-target="facebook-copy"') || canonicalCopyButtons !== 2 || !articleHtml.includes('id="article-share-canonical"')) {
+      taxonomyErrors.push(article.file + ': Facebook share, caption, post-link, comment-link or debugger controls are missing');
+    }
+    if (!articleHtml.includes('Chia sẻ bài viết này') || !articleHtml.includes('Sao chép nội dung chia sẻ') || !articleHtml.includes('Sao chép liên kết bài đăng') || !articleHtml.includes('Sao chép liên kết bình luận')) {
+      taxonomyErrors.push(article.file + ': Vietnamese Facebook sharing labels are missing');
+    }
   }
   if (!article.coverImage || !article.coverImage.startsWith('assets/images/') || !article.coverImage.endsWith('.webp') || !fs.existsSync(path.join(root, article.coverImage))) taxonomyErrors.push(`${article.file}: cover must be a local photographic WebP asset`);
   if (article.sourceCount < 3 || article.sourceUrlCount !== article.sourceCount || article.sourceSupportCount !== article.sourceCount || article.sourceUrls.some((url) => !/^https:\/\//.test(url))) taxonomyErrors.push(`${article.file}: requires at least three valid, claim-scoped source references`);
