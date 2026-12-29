@@ -1,7 +1,7 @@
 ---
 title: "Lốp tải tiêu chuẩn (Standard Load) và tải trọng tăng cường (Extra Load/XL): khác nhau thế nào?"
 slug: "standard-load-vs-xl-extra-load"
-description: "Giải thích Load Index, Standard Load và Extra Load theo tải–áp suất; phân biệt tải danh định của lốp với tải trọng xe và tránh tăng áp suất theo suy đoán."
+description: "Giải thích chỉ số tải (LI), tải tiêu chuẩn (Standard Load) và tải trọng tăng cường (Extra Load/XL) theo quan hệ tải–áp suất; phân biệt tải danh định của lốp với tải trọng xe và tránh tự tăng áp suất."
 category: tires
 topicGroup: specifications
 status: published
