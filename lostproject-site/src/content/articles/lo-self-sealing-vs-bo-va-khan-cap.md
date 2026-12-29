@@ -1,7 +1,7 @@
 ---
 title: "Lốp tự làm kín và bộ vá khẩn cấp: khác nhau ở đâu?"
 slug: "lo-self-sealing-vs-bo-va-khan-cap"
-description: "Phân biệt lớp sealant tích hợp trong lốp, run-flat và bộ vá dạng chai/keo; hiểu giới hạn đường kính, vị trí thủng, yêu cầu kiểm tra bên trong và tính tương thích TPMS."
+description: "Phân biệt lớp keo tự bịt kín tích hợp trong lốp (self-sealing), lốp tự chạy khi mất áp (run-flat) và bộ vá dạng chai/keo; hiểu giới hạn vết thủng, yêu cầu kiểm tra bên trong và khả năng tương thích với TPMS."
 category: tires
 topicGroup: condition
 status: published
