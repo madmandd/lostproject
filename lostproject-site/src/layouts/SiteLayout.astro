@@ -36,8 +36,8 @@ interface Props {
   redirectUrl?: string;
 }
 const {
-  title = 'LostProject — Automotive Culture & Projects',
-  description = 'Lốp xe, chăm sóc xe, bảo dưỡng nhanh và những dự án thực tế xoay quanh đam mê ô tô.',
+  title = 'LOSTPROJECT — Good Cars. Good People. Better Life.',
+  description = 'LOSTPROJECT là không gian dành cho những người yêu xe: nơi khám phá sản phẩm, chăm sóc, kỹ thuật, dự án thực tế và những kết nối được tạo nên quanh chiếc xe.',
   canonical,
   image,
   imageAlt,
@@ -69,7 +69,7 @@ const resolvedSocialDescription = socialDescription ?? description;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#080b10" />
+    <meta name="theme-color" content="#090b0d" />
     <meta name="description" content={description} />
     <meta name="lp-analytics-endpoint" content={analyticsEndpoint} />
     {robots && <meta name="robots" content={robots} />}
@@ -110,11 +110,11 @@ const resolvedSocialDescription = socialDescription ?? description;
     <link rel="icon" type="image/svg+xml" href={`${base}assets/brand/lostproject-favicon.svg`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
     <title>{title}</title>
     <ClientRouter fallback="swap" />
   </head>
-  <body>
+  <body class="brand-v2">
     <div class="ambient-grid" aria-hidden="true"></div>
     <SiteHeader />
     <main id="main-content" transition:animate="fade"><slot /></main>
