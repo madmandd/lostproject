@@ -14,13 +14,13 @@ readingTime: "10 phút đọc"
 tags: ["chọn lốp", "mã sản phẩm", "thông số lốp", "homologation"]
 featured: false
 facebookCopy: |
-  Chọn Michelin, Bridgestone hay Continental chưa phải bước cuối.
-
-  Phải xác minh đúng kích thước, khả năng chịu tải, chỉ số tốc độ, cấu trúc XL/Run Flat và dấu OE nếu xe yêu cầu. Cùng một tên dòng có thể có nhiều cấu hình khác nhau.
-
-  Hãy so đúng mã lốp trước khi so thương hiệu.
-
-  #LostProject #TireGuide #ChonLop
+  Chọn Michelin, Bridgestone hay Continental chưa phải là bước cuối.
+  
+  Cần xác minh đúng kích thước, khả năng chịu tải, ký hiệu tốc độ, cấu trúc tải trọng tăng cường (XL), lốp tự chạy khi mất áp (run-flat) và dấu phê duyệt của hãng xe (OE) nếu xe yêu cầu. Cùng một tên dòng lốp có thể có nhiều cấu hình khác nhau.
+  
+  Hãy so đúng mã sản phẩm trước khi so thương hiệu.
+  
+  #LOSTPROJECT #ChonLop #KienThucLopXe
 sources:
   - title: "USTMA – Replacing Your Tires"
     url: "https://www.ustires.org/tire-care-safety/replacing-tires"
