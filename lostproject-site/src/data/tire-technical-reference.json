@@ -6050,8 +6050,62 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 47,
+    "expandedModelProfiles": 95,
     "researchBatch": "Model-level research batches 1–22",
-    "note": "The research library contains 95 profiles including exact-size-scoped YOKOHAMA dB E70 E70D (185/60R15 84H). This is a basic identity/design-intent profile only, not a deep technical dossier; its OE identity comes from Yokohama's Asia/Oceania catalogue. Matching coverage will be recalculated by the PR build against current R2; brand/pattern and SKU/XL discrepancies remain explicitly unresolved."
+    "note": "Current source-backed matcher coverage is 882/924 R2 product records (95.3%): 265 matched records use deep engineering dossiers, 617 use basic model/family profiles, and 120 matched records have exact-scope test-evidence dossiers. 42 records remain unverified and are itemized in docs/tire-library/technology-coverage-audit.md. The R2 inventory separately contains 54 products with missing LI/SI, 80 flagged for review, 10 missing SKUs, 16 SKU-collision products and 8 ambiguous brand records. These counts overlap and must not be added together. No unknown load, speed, XL, run-flat, acoustic or OE fields are inferred from nominal tyre size or similar model names.",
+    "coverageSnapshot": {
+      "measuredAt": "2026-12-29",
+      "source": "Exact matcher against live R2 schema v2 metadata, assets/data/lostproject-tire-library-v2.json.gz",
+      "products": 924,
+      "matchedProducts": 882,
+      "unmatchedProducts": 42,
+      "matchPercent": 95.3,
+      "matchedWithDeepEngineeringDossiers": 265,
+      "matchedWithTestEvidence": 120,
+      "profiles": 95,
+      "deepProfiles": 41,
+      "byBrand": [
+        {
+          "brandId": "bfgoodrich",
+          "total": 7,
+          "matched": 7
+        },
+        {
+          "brandId": "bridgestone",
+          "total": 127,
+          "matched": 113
+        },
+        {
+          "brandId": "goodyear",
+          "total": 2,
+          "matched": 2
+        },
+        {
+          "brandId": "kumho",
+          "total": 253,
+          "matched": 251
+        },
+        {
+          "brandId": "michelin",
+          "total": 345,
+          "matched": 339
+        },
+        {
+          "brandId": "marshal",
+          "total": 40,
+          "matched": 40
+        },
+        {
+          "brandId": "yokohama",
+          "total": 150,
+          "matched": 130
+        }
+      ],
+      "incompleteLoadOrSpeedRecords": 54,
+      "reviewRequiredProducts": 80,
+      "missingSkuRecords": 10,
+      "skuCollisionProducts": 16,
+      "ambiguousBrandRecords": 8
+    }
   }
 }
