@@ -44,6 +44,15 @@ const required = [
 ];
 required.push(...["bai-viet/va-lop-o-to-dung-quy-trinh/index.html","bai-viet/can-bang-dong-va-can-chinh-goc-dat-banh/index.html","bai-viet/tpms-sau-khi-thay-lop/index.html","bai-viet/lop-directional-va-asymmetric-lap-dung-chieu/index.html","bai-viet/kiem-tra-lop-moi-truoc-khi-lap/index.html","bai-viet/sau-khi-sap-o-ga-can-kiem-tra-gi/index.html"]);
 required.push(...["assets/images/tires/tires-tread.webp","assets/images/tires/tires-stack.webp","assets/images/tires/worn-tire.webp","assets/images/tires/tread-depth-gauge.webp","assets/images/tires/tire-pressure-monitoring.webp","assets/images/knowledge/body/kiem-tra-sua-lop-thung.webp","assets/images/knowledge/body/kiem-tra-lop-moi-tai-xuong.webp","assets/images/knowledge/body/kiem-tra-dau-dong-co-que-tham.webp","assets/images/knowledge/body/binh-nuoc-lam-mat.webp","assets/images/maintenance/maintenance-workshop.webp","assets/images/maintenance/maintenance-oil-change.webp","assets/images/knowledge/photography/wheel-balancing.webp","assets/images/knowledge/photography/wet-highway.webp","assets/images/knowledge/photography/wet-tire.webp","assets/images/knowledge/photography/wheel-closeup.webp","assets/images/knowledge/photography/wet-road-car.webp","assets/images/knowledge/photography/wheel-detail.webp","assets/images/knowledge/photography/brake-disc.webp","assets/images/knowledge/photography/brake-caliper.webp","assets/images/knowledge/photography/rainy-road.webp","assets/images/knowledge/photography/sidewall-size.webp","assets/images/knowledge/photography/sidewall-numbers.webp","assets/images/knowledge/photography/rotation-arrow.webp","assets/images/knowledge/editorial/ap-suat-lop-khong-lay-theo-hong-lop.webp","assets/images/knowledge/editorial/bao-gia-lop-gia-tron-goi-va-chi-phi-lap.webp","assets/images/knowledge/editorial/bridgestone-turanza-6-vs-potenza-sport.webp","assets/images/knowledge/editorial/bridgestone-turanza-6-vs-t005a.webp","assets/images/knowledge/editorial/can-bang-dong-va-can-chinh-goc-dat-banh.webp","assets/images/knowledge/editorial/chon-dau-dong-co-khong-chi-nhin-5w30.webp","assets/images/knowledge/editorial/chon-lop-theo-di-pho-hay-cao-toc.webp","assets/images/knowledge/editorial/cong-nghe-foam-giam-on-lop-xe.webp","assets/images/knowledge/editorial/continental-sportcontact-7-vs-michelin-pilot-sport-5.webp","assets/images/knowledge/editorial/continental-uc7-vs-hankook-ventus-prime4.webp","assets/images/knowledge/editorial/dao-lop-dinh-ky-khi-nao-va-the-nao.webp","assets/images/knowledge/editorial/dau-phanh-hut-am-va-thoi-diem-thay.webp","assets/images/knowledge/editorial/do-bam-duong-uot-vs-luc-can-lan.webp","assets/images/knowledge/editorial/doc-bai-test-lop-doc-lap-va-quang-cao-hang.webp","assets/images/knowledge/editorial/doc-thong-so-lop-205-55-r16.webp","assets/images/knowledge/editorial/dung-chon-lop-chi-vi-thuong-hieu.webp","assets/images/knowledge/editorial/goodyear-efficientgrip-performance-2-vs-primacy-5.webp","assets/images/knowledge/editorial/hankook-ventus-prime4-vs-s1-evo3.webp","assets/images/knowledge/editorial/hydroplaning-vi-sao-xe-truot-nuoc.webp","assets/images/knowledge/editorial/kiem-tra-lop-moi-truoc-khi-lap.webp","assets/images/knowledge/editorial/ky-hieu-oe-homologation-lop-xe.webp","assets/images/knowledge/editorial/lo-self-sealing-vs-bo-va-khan-cap.webp","assets/images/knowledge/editorial/lop-cao-cap-vs-tam-trung-chi-phi-moi-km.webp","assets/images/knowledge/editorial/lop-dat-tien-co-phai-luon-tot-hon.webp","assets/images/knowledge/editorial/lop-directional-va-asymmetric-lap-dung-chieu.webp","assets/images/knowledge/editorial/lop-mon-khi-nao-nen-thay.webp","assets/images/knowledge/editorial/lop-suv-ht-vs-at.webp","assets/images/knowledge/editorial/michelin-primacy-5-vs-bridgestone-turanza-6.webp","assets/images/knowledge/editorial/michelin-primacy-5-vs-continental-ultracontact-uc7.webp","assets/images/knowledge/editorial/michelin-primacy-5-vs-pilot-sport-5.webp","assets/images/knowledge/editorial/michelin-primacy-5-vs-primacy-4-plus.webp","assets/images/knowledge/editorial/nhan-do-on-lop-eu-vs-do-on-trong-cabin.webp","assets/images/knowledge/editorial/nuoc-lam-mat-khong-chon-theo-mau.webp","assets/images/knowledge/editorial/runflat-vs-lop-thuong.webp","assets/images/knowledge/editorial/sau-khi-sap-o-ga-can-kiem-tra-gi.webp","assets/images/knowledge/editorial/so-sanh-bon-dong-lop-touring-primacy5-turanza6-uc7-prime4.webp","assets/images/knowledge/editorial/standard-load-vs-xl-extra-load.webp","assets/images/knowledge/editorial/thay-hai-lop-moi-lap-o-truc-sau.webp","assets/images/knowledge/editorial/tpms-sau-khi-thay-lop.webp","assets/images/knowledge/editorial/utqg-vs-nhan-lop-eu.webp","assets/images/knowledge/editorial/va-lop-o-to-dung-quy-trinh.webp"]);
+required.push(...[
+  "bai-viet/nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan/index.html",
+  "assets/images/autocare/autocare-interior-materials-cover.webp",
+  "assets/images/knowledge/photography/interior-dashboard-cleaning.webp",
+  "assets/images/knowledge/photography/interior-suede-seat.webp",
+  "assets/images/knowledge/photography/interior-leather-seat.webp",
+  "assets/images/knowledge/editorial/nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan.webp",
+  "assets/images/social/nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan.jpg"
+]);
 required.push(...["assets/images/knowledge/photography/wheel-balancing-action.webp","assets/images/knowledge/photography/oil-dipstick-detail.webp","assets/images/knowledge/photography/engine-bay-detail.webp","assets/images/knowledge/photography/brake-suspension.webp"]);
 const missing = required.filter((file) => !fs.existsSync(path.join(root,file)));
 if (missing.length) { console.error('Missing build output:',missing); process.exit(1); }
@@ -275,6 +284,41 @@ const initialTirePriceOrderValid=initialTirePriceFlags.length>0&&!initialTirePri
 const tireCommerceCss=fs.readFileSync(path.resolve('src/styles/tires-commerce.css'),'utf8');
 const tireProductDirs=fs.readdirSync(path.join(root,'lop-xe'),{withFileTypes:true}).filter((entry)=>entry.isDirectory()&&!['thuong-hieu','thu-vien-san-pham'].includes(entry.name));
 const tireSampleDetail=fs.readFileSync(path.join(root,'lop-xe/bfgoodrich-255-70-r16-115-112s-all-terrain-ko3-bfg214525-00aba8af/index.html'),'utf8');
+const autocareServicesSource = JSON.parse(fs.readFileSync(path.resolve('src/data/services.json'), 'utf8')).filter(service => service.group === 'autocare');
+const autocareLandingSource = fs.readFileSync(path.resolve('src/pages/[section].astro'), 'utf8');
+const autocareLandingHtml = fs.readFileSync(path.join(root, 'cham-soc-xe/index.html'), 'utf8');
+const autocareServiceTemplate = fs.readFileSync(path.resolve('src/pages/cham-soc-xe/dich-vu/[slug].astro'), 'utf8');
+const autocareRouteSlugs = {
+  'detail-wash':'rua-xe-chi-tiet',
+  'interior-care':'ve-sinh-noi-that',
+  'paint-correction':'hieu-chinh-son',
+  'paint-protection':'bao-ve-son',
+  'wheel-and-tire-care':'cham-soc-mam-va-lop',
+};
+const autocareServicePages = autocareServicesSource.map(service => {
+  const routeSlug = autocareRouteSlugs[service.slug];
+  const file = path.join(root, 'cham-soc-xe/dich-vu', routeSlug, 'index.html');
+  return { service, file, html: fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '' };
+});
+const autocareServicePageAudit = autocareServicePages.map(({service, file, html}) => {
+  const requiredText = ['"@type":"WebPage"','"@type":"BreadcrumbList"','Trình tự tham khảo','Trước khi bắt đầu','Điểm kiểm tra sau xử lý','Khi nào phải dừng?','Tài liệu kỹ thuật đối chiếu','INFORMATION ONLY','lịch tiếp nhận','rel="canonical"'];
+  return {slug:service.slug,exists:fs.existsSync(file),bytes:html.length,missing:requiredText.filter(value=>!html.includes(value)),canonical:html.match(/<link[^>]*rel="canonical"[^>]*>/i)?.[0]??null};
+});
+const autocareServiceCanonicals = autocareServicePageAudit.map(item => item.canonical);
+const autocareServiceCanonicalsUnique = autocareServiceCanonicals.length === 5 && new Set(autocareServiceCanonicals).size === 5 &&
+  autocareServicePages.every(({service}, index) => autocareServiceCanonicals[index]?.includes('/cham-soc-xe/dich-vu/' + autocareRouteSlugs[service.slug] + '/'));
+const autocareServiceDataValid = autocareServicesSource.length === 5 && autocareServicesSource.every(service =>
+  Array.isArray(service.processStages) && service.processStages.length >= 5 &&
+  Array.isArray(service.prechecks) && service.prechecks.length >= 3 &&
+  Array.isArray(service.qualityChecks) && service.qualityChecks.length >= 3 &&
+  Array.isArray(service.stopConditions) && service.stopConditions.length >= 3 &&
+  Array.isArray(service.limitations) && service.limitations.length >= 2 &&
+  Array.isArray(service.references) && service.references.length >= 2 &&
+  Array.isArray(service.faq) && service.faq.length >= 2 &&
+  service.coverImage && fs.existsSync(path.join(root, service.coverImage)) &&
+  service.availabilityStatus === 'information'
+);
+
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 const sitemapCount=(sitemap.match(/<loc>/g)??[]).length;
 const canonicalMissing=htmlFiles.filter(file=>file.endsWith('404.html')?false:!(/rel="canonical"/.test(fs.readFileSync(file,'utf8'))));
@@ -340,6 +384,14 @@ const checks=[
  ['tire brand badges render monograms with distinct maker color systems',tireStoreSource.includes('brandMark')&&tireStorePage.includes('data-mark=')&&tireCommerceCss.includes('content: attr(data-mark)')&&['michelin','bridgestone','kumho','yokohama','goodyear','bfgoodrich','marshal'].every(brand=>tireCommerceCss.includes('.ts-brand-'+brand))],
  ['tire catalogue keeps responsive storefront styling and reduced-motion support',tireCommerceCss.includes('@media (max-width: 620px)')&&tireCommerceCss.includes('@media (prefers-reduced-motion: reduce)')&&tireCommerceCss.includes('.ts-price-flag')],
  ['924 individual static tire detail pages render multi-image galleries and Product structured data',tireProductDirs.length===924&&tireSampleDetail.includes('data-tire-product-detail')&&tireSampleDetail.includes('data-gallery-thumb')&&tireSampleDetail.includes('"@type":"Product"')&&tireDetailSource.includes('getStaticPaths')],
+ ['Autocare landing route has its own CollectionPage schema, localized canonical, service directory, method, FAQ and knowledge links',autocareLandingHtml.includes('"@type":"CollectionPage"')&&autocareLandingHtml.includes('https://madmandd.github.io/lostproject/cham-soc-xe/')&&autocareLandingHtml.includes('autocare-services')&&autocareLandingHtml.includes('autocare-method')&&autocareLandingHtml.includes('autocare-knowledge')&&autocareLandingHtml.includes('/lostproject/kien-thuc/cham-soc-xe/')&&autocareLandingHtml.includes('Câu hỏi trước khi chọn dịch vụ')],
+ ['Autocare service catalogue contains five detailed records with process, prechecks, verification, stop conditions, evidence and FAQs',autocareServiceDataValid],
+ ['all five localized Autocare service pages render unique canonicals, breadcrumbs, WebPage schema, process steps and info-only status',autocareServicePages.length===5&&autocareServiceCanonicalsUnique&&autocareServicePages.every(({service,html})=>html.includes('"@type":"WebPage"')&&html.includes('"@type":"BreadcrumbList"')&&html.includes('Trình tự tham khảo')&&html.includes('Trước khi bắt đầu')&&html.includes('Điểm kiểm tra sau xử lý')&&html.includes('Khi nào phải dừng?')&&html.includes('Tài liệu kỹ thuật đối chiếu')&&html.includes('INFORMATION ONLY')&&html.includes('lịch tiếp nhận')&&html.includes('rel="canonical"'))],
+ ['Autocare service pages link only to published related articles and localized related-service routes',autocareServicePages.every(({service,html})=>(service.relatedArticleSlugs||[]).every(slug=>html.includes('/lostproject/bai-viet/'+slug+'/'))&&(service.relatedServices||[]).every(slug=>autocareRouteSlugs[slug]&&html.includes('/lostproject/cham-soc-xe/dich-vu/'+autocareRouteSlugs[slug]+'/')))&&autocareServicePages.some(({service,html})=>service.slug==='interior-care'&&html.includes('/lostproject/bai-viet/nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan/'))],
+ ['Autocare service directory avoids duplicate imagery for paint correction, paint protection and wheel care',new Set(autocareServicesSource.map(service=>service.coverImage)).size===5&&autocareServicesSource.find(s=>s.slug==='paint-protection')?.coverImage==='assets/images/knowledge/photography/water-spot-surface-drops.webp'&&autocareServicesSource.find(s=>s.slug==='wheel-and-tire-care')?.coverImage==='assets/images/knowledge/photography/wheel-detail.webp'],
+ ['the new interior-material Knowledge article is published with six or more claim-scoped sources and the dedicated interior topic taxonomy',fs.readFileSync(path.resolve('src/content/articles/nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan.md'),'utf8').includes('topicGroup: interior')&&fs.readFileSync(path.resolve('src/content/articles/nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan.md'),'utf8').includes('category: autocare')&&fs.readFileSync(path.resolve('src/content/articles/nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan.md'),'utf8').match(/^  - title:/gm)?.length>=6],
+ ['interior service and Autocare landing link the new material-identification article',autocareServicesSource.find(service=>service.slug==='interior-care')?.relatedArticleSlugs?.includes('nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan')&&autocareLandingHtml.includes('/lostproject/bai-viet/nhan-dien-vat-lieu-noi-that-o-to-va-ve-sinh-an-toan/')],
+ ['Autocare technical reference links have valid HTTPS URLs and claim-scoped support notes',autocareServicesSource.every(service=>service.references.every(ref=>/^https:\/\//.test(ref.url)&&ref.supports&&ref.supports.length>30))],
  ['tire product details show supplier data only when matched and do not invent purchase or inventory claims',tireDetailSource.includes('getOtotaPriceMatch')&&tireDetailSource.includes('priceMatch?.priceVnd')&&tireSampleDetail.includes('Chưa có giá ghép chính xác')&&tireSampleDetail.includes('Chưa ghép được nguồn giá')&&!tireSampleDetail.includes('MUA NGAY')&&!tireSampleDetail.includes('Add to cart')],
  ['tire library preserves source folder, original image paths and exact R2 object keys',tireLibrarySource.includes('source_folder_path')&&tireLibrarySource.includes('source_original_relative_path')&&tireLibrarySource.includes('target_public_path')&&tireLibrarySource.includes('schema_version) !== 2')],
  ['OTOTA enrichment requires a unique full product match and retains source provenance',tirePriceLookupSource.includes('candidates.length !== 1')&&tirePriceLookupSource.includes('brand+model+size+LI/SI')&&tirePriceLookupSource.includes('product_url')&&tirePriceLookupSource.includes('snapshot.scraped_at')],
@@ -347,5 +399,6 @@ const checks=[
  ['internal links resolve inside deployment path',linkErrors.length===0],
 ];
 const failed=checks.filter(([,passed])=>!passed);
+if (failed.some(([name]) => name.includes('Autocare'))) console.error('Autocare service page audit:', JSON.stringify(autocareServicePageAudit, null, 2));
 if(failed.length){console.error('Build checks failed:',failed.map(([name])=>name));if(canonicalMissing.length)console.error('Pages missing canonical:',canonicalMissing.map(f=>path.relative(root,f)));console.error('Sitemap URLs:',sitemapCount);process.exit(1);}
 console.log(`Build verification passed: ${required.length} required files, ${publishedSourceCount} published articles with unique photographic collages and social previews, ${htmlFiles.length} HTML pages, ${sitemapCount} sitemap URLs, ${checks.length} checks and zero broken internal links.`);

@@ -148,3 +148,15 @@ The four source images are distinct from one another and from earlier Knowledge 
 - PR #22 merged as `88d17692332977317ed90102002fa690471f5039`; optimized image assets and generated collage/social files were committed by asset-sync as `67f9f49a4681823500811bc94f71ef618923945c`.
 - PR CI [51843472586](https://github.com/madmandd/lostproject/actions/runs/51843472586), main CI [51843619489](https://github.com/madmandd/lostproject/actions/runs/51843619489), image-sync build/verify [51843619458](https://github.com/madmandd/lostproject/actions/runs/51843619458), combined LOSTPROJECT/TIRE HUB deployment [51843619472](https://github.com/madmandd/lostproject/actions/runs/51843619472), and final GitHub Pages deployment on the image-backed main SHA [51843708146](https://github.com/madmandd/lostproject/actions/runs/51843708146) all completed successfully.
 - The new article has one unique local cover, three different source photographs in its 1600×900 WebP body collage and a dedicated 1200×630 social JPEG. All six outputs are present in the main Git tree.
+
+
+## Fourth Autocare Knowledge article — interior material identification · 29 December 2026
+
+| Local asset | Purpose | Photographer | Source page |
+|---|---|---|---|
+| \`autocare/autocare-interior-materials-cover.webp\` | Unique cover: perforated brown automotive leather upholstery | Obi | https://unsplash.com/photos/close-up-of-luxurious-brown-leather-car-seat-interior-ZoIlc5ZA5Qw |
+| \`knowledge/photography/interior-leather-seat.webp\` | Body collage: black automotive leather seat surface | Nils Limp | https://unsplash.com/photos/a-close-up-of-the-seats-in-a-car-E8yKS-6x4is |
+| \`knowledge/photography/interior-suede-seat.webp\` | Body collage: grey suede-like upholstery; not verified as Alcantara | Luke Miller | https://unsplash.com/photos/convertible-car-interior-with-green-stitching-a93EZW1Kzyg |
+| \`knowledge/photography/interior-dashboard-cleaning.webp\` | Body collage: soft-brush dashboard cleaning context | Luay Barani | https://unsplash.com/photos/man-cleaning-car-dashboard-with-brush-pdMgepnEapo |
+
+The four original photographs are distinct from one another and from all earlier registered Knowledge image sources. The cover is not reused in the in-body collage. The suede-like photograph is explicitly captioned as visual context only and is not identified as an Alcantara product sample. All four sources are downloaded as local WebP files in the asset-sync, CI and Pages workflows; the local collage/social generator creates the article-specific 1600×900 WebP and 1200×630 JPEG derivatives.

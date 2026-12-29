@@ -2,7 +2,7 @@
   "version": 1,
   "license": "Unsplash License",
   "licenseUrl": "https://unsplash.com/license",
-  "reviewedAt": "2026-12-26",
+  "reviewedAt": "2026-12-29",
   "assets": [
     {
       "file": "hero-workshop.webp",
@@ -425,6 +425,42 @@
       "page": "https://unsplash.com/photos/a-microfiber-cloth-rests-on-a-shiny-blue-car-qy20XW0tSlw",
       "source": "https://images.unsplash.com/photo-1761934658038-d0e6792378b1",
       "description": "Microfiber cloth on a glossy blue car surface",
+      "width": 1600
+    },
+    {
+      "file": "autocare-interior-materials-cover.webp",
+      "path": "autocare/autocare-interior-materials-cover.webp",
+      "photographer": "Obi",
+      "page": "https://unsplash.com/photos/close-up-of-luxurious-brown-leather-car-seat-interior-ZoIlc5ZA5Qw",
+      "source": "https://images.unsplash.com/photo-1756239772853-dd42ad5115c3",
+      "description": "Close-up of a luxurious brown leather car seat interior with perforation and stitching",
+      "width": 1600
+    },
+    {
+      "file": "interior-dashboard-cleaning.webp",
+      "path": "knowledge/photography/interior-dashboard-cleaning.webp",
+      "photographer": "Luay Barani",
+      "page": "https://unsplash.com/photos/man-cleaning-car-dashboard-with-brush-pdMgepnEapo",
+      "source": "https://images.unsplash.com/photo-1771491237209-b89bc7290588",
+      "description": "Person cleaning a car dashboard with a soft brush; generic illustrative interior-cleaning context",
+      "width": 1600
+    },
+    {
+      "file": "interior-suede-seat.webp",
+      "path": "knowledge/photography/interior-suede-seat.webp",
+      "photographer": "Luke Miller",
+      "page": "https://unsplash.com/photos/convertible-car-interior-with-green-stitching-a93EZW1Kzyg",
+      "source": "https://images.unsplash.com/photo-1786575509533-fe5b6d15e0b9",
+      "description": "Convertible car interior with grey suede-like upholstery and green stitching; material shown as illustrative visual context, not a verified Alcantara sample",
+      "width": 1600
+    },
+    {
+      "file": "interior-leather-seat.webp",
+      "path": "knowledge/photography/interior-leather-seat.webp",
+      "photographer": "Nils Limp",
+      "page": "https://unsplash.com/photos/a-close-up-of-the-seats-in-a-car-E8yKS-6x4is",
+      "source": "https://images.unsplash.com/photo-1713212827639-b86db9760a41",
+      "description": "Close-up of a black leather car seat; illustrative seat-surface image",
       "width": 1600
     }
   ]
