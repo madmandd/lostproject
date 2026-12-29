@@ -426,6 +426,42 @@
       "source": "https://images.unsplash.com/photo-1761934658038-d0e6792378b1",
       "description": "Microfiber cloth on a glossy blue car surface",
       "width": 1600
+    },
+    {
+      "file": "autocare-organic-contamination-cover.webp",
+      "path": "autocare/autocare-organic-contamination-cover.webp",
+      "photographer": "Luay Barani",
+      "page": "https://unsplash.com/photos/a-person-polishing-a-dark-blue-car-with-a-cloth-69clCDJbqrs",
+      "source": "https://images.unsplash.com/photo-1780558852669-1bd1ae615506",
+      "description": "A detailer gently wiping a dark blue car body with a microfiber cloth",
+      "width": 1600
+    },
+    {
+      "file": "organic-sap-resin.webp",
+      "path": "knowledge/photography/organic-sap-resin.webp",
+      "photographer": "Jordan Heinz",
+      "page": "https://unsplash.com/photos/sticky-sap-dripping-from-a-freshly-cut-tree-branch-Ava8cKtKgmY",
+      "source": "https://images.unsplash.com/photo-1780274345118-6cf7fe71bbfe",
+      "description": "Pine sap resin dripping from a freshly cut branch",
+      "width": 1600
+    },
+    {
+      "file": "organic-insect-on-car.webp",
+      "path": "knowledge/photography/organic-insect-on-car.webp",
+      "photographer": "Skyler Ewing",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-bee-on-the-hood-of-a-car-EWMM36328uo",
+      "source": "https://images.unsplash.com/photo-1652543541197-a5f836f93c6d",
+      "description": "A bee resting on a car hood surface",
+      "width": 1600
+    },
+    {
+      "file": "organic-cleaning-microfiber.webp",
+      "path": "knowledge/photography/organic-cleaning-microfiber.webp",
+      "photographer": "Tyler",
+      "page": "https://unsplash.com/photos/a-man-cleaning-a-green-car-with-a-micro-micro-cloth-3WR9p-pk2Fg",
+      "source": "https://images.unsplash.com/photo-1678383407772-317ee1ba9c5d",
+      "description": "A person wiping the body of a green car with a microfiber cloth",
+      "width": 1600
     }
   ]
 }

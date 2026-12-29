@@ -276,6 +276,34 @@
       "page": "https://unsplash.com/photos/a-microfiber-cloth-rests-on-a-shiny-blue-car-qy20XW0tSlw",
       "description": "Khăn microfiber trên bề mặt sơn xe bóng",
       "alt": "Khăn microfiber đặt trên bề mặt sơn xe bóng"
+    },
+    "organic_contamination_cover": {
+      "path": "autocare/autocare-organic-contamination-cover.webp",
+      "photographer": "Luay Barani",
+      "page": "https://unsplash.com/photos/a-person-polishing-a-dark-blue-car-with-a-cloth-69clCDJbqrs",
+      "description": "Kỹ thuật viên lau nhẹ bề mặt sơn xe màu xanh đậm bằng khăn microfiber",
+      "alt": "Kỹ thuật viên dùng khăn microfiber làm sạch bề mặt sơn xe màu xanh đậm"
+    },
+    "organic_sap": {
+      "path": "knowledge/photography/organic-sap-resin.webp",
+      "photographer": "Jordan Heinz",
+      "page": "https://unsplash.com/photos/sticky-sap-dripping-from-a-freshly-cut-tree-branch-Ava8cKtKgmY",
+      "description": "Nhựa thông đang chảy thành giọt từ một cành cây vừa cắt",
+      "alt": "Nhựa thông dính đang chảy thành giọt trên cành cây thông"
+    },
+    "organic_insect": {
+      "path": "knowledge/photography/organic-insect-on-car.webp",
+      "photographer": "Skyler Ewing",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-bee-on-the-hood-of-a-car-EWMM36328uo",
+      "description": "Một con ong đậu trên nắp capo xe ô tô",
+      "alt": "Một con ong đậu trên bề mặt nắp capo ô tô"
+    },
+    "organic_cleaning": {
+      "path": "knowledge/photography/organic-cleaning-microfiber.webp",
+      "photographer": "Tyler",
+      "page": "https://unsplash.com/photos/a-man-cleaning-a-green-car-with-a-micro-micro-cloth-3WR9p-pk2Fg",
+      "description": "Người đang lau bề mặt một chiếc ô tô màu xanh bằng khăn microfiber",
+      "alt": "Người dùng khăn microfiber lau bề mặt thân xe màu xanh"
     }
   },
   "articles": {
@@ -768,6 +796,16 @@
       ],
       "alt": "Bề mặt sơn xe khi có nước đọng, khu vực sơn bóng sau khi chăm sóc và thao tác lau bề mặt bằng khăn microfiber.",
       "caption": "Ảnh tư liệu minh họa bề mặt sơn, nước đọng và thao tác chăm sóc; không phải ảnh chẩn đoán một ca hư hỏng hoặc kết quả sửa chữa của LOSTPROJECT."
+    },
+    "phan-chim-xac-con-trung-nhua-cay-tren-son-o-to": {
+      "cover": "organic_contamination_cover",
+      "tiles": [
+        "organic_sap",
+        "organic_insect",
+        "organic_cleaning"
+      ],
+      "alt": "Nhựa cây, côn trùng trên bề mặt xe và thao tác lau chăm sóc sơn.",
+      "caption": "Ảnh tư liệu minh họa nhựa cây, côn trùng quanh bề mặt xe và thao tác làm sạch; không phải ảnh vết hư hại hoặc ca xử lý thực tế của LOSTPROJECT."
     }
   }
 }

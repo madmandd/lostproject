@@ -192,7 +192,7 @@ Các bài dưới đây mở rộng Knowledge sang kỹ thuật chăm sóc xe th
 | Rửa xe đúng quy trình: giảm nguy cơ xước sơn từ bước đầu tiên | washing | P0 | A/T | Đã xuất bản: `rua-xe-dung-quy-trinh-tranh-xuoc-son` |
 | Bọt tuyết nhiều có làm sạch tốt hơn? Surfactant, pha loãng và dwell time | washing | P1 | T | Đã xuất bản: `bot-tuyet-surfactant-ty-le-pha-dwell-time` (bài chuyên sâu bổ sung cho bài rửa xe nền tảng) |
 | Water spot: cặn khoáng trên bề mặt hay clearcoat đã bị etching? | paint | P0 | A | Đã xuất bản: `water-spot-can-khoang-vs-clearcoat-etching` |
-| Phân chim, xác côn trùng và nhựa cây: xử lý trước khi ăn mòn sơn | washing | P0 | A | Backlog |
+| Phân chim, xác côn trùng và nhựa cây: xử lý trước khi ăn mòn sơn | paint | P0 | A/T | Đang chờ PR/CI/asset-sync/Pages: `phan-chim-xac-con-trung-nhua-cay-tren-son-o-to` |
 | Đo độ dày sơn: máy đo đang đọc lớp nào và giới hạn trên thép/nhôm/nhựa | paint | P0 | T | Backlog |
 | Swirl, haze, hologram và xước sâu: nhận diện trước khi đánh bóng | paint | P1 | A/T | Backlog |
 | Đánh bóng sơn: chọn pad, compound và mức correction theo phép test spot | paint | P0 | T | Backlog |
