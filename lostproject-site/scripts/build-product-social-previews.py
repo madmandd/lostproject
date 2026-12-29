@@ -28,12 +28,12 @@ CANVAS = (1200, 630)
 PHOTO_WIDTH = 790
 PANEL_X = 790
 
-DARK = (9, 13, 18)
-PANEL = (12, 18, 25)
-ORANGE = (255, 143, 38)
-ORANGE_DARK = (205, 102, 20)
-WHITE = (246, 248, 250)
-MUTED = (160, 173, 184)
+DARK = (9, 11, 13)
+PANEL = (20, 25, 29)
+RED = (215, 38, 53)
+RED_DARK = (181, 31, 46)
+WHITE = (242, 238, 231)
+MUTED = (169, 176, 179)
 GREEN = (81, 178, 125)
 AMBER = (223, 160, 76)
 CONTACT_PHONE = "0877 950 877"
@@ -212,7 +212,7 @@ def draw_chip(
         (x, y, x + width, y + height),
         radius=6,
         fill=(24, 34, 44),
-        outline=ORANGE,
+        outline=RED,
         width=2,
     )
     draw.text((x + 13, y + 9 - box[1]), text, font=face, fill=WHITE)
@@ -269,30 +269,30 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
     )
 
     draw = ImageDraw.Draw(canvas)
-    # Small orange brand tag on the image side.
+    # Full LOSTPROJECT brand line on the image side.
     draw.rounded_rectangle((28, 26, 258, 78), radius=7, fill=(9, 15, 22, 238))
-    draw.polygon([(42, 39), (51, 39), (43, 64), (34, 64)], fill=ORANGE)
-    draw.polygon([(57, 39), (66, 39), (58, 64), (49, 64)], fill=ORANGE_DARK)
+    draw.polygon([(42, 39), (51, 39), (43, 64), (34, 64)], fill=RED)
+    draw.polygon([(57, 39), (66, 39), (58, 64), (49, 64)], fill=RED_DARK)
     draw.text((79, 36), "LOSTPROJECT", font=font(17, bold=True), fill=WHITE)
-    draw.text((80, 58), "TIRES  /  KNOWLEDGE  /  CAR CARE", font=font(7), fill=(186, 197, 207))
+    draw.text((80, 58), "GOOD CARS. GOOD PEOPLE. BETTER LIFE.", font=font(7, bold=True), fill=(201, 207, 204))
     photo_caption = "ẢNH SẢN PHẨM THAM CHIẾU" if source_is_exact else "HÌNH ẢNH MINH HỌA"
     draw.text((29, 594), photo_caption, font=font(10, bold=True), fill=(237, 241, 244))
 
-    # Technical/JDM information panel: graphite, white, and orange.
+    # Product information panel: graphite, chalk, and signal red.
     panel_x = 770
-    draw.rectangle((panel_x, 0, CANVAS[0], CANVAS[1]), fill=(12, 19, 27))
-    draw.rectangle((panel_x, 0, panel_x + 7, CANVAS[1]), fill=ORANGE)
+    draw.rectangle((panel_x, 0, CANVAS[0], CANVAS[1]), fill=(20, 25, 29))
+    draw.rectangle((panel_x, 0, panel_x + 7, CANVAS[1]), fill=RED)
 
     x = 812
     right = 1170
     content_width = right - x
 
     draw.text((x, 24), "LOSTPROJECT", font=font(15, bold=True), fill=WHITE)
-    draw.text((x, 46), "PRODUCT FILE     /     TIRES", font=font(8, bold=True), fill=ORANGE)
+    draw.text((x, 46), "PRODUCT FILE     /     TIRES", font=font(8, bold=True), fill=RED)
     draw.line((x, 67, right, 67), fill=(54, 69, 83), width=1)
 
     brand = (meta.get("brand_name") or "TIRE").upper()
-    draw.text((x, 82), brand, font=font(16, bold=True), fill=ORANGE)
+    draw.text((x, 82), brand, font=font(16, bold=True), fill=RED)
 
     title = model_title(meta)
     title_face = font(29, bold=True)
@@ -331,11 +331,11 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
     draw.rounded_rectangle(
         (x, price_top, right, price_bottom),
         radius=9,
-        fill=(18, 28, 38),
-        outline=ORANGE,
+        fill=(27, 34, 39),
+        outline=RED,
         width=2,
     )
-    draw.rectangle((x, price_top + 1, x + 6, price_bottom - 1), fill=ORANGE)
+    draw.rectangle((x, price_top + 1, x + 6, price_bottom - 1), fill=RED)
     draw.text((x + 20, price_top + 15), "GIÁ BÁN THAM KHẢO", font=font(11, bold=True), fill=(206, 215, 223))
     draw.text((x + 20, price_top + 34), "MỖI LỐP", font=font(8, bold=True), fill=(139, 153, 166))
 
@@ -343,13 +343,13 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
         price_face = font(42, bold=True)
         while text_width(draw, price, price_face) > content_width - 44 and price_face.size > 30:
             price_face = font(price_face.size - 1, bold=True)
-        draw.text((x + 20, price_top + 62), price, font=price_face, fill=ORANGE)
+        draw.text((x + 20, price_top + 62), price, font=price_face, fill=RED)
         source = meta.get("price_source") or "Nguồn đối chiếu"
         date = format_date(meta.get("snapshot_at", ""))
         source_line = source + (("   ·   " + date) if date else "")
         draw.text((x + 20, price_bottom - 23), source_line, font=font(9), fill=(176, 188, 198))
     else:
-        draw.text((x + 20, price_top + 59), "LIÊN HỆ", font=font(39, bold=True), fill=ORANGE)
+        draw.text((x + 20, price_top + 59), "LIÊN HỆ", font=font(39, bold=True), fill=RED)
         draw.text((x + 20, price_bottom - 23), "ĐỂ XÁC NHẬN GIÁ HIỆN TẠI", font=font(9), fill=(176, 188, 198))
 
     stock, stock_color = status_text(meta.get("stock_status", ""))
@@ -372,11 +372,11 @@ def make_preview(meta: dict[str, str], photo: Image.Image, destination: Path, so
     draw.rounded_rectangle(
         (x, phone_top, right, phone_bottom),
         radius=9,
-        fill=ORANGE,
+        fill=RED,
     )
-    draw.text((x + 17, phone_top + 13), "HOTLINE  /  TƯ VẤN LỐP", font=font(9, bold=True), fill=(45, 31, 20))
-    draw.text((x + 17, phone_top + 39), CONTACT_PHONE, font=font(27, bold=True), fill=(15, 22, 29))
-    draw.text((x + 18, phone_top + 72), "Giá và tồn kho cần xác nhận trước khi mua.", font=font(7), fill=(66, 48, 32))
+    draw.text((x + 17, phone_top + 13), "HOTLINE  /  TƯ VẤN LỐP", font=font(9, bold=True), fill=(255, 237, 238))
+    draw.text((x + 17, phone_top + 39), CONTACT_PHONE, font=font(27, bold=True), fill=(255, 255, 255))
+    draw.text((x + 18, phone_top + 72), "Giá và tồn kho cần xác nhận trước khi mua.", font=font(7), fill=(255, 220, 223))
 
     destination.parent.mkdir(parents=True, exist_ok=True)
     canvas.convert("RGB").save(destination, format="JPEG", quality=91, optimize=True, progressive=True)
