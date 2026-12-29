@@ -1,5 +1,5 @@
 ---
-title: "Continental SportContact 7 và Michelin Pilot Sport 5: UHP nào hợp với bạn?"
+title: "Continental SportContact 7 và Michelin Pilot Sport 5: lốp hiệu năng cực cao (UHP) nào phù hợp với bạn?"
 slug: "continental-sportcontact-7-vs-michelin-pilot-sport-5"
 description: "Đặt hai dòng lốp thể thao lên cùng tiêu chí: phanh khô, xử lý, aquaplaning, độ ồn, mài mòn và giới hạn bài test."
 category: tires
