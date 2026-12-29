@@ -5145,6 +5145,6 @@
     "lastResearchedAt": "2026-12-29",
     "expandedModelProfiles": 35,
     "researchBatch": "Model-level research batches 1–14",
-    "note": "Added Bridgestone Dueler H/T 684A as a separate exact pattern-code dossier. Bridgestone Vietnam confirms the H/T 684A product identity and 684A pattern-code mapping; Bridgestone Australia documents H/T 684 family construction/features. The dossier explicitly limits polyester/cap-ply/non-directional details to manufacturer H/T 684 family sources and does not claim all 684A markets/SKUs share identical construction. No independent 684A test evidence is currently identified."
+    "note": "Added a separate Bridgestone Dueler H/T 684A dossier. Bridgestone Vietnam confirms H/T 684A product identity and 684A pattern code; Bridgestone Australia documents H/T 684 family polyester body plies, jointless cap ply and non-directional tread. These family-level claims are explicitly not represented as SKU/market-specific construction data. Exact matcher against current R2 metadata: 862/924 products (93.3%), with 258 deep dossier matches and 604 basic-profile matches; 62 unmatched. This includes 7/7 previously unprofiled 684A SKUs; D693B/D840/other Dueler codes remain distinct."
   }
 }
