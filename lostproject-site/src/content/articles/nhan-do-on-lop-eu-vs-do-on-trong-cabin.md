@@ -1,7 +1,7 @@
 ---
 title: "Độ ồn trên nhãn lốp EU có phản ánh tiếng ồn trong cabin?"
 slug: "nhan-do-on-lop-eu-vs-do-on-trong-cabin"
-description: "Phân biệt external rolling noise theo phép thử nhãn EU với cavity resonance và tiếng ồn người ngồi trong xe nghe được; hiểu điều kiện đo và cách so sánh đúng."
+description: "Phân biệt tiếng ồn lăn bên ngoài theo phép thử nhãn EU với cộng hưởng trong khoang lốp và tiếng ồn người ngồi trong cabin thực sự nghe thấy; hiểu điều kiện đo và cách so sánh đúng."
 category: tires
 topicGroup: performance
 status: published
