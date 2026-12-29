@@ -1,7 +1,7 @@
 ---
 title: "Chọn dầu động cơ: 5W-30 chưa đủ để biết có đúng dầu"
 slug: "chon-dau-dong-co-khong-chi-nhin-5w30"
-description: "Cách đối chiếu SAE, API SQ/GF-7, ACEA và phê duyệt OEM; quy trình tra cứu cho kỹ thuật viên và checklist dễ hiểu cho chủ xe."
+description: "Cách đối chiếu cấp độ nhớt SAE, tiêu chuẩn API SQ/ILSAC GF-7, ACEA và phê duyệt của nhà sản xuất xe (OEM); quy trình tra cứu dành cho kỹ thuật viên và danh mục kiểm tra dễ hiểu cho chủ xe."
 category: maintenance
 topicGroup: engine-oil
 status: published
