@@ -14,11 +14,11 @@ readingTime: "10 phút đọc"
 tags: ["độ mòn lốp", "mã DOT", "sửa lốp", "an toàn lốp"]
 featured: true
 facebookCopy: |
-  Lốp còn gai chưa chắc đã còn an toàn.
-
-  Hãy kiểm tra độ sâu ở nhiều vị trí, vạch TWI, mòn lệch, nứt/phồng hông và mã ngày sản xuất. Mỗi dấu hiệu trả lời một câu hỏi khác nhau; tuổi lốp không thể thay thế kiểm tra cấu trúc.
-
-  #LostProject #KiemTraLop #AnToanOTo
+  Lốp còn nhìn thấy gai chưa chắc vẫn an toàn.
+  
+  Hãy kiểm tra độ sâu gai ở nhiều vị trí, vạch báo mòn TWI, tình trạng mòn lệch, vết nứt hoặc phồng hông và mã ngày sản xuất. Mỗi dấu hiệu phản ánh một vấn đề khác nhau; tuổi lốp không thể thay thế việc kiểm tra kết cấu.
+  
+  #LOSTPROJECT #KiemTraLop #AnToanOTo
 sources:
   - title: "NHTSA – Tire Safety"
     url: "https://www.nhtsa.gov/vehicle-safety/tires"
