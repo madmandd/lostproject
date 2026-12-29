@@ -3159,6 +3159,154 @@
     {
       "brandId": "kumho",
       "tokens": [
+        "SOLUS TA51",
+        "TA51"
+      ],
+      "requiredIdentityStrings": [
+        "TA51"
+      ],
+      "title": "Kumho Solus TA51 · premium touring all-season",
+      "badge": "SOLUS TA51 · COMFORT / ALL-SEASON",
+      "segment": "Premium touring all-season passenger tyre",
+      "summary": "Kumho Solus TA51 là lốp touring bốn mùa ra mắt năm 2021, nằm giữa phân khúc Solus TA31 và Majesty 9 Solus TA91 theo định vị khi ra mắt tại Hàn Quốc. Hãng nhấn mạnh độ êm, giảm cộng hưởng tiếng ồn, phân bố tải trên vệt tiếp xúc, khả năng duy trì độ đàn hồi ở nhiệt độ thấp và chỉ báo mòn gai. Không gộp model này với Solus TA51a được phát triển sau đó cho các thị trường như Bắc Mỹ.",
+      "designIntent": "Kumho định vị Solus TA51 là dòng My First Premium / premium touring all-season cho người dùng ưu tiên tiện nghi, kiểm soát thân xe, tuổi thọ và giá trị sử dụng. Trang Kumho theo thị trường New Zealand tiếp tục mô tả TA51 là touring all-season, comfort, mileage và wet braking; thông số/season marking phải tra theo đúng SKU và thị trường.",
+      "points": [
+        "Dimple/protrusion trong rãnh gai: Kumho mô tả các phần nhô nhỏ trong groove được thiết kế để phá vỡ cộng hưởng âm thanh phát sinh trong rãnh, hướng đến giảm tiếng ồn khi lăn.",
+        "Optimised contact patch và load distribution: thiết kế vệt tiếp xúc và phân bố tải đều hơn được hãng liên hệ với handling và wear đồng đều; nguồn không công bố bản đồ áp suất tiếp xúc hoặc hệ số mòn theo từng SKU.",
+        "3D sipes: sipe ba chiều tăng độ cứng block dưới tải và hỗ trợ ổn định ngang theo mô tả Kumho.",
+        "All-season compound: Kumho cho biết compound giữ độ đàn hồi ở nhiệt độ thấp; thông cáo ra mắt tại Hàn Quốc đề cập hợp chất bốn mùa được tối ưu cho điều kiện nội địa, không công bố công thức polymer hay phần trăm silica.",
+        "Wear monitoring icons: dấu chỉ báo mòn dạng biểu tượng/3D giúp người dùng nhận biết trạng thái mặt gai và thời điểm kiểm tra/thay lốp; đây là chỉ báo trực quan, không thay cho đo độ sâu gai hoặc kiểm tra hư hỏng."
+      ],
+      "evidenceNote": "Hai bài AutoView năm 2021 và 2023 được giữ thành hai bản ghi riêng. Bài 2021 không công bố rõ cỡ lốp và xe trong phần văn bản đã rà soát; không gán các kết quả đó cho SKU R2 cụ thể. Bài 2023 công bố cỡ 245/45R18 và xe thử Grandeur IG; đó cũng không phải hai SKU 225/50R18 và 225/65R17 trong R2. Các kết quả là thử nghiệm so sánh biên tập của AutoView, không phải thử nghiệm độc lập do ADAC/TÜV/DEKRA thực hiện.",
+      "sources": [
+        {
+          "label": "Kumho Tire — official Solus TA51 model description and technical features",
+          "url": "https://kumhosaudi.com/en/product-detail-api/solus-ta51",
+          "supports": "Nguồn nhà sản xuất mô tả TA51 là premium touring all-season, ra mắt 2021, protrusions trong groove giảm cộng hưởng, tối ưu contact patch/load distribution, compound giữ đàn hồi khi lạnh, 3D sipes và wear indicators; danh mục size/LI/SI là theo catalogue khu vực."
+        },
+        {
+          "label": "Kumho Tyres New Zealand — Solus TA51 product page",
+          "url": "https://www.kumhotyres.co.nz/tyres/passenger/ta51",
+          "supports": "Nguồn sản phẩm tại thị trường New Zealand xác nhận TA51 là touring all-season, ưu tiên comfort, mileage, wet braking, traction và giảm noise/vibration."
+        },
+        {
+          "label": "Yonhap News — Kumho launches Solus TA51, 5 April 2021",
+          "url": "https://www.yna.co.kr/view/AKR20210405051100054",
+          "supports": "Thông cáo ra mắt được hãng cung cấp cho Yonhap: all-season comfort tyre, dimple design phân tán tiếng ồn, pattern analysis system, compound cho điều kiện Hàn Quốc, tread stiffness, braking at normal/low temperatures, snow directional stability, wear-monitoring icons và 34 sizes 16–19 inch tại thời điểm ra mắt."
+        },
+        {
+          "label": "AutoView — Hankook V2 AS vs Kumho TA51 vs Nexen T1 AS, 27 May 2021",
+          "url": "https://www.autoview.co.kr/ko-kr/articles/73777",
+          "supports": "So sánh biên tập TA51 với hai đối thủ: noise cabin 57.1 dBA at 80 km/h, subjective comfort, wet braking/handling, dry braking, skidpad và slalom. Bài không nêu rõ size và vehicle trong nội dung văn bản; chỉ dùng kết quả như bối cảnh thử nghiệm model-level."
+        },
+        {
+          "label": "AutoView — 2024 value all-season tyre comparison, published 18 December 2023",
+          "url": "https://www.autoview.co.kr/ko-kr/articles/82397",
+          "supports": "Bài so sánh TA51, Continental UC6, Hankook Kinergy ST AS và Michelin Primacy MXM4 trên Hyundai Grandeur IG, cỡ 245/45R18; ghi nhận tread depth, tread stiffness, cabin/external noise, dry/wet braking, handling, ice test and ride comfort."
+        }
+      ],
+      "cardHighlights": [
+        "Dimple groove · resonance reduction",
+        "Optimised contact patch · 3D sipes",
+        "TA51 standard ≠ TA51a"
+      ],
+      "engineeringBreakdown": [
+        {
+          "system": "Giảm tiếng ồn trong rãnh gai",
+          "title": "Groove protrusions / dimple resonance control",
+          "mechanism": "Kumho mô tả các phần nhô nhỏ bên trong groove nhằm làm gián đoạn hoặc phân tán cộng hưởng âm thanh phát sinh trong rãnh khi không khí bị nén/giải phóng lúc lốp lăn. Thông cáo ra mắt năm 2021 gọi đây là dimple design để phân tán tiếng ồn từ các rãnh gai.",
+          "practicalMeaning": "Giải pháp hướng tới giảm tiếng ồn truyền từ mẫu gai. Độ ồn thực tế vẫn phụ thuộc mặt đường, tốc độ, độ mòn, áp suất, kích thước lốp, cấu trúc mâm và cách âm cabin. Không suy ra một mức dB cố định từ tên công nghệ."
+        },
+        {
+          "system": "Phân bố tải và độ bền gai",
+          "title": "Optimised contact patch · load distribution",
+          "mechanism": "Trang Kumho mô tả vệt tiếp xúc được tối ưu và phân bố tải được cải thiện nhằm nâng handling và tạo wear pattern đồng đều hơn. Nguồn công khai không cho biết bản đồ áp suất footprint, tải từng vùng hay dữ liệu thử mòn theo từng size.",
+          "practicalMeaning": "Mục tiêu là hạn chế vùng tải tập trung và mòn lệch khi xe tăng tốc, phanh hoặc vào cua. Mòn bất thường vẫn cần kiểm tra áp suất, toe/camber, giảm xóc, tải trục và điều kiện sử dụng; không coi tuyên bố phân bố tải là bảo đảm không mòn lệch."
+        },
+        {
+          "system": "Độ cứng block và ổn định ngang",
+          "title": "3D sipes · tread block interlocking",
+          "mechanism": "Kumho mô tả sipe 3D tăng độ cứng khối gai khi chịu tải và hỗ trợ lateral stability. Sipe tạo thêm cạnh bám nhưng hình học ba chiều được dùng để hạn chế chuyển động tự do của block so với một rãnh sipe phẳng thông thường.",
+          "practicalMeaning": "Thiết kế có thể hỗ trợ cân bằng giữa traction và block stiffness. Không suy ra quãng phanh hay gia tốc ngang cụ thể nếu không có phép thử đúng size, xe và điều kiện."
+        },
+        {
+          "system": "Hợp chất hoạt động ở nhiệt độ thấp",
+          "title": "All-season compound · low-temperature elasticity",
+          "mechanism": "Thông cáo ra mắt do Yonhap đăng từ thông tin Kumho cho biết TA51 sử dụng hợp chất bốn mùa được phát triển cho điều kiện Hàn Quốc; compound giữ độ đàn hồi khi nhiệt độ thấp. Nguồn công khai không tiết lộ polymer blend, tỷ lệ silica, carbon black, plasticizer, silane hay đường cong DMA.",
+          "practicalMeaning": "Mục tiêu là duy trì độ linh hoạt của cao su khi trời lạnh để hỗ trợ traction ở nhiệt độ thấp. Không đồng nghĩa với lốp mùa đông chuyên dụng, không tự động chứng minh 3PMSF và không thay thế kiểm tra marking theo thị trường."
+        },
+        {
+          "system": "Nhận biết độ mòn",
+          "title": "3D wear-monitoring icons",
+          "mechanism": "Kumho mô tả biểu tượng nổi/3D trên mặt gai để người dùng quan sát trạng thái mòn và nhận biết khi nào cần kiểm tra hoặc thay lốp. Đây là tính năng hiển thị thông tin trên tread chứ không phải cảm biến điện tử.",
+          "practicalMeaning": "Dấu chỉ báo hỗ trợ quan sát nhưng không thay phép đo độ sâu gai ở nhiều rãnh/vị trí. Cần kiểm tra cả mòn không đều, nứt, phồng, lộ bố và giới hạn pháp lý/khuyến nghị của thị trường."
+        },
+        {
+          "system": "Phân tích hình học mẫu gai",
+          "title": "Tread pattern analysis / stiffness tuning",
+          "mechanism": "Thông cáo Kumho ra mắt TA51 cho biết hệ thống phân tích mẫu gai được ứng dụng để cải thiện khả năng vận hành và mòn; độ cứng tread được tăng cường nhằm hỗ trợ phanh ở nhiệt độ thường và thấp. Nguồn không công bố phần mềm, mô hình mô phỏng, vật liệu hay chỉ tiêu độ cứng tuyệt đối.",
+          "practicalMeaning": "Có thể nêu đây là quy trình phát triển thiết kế của nhà sản xuất, nhưng không được mô tả nó như một thuật toán cụ thể hoặc quy đổi thành con số hiệu năng khi không có tài liệu."
+        }
+      ],
+      "useProfile": [
+        "Xe du lịch sedan/crossover sử dụng đường nhựa, ưu tiên comfort, cabin noise và touring all-season.",
+        "Người dùng chạy trong điều kiện khí hậu có biến thiên nhiệt độ; khả năng vận hành lạnh phải đánh giá theo đúng thị trường và marking.",
+        "Người mua cần một lốp touring cân bằng, đồng thời chấp nhận rằng kết quả wet braking trong các thử nghiệm so sánh không phải lúc nào cũng ở nhóm đầu."
+      ],
+      "tradeoffsAndLimits": [
+        "AutoView 2021 đánh giá TA51 nổi bật về cabin/external noise và subjective comfort; bài thử ghi nhận TA51 chậm hơn đối thủ khoảng hơn 1 m ở wet braking, dù wet handling được chấm tốt và dry braking nằm trong sai số so với Hankook V2 AS.",
+        "AutoView 2023 thử 245/45R18 trên Hyundai Grandeur IG: TA51 có tread sâu nhất, tread/sidewall mềm nhất và êm nhất theo bài thử; wet braking trung bình khoảng 28 m, chậm hơn Continental UC6 hơn 3 m và khoảng 0.5 m so với Hankook ST AS. Ở phần winter, bài thử dùng mặt băng do không thể thử tuyết; TA51 đạt điểm tốt trong nhóm thử về tăng tốc/phanh/cua băng nhưng không nên gọi là kết quả trên tuyết tự nhiên.",
+        "Hai bài AutoView là thử nghiệm so sánh do một đơn vị biên tập thực hiện trong hai năm và nhóm đối thủ khác nhau; không xem là hai phòng thí nghiệm độc lập hoặc gộp thành điểm tổng phổ quát.",
+        "AutoView 2021 không công bố rõ size và vehicle trong phần văn bản đã truy xuất; không gán con số 57.1 dBA cho SKU 225/50R18 hay 225/65R17 trong R2.",
+        "Nguồn công khai không nêu công thức cao su, tỷ lệ silica, cấu tạo ply/belt, thông số sản xuất, mileage bảo đảm hay quãng phanh chuẩn hóa cho mọi size. Không chuyển đặc điểm của TA51a hoặc các dòng Solus khác sang TA51."
+      ],
+      "fitmentChecks": [
+        "Xác nhận tên đầy đủ Solus TA51 tiêu chuẩn trên hông/catalogue; không nhập chung với Solus TA51a, dòng sau ra mắt 2023 cho Bắc Mỹ và có thiết kế/claim riêng.",
+        "Đối chiếu từng SKU về size, LI/SI, XL, market code và OEM marking; hai SKU R2 225/50R18 95V và 225/65R17 102H không được gán kết quả test 245/45R18 như thể trùng size.",
+        "Xác minh marking M+S/3PMSF theo đúng kích cỡ và thị trường; all-season label không tự động đồng nghĩa 3PMSF.",
+        "Đặt áp suất nguội theo nhãn xe và tải thực tế; không dùng áp suất tối đa trên hông làm áp suất vận hành.",
+        "Khi có tiếng ồn, rung hoặc mòn lệch, kiểm tra mặt đường, lốp, mâm, cân bằng, góc đặt bánh và tình trạng treo trước khi kết luận do thiết kế tread."
+      ],
+      "variantScope": "Chỉ áp dụng cho Kumho Solus TA51 tiêu chuẩn (không có hậu tố a). Không chuyển Noise Canceller, TA51a-specific noise grooves/chamfer block claims, North America warranties, 3D interlocking sipes package or any market-specific TA51a specifications to this standard TA51 dossier. Không gộp với Solus TA31, Majesty 9 TA91 hoặc TA51+.",
+      "testEvidence": [
+        {
+          "evidenceType": "Thử nghiệm so sánh biên tập / editorial tyre comparison",
+          "organization": "AutoView — 2021 Korean all-season value tyre comparison",
+          "year": 2021,
+          "dimension": "Không công bố trong phần văn bản bài thử đã truy cập",
+          "setup": "So sánh Kumho Solus TA51 với Hankook Ventus V2 AS và Nexen N'Fera Primus AS T1; đánh giá độ ồn cabin ở 80 km/h, external noise, subjective/objective comfort, wet/dry braking, wet handling, skid pad, slalom và emergency lane change. Bài thử có nhà báo, professional drivers và amateur drivers; không thấy cỡ lốp/xe thử được nêu trong bản văn công khai đã rà soát.",
+          "findings": [
+            "Độ ồn cabin của TA51 trung bình khoảng 57.1 dBA ở tốc độ 80 km/h và tốt nhất trong nhóm thử; external noise cũng được chấm tốt nhất.",
+            "Subjective comfort được đánh giá cao nhờ hông lốp mềm hơn; objective body-movement metric không dẫn đầu.",
+            "Ở wet braking, TA51 chậm hơn nhóm cạnh tranh khoảng hơn 1 m theo mô tả của bài viết; wet handling lại được đánh giá tốt cùng Hankook V2 AS.",
+            "Ở dry braking, TA51 gần Hankook V2 AS và sai khác nằm trong sai số thiết bị; ở slalom TA51 có thời gian nhanh nhất nhưng biên độ body roll lớn hơn."
+          ],
+          "limitations": "Bài viết không công bố rõ kích thước lốp và vehicle trong phần văn bản đã truy cập; do đó kết quả không thể gán cho bất kỳ SKU R2 cụ thể. Kết quả do AutoView thực hiện, không phải ADAC/TÜV/DEKRA và không đại diện cho mọi size hoặc lô sản xuất.",
+          "sourceLabel": "AutoView — Hankook V2 AS vs Kumho TA51 vs Nexen T1 AS, 27 May 2021",
+          "sourceUrl": "https://www.autoview.co.kr/ko-kr/articles/73777"
+        },
+        {
+          "evidenceType": "Thử nghiệm so sánh biên tập / editorial tyre comparison",
+          "organization": "AutoView — 2024 Korean value all-season tyre comparison",
+          "year": 2023,
+          "dimension": "245/45R18",
+          "vehicle": "Hyundai Grandeur IG",
+          "setup": "Bài viết đăng 18 December 2023 và gọi là bài thử 2024. So sánh Kumho Solus TA51, Continental UltraContact UC6, Hankook Kinergy ST AS và Michelin Primacy MXM4. Đo khối lượng, tread depth/stiffness, cabin/external noise, dry/wet braking, handling, rolling resistance, ride comfort và ice test.",
+          "findings": [
+            "TA51 có tread depth lớn nhất và tread/sidewall mềm nhất trong nhóm; bài thử nhận xét độ ồn cabin và external noise của TA51 tốt nhất.",
+            "Wet braking của TA51 khoảng 28 m; Continental UC6 khoảng 24.7 m và nhanh hơn TA51 hơn 3 m; Hankook ST AS cũng ngắn hơn TA51 khoảng 0.5 m theo bài thử.",
+            "Trên dry braking, TA51 gần Hankook trong sai số thiết bị; Continental UC6 có khoảng phanh tốt nhất.",
+            "Bài thử trên băng (không phải tuyết tự nhiên) ghi nhận TA51 có kết quả tốt trong nhóm về tăng tốc, phanh và cua; overall winner vẫn là Continental UC6."
+          ],
+          "limitations": "Chỉ áp dụng cho 245/45R18 trên Hyundai Grandeur IG và phương pháp AutoView; không áp sang SKU 225/50R18 hoặc 225/65R17 trong R2. Bài đăng 18 December 2023 nhưng đặt tên '2024 comparison'. Thử nghiệm băng không được đổi nhãn thành snow test.",
+          "sourceLabel": "AutoView — 2024 value all-season tyre comparison, published 18 December 2023",
+          "sourceUrl": "https://www.autoview.co.kr/ko-kr/articles/82397"
+        }
+      ]
+    },
+    {
+      "brandId": "kumho",
+      "tokens": [
         "SOLUS TA51A",
         "TA51A"
       ],
@@ -4894,8 +5042,8 @@
   ],
   "researchMetadata": {
     "lastResearchedAt": "2026-12-29",
-    "expandedModelProfiles": 33,
-    "researchBatch": "Model-level research batches 1–12",
-    "note": "Added standard Kumho Majesty 9 Solus TA91 as a distinct non-EV dossier, separate from TA91 EV. Five R2 records are eligible for exact TA91 matching. Technical mechanisms use Kumho product information plus retailer technical construction descriptions; Tire Rack 2020 (225/50R17 BMW 430i) and 2024 (215/55R17 Toyota Camry) comparative tests remain separate and are not presented as independent laboratory results."
+    "expandedModelProfiles": 34,
+    "researchBatch": "Model-level research batches 1–13",
+    "note": "Added standard Kumho Solus TA51 as a distinct profile from TA51a. Official Kumho materials confirm the 2021 standard model's comfort, dimple noise-dispersion, optimized contact/load distribution, low-temperature compound, 3D sipes and wear indicators. AutoView's 2021 comparison does not disclose size/vehicle in accessible text; its 2023 comparison is 245/45R18 on Hyundai Grandeur IG. Those tests must not be transferred to R2 SKUs 225/50R18 or 225/65R17, and TA51a features are not inherited."
   }
 }
