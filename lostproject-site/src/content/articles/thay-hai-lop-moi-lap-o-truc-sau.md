@@ -14,13 +14,13 @@ readingTime: "10 phút đọc"
 tags: ["thay 2 lốp", "trục sau", "oversteer", "AWD", "an toàn đường ướt"]
 featured: false
 facebookCopy: |
-  Chỉ thay hai lốp mới, nên lắp phía trước hay phía sau?
-
-  Với xe có bốn lốp cùng cỡ và không có yêu cầu OEM khác, USTMA/Michelin thường khuyến nghị cặp lốp mới ở trục sau để tăng dự trữ độ bám phía sau trên đường ướt, giảm nguy cơ oversteer.
-
-  AWD, xe staggered hoặc xe yêu cầu thay đủ bốn lốp là các trường hợp cần xác nhận riêng.
-
-  #LostProject #TireReplacement #AnToan
+  Chỉ thay hai lốp mới, nên lắp ở trục trước hay trục sau?
+  
+  Với xe dùng bốn lốp cùng kích thước và không có yêu cầu khác từ nhà sản xuất, USTMA và Michelin thường khuyến nghị lắp cặp lốp mới ở trục sau. Cách bố trí này giúp tăng dự trữ độ bám phía sau trên đường ướt và giảm nguy cơ văng đuôi (oversteer).
+  
+  Xe dẫn động bốn bánh (AWD), xe dùng kích thước trước/sau khác nhau hoặc xe yêu cầu thay đủ bốn lốp cần được xác nhận riêng.
+  
+  #LOSTPROJECT #ThayLop #AnToanLaiXe
 sources:
   - title: "USTMA – Replacing Your Tires"
     url: "https://www.ustires.org/tire-care-safety/replacing-tires"
