@@ -1,7 +1,7 @@
 ---
 title: "Độ bám đường ướt và lực cản lăn: vì sao phải cân bằng cả hai?"
 slug: "do-bam-duong-uot-vs-luc-can-lan"
-description: "Giải thích wet grip, rolling resistance và cơ chế tiêu hao năng lượng do biến dạng cao su; đọc nhãn EU đúng phạm vi và tránh suy diễn một nhãn thành hiệu năng tổng thể."
+description: "Giải thích độ bám ướt (wet grip), lực cản lăn (rolling resistance) và năng lượng tiêu hao do cao su biến dạng; đọc nhãn EU đúng phạm vi, không suy diễn một chỉ tiêu thành hiệu năng tổng thể."
 category: tires
 topicGroup: performance
 status: published
