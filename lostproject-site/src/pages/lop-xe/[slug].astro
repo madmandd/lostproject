@@ -209,6 +209,7 @@ const tubelessStatusLabel = tubelessSkuVerified
 const manufacturingArticlePath = base + 'bai-viet/quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa/';
 
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
+const socialPreviewUrl = 'https://madmandd.github.io/lostproject/assets/images/social-products/' + getTireProductSlug(product) + '.jpg';
 const description = product.name + ' – ' + (product.tire_size || 'kích thước chưa xác định') + ', ' + (loadCapacityLabel !== 'Chưa quy đổi được từ LI' ? 'tải tham chiếu ' + loadCapacityLabel : 'thông số tải cần xác minh') + ', cấp tốc độ ' + speedLabel + '. Công nghệ model chỉ hiển thị khi có hồ sơ nguồn đối chiếu.';
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -252,12 +253,27 @@ const jsonLd = {
   title={product.name + ' | Thông số và bộ ảnh lốp | LOSTPROJECT'}
   description={description}
   canonical={canonical}
-  image={primaryImageUrl || 'assets/images/tires/tires-stack.webp'}
-  imageAlt={product.name + ' – ảnh lốp tham chiếu'}
+  image={socialPreviewUrl}
+  imageAlt={product.name + ' – ảnh xem trước sản phẩm do LOSTPROJECT thiết kế'}
+  imageWidth={1200}
+  imageHeight={630}
+  imageType="image/jpeg"
   socialTitle={product.name + (priceMatch?.priceVnd ? ' | ' + formatPrice(priceMatch.priceVnd) + '/lốp' : '') + ' | LOSTPROJECT'}
   socialDescription={priceMatch?.priceVnd
     ? 'Giá tham khảo ' + formatPrice(priceMatch.priceVnd) + '/lốp · nguồn OTOTA · cập nhật ' + new Date(priceMatch.snapshotAt).toLocaleDateString('vi-VN') + '. ' + stockLabel + '; vui lòng xác nhận lại giá và tồn kho trước khi mua.'
     : 'Giá bán chưa được xác minh từ một nguồn khớp duy nhất với đúng thương hiệu, model, kích thước và chỉ số tải/tốc độ. Vui lòng liên hệ để xác nhận.'}
+  shareCard={{
+    productName: product.name,
+    brandName: product.brand_name,
+    tireSize: product.tire_size || '',
+    loadSpeed,
+    sku: product.sku || product.id,
+    sourceImage: primaryImageUrl,
+    priceVnd: priceMatch?.priceVnd ?? null,
+    priceSource: priceMatch?.priceVnd ? 'OTOTA' : '',
+    snapshotAt: priceMatch?.snapshotAt ?? '',
+    stockStatus: priceMatch?.stockStatus ?? '',
+  }}
 >
   <div class="page-wrap tire-page ts-detail-page" data-tire-product-detail data-product-id={product.id} data-product-brand={product.brand_id} data-rating-completeness={ratingCompletenessStatus} data-li-status={loadIndexStatus} data-si-status={speedSymbolStatus}>
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
