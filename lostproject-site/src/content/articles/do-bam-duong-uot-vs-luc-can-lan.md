@@ -14,11 +14,13 @@ readingTime: "11 phút đọc"
 tags: ["wet grip", "rolling resistance", "nhãn EU", "phanh ướt", "hiệu quả năng lượng"]
 featured: false
 facebookCopy: |
-  Độ bám đường ướt và lực cản lăn không phải hai mặt của cùng một thang điểm.
-
-  Wet grip phản ánh hiệu năng phanh ướt theo phép thử nhãn. Rolling resistance liên quan năng lượng bị tiêu hao khi lốp biến dạng và lăn. Thiết kế phải cân bằng an toàn, hiệu quả, tuổi thọ và độ ồn.
-
-  #LostProject #WetGrip #RollingResistance
+  Độ bám đường ướt và lực cản lăn không phải hai đầu của cùng một thang điểm.
+  
+  Độ bám ướt (wet grip) phản ánh khả năng phanh trên đường ướt theo một phép thử quy định. Lực cản lăn (rolling resistance) liên quan đến năng lượng tiêu hao khi lốp biến dạng và lăn. Thiết kế lốp phải cân bằng an toàn, hiệu quả, tuổi thọ và độ ồn.
+  
+  Đừng dùng một nhãn hiệu năng để suy ra toàn bộ chất lượng của lốp.
+  
+  #LOSTPROJECT #DoBamDuongUot #LucCanLan
 sources:
   - title: "European Commission – Tyres and the EU Tyre Label"
     url: "https://energy-efficient-products.ec.europa.eu/product-list/tyres_en"
