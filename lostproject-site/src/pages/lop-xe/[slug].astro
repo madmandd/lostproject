@@ -211,7 +211,7 @@ const manufacturingArticlePath = base + 'bai-viet/quy-trinh-che-tao-lop-o-to-tu-
 const canonical = 'https://madmandd.github.io/lostproject/' + getTireProductPath(product);
 const facebookDebuggerUrl = 'https://developers.facebook.com/tools/debug/?q=' + encodeURIComponent(canonical);
 // Bump this share-card version when the renderer/artwork changes to bypass Facebook's cached image URL.
-const socialPreviewUrl = 'https://madmandd.github.io/lostproject/assets/images/social-products/' + getTireProductSlug(product) + '.jpg?v=lp-share-v2';
+const socialPreviewUrl = 'https://madmandd.github.io/lostproject/assets/images/social-products/' + getTireProductSlug(product) + '.jpg?v=lp-share-v3';
 const description = product.name + ' – ' + (product.tire_size || 'kích thước chưa xác định') + ', ' + (loadCapacityLabel !== 'Chưa quy đổi được từ LI' ? 'tải tham chiếu ' + loadCapacityLabel : 'thông số tải cần xác minh') + ', cấp tốc độ ' + speedLabel + '. Công nghệ model chỉ hiển thị khi có hồ sơ nguồn đối chiếu.';
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -301,11 +301,13 @@ const jsonLd = {
       <a class="ts-share-facebook" href={'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(canonical)} target="_blank" rel="noopener noreferrer" aria-label="Chia sẻ sản phẩm này lên Facebook">
         <span aria-hidden="true">f</span> Chia sẻ Facebook ↗
       </a>
-      <button class="ts-share-copy" type="button" data-copy-target="ts-share-canonical">Sao chép liên kết</button>
+      <button class="ts-share-copy" type="button" data-copy-target="ts-share-canonical">Sao chép link bài đăng</button>
+      <button class="ts-share-copy ts-share-copy--comment" type="button" data-copy-target="ts-share-canonical">Sao chép link bình luận</button>
       <a class="ts-share-debugger" href={facebookDebuggerUrl} target="_blank" rel="noopener noreferrer" aria-label="Mở Facebook Sharing Debugger để kiểm tra bản xem trước và làm mới dữ liệu đã lưu">
         <span aria-hidden="true">↗</span> Kiểm tra Facebook Debugger
       </a>
       <span class="ts-share-url" id="ts-share-canonical" aria-hidden="true">{canonical}</span>
+      <p class="ts-share-hint">Dùng cùng một liên kết chuẩn cho bài đăng, phần bình luận Facebook và tin nhắn. Nếu ảnh hoặc tiêu đề xem trước chưa cập nhật, mở Facebook Sharing Debugger và chọn Scrape Again.</p>
     </div>
 
     <div class="ts-detail-layout">
