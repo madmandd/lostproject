@@ -14,13 +14,13 @@ readingTime: "11 phút đọc"
 tags: ["đo công suất", "dyno", "WHP", "mô-men xoắn", "hiệu năng động cơ"]
 featured: false
 facebookCopy: |
-  Một tờ dyno có con số công suất lớn chưa đủ chứng minh xe đã mạnh hơn.
-
-  Cần biết máy đo ở trục động cơ hay bánh xe, dyno dùng quán tính hay kiểm soát tải, kết quả đã hiệu chỉnh theo chuẩn nào và các lần chạy có lặp lại không.
-
-  So sánh đúng cần cùng xe, cùng máy, cùng cách cố định, điều kiện gần tương đương và log vận hành đi kèm.
-
-  #LOSTPROJECT #Dyno #WHP #EnginePerformance
+  Một phiếu đo công suất có con số lớn chưa đủ chứng minh xe đã mạnh hơn.
+  
+  Cần biết công suất được đo ở trục động cơ hay tại bánh xe, máy đo dùng quán tính hay có kiểm soát tải, kết quả được hiệu chỉnh theo tiêu chuẩn nào và các lần chạy có lặp lại được không.
+  
+  So sánh có ý nghĩa phải dùng cùng xe, cùng máy, cùng cách cố định, điều kiện gần tương đương và có dữ liệu vận hành đi kèm.
+  
+  #LOSTPROJECT #DoCongSuat #Dyno
 sources:
   - title: "SAE International – J1349_202511 Engine Power Test Code"
     url: "https://saemobilus.sae.org/standards/j1349_202511-engine-power-test-code-spark-ignition-compression-ignition-installed-net-power-torque-rating"
