@@ -1,7 +1,7 @@
 ---
-title: "Foam chống ồn trong lốp: giảm tiếng vọng cabin như thế nào?"
+title: "Mút giảm ồn trong lốp: giảm tiếng vọng trong cabin như thế nào?"
 slug: "cong-nghe-foam-giam-on-lop-xe"
-description: "Giải thích cộng hưởng khoang lốp, foam polyurethane, giới hạn giảm ồn, cách xác minh sản phẩm và quy trình kiểm tra/sửa chữa theo từng hãng."
+description: "Giải thích hiện tượng cộng hưởng trong khoang lốp, mút polyurethane giảm ồn, giới hạn tác dụng, cách xác minh đúng sản phẩm và quy trình kiểm tra hoặc sửa chữa theo hướng dẫn từng hãng."
 category: tires
 topicGroup: performance
 status: published
@@ -14,13 +14,13 @@ readingTime: "12 phút đọc"
 tags: ["foam chống ồn", "tiếng ồn khoang lốp", "ContiSilent", "Michelin Acoustic", "NVH"]
 featured: false
 facebookCopy: |
-  Foam chống ồn không phải lớp cách âm toàn bộ chiếc xe.
-
-  Foam polyurethane gắn bên trong lốp nhằm giảm một thành phần tiếng ồn do cộng hưởng không khí trong khoang lốp. Nó không tự xử lý tiếng gió, bạc đạn, hệ thống treo, mặt đường hoặc mọi tiếng ồn từ gai lốp.
-
-  Con số giảm dB do hãng công bố phải được đọc cùng dải tần, xe và điều kiện thử. Quy trình sửa lốp có foam cũng phải theo đúng hướng dẫn của hãng lốp.
-
-  #LostProject #ContiSilent #AcousticTyre #NVH
+  Lớp mút giảm ồn bên trong lốp không phải là lớp cách âm cho toàn bộ chiếc xe.
+  
+  Mút polyurethane gắn ở mặt trong lốp nhằm giảm một thành phần tiếng ồn do cộng hưởng không khí trong khoang lốp. Nó không tự xử lý tiếng gió, ổ bi, hệ thống treo, tiếng mặt đường hay mọi âm thanh phát ra từ hoa gai.
+  
+  Mức giảm tiếng ồn do nhà sản xuất công bố cần được đọc cùng dải tần, mẫu xe và điều kiện thử. Việc sửa chữa lốp có lớp mút cũng phải tuân theo hướng dẫn của đúng nhà sản xuất.
+  
+  #LOSTPROJECT #GiamOnLop #KyThuatLopXe
 sources:
   - title: "Continental – ContiSilent, Vietnam product information"
     url: "https://www.continental-tires.com/vn/vi/products/car/continental-tire-technologies/contisilent/"

@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế bầu giảm thanh ô tô: âm học, áp suất ngược và chất lượng gia công"
 slug: "thiet-ke-che-tao-bau-giam-thanh-o-to"
-description: "Quy trình kỹ thuật từ yêu cầu xe, nguyên lý tiêu âm, mô phỏng, chọn vật liệu và gia công đến đo Transmission Loss, Insertion Loss, sụt áp và nghiệm thu trên xe."
+description: "Quy trình kỹ thuật từ yêu cầu của xe, nguyên lý tiêu âm, mô phỏng, chọn vật liệu và gia công đến đo suy hao truyền âm, mức giảm âm lắp trên xe, tổn thất áp suất và nghiệm thu."
 category: maintenance
 topicGroup: exhaust
 status: published
@@ -14,11 +14,11 @@ readingTime: "12 phút đọc"
 tags: ["bầu giảm thanh", "muffler", "thiết kế âm học", "áp suất ngược", "gia công ống xả"]
 featured: true
 facebookCopy: |
-  Làm một chiếc bầu pô không phải chỉ hàn một cái vỏ và tạo tiếng lớn hơn.
-
-  Một thiết kế cần xác định dải âm cần xử lý, mức suy giảm âm, sụt áp ở lưu lượng làm việc, vật liệu chịu nhiệt/rung/ăn mòn, vị trí treo và độ bền mối nối. Bản thiết kế phải được xác nhận bằng thử bench và thử trên xe, không thể kết luận chỉ bằng tiếng pô khi nổ tại chỗ.
-
-  #LOSTPROJECT #MufflerDesign #ExhaustFabrication
+  Thiết kế bầu pô không chỉ là hàn một chiếc vỏ rồi làm cho tiếng xe lớn hơn.
+  
+  Cần xác định dải tần âm thanh cần xử lý, mức suy giảm tiếng ồn, tổn thất áp suất ở lưu lượng làm việc, vật liệu chịu nhiệt/rung/ăn mòn, vị trí treo và độ bền mối nối. Bản thiết kế phải được xác nhận bằng thử nghiệm trên băng thử và trên xe; không thể kết luận chỉ bằng tiếng pô khi động cơ chạy không tải.
+  
+  #LOSTPROJECT #ThietKeBauGiamThanh #HeThongXa
 sources:
   - title: "SAE International – Investigation on the Effect of Design Feature on Acoustic Performance of Exhaust Muffler"
     url: "https://saemobilus.sae.org/papers/investigation-effect-design-feature-acoustic-performance-exhaust-muffler-vehicle-2022-28-0488"

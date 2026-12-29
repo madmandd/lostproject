@@ -1,7 +1,7 @@
 ---
-title: "Bọt tuyết nhiều có làm sạch tốt hơn? Hiểu surfactant, tỷ lệ pha và thời gian lưu"
+title: "Bọt tuyết nhiều có làm sạch tốt hơn? Chất hoạt động bề mặt (surfactant), tỷ lệ pha và thời gian lưu"
 slug: "bot-tuyet-surfactant-ty-le-pha-dwell-time"
-description: "Giải thích cơ chế chất hoạt động bề mặt, vì sao bọt dày không đồng nghĩa làm sạch tốt, cách đọc tỷ lệ pha và kiểm soát nồng độ tới bề mặt, thời gian lưu."
+description: "Giải thích chất hoạt động bề mặt (surfactant), vì sao bọt dày không đồng nghĩa làm sạch tốt, cách đọc tỷ lệ pha, kiểm soát nồng độ dung dịch trên bề mặt và thời gian lưu."
 category: autocare
 topicGroup: washing
 status: published

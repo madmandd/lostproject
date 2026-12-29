@@ -1,7 +1,7 @@
 ---
 title: "Lốp SUV H/T và A/T: khác nhau ở đường nhựa và địa hình ra sao?"
 slug: "lop-suv-ht-vs-at"
-description: "So sánh Highway Terrain và All Terrain qua khối gai, rãnh, kết cấu, độ ồn, độ bám đường nhựa và khả năng đi đường hỗn hợp; xác định giới hạn của nhãn H/T–A/T."
+description: "So sánh lốp đường nhựa (Highway Terrain) và lốp địa hình hỗn hợp (All Terrain) qua khối gai, rãnh, kết cấu, tiếng ồn, độ bám trên đường nhựa và giới hạn sử dụng của ký hiệu H/T–A/T."
 category: tires
 topicGroup: selection
 status: published
@@ -14,11 +14,11 @@ readingTime: "11 phút đọc"
 tags: ["SUV", "H/T", "A/T", "đường nhựa", "địa hình"]
 featured: false
 facebookCopy: |
-  H/T và A/T không phải hai cấp chất lượng.
-
-  H/T thường ưu tiên sử dụng đường nhựa; A/T hướng tới sự cân bằng giữa đường nhựa và một số bề mặt đường hỗn hợp. Nhưng khả năng thực tế phải đọc theo đúng model, size, 3PMSF, LI/SI và bài test — không thể suy ra chỉ từ chữ A/T.
-
-  #LostProject #SUVTyres #HighwayTerrain #AllTerrain
+  H/T và A/T không phải hai cấp chất lượng của lốp.
+  
+  H/T thường ưu tiên sử dụng trên đường nhựa. A/T hướng đến sự cân bằng giữa đường nhựa và một số bề mặt hỗn hợp. Tuy nhiên, khả năng thực tế phải được xác định theo đúng mẫu lốp, kích thước, chứng nhận dùng trên tuyết (3PMSF), chỉ số tải/tốc độ và kết quả thử nghiệm. Không thể kết luận chỉ từ ký hiệu A/T.
+  
+  #LOSTPROJECT #LopSUV #LopDiaHinh
 sources:
   - title: "Michelin – LTX A/T2"
     url: "https://www.michelinman.com/auto/tires/michelin-ltx-a-t2"

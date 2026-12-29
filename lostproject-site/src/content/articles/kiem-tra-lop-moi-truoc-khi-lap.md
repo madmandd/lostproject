@@ -1,7 +1,7 @@
 ---
 title: "Nhận lốp mới tại xưởng: 8 điểm cần kiểm tra trước khi lắp"
 slug: "kiem-tra-lop-moi-truoc-khi-lap"
-description: "Checklist nhận lốp gồm đúng mã, size, tải/tốc độ, DOT/TIN, tình trạng hông–bead–mặt gai, tính đồng bộ, điều kiện lưu kho và nghiệm thu sau khi lắp."
+description: "Danh mục kiểm tra khi nhận lốp gồm đúng mã, kích thước, chỉ số tải/tốc độ, mã DOT/TIN, tình trạng hông–mép tanh–mặt gai, tính đồng bộ, điều kiện lưu kho và nghiệm thu sau lắp đặt."
 category: tires
 topicGroup: condition
 status: published
@@ -14,11 +14,11 @@ readingTime: "10 phút đọc"
 tags: ["kiểm tra lốp mới", "DOT/TIN", "Load Index", "lắp lốp", "nghiệm thu"]
 featured: false
 facebookCopy: |
-  Lốp mới không chỉ cần đúng kích thước và còn nguyên nilon.
-
-  Trước khi lắp, hãy đối chiếu mã sản phẩm, size, tải/tốc độ, DOT/TIN, hông lốp, bead, mặt gai và tình trạng lưu kho. Sau khi lắp cần kiểm tra kín khí, chiều quay, áp suất, cân bằng và TPMS.
-
-  #LostProject #TireInspection #NewTyres
+  Kiểm tra lốp mới không chỉ là nhìn kích thước và lớp bọc bên ngoài.
+  
+  Trước khi lắp, hãy đối chiếu mã sản phẩm, kích thước, chỉ số tải/tốc độ, mã ngày sản xuất DOT/TIN, hông lốp, mép tanh (bead), mặt gai và tình trạng bảo quản. Sau khi lắp cần kiểm tra độ kín khí, chiều quay, áp suất, cân bằng động và hệ thống theo dõi áp suất lốp (TPMS).
+  
+  #LOSTPROJECT #KiemTraLop #LapDatLopXe
 sources:
   - title: "Michelin – Visual Inspection Before Mounting"
     url: "https://www.michelinman.com/auto/auto-tips-and-advice/tire-maintenance/visual-inspection"

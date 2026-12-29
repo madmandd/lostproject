@@ -1,7 +1,7 @@
 ---
 title: "Bơm lốp bao nhiêu PSI? Lấy đúng áp suất trên xe, không lấy trên hông lốp"
 slug: "ap-suat-lop-khong-lay-theo-hong-lop"
-description: "Đọc tem áp suất theo tải trọng và trục xe, hiểu định nghĩa lốp nguội, cách đo, ảnh hưởng của nhiệt độ và giới hạn của TPMS để không bơm theo cảm tính."
+description: "Cách đọc tem áp suất theo tải trọng và từng trục xe; hiểu khái niệm lốp nguội, ảnh hưởng của nhiệt độ, cách đo đúng và giới hạn của hệ thống theo dõi áp suất lốp (TPMS)."
 category: tires
 topicGroup: pressure
 status: published
@@ -14,11 +14,11 @@ readingTime: "9 phút đọc"
 tags: ["áp suất lốp", "PSI", "TPMS", "bảo dưỡng lốp"]
 featured: true
 facebookCopy: |
-  Bơm lốp theo con số trên hông lốp là một nhầm lẫn phổ biến.
-
-  Hãy tra tem áp suất của đúng xe, đúng cỡ lốp và tải trọng. Đo khi lốp nguội bằng đồng hồ riêng; đừng xả hơi chỉ vì áp suất tăng sau khi chạy và đừng coi TPMS là công cụ thay cho việc kiểm tra định kỳ.
-
-  #LostProject #ApSuatLop #TPMS
+  Bơm lốp theo con số in trên hông lốp là một nhầm lẫn thường gặp.
+  
+  Áp suất sử dụng phải tra trên tem của đúng xe, đúng cỡ lốp và điều kiện tải. Hãy đo khi lốp nguội bằng đồng hồ phù hợp. Không xả hơi chỉ vì áp suất tăng sau khi chạy, và không xem hệ thống theo dõi áp suất lốp (TPMS) là thiết bị thay thế việc kiểm tra định kỳ.
+  
+  #LOSTPROJECT #ApSuatLop #ChamSocXe
 sources:
   - title: "NHTSA – Tire Safety"
     url: "https://www.nhtsa.gov/vehicle-safety/tires"

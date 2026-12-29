@@ -29,10 +29,10 @@ RED = (215, 38, 53)
 WHITE = (242, 238, 231)
 MUTED = (169, 176, 179)
 CATEGORY_LABELS = {
-    "tires": "TIRES / LỐP XE",
-    "maintenance": "MAINTENANCE / BẢO DƯỠNG",
-    "autocare": "AUTOCARE / CHĂM SÓC XE",
-    "projects": "PROJECTS / DỰ ÁN",
+    "tires": "LỐP XE",
+    "maintenance": "BẢO DƯỠNG",
+    "autocare": "CHĂM SÓC XE",
+    "projects": "DỰ ÁN",
 }
 FONT_BOLD = (
     "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
@@ -185,7 +185,6 @@ def build_social_thumbnail(slug: str, article: dict[str, str], collage_path: Pat
     draw.rounded_rectangle((74, 55, 88, 83), radius=3, fill=RED)
     wordmark_font = load_font(24, bold=True)
     draw.text((104, 54), "LOSTPROJECT", font=wordmark_font, fill=WHITE, stroke_width=0)
-    descriptor_font = load_font(13, bold=True)
     draw.text((106, 88), "GOOD CARS. GOOD PEOPLE. BETTER LIFE.", font=load_font(12, bold=True), fill=MUTED)
     note_font = load_font(11, bold=True)
     note = "ẢNH TƯ LIỆU MINH HỌA"
@@ -223,7 +222,7 @@ def build_social_thumbnail(slug: str, article: dict[str, str], collage_path: Pat
 
     draw.rounded_rectangle((106, 578, 172, 583), radius=2, fill=RED)
     footer_font = load_font(12, bold=True)
-    draw.text((187, 572), "FIELD NOTES  /  MADMANDD.GITHUB.IO/LOSTPROJECT", font=footer_font, fill=(218, 224, 231))
+    draw.text((187, 572), "KIẾN THỨC Ô TÔ  /  LOSTPROJECT", font=footer_font, fill=(218, 224, 231))
 
     SOCIAL_OUTPUT.mkdir(parents=True, exist_ok=True)
     output = SOCIAL_OUTPUT / f"{slug}.jpg"

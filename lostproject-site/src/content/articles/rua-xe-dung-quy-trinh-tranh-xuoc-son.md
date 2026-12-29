@@ -1,7 +1,7 @@
 ---
 title: "Rửa xe đúng quy trình: giảm nguy cơ xước sơn từ bước đầu tiên"
 slug: "rua-xe-dung-quy-trinh-tranh-xuoc-son"
-description: "Quy trình rửa ngoại thất theo thứ tự xả trôi, pre-wash, rửa tiếp xúc và làm khô; giải thích hóa chất, dụng cụ và điểm dừng an toàn."
+description: "Quy trình rửa ngoại thất theo thứ tự xả trôi, làm sạch sơ bộ, rửa tiếp xúc và làm khô; giải thích hóa chất, dụng cụ và các điểm cần dừng để tránh gây xước sơn."
 category: autocare
 topicGroup: washing
 status: published

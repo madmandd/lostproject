@@ -1,7 +1,7 @@
 ---
-title: "Run-flat và lốp thường: tiện lợi khi thủng lốp có đáng đánh đổi?"
+title: "Lốp tự chạy khi mất áp suất (run-flat) và lốp thông thường: sự tiện lợi có đáng đánh đổi?"
 slug: "runflat-vs-lop-thuong"
-description: "So sánh cấu trúc tự hỗ trợ, yêu cầu TPMS/mâm/OEM, giới hạn di chuyển khi mất áp, khả năng sửa chữa, cảm giác lái và bài toán lốp dự phòng."
+description: "So sánh cấu trúc tự hỗ trợ của lốp run-flat, yêu cầu về TPMS/mâm/xe, giới hạn di chuyển khi mất áp suất, khả năng sửa chữa, cảm giác lái và phương án lốp dự phòng."
 category: tires
 topicGroup: selection
 status: published
@@ -14,11 +14,11 @@ readingTime: "11 phút đọc"
 tags: ["run-flat", "lốp thường", "TPMS", "hỏng áp suất", "chọn lốp"]
 featured: false
 facebookCopy: |
-  Run-flat không có nghĩa là thủng lốp vẫn chạy như bình thường.
-
-  Thành lốp gia cường giúp xe tiếp tục di chuyển có giới hạn sau mất áp, nhưng vẫn cần TPMS, đúng cấu hình mâm/xe và phải tuân thủ giới hạn riêng của sản phẩm. Không lấy một con số km/h hay quãng đường của một hãng áp cho tất cả.
-
-  #LostProject #RunFlat #TireSafety
+  Lốp tự chạy khi mất áp (run-flat) không có nghĩa là khi thủng, xe vẫn vận hành như bình thường.
+  
+  Thành lốp được gia cường để xe có thể tiếp tục di chuyển trong giới hạn nhất định sau khi mất áp suất. Tuy nhiên, xe vẫn cần hệ thống theo dõi áp suất lốp (TPMS), đúng cấu hình mâm/xe và phải tuân thủ giới hạn riêng của sản phẩm. Không lấy quãng đường hay tốc độ giới hạn của một hãng áp dụng cho mọi loại lốp.
+  
+  #LOSTPROJECT #LopRunFlat #AnToanLopXe
 sources:
   - title: "Michelin – Run-flat tyres"
     url: "https://www.michelin.co.uk/auto/advice/tyre-basics/runflat-tyres"

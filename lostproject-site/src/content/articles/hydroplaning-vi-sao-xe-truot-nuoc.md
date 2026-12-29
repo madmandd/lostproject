@@ -1,7 +1,7 @@
 ---
-title: "Hydroplaning: vì sao xe có thể mất độ bám trên đường mưa?"
+title: "Trượt nước (hydroplaning): vì sao xe có thể mất độ bám trên đường mưa?"
 slug: "hydroplaning-vi-sao-xe-truot-nuoc"
-description: "Giải thích cơ chế lớp nước tách lốp khỏi mặt đường, các biến số ảnh hưởng và cách xử lý khi xe mất phản hồi lái; không có một ngưỡng tốc độ an toàn cố định."
+description: "Giải thích cơ chế lớp nước làm giảm tiếp xúc giữa lốp và mặt đường, các yếu tố ảnh hưởng và cách xử lý khi xe mất phản hồi lái; không có một ngưỡng tốc độ an toàn cố định."
 category: tires
 topicGroup: performance
 status: published
@@ -14,13 +14,13 @@ readingTime: "10 phút đọc"
 tags: ["aquaplaning", "đường mưa", "thoát nước", "độ sâu gai", "an toàn lốp"]
 featured: false
 facebookCopy: |
-  Xe trượt nước không đơn giản là vì đường quá trơn.
-
-  Khi nước dồn vào vùng tiếp xúc nhanh hơn khả năng thoát nước của lốp, lớp nước có thể làm giảm lực bám và phản hồi lái/phanh. Rủi ro phụ thuộc đồng thời vào tốc độ, độ sâu nước, áp suất, gai lốp và mặt đường.
-
-  Không có một tốc độ cố định bảo đảm xe sẽ không bị aquaplaning.
-
-  #LostProject #Aquaplaning #AnToanLop
+  Xe trượt nước không đơn giản chỉ vì mặt đường quá trơn.
+  
+  Khi lượng nước dồn vào vùng tiếp xúc vượt quá khả năng thoát nước của lốp, một lớp nước có thể làm giảm lực bám và phản hồi phanh/lái. Nguy cơ phụ thuộc đồng thời vào tốc độ, độ sâu nước, áp suất, độ sâu gai và tình trạng mặt đường.
+  
+  Không có một tốc độ cố định nào bảo đảm xe sẽ không bị trượt nước (aquaplaning).
+  
+  #LOSTPROJECT #TruotNuoc #AnToanLopXe
 sources:
   - title: "Continental – What is aquaplaning?"
     url: "https://www.continental-tires.com/tire-knowledge/aquaplaning/"

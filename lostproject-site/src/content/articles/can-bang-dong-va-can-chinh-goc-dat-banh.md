@@ -1,7 +1,7 @@
 ---
 title: "Cân bằng động và căn chỉnh góc đặt bánh: khác nhau ở đâu?"
 slug: "can-bang-dong-va-can-chinh-goc-dat-banh"
-description: "Phân biệt mất cân bằng khối lượng, độ đảo và Road Force với sai lệch toe/camber/caster; quy trình chẩn đoán rung, kéo lệch và mòn lốp trước khi quyết định dịch vụ."
+description: "Phân biệt mất cân bằng khối lượng, độ đảo và phép đo độ biến thiên lực hướng kính (Road Force) với sai lệch góc chụm, góc nghiêng bánh và caster; quy trình tìm nguyên nhân rung, kéo lệch và mòn lốp."
 category: tires
 topicGroup: tire-maintenance
 status: published
@@ -14,13 +14,13 @@ readingTime: "11 phút đọc"
 tags: ["cân bằng động", "căn chỉnh góc đặt bánh", "alignment", "rung vô lăng", "mòn lốp"]
 featured: false
 facebookCopy: |
-  Cân bằng động, Road Force và căn chỉnh góc đặt bánh là những phép kiểm tra khác nhau.
-
-  Cân bằng sửa sai lệch phân bố khối lượng. Road Force đo độ đồng đều lực của cụm lốp–mâm khi chịu tải. Alignment kiểm tra góc toe/camber/caster theo thông số xe.
-
-  Nếu xe rung, kéo lệch hoặc mòn lốp, phải tìm đúng nguồn gây lỗi trước khi quyết định dịch vụ.
-
-  #LostProject #WheelBalance #WheelAlignment
+  Cân bằng động, đo độ biến thiên lực hướng kính (Road Force) và căn chỉnh góc đặt bánh xe (Wheel Alignment) là ba phép kiểm tra khác nhau.
+  
+  Cân bằng động xử lý sai lệch phân bố khối lượng. Road Force đo độ đồng đều lực của cụm lốp–mâm khi chịu tải. Căn chỉnh góc đặt bánh xe kiểm tra các góc chụm, nghiêng bánh và caster theo thông số của xe.
+  
+  Khi xe rung, kéo lệch hoặc lốp mòn bất thường, cần tìm đúng nguyên nhân trước khi quyết định dịch vụ.
+  
+  #LOSTPROJECT #CanBangDong #CanChinhGocDatBanh
 sources:
   - title: "Michelin – Wheel Alignment and Balancing: Why They Matter"
     url: "https://www.michelinman.com/auto/auto-tips-and-advice/tire-maintenance/wheel-alignment-wheel-balancing"

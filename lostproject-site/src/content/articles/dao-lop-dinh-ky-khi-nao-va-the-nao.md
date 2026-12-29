@@ -1,7 +1,7 @@
 ---
 title: "Đảo lốp định kỳ: khi nào cần và quy trình nào đúng?"
 slug: "dao-lop-dinh-ky-khi-nao-va-the-nao"
-description: "Cách xác định lịch đảo, chọn sơ đồ FWD/RWD/AWD, đọc kiểu gai, đo độ mòn và nghiệm thu sau khi đổi vị trí lốp."
+description: "Cách xác định lịch đảo lốp, chọn sơ đồ theo dẫn động cầu trước/cầu sau/bốn bánh (FWD/RWD/AWD), đọc kiểu gai, đo độ mòn và nghiệm thu sau khi đổi vị trí."
 category: tires
 topicGroup: tire-maintenance
 status: published
@@ -14,13 +14,13 @@ readingTime: "11 phút đọc"
 tags: ["đảo lốp", "bảo dưỡng lốp", "mòn không đều", "FWD RWD AWD", "lốp directional"]
 featured: false
 facebookCopy: |
-  Đảo lốp không phải cứ đổi chéo bốn bánh là xong.
-
-  Lịch và sơ đồ đảo phải theo tài liệu của xe, kích thước trước/sau, kiểu gai directional hay asymmetric và cấu hình AWD. Trước khi đảo, cần đo độ sâu gai và tìm nguyên nhân nếu lốp đang mòn lệch.
-
-  Đảo đúng giúp phân bố độ mòn; đảo sai có thể làm lốp quay ngược chiều thiết kế hoặc khiến chênh lệch chu vi giữa các bánh trở nên nghiêm trọng hơn.
-
-  #LostProject #DaoLop #BaoDuongLop
+  Đảo lốp không có nghĩa là cứ đổi chéo bốn bánh là đúng.
+  
+  Lịch và sơ đồ đảo phải theo tài liệu của xe, kích thước trước/sau, kiểu gai một chiều hay bất đối xứng và cấu hình dẫn động bốn bánh (AWD). Trước khi đảo, cần đo độ sâu gai và tìm nguyên nhân nếu lốp đang mòn lệch.
+  
+  Đảo đúng giúp phân bố độ mòn. Đảo sai có thể khiến lốp quay ngược chiều thiết kế hoặc làm chênh lệch chu vi giữa các bánh trở nên nghiêm trọng hơn.
+  
+  #LOSTPROJECT #DaoLop #BaoDuongLop
 sources:
   - title: "Michelin – Tire Rotation: Why It Matters and How to Do It"
     url: "https://www.michelinman.com/auto/auto-tips-and-advice/tire-maintenance/tire-rotation"

@@ -1,7 +1,7 @@
 ---
 title: "Báo giá lốp: phân biệt giá một chiếc và chi phí lắp trọn gói"
 slug: "bao-gia-lop-gia-tron-goi-va-chi-phi-lap"
-description: "Checklist đọc báo giá lốp và quy trình lắp tại xưởng: xác nhận thông số, van/TPMS, cân bằng động, mô-men siết và nghiệm thu."
+description: "Hướng dẫn đọc báo giá lốp và chi phí lắp đặt trọn gói: xác nhận thông số, van và TPMS, cân bằng động, lực siết bu-lông và các bước nghiệm thu."
 category: tires
 topicGroup: selection
 status: published
@@ -14,13 +14,13 @@ readingTime: "11 phút đọc"
 tags: ["báo giá lốp", "lắp lốp ô tô", "cân bằng động", "TPMS", "nghiệm thu"]
 featured: false
 facebookCopy: |
-  Hai cửa hàng báo cùng một mẫu lốp nhưng tổng giá khác nhau. Đừng chỉ nhìn giá một chiếc.
-
-  Hãy so đúng mã lốp, size và chỉ số tải/tốc độ; sau đó hỏi rõ tháo lắp, cân bằng động, van, bộ phụ kiện TPMS, cài đặt cảm biến, bảo hành và các khoản chỉ phát sinh khi có căn cứ.
-
-  Một báo giá chuyên nghiệp phải cho chủ xe biết mình trả tiền cho sản phẩm nào, thao tác nào và kết quả nghiệm thu nào.
-
-  #LostProject #BaoGiaLop #TireService
+  Hai cửa hàng có thể báo cùng một mẫu lốp nhưng tổng chi phí lại khác nhau. Đừng chỉ so giá của một chiếc lốp.
+  
+  Hãy đối chiếu đúng mã sản phẩm, kích thước và chỉ số tải/tốc độ. Sau đó hỏi rõ chi phí tháo lắp, cân bằng động, van, phụ kiện và cài đặt TPMS, bảo hành cùng các khoản chỉ phát sinh khi có căn cứ.
+  
+  Một báo giá rõ ràng phải cho chủ xe biết mình trả tiền cho sản phẩm nào, công việc nào và kết quả nghiệm thu nào.
+  
+  #LOSTPROJECT #BaoGiaLop #DichVuLopXe
 sources:
   - title: "USTMA – Replacing Tires"
     url: "https://www.ustires.org/tire-care-safety/replacing-tires"

@@ -1,7 +1,7 @@
 ---
-title: "Ố nước trên sơn ô tô: cặn khoáng hay vết etching trên clearcoat?"
+title: "Ố nước trên sơn ô tô: cặn khoáng hay ăn mòn lớp sơn bóng (clearcoat etching)?"
 slug: "water-spot-can-khoang-vs-clearcoat-etching"
-description: "Phân biệt cặn khoáng còn nằm trên bề mặt, vết khoáng bám chặt và etching làm biến đổi clearcoat; quy trình kiểm tra an toàn trước khi dùng hóa chất hoặc đánh bóng."
+description: "Phân biệt cặn khoáng còn trên bề mặt, vết khoáng bám chặt và ăn mòn lớp sơn bóng (clearcoat etching); quy trình kiểm tra an toàn trước khi dùng hóa chất hoặc đánh bóng."
 category: autocare
 topicGroup: paint
 status: published

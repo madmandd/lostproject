@@ -1,7 +1,7 @@
 ---
 title: "Michelin Primacy 5 hay Pilot Sport 5: touring hay thể thao?"
 slug: "michelin-primacy-5-vs-pilot-sport-5"
-description: "So sánh hai dòng Michelin khác định hướng: Primacy 5 thiên touring, Pilot Sport 5 thiên hiệu năng thể thao trên đường thường."
+description: "So sánh hai dòng Michelin có định hướng khác nhau: Primacy 5 thiên về lốp đường trường (touring), Pilot Sport 5 thiên về hiệu năng thể thao trên đường phố."
 category: tires
 topicGroup: selection
 status: published
@@ -15,14 +15,14 @@ tags: ["Michelin Primacy 5", "Michelin Pilot Sport 5", "touring", "UHP", "cảm 
 featured: false
 facebookCopy: |
   Primacy 5 hay Pilot Sport 5? Đây không đơn giản là chọn dòng đắt hay rẻ.
-
-  Primacy 5 hướng đến sự êm ái, tuổi thọ và sử dụng hằng ngày. Pilot Sport 5 tập trung phản hồi lái, khả năng phanh và hiệu năng thể thao trên đường thường.
-
-  Dữ liệu so sánh hai phép thử chung cho thấy Pilot Sport 5 có lợi thế về phanh và xử lý; Primacy 5 lại nổi bật hơn ở một số yếu tố tiện nghi và lực cản lăn.
-
-  Hãy chọn theo cách bạn sử dụng xe, không theo tên dòng nghe thể thao hơn.
-
-  #LostProject #Primacy5 #PilotSport5
+  
+  Primacy 5 hướng đến sự êm ái, tuổi thọ và nhu cầu sử dụng hằng ngày. Pilot Sport 5 tập trung vào phản hồi lái, khả năng phanh và hiệu năng thể thao trên đường phố.
+  
+  Dữ liệu từ hai phép thử chung cho thấy Pilot Sport 5 có lợi thế ở một số phép đo phanh và xử lý; Primacy 5 lại nổi bật hơn ở một số yếu tố tiện nghi và lực cản lăn.
+  
+  Hãy chọn theo cách bạn sử dụng xe, không chỉ theo tên dòng nghe thể thao hơn.
+  
+  #LOSTPROJECT #Primacy5 #PilotSport5
 sources:
   - title: "Tyre Reviews – Michelin Pilot Sport 5 vs Primacy 5"
     url: "https://www.tyrereviews.com/Compare/Pilot-Sport-5-VS-Primacy-5.htm"

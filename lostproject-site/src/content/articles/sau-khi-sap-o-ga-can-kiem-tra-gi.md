@@ -1,7 +1,7 @@
 ---
 title: "Sau khi sập ổ gà: cần kiểm tra lốp, mâm và góc đặt bánh gì?"
 slug: "sau-khi-sap-o-ga-can-kiem-tra-gi"
-description: "Phân biệt phồng hông, tụt áp, cong/nứt mâm, rung, lệch lái và hư hỏng treo sau va đập; xác định thứ tự kiểm tra và khi nào phải dừng xe."
+description: "Phân biệt phồng hông, tụt áp, mâm cong/nứt, rung, lệch lái và hư hỏng hệ thống treo sau va đập; xác định thứ tự kiểm tra và thời điểm phải dừng xe."
 category: tires
 topicGroup: condition
 status: published
@@ -15,10 +15,12 @@ tags: ["ổ gà", "phồng hông lốp", "mâm xe", "rung vô-lăng", "góc đ�
 featured: false
 facebookCopy: |
   Sập ổ gà mạnh không chỉ có nguy cơ làm hư lốp.
-
-  Sau va chạm, cần kiểm tra phồng hông, mất áp, cong/nứt mâm, rung theo tốc độ, vô-lăng lệch tâm và các chi tiết treo/lái. Cân bằng hay alignment không thể thay thế việc kiểm tra cấu trúc bánh xe.
-
-  #LostProject #TireDamage #CarSafety
+  
+  Sau va chạm, cần kiểm tra phồng hông, mất áp, mâm cong hoặc nứt, rung theo tốc độ, vô-lăng lệch tâm và các chi tiết treo/lái. Cân bằng động hay căn chỉnh góc đặt bánh xe không thể thay thế việc kiểm tra kết cấu của bánh xe.
+  
+  Nếu phát hiện phồng, nứt hoặc biến dạng, không tiếp tục sử dụng như bình thường trước khi được kiểm tra.
+  
+  #LOSTPROJECT #HuHongLop #AnToanOTo
 sources:
   - title: "Michelin – Symptom: Bulge or Bubble"
     url: "https://www.michelinman.com/auto/auto-tips-and-advice/tire-damage/sidewall-problems/symptom-bulge-or-bubble"

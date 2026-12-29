@@ -1,7 +1,7 @@
 ---
 title: "Đọc thông số lốp 205/55 R16: từng con số nói gì?"
 slug: "doc-thong-so-lop-205-55-r16"
-description: "Giải mã chiều rộng, tỷ lệ hông, cấu trúc radial, đường kính mâm, Load Index và Speed Symbol; phân biệt kích thước danh nghĩa với kích thước thực và kiểm tra tính tương thích."
+description: "Giải mã bề rộng, tỷ lệ chiều cao hông, kết cấu bố tỏa tròn (radial), đường kính vành, chỉ số tải (LI) và ký hiệu tốc độ (SI); phân biệt kích thước danh nghĩa với kích thước thực và kiểm tra khả năng tương thích."
 category: tires
 topicGroup: specifications
 status: published
@@ -14,11 +14,13 @@ readingTime: "10 phút đọc"
 tags: ["205/55 R16", "kích thước lốp", "Load Index", "Speed Symbol", "fitment"]
 featured: false
 facebookCopy: |
-  205/55 R16 không chỉ là ba con số để chọn một chiếc lốp.
-
-  205 là chiều rộng danh nghĩa, 55 là tỷ lệ chiều cao hông so với chiều rộng, R là kết cấu radial và 16 là đường kính mâm tính bằng inch. Nhưng để chọn đúng còn phải kiểm tra Load Index, Speed Symbol, XL/run-flat và danh sách size được xe phê duyệt.
-
-  #LostProject #TireSize #20555R16
+  205/55 R16 không chỉ là ba nhóm ký hiệu để chọn một chiếc lốp.
+  
+  205 là bề rộng danh nghĩa tính bằng milimét; 55 là tỷ lệ chiều cao hông lốp so với bề rộng; R là kết cấu bố tỏa tròn (radial); 16 là đường kính vành tính bằng inch.
+  
+  Để chọn đúng còn phải kiểm tra chỉ số tải (LI), ký hiệu tốc độ (SI), cấu hình tải trọng tăng cường (XL), lốp tự chạy khi mất áp (run-flat) và danh sách kích thước được nhà sản xuất xe phê duyệt.
+  
+  #LOSTPROJECT #ThongSoLop #20555R16
 sources:
   - title: "Continental – Tire Size Guide"
     url: "https://www.continental-tires.com/tire-knowledge/tire-size/"

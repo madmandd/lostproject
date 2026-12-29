@@ -1,7 +1,7 @@
 ---
 title: "Lốp cao cấp và tầm trung: tính chi phí mỗi kilomet thế nào?"
 slug: "lop-cao-cap-vs-tam-trung-chi-phi-moi-km"
-description: "Cách tính chi phí lốp theo quãng đường sử dụng thực tế, giá lắp trọn bộ, bảo dưỡng và dữ liệu mòn; phân biệt tuổi thọ dự báo từ test với kilomet của xe cá nhân."
+description: "Cách tính chi phí lốp theo quãng đường sử dụng thực tế, giá lắp trọn bộ, bảo dưỡng và dữ liệu độ mòn; phân biệt tuổi thọ dự báo trong thử nghiệm với số ki-lô-mét của xe cá nhân."
 category: tires
 topicGroup: selection
 status: published
@@ -14,11 +14,11 @@ readingTime: "11 phút đọc"
 tags: ["lốp cao cấp", "lốp tầm trung", "chi phí mỗi km", "tuổi thọ lốp", "rolling resistance"]
 featured: false
 facebookCopy: |
-  So sánh lốp không nên chỉ nhìn giá mua.
-
-  Hãy tính tổng chi phí bộ lốp đã lắp chia cho quãng đường thực tế trước khi đạt ngưỡng thay, rồi đánh giá thêm phanh ướt, tiếng ồn, độ bền và khả năng tiết kiệm năng lượng. Đừng lấy số kilomet quảng cáo làm tuổi thọ chắc chắn.
-
-  #LostProject #CostPerKm #TyreValue
+  So sánh lốp không nên chỉ nhìn giá mua ban đầu.
+  
+  Hãy tính tổng chi phí của bộ lốp sau lắp đặt chia cho quãng đường sử dụng thực tế trước khi đạt ngưỡng thay. Sau đó đánh giá thêm khả năng phanh ướt, tiếng ồn, độ bền và hiệu quả năng lượng. Không lấy số ki-lô-mét quảng cáo làm tuổi thọ chắc chắn.
+  
+  #LOSTPROJECT #ChiPhiMoiKm #ChonLop
 sources:
   - title: "ADAC – Summer Tyre Test 225/50 R17 (2026)"
     url: "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifentest/sommerreifen/225-50-r17-2026/"

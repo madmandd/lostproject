@@ -1,7 +1,7 @@
 ---
 title: "Chọn lốp theo đi phố hay cao tốc: ưu tiên nào thực sự quan trọng?"
 slug: "chon-lop-theo-di-pho-hay-cao-toc"
-description: "Cách chọn lốp theo hành trình thực tế: fitment trước, sau đó đánh giá phanh ướt, ổn định, độ ồn, hiệu quả và tải trọng bằng dữ liệu đúng cỡ."
+description: "Cách chọn lốp theo hành trình thực tế: xác định đúng kích thước và khả năng tương thích lắp đặt (fitment), sau đó đánh giá phanh ướt, độ ổn định, tiếng ồn, hiệu quả năng lượng và tải trọng bằng dữ liệu đúng cỡ."
 category: tires
 topicGroup: selection
 status: published
@@ -14,13 +14,13 @@ readingTime: "10 phút đọc"
 tags: ["chọn lốp", "đi phố", "cao tốc", "phanh ướt", "lốp touring"]
 featured: false
 facebookCopy: |
-  Xe đi phố nhiều và xe chạy cao tốc nhiều có thể cần những ưu tiên khác nhau khi chọn lốp, nhưng không có một dòng “city” hay “highway” phù hợp với mọi xe.
-
-  Bắt đầu từ đúng kích thước, tải trọng và tốc độ được nhà sản xuất cho phép. Sau đó so phanh ướt, handling, tiếng ồn, lực cản lăn và kết quả thử độc lập ở đúng cỡ lốp.
-
-  Một chiếc lốp tốt không phải chiếc có một chỉ số nổi bật nhất, mà là chiếc cân bằng đúng yêu cầu của xe và hành trình.
-
-  #LostProject #CityDriving #HighwayDriving
+  Xe chủ yếu đi trong phố và xe thường xuyên chạy cao tốc có thể cần những ưu tiên khác nhau khi chọn lốp. Tuy nhiên, không có một dòng lốp “đi phố” hay “cao tốc” phù hợp với mọi xe.
+  
+  Hãy bắt đầu từ kích thước, chỉ số tải và cấp tốc độ được nhà sản xuất xe cho phép. Sau đó so sánh khả năng phanh ướt, độ ổn định khi chuyển hướng, tiếng ồn, lực cản lăn và kết quả thử độc lập ở đúng kích thước.
+  
+  Lốp phù hợp không nhất thiết là loại có một chỉ số nổi bật nhất, mà là loại đáp ứng cân bằng yêu cầu của xe và hành trình.
+  
+  #LOSTPROJECT #ChonLop #LaiXeAnToan
 sources:
   - title: "European Commission – Tyres and Tyre Properties"
     url: "https://energy-efficient-products.ec.europa.eu/product-list/tyres_en"

@@ -1,7 +1,7 @@
 ---
-title: "Ký hiệu OE trên hông lốp: dấu sao BMW, MO, AO, N có ý nghĩa gì?"
+title: "Ký hiệu phê duyệt theo xe (OE) trên hông lốp: dấu sao BMW, MO, AO, N có ý nghĩa gì?"
 slug: "ky-hieu-oe-homologation-lop-xe"
-description: "Phân biệt lốp OE-tuned với lốp thay thế thông thường; đọc dấu BMW star, MO, AO, Porsche N và xác minh đúng mã, size, tải, tốc độ theo xe."
+description: "Phân biệt lốp được phát triển theo yêu cầu hãng xe nguyên bản (OE) với lốp thay thế thông thường; đọc dấu sao BMW, MO, AO, Porsche N và xác minh đúng mã, kích thước, tải/tốc độ theo xe."
 category: tires
 topicGroup: fitment
 status: published
@@ -14,13 +14,13 @@ readingTime: "10 phút đọc"
 tags: ["OE homologation", "BMW star", "Mercedes MO", "Audi AO", "Porsche N"]
 featured: false
 facebookCopy: |
-  Dấu sao trên lốp BMW, MO của Mercedes hay AO của Audi không phải ký hiệu trang trí.
-
-  Đây là dấu nhận diện phiên bản lốp phát triển/phê duyệt theo yêu cầu OE của hãng xe. Nhưng có ký hiệu OE không có nghĩa lốp luôn tốt hơn hoặc thay thế mọi lốp khác được.
-
-  Phải kiểm tra đúng mã lốp, size, tải, tốc độ và cấu hình xe.
-
-  #LostProject #Homologation #OETyres
+  Dấu sao trên lốp dành cho BMW, ký hiệu MO của Mercedes hay AO của Audi không phải ký hiệu trang trí.
+  
+  Đây là dấu nhận diện phiên bản lốp được phát triển hoặc phê duyệt theo yêu cầu của nhà sản xuất xe nguyên bản (OE). Tuy nhiên, có dấu OE không đồng nghĩa lốp luôn tốt hơn hoặc có thể thay thế mọi phiên bản khác.
+  
+  Cần đối chiếu đúng mã lốp, kích thước, tải trọng, tốc độ và cấu hình xe.
+  
+  #LOSTPROJECT #KyHieuOE #ChonLop
 sources:
   - title: "Goodyear – Original Equipment Tyre Markings"
     url: "https://www.goodyear.eu/en_gb/consumer/car-manufacturers-oe/what-do-the-oe-markings-mean.html"
