@@ -506,6 +506,50 @@
       "width": 1600,
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "file": "autocare-paint-thickness-cover.webp",
+      "path": "autocare/autocare-paint-thickness-cover.webp",
+      "photographer": "Kamil Orzeł",
+      "page": "https://commons.wikimedia.org/wiki/File:Miernik_lakieru_DX-13-S-AL.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Miernik_lakieru_DX-13-S-AL.jpg",
+      "description": "A handheld paint thickness gauge measuring a car's body coating.",
+      "width": 1600,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "file": "paint-meter-ultrasound.webp",
+      "path": "knowledge/photography/paint-meter-ultrasound.webp",
+      "photographer": "Grey and red fairy",
+      "page": "https://commons.wikimedia.org/wiki/File:Ultraschallschichtdickenmessung.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ultraschallschichtdickenmessung.jpg",
+      "description": "Ultrasonic measurement of a multilayer coating system on a car body.",
+      "width": 1600,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "file": "paint-meter-steel-sheet.webp",
+      "path": "knowledge/photography/paint-meter-steel-sheet.webp",
+      "photographer": "Cjp24",
+      "page": "https://commons.wikimedia.org/wiki/File:Instr_coat_thick.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Instr_coat_thick.jpg",
+      "description": "Magnetic-induction measurement on a thin automotive steel sheet with a cataphoretic coating; the displayed reading is specific to this sample, not a factory paint benchmark.",
+      "width": 1600,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "file": "paint-meter-body-repair.webp",
+      "path": "knowledge/photography/paint-meter-body-repair.webp",
+      "photographer": "Amuzujoe",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_body_works.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Car_body_works.jpg",
+      "description": "Automotive bodywork repair context; illustrative image only, not evidence of a specific vehicle inspection.",
+      "width": 1600,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ],
   "licensePolicy": "When an asset record contains license and licenseUrl, those values apply. Existing records without item-level license metadata use the Unsplash License: https://unsplash.com/license."

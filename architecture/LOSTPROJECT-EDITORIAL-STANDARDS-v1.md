@@ -287,3 +287,33 @@ Before publication, the editor must be able to answer both questions:
 2. **Technician:** can a qualified person identify the correct reference, follow a safe inspection/measurement sequence, interpret the result without overclaiming and verify the completed work?
 
 If either reader is underserved, revise the article's structure or scope. Do not compensate for missing evidence with longer prose, and do not force a technician procedure into an article that does not have one.
+---
+
+## Editorial standard v2.2 — Vietnamese-first technical language
+
+Revision 30 December 2026
+
+LOSTPROJECT publishes reader-facing Knowledge content in Vietnamese. Technical precision does not require English sentences, English-only headings or untranslated workshop jargon.
+
+### 14. Mandatory Vietnamese-first terminology
+
+- Use the established Vietnamese technical term in titles, summaries, headings, tables, paragraphs, image alt text, captions, tags and share text.
+- When an English term is genuinely useful for finding a standard, a datasheet or a diagnostic menu, show it once in parentheses after the Vietnamese term at first mention. Use the Vietnamese term thereafter.
+- Do not repeat the English term in every paragraph, table cell or heading. Do not retain an English term when there is a clear, accepted Vietnamese equivalent and it adds no retrieval value.
+- Keep official standard codes, units, diagnostic abbreviations, registered technology names, model names, product names, proper nouns and bibliographic source titles exactly as published. Explain a code or abbreviation in Vietnamese at first use where it affects comprehension.
+- Do not translate a standard or product name in a way that changes its official title. Instead, explain in Vietnamese what the source or product is being used to support.
+- Do not create awkward literal translations. Prefer the Vietnamese term used by vehicle manufacturers, technical schools or recognised engineering references; where no stable term exists, explain the physical function in Vietnamese and add the English label only once.
+- Keep one preferred Vietnamese term per concept throughout the article. Do not alternate between an English loanword, a Vietnamese translation and a different synonym unless the distinctions are technically real.
+- Review frontmatter descriptions, tags, social captions and figure captions separately; a translated main body does not excuse English-only metadata.
+
+### 15. Final language review gate
+
+Before an article or substantive revision is published, a reviewer must confirm that:
+1. The title, description, headings, tables and practical instructions are readable Vietnamese.
+2. English technical words in prose are either official proper names/standard codes or are paired with a Vietnamese explanation at first use.
+3. The English label is not repeated gratuitously after the first explanation.
+4. Image alt text, captions, internal-link labels and tags use Vietnamese.
+5. Source titles and URLs remain exact; their claim summaries are written in Vietnamese.
+6. A vehicle owner can explain the key action without having to search for the meaning of routine workshop English.
+
+An article that fails this language review is not ready to be treated as a finished Knowledge publication, even when its technical claims are correct.

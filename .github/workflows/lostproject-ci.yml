@@ -83,6 +83,10 @@ jobs:
           download_commons_image "https://upload.wikimedia.org/wikipedia/commons/7/7a/Windshield_bugs.jpg" "lostproject-site/public/assets/images/knowledge/photography/contamination-windshield-bugs.webp" 1600
           download_commons_image "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tree_Sap.jpg" "lostproject-site/public/assets/images/knowledge/photography/contamination-tree-sap.webp" 1600
           download_commons_image "https://upload.wikimedia.org/wikipedia/commons/f/f8/Washing_the_car.jpg" "lostproject-site/public/assets/images/knowledge/photography/contamination-soft-wash.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/2/26/Miernik_lakieru_DX-13-S-AL.jpg" "lostproject-site/public/assets/images/autocare/autocare-paint-thickness-cover.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ultraschallschichtdickenmessung.jpg" "lostproject-site/public/assets/images/knowledge/photography/paint-meter-ultrasound.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/0/08/Instr_coat_thick.jpg" "lostproject-site/public/assets/images/knowledge/photography/paint-meter-steel-sheet.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/c/c9/Car_body_works.jpg" "lostproject-site/public/assets/images/knowledge/photography/paint-meter-body-repair.webp" 1600
           download_image "https://images.unsplash.com/photo-1764869427606-529d29e9c9a3" "lostproject-site/public/assets/images/knowledge/photography/exhaust-underside.webp"
           download_image "https://images.unsplash.com/photo-1759419281419-b04552b2691a" "lostproject-site/public/assets/images/knowledge/photography/catalytic-components.webp"
           download_image "https://images.unsplash.com/photo-1549286216-6560eb63b329" "lostproject-site/public/assets/images/knowledge/photography/exhaust-welding.webp"
