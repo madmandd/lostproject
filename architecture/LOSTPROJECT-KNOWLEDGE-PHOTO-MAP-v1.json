@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "license": "Unsplash License",
-  "licenseUrl": "https://unsplash.com/license",
+  "version": 3,
+  "license": "Mixed licenses; consult photos[key].license and source manifest",
+  "licenseUrl": null,
   "editorialTreatment": "Three real photographs, professionally cropped into a clean documentary collage; no generated diagrams, mock UI, labels or synthetic product renders.",
   "photos": {
     "tread_macro": {
@@ -304,6 +304,42 @@
       "page": "https://unsplash.com/photos/person-working-on-large-industrial-machine-CvXTmQC4NB4",
       "description": "Person working on a large industrial machine; illustrative production/inspection context, not tire-specific",
       "alt": "Công nhân thao tác với máy công nghiệp cỡ lớn"
+    },
+    "bird_droppings_cover": {
+      "path": "autocare/autocare-organic-contamination-cover.webp",
+      "photographer": "Sergey Ashmarin",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_with_bird_droppings_-_Rome,_Italy_-_panoramio.jpg",
+      "description": "Car with visible bird-dropping contamination in Rome, Italy.",
+      "alt": "Các vết phân chim bám trên thân một chiếc ô tô.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "bug_windshield": {
+      "path": "knowledge/photography/contamination-windshield-bugs.webp",
+      "photographer": "H Dragon",
+      "page": "https://commons.wikimedia.org/wiki/File:Windshield_bugs.jpg",
+      "description": "Dead insects on a vehicle windshield at sunset.",
+      "alt": "Côn trùng đã va vào và bám trên kính chắn gió ô tô.",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "tree_sap": {
+      "path": "knowledge/photography/contamination-tree-sap.webp",
+      "photographer": "Jessica.Oreilly",
+      "page": "https://commons.wikimedia.org/wiki/File:Tree_Sap.jpg",
+      "description": "Hardened tree sap/resin on natural bark.",
+      "alt": "Nhựa cây đã khô và cứng bám trên vỏ cây.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "soft_contact_wash": {
+      "path": "knowledge/photography/contamination-soft-wash.webp",
+      "photographer": "Microrao",
+      "page": "https://commons.wikimedia.org/wiki/File:Washing_the_car.jpg",
+      "description": "A car being washed by hand.",
+      "alt": "Một chiếc ô tô đang được rửa bằng phương pháp tiếp xúc nhẹ.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   },
   "articles": {
@@ -806,6 +842,16 @@
       ],
       "alt": "Các bối cảnh máy móc công nghiệp, vận hành thiết bị và lốp ô tô được dùng làm ảnh tư liệu minh họa quy trình chế tạo.",
       "caption": "Ảnh minh họa môi trường sản xuất và thiết bị công nghiệp; không phải ảnh dây chuyền lốp được xác nhận, không đại diện nhà máy hoặc model cụ thể."
+    },
+    "phan-chim-xac-con-trung-nhua-cay-xu-ly-son": {
+      "cover": "bird_droppings_cover",
+      "tiles": [
+        "bug_windshield",
+        "tree_sap",
+        "soft_contact_wash"
+      ],
+      "alt": "Ô tô có vết phân chim, côn trùng bám kính chắn gió, nhựa cây và thao tác rửa xe bằng tay.",
+      "caption": "Ảnh tư liệu minh họa ba nguồn nhiễm bẩn và bối cảnh làm sạch; không phải ảnh thử nghiệm, kết quả xử lý hay xe khách hàng của LOSTPROJECT."
     }
   }
 }

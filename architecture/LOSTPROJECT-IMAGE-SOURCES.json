@@ -462,6 +462,50 @@
       "source": "https://images.unsplash.com/photo-1795625090818-b7cf5364797c",
       "description": "Person working on a large industrial machine; illustrative production/inspection context, not tire-specific",
       "width": 1600
+    },
+    {
+      "file": "autocare-organic-contamination-cover.webp",
+      "path": "autocare/autocare-organic-contamination-cover.webp",
+      "photographer": "Sergey Ashmarin",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_with_bird_droppings_-_Rome,_Italy_-_panoramio.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Car_with_bird_droppings_-_Rome%2C_Italy_-_panoramio.jpg",
+      "description": "Car with visible bird-dropping contamination; photograph taken in Rome, Italy (2008).",
+      "width": 1600,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "file": "contamination-windshield-bugs.webp",
+      "path": "knowledge/photography/contamination-windshield-bugs.webp",
+      "photographer": "H Dragon",
+      "page": "https://commons.wikimedia.org/wiki/File:Windshield_bugs.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Windshield_bugs.jpg",
+      "description": "Dead insects on a vehicle windshield at sunset; illustrative contamination context.",
+      "width": 1600,
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "file": "contamination-tree-sap.webp",
+      "path": "knowledge/photography/contamination-tree-sap.webp",
+      "photographer": "Jessica.Oreilly",
+      "page": "https://commons.wikimedia.org/wiki/File:Tree_Sap.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tree_Sap.jpg",
+      "description": "Hardened tree sap/resin on natural bark, photographed in Kakadu National Park.",
+      "width": 1600,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "file": "contamination-soft-wash.webp",
+      "path": "knowledge/photography/contamination-soft-wash.webp",
+      "photographer": "Microrao",
+      "page": "https://commons.wikimedia.org/wiki/File:Washing_the_car.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Washing_the_car.jpg",
+      "description": "A car being hand-washed; illustrative context for gentle surface cleaning.",
+      "width": 1600,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ]
 }

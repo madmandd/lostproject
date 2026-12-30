@@ -27,6 +27,12 @@ jobs:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
 
+      - name: Install image processing dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core
+          python3 -m pip install --quiet Pillow
+
       - name: Download optimized Unsplash assets
         shell: bash
         run: |
@@ -45,6 +51,34 @@ jobs:
             if [ "$size" -lt 5000 ] || [ "$size" -gt 1800000 ]; then echo "Unexpected file size: $destination ($size bytes)"; exit 1; fi
             echo "Verified $destination ($mime, $size bytes)"
           }
+          download_commons_image() {
+            local source="$1"
+            local destination="$2"
+            local max_width="$3"
+            local original="${destination%.webp}.source.jpg"
+            curl --fail --location --silent --show-error --retry 3 --retry-delay 2 "$source" -o "$original"
+            python3 - "$original" "$destination" "$max_width" <<'PY'
+import sys
+from PIL import Image, ImageOps
+source, destination, max_width = sys.argv[1], sys.argv[2], int(sys.argv[3])
+with Image.open(source) as opened:
+    image = ImageOps.exif_transpose(opened).convert("RGB")
+    image.thumbnail((max_width, max_width), Image.Resampling.LANCZOS)
+    image.save(destination, "WEBP", quality=82, method=6)
+PY
+            rm "$original"
+            local mime
+            mime="$(file --brief --mime-type "$destination")"
+            if [ "$mime" != "image/webp" ]; then echo "Unexpected Commons image format: $destination ($mime)"; exit 1; fi
+            local size
+            size="$(stat -c%s "$destination")"
+            if [ "$size" -lt 5000 ] || [ "$size" -gt 1800000 ]; then echo "Unexpected Commons image size: $destination ($size bytes)"; exit 1; fi
+            echo "Verified licensed Commons asset $destination ($mime, $size bytes)"
+          }
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/d/dd/Car_with_bird_droppings_-_Rome%2C_Italy_-_panoramio.jpg" "lostproject-site/public/assets/images/autocare/autocare-organic-contamination-cover.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/7/7a/Windshield_bugs.jpg" "lostproject-site/public/assets/images/knowledge/photography/contamination-windshield-bugs.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tree_Sap.jpg" "lostproject-site/public/assets/images/knowledge/photography/contamination-tree-sap.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/f/f8/Washing_the_car.jpg" "lostproject-site/public/assets/images/knowledge/photography/contamination-soft-wash.webp" 1600
           download_image "https://images.unsplash.com/photo-1792792732161-dd85fbb5fd4e" "lostproject-site/public/assets/images/hero/hero-workshop.webp" 1800
           download_image "https://images.unsplash.com/photo-1763584357116-31a7d0bf389d" "lostproject-site/public/assets/images/tires/tires-tread.webp" 1200
           download_image "https://images.unsplash.com/photo-1769641156620-48f014424c4f" "lostproject-site/public/assets/images/autocare/autocare-exterior-wash.webp" 1200
@@ -100,11 +134,7 @@ jobs:
 
 
       - name: Build editorial photo collages and social thumbnails from licensed photography
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y fonts-dejavu-core
-          python3 -m pip install --quiet Pillow
-          python3 lostproject-site/scripts/build-knowledge-photo-collages.py
+        run: python3 lostproject-site/scripts/build-knowledge-photo-collages.py
 
       - name: Commit local optimized images
         shell: bash
