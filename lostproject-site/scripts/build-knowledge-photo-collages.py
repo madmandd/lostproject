@@ -33,6 +33,7 @@ CATEGORY_LABELS = {
     "maintenance": "BẢO DƯỠNG",
     "autocare": "CHĂM SÓC XE",
     "projects": "DỰ ÁN",
+    "about": "GIỚI THIỆU",
 }
 FONT_BOLD = (
     "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
@@ -222,7 +223,8 @@ def build_social_thumbnail(slug: str, article: dict[str, str], collage_path: Pat
 
     draw.rounded_rectangle((106, 578, 172, 583), radius=2, fill=RED)
     footer_font = load_font(12, bold=True)
-    draw.text((187, 572), "KIẾN THỨC Ô TÔ  /  LOSTPROJECT", font=footer_font, fill=(218, 224, 231))
+    footer_label = article.get("footer", "KIẾN THỨC Ô TÔ")
+    draw.text((187, 572), f"{footer_label}  /  LOSTPROJECT", font=footer_font, fill=(218, 224, 231))
 
     SOCIAL_OUTPUT.mkdir(parents=True, exist_ok=True)
     output = SOCIAL_OUTPUT / f"{slug}.jpg"
@@ -309,6 +311,23 @@ def main() -> int:
         except Exception as exc:  # fail closed so articles cannot silently lose social images
             errors.append(f"{slug}: {exc}")
 
+    about_social_created = False
+    try:
+        about_card = {
+            "title": "Văn hóa xe bắt đầu từ con người.",
+            "description": "Kiến thức có nguồn. Quy trình có căn cứ. Trải nghiệm được ghi lại trung thực.",
+            "category": "about",
+            "footer": "VĂN HÓA Ô TÔ",
+        }
+        build_social_thumbnail(
+            "about",
+            about_card,
+            PUBLIC / "assets" / "images" / "hero" / "hero-workshop.webp",
+        )
+        about_social_created = True
+    except Exception as exc:
+        errors.append(f"about: {exc}")
+
     if errors:
         print("Editorial collage / social thumbnail generation failed:")
         for error in errors:
@@ -316,13 +335,22 @@ def main() -> int:
         return 1
 
     expected = len(articles)
-    if expected == 0 or created != expected or social_created != expected:
-        print(f"Expected {expected} editorial collages and social thumbnails; created {created} and {social_created}")
+    if expected == 0 or created != expected or social_created != expected or not about_social_created:
+        print(f"Expected {expected} editorial collages, {expected} article thumbnails and one About preview; created {created}, {social_created} and {int(about_social_created)}")
         return 1
+
+    about_preview = SOCIAL_OUTPUT / "about.jpg"
+    if not about_preview.is_file() or about_preview.stat().st_size < 10_000 or about_preview.stat().st_size > 650_000:
+        print("About social preview is missing or outside the 10–650 KB file-size contract.")
+        return 1
+    with Image.open(about_preview) as check:
+        if check.size != SOCIAL_CANVAS or check.format != "JPEG":
+            print(f"About social preview has unexpected format/dimensions: {check.format} {check.size}")
+            return 1
 
     total_bytes = sum(path.stat().st_size for path in SOCIAL_OUTPUT.glob("*.jpg"))
     print(f"Generated {created} unique 3-photo editorial collages ({CANVAS[0]}x{CANVAS[1]}, WebP).")
-    print(f"Generated {social_created} branded social thumbnails ({SOCIAL_CANVAS[0]}x{SOCIAL_CANVAS[1]}, JPEG; {total_bytes:,} bytes total).")
+    print(f"Generated {social_created} article social thumbnails and one brand About preview ({SOCIAL_CANVAS[0]}x{SOCIAL_CANVAS[1]}, JPEG; {total_bytes:,} bytes total).")
     return 0
 
 

@@ -7,7 +7,7 @@ import TireProductGrid from '../components/TireProductGrid.astro';
 import SectionIntro from '../components/SectionIntro.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
-import { brand, articleCategoryLabels } from '../data/site';
+import { brand, domains, articleCategoryLabels } from '../data/site';
 import { knowledgeCategories, knowledgeCategoryKeys, getTopicGroupLabel } from '../data/knowledge-taxonomy';
 import { formatKnowledgeDate, getKnowledgeFreshness } from '../data/knowledge-status';
 import brandData from '../data/brands.json';
@@ -30,6 +30,26 @@ const base = import.meta.env.BASE_URL;
 const { section, legacyAlias = false } = Astro.props;
 const sectionSlug = SECTION_ROUTES[section];
 const sectionCanonical = 'https://madmandd.github.io/lostproject/' + sectionSlug + '/';
+const aboutPageUrl = 'https://madmandd.github.io/lostproject/gioi-thieu/';
+const aboutPageDescription = brand.description;
+const aboutSocialImageUrl = new URL(base + 'assets/images/social/about.jpg', Astro.site ?? 'https://madmandd.github.io');
+aboutSocialImageUrl.searchParams.set('v', 'lp-about-v1');
+const aboutSocialImage = aboutSocialImageUrl.toString();
+const aboutPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  name: 'Về LOSTPROJECT',
+  description: aboutPageDescription,
+  url: aboutPageUrl,
+  inLanguage: 'vi-VN',
+  mainEntity: {
+    '@type': 'Organization',
+    name: 'LOSTPROJECT',
+    url: 'https://madmandd.github.io/lostproject/',
+    description: aboutPageDescription,
+    slogan: brand.slogan,
+  },
+};
 const redirectUrl = base + sectionSlug + '/';
 const heroBySection = {
   tires: {
@@ -66,9 +86,11 @@ const heroBySection = {
     description: 'Thư viện kiến thức thực tế về sản phẩm, quy trình, bảo dưỡng và trải nghiệm sử dụng xe. Thông tin cần có nguồn, bối cảnh và giới hạn.',
   },
   about: {
-    title: 'Một dự án bắt đầu<br/><em>từ sự tò mò.</em>',
-    eyebrow: 'GIỚI THIỆU / LOSTPROJECT',
-    description: brand.description,
+    title: 'Văn hóa xe.<br/><em>Được tạo nên bởi con người.</em>',
+    eyebrow: 'VỀ LOSTPROJECT / VĂN HÓA Ô TÔ',
+    description: 'Một nền tảng văn hóa ô tô độc lập, kết nối kiến thức kỹ thuật, lựa chọn sản phẩm, chăm sóc xe, bảo dưỡng và những dự án được ghi lại bằng tư liệu có thật.',
+    image: 'assets/images/hero/hero-workshop.webp',
+    imageAlt: 'Không gian xưởng ô tô, hình ảnh tư liệu cho tinh thần tìm hiểu và trân trọng tay nghề của LOSTPROJECT',
   },
   contact: {
     title: 'Trao đổi rõ ràng.<br/><em>Đi đúng nhu cầu.</em>',
@@ -205,15 +227,32 @@ const tirePageSchema = {
 };
 ---
 <SiteLayout
-  title={section === 'tires' ? 'Lốp ô tô: chọn đúng kích thước, thương hiệu | LOSTPROJECT' : (page.eyebrow.split('/').pop()?.trim() || 'LOSTPROJECT') + ' | LOSTPROJECT'}
-  description={section === 'tires' ? tirePageDescription : page.description}
-  canonical={legacyAlias ? sectionCanonical : (section === 'tires' ? tirePageUrl : undefined)}
+  title={section === 'tires'
+    ? 'Lốp ô tô: chọn đúng kích thước, thương hiệu | LOSTPROJECT'
+    : section === 'about'
+      ? 'Về LOSTPROJECT — Good Cars. Good People. Better Life.'
+      : (page.eyebrow.split('/').pop()?.trim() || 'LOSTPROJECT') + ' | LOSTPROJECT'}
+  description={section === 'tires' ? tirePageDescription : section === 'about' ? aboutPageDescription : page.description}
+  canonical={legacyAlias ? sectionCanonical : (section === 'tires' ? tirePageUrl : section === 'about' ? aboutPageUrl : undefined)}
   robots={legacyAlias ? 'noindex,follow' : undefined}
   redirectUrl={legacyAlias ? redirectUrl : undefined}
-  image={section === 'tires' ? 'assets/images/tires/tires-tread.webp' : undefined}
-  imageAlt={section === 'tires' ? 'Cận cảnh hoa lốp ô tô và các khối gai trên mặt lốp' : undefined}
-  socialTitle={section === 'tires' ? 'Lốp ô tô: chọn đúng trước khi thay | LOSTPROJECT' : undefined}
-  socialDescription={section === 'tires' ? tirePageDescription : undefined}
+  image={section === 'tires' ? 'assets/images/tires/tires-tread.webp' : section === 'about' ? aboutSocialImage : undefined}
+  imageAlt={section === 'tires'
+    ? 'Cận cảnh hoa lốp ô tô và các khối gai trên mặt lốp'
+    : section === 'about'
+      ? 'LOSTPROJECT — Good Cars. Good People. Better Life. Văn hóa ô tô bắt đầu từ kiến thức, tay nghề và con người.'
+      : undefined}
+  imageWidth={section === 'about' ? 1200 : undefined}
+  imageHeight={section === 'about' ? 630 : undefined}
+  imageType={section === 'about' ? 'image/jpeg' : undefined}
+  socialTitle={section === 'tires'
+    ? 'Lốp ô tô: chọn đúng trước khi thay | LOSTPROJECT'
+    : section === 'about'
+      ? 'Về LOSTPROJECT: Good Cars. Good People. Better Life.'
+      : undefined}
+  socialDescription={section === 'tires' ? tirePageDescription : section === 'about'
+    ? 'Kiến thức có nguồn. Quy trình có căn cứ. Trải nghiệm được ghi lại trung thực — đó là cách LOSTPROJECT nhìn về văn hóa ô tô.'
+    : undefined}
 >
   {legacyAlias ? (
     <section class="route-redirect-note page-wrap">
@@ -223,7 +262,8 @@ const tirePageSchema = {
       <a class="button button-primary" href={redirectUrl}>Mở trang mới ↗</a>
     </section>
   ) : (
-  <div class={section === 'tires' ? 'page-wrap tire-page' : 'page-wrap'}>
+  <div class={section === 'tires' ? 'page-wrap tire-page' : section === 'about' ? 'page-wrap lp-about-page' : 'page-wrap'}>
+    {section === 'about' && <nav class="breadcrumbs lp-about-breadcrumb" aria-label="Điều hướng đường dẫn"><a href={base}>Trang chủ</a><span>/</span><span>Giới thiệu</span></nav>}
     {section === 'tires'
       ? <SectionIntro eyebrow="01 / LỐP XE" title="Tìm đúng bộ lốp.<br/><em>Đối chiếu trước khi chọn.</em>" description="Duyệt hồ sơ sản phẩm theo thương hiệu và thông số, xem bộ ảnh riêng ở từng trang chi tiết. Giá và tình trạng cung cấp được ghép từ nguồn nhà cung cấp khi định danh sản phẩm khớp duy nhất; dữ liệu snapshot không thay thế việc xác nhận thực tế." image="assets/images/tires/tires-tread.webp" imageAlt="Cận cảnh các rãnh và khối gai trên mặt lốp ô tô" />
       : <SectionIntro {...page} />}
@@ -445,11 +485,129 @@ const tirePageSchema = {
       <p>Không tạo case study giả để lấp đầy giao diện. Khi có dự án thực tế, mỗi trang sẽ lưu lại tình trạng ban đầu, công việc đã thực hiện, hình ảnh và kết quả quan sát.</p>
       <a class="button button-ghost" href={`${base}kien-thuc/`}>Khám phá kiến thức <span>↗</span></a>
     </section>}
-    {section === 'about' && <section class="manifesto-panel content-panel" data-reveal>
-      <p class="eyebrow">OUR APPROACH</p><h2>{brand.slogan}</h2>
-      <p>Chúng tôi tin rằng một chiếc xe không chỉ là phương tiện. Nó là tập hợp của kỹ thuật, trải nghiệm, lựa chọn và sự chăm chút. LOSTPROJECT được xây dựng để ghi lại hành trình tìm hiểu và làm những điều đó một cách có trách nhiệm.</p>
-      <div class="manifesto-points"><span>01 / Tìm hiểu trước</span><span>02 / Làm đúng phạm vi</span><span>03 / Ghi lại trải nghiệm</span></div>
-    </section>}
+    {section === 'about' && <>
+      <script type="application/ld+json" set:html={JSON.stringify(aboutPageSchema)}></script>
+
+      <nav class="lp-about-index" aria-label="Đi nhanh đến nội dung giới thiệu">
+        <a href="#lp-about-belief"><span>01</span> Tinh thần</a>
+        <a href="#lp-about-pillars"><span>02</span> Trụ cột</a>
+        <a href="#lp-about-method"><span>03</span> Cách làm</a>
+        <a href="#lp-about-audience"><span>04</span> Cộng đồng</a>
+        <a href="#lp-about-boundaries"><span>05</span> Minh bạch</a>
+      </nav>
+
+      <section class="lp-about-belief" id="lp-about-belief" data-reveal aria-labelledby="lp-about-belief-title">
+        <div class="lp-about-belief-copy">
+          <p class="lp-about-index-label">01 / ĐIỀU LOSTPROJECT THEO ĐUỔI</p>
+          <h2 id="lp-about-belief-title">Chiếc xe là điểm bắt đầu.<br/><em>Con người mới là điều ở lại.</em></h2>
+          <p>Một chiếc xe có thể là kỹ thuật, sản phẩm, phương tiện hoặc niềm đam mê. Nhưng cách chúng ta tìm hiểu, chăm sóc, sửa chữa và chia sẻ về nó mới tạo nên văn hóa xe.</p>
+          <p>LOSTPROJECT được xây dựng như một không gian nội dung độc lập: giúp người yêu xe hiểu rõ hơn trước khi lựa chọn, giúp người làm nghề có thêm tư liệu để đối chiếu và khuyến khích những trải nghiệm được ghi lại trung thực.</p>
+        </div>
+        <aside class="lp-about-brand-card" aria-label="Tuyên ngôn thương hiệu LOSTPROJECT">
+          <img src={base + 'assets/brand/lostproject-lockup.svg'} alt="LOSTPROJECT" width="540" height="120" loading="lazy" />
+          <p class="lp-about-brand-kicker">THE IDEA</p>
+          <h3>GOOD CARS.<br/>GOOD PEOPLE.<br/><em>BETTER LIFE.</em></h3>
+          <p>Yêu xe bằng kiến thức. Trân trọng công việc bằng sự tử tế.</p>
+          <span>LOSTPROJECT / 001</span>
+        </aside>
+      </section>
+
+      <section class="lp-about-pillars" id="lp-about-pillars" data-reveal aria-labelledby="lp-about-pillars-title">
+        <div class="lp-about-section-heading">
+          <div>
+            <p class="lp-about-index-label">02 / NỘI DUNG CỐT LÕI</p>
+            <h2 id="lp-about-pillars-title">Năm hướng khám phá.<br/><em>Một tinh thần chung.</em></h2>
+          </div>
+          <p>LOSTPROJECT kết nối những chủ đề quanh chiếc xe thành một hệ sinh thái nội dung. Mỗi mục có phạm vi riêng, nhưng cùng hướng đến việc hiểu đúng và lựa chọn có cơ sở.</p>
+        </div>
+        <div class="lp-about-pillar-grid">
+          {domains.map((domain) => <a class="lp-about-pillar" href={base + domain.href.replace(/^\//, '')}>
+            <div class="lp-about-pillar-image"><img src={base + domain.image} alt={domain.alt} loading="lazy" /></div>
+            <div class="lp-about-pillar-copy">
+              <span class="lp-about-pillar-number">{domain.number} / TRỤ CỘT NỘI DUNG</span>
+              <h3>{domain.title}</h3>
+              <p>{domain.description}</p>
+              <span class="lp-about-pillar-link">KHÁM PHÁ MỤC NÀY <b>↗</b></span>
+            </div>
+          </a>)}
+        </div>
+      </section>
+
+      <section class="lp-about-method" id="lp-about-method" data-reveal aria-labelledby="lp-about-method-title">
+        <div class="lp-about-section-heading">
+          <div>
+            <p class="lp-about-index-label">03 / NGUYÊN TẮC BIÊN TẬP</p>
+            <h2 id="lp-about-method-title">Không chỉ xuất bản.<br/><em>Phải có căn cứ.</em></h2>
+          </div>
+          <p>Một bài viết hữu ích không dừng ở kết luận. Người đọc cần biết kết luận đến từ đâu, áp dụng trong trường hợp nào và giới hạn nằm ở đâu.</p>
+        </div>
+        <div class="lp-about-method-grid">
+          <article><span>01</span><div><h3>Bắt đầu từ câu hỏi thật</h3><p>Ưu tiên vấn đề người dùng và người làm nghề thực sự gặp: chọn sản phẩm, hiểu thông số, tìm nguyên nhân hoặc đánh giá một quy trình.</p></div></article>
+          <article><span>02</span><div><h3>Đối chiếu nguồn phù hợp</h3><p>Ưu tiên tài liệu nhà sản xuất, tiêu chuẩn, cơ quan chuyên môn và thử nghiệm độc lập. Mỗi nguồn chỉ được dùng trong đúng phạm vi nó hỗ trợ.</p></div></article>
+          <article><span>03</span><div><h3>Giải thích cả giới hạn</h3><p>Phân biệt dữ liệu đã xác minh, thông tin tham khảo và điều chưa đủ căn cứ. Không suy diễn thông số của một mẫu sang mọi xe hoặc mọi điều kiện.</p></div></article>
+          <article><span>04</span><div><h3>Cập nhật khi có bằng chứng</h3><p>Khi tài liệu, dữ liệu hoặc bối cảnh thay đổi, nội dung cần được rà soát. Điều chưa thể xác nhận phải được ghi rõ, không lấp bằng phỏng đoán.</p></div></article>
+        </div>
+      </section>
+
+      <section class="lp-about-audience" id="lp-about-audience" data-reveal aria-labelledby="lp-about-audience-title">
+        <div class="lp-about-audience-heading">
+          <p class="lp-about-index-label">04 / DÀNH CHO AI?</p>
+          <h2 id="lp-about-audience-title">Dễ hiểu với chủ xe.<br/><em>Đủ chiều sâu với người làm nghề.</em></h2>
+        </div>
+        <div class="lp-about-audience-grid">
+          <article>
+            <span>01 / CHỦ XE</span>
+            <h3>Hiểu trước khi quyết định</h3>
+            <p>Giải thích thuật ngữ bằng ngôn ngữ dễ tiếp cận, chỉ ra điều cần kiểm tra và giúp người đọc biết lúc nào nên đối chiếu tài liệu xe hoặc hỏi kỹ thuật viên.</p>
+          </article>
+          <article>
+            <span>02 / NGƯỜI LÀM NGHỀ</span>
+            <h3>Có cơ sở để đối chiếu</h3>
+            <p>Đi sâu vào cấu tạo, cơ chế, thông số, quy trình và nguồn tham khảo. Tách rõ dữ liệu nhà sản xuất, tiêu chuẩn, thử nghiệm và nhận định biên tập.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="lp-about-boundaries" id="lp-about-boundaries" data-reveal aria-labelledby="lp-about-boundaries-title">
+        <div class="lp-about-section-heading">
+          <div>
+            <p class="lp-about-index-label">05 / MINH BẠCH VỀ PHẠM VI</p>
+            <h2 id="lp-about-boundaries-title">Rõ điều có thể tin.<br/><em>Rõ cả điều cần xác nhận.</em></h2>
+          </div>
+          <p>Minh bạch không chỉ là nói về điều mình làm, mà còn là không tạo ra kỳ vọng sai về những điều chưa được xác nhận.</p>
+        </div>
+        <div class="lp-about-boundary-grid">
+          <article>
+            <p class="lp-about-boundary-label">LOSTPROJECT CAM KẾT VỀ NỘI DUNG</p>
+            <ul>
+              <li>Phân biệt dữ liệu có nguồn, thông tin tham khảo và nội dung chưa xác minh.</li>
+              <li>Giữ bối cảnh, điều kiện áp dụng và giới hạn của thông số hoặc kết quả thử.</li>
+              <li>Dùng hình ảnh có xuất xứ; không biến ảnh minh họa thành ảnh dự án thực tế.</li>
+            </ul>
+          </article>
+          <article>
+            <p class="lp-about-boundary-label">KHÔNG NÊN NGẦM HIỂU</p>
+            <ul>
+              <li>Nhắc đến một thương hiệu không đồng nghĩa LOSTPROJECT là đại diện hoặc đối tác của thương hiệu đó.</li>
+              <li>Giá và tình trạng từ nguồn cung cấp là dữ liệu ghi nhận tại một thời điểm, không phải cam kết giá bán hay tồn kho trực tiếp.</li>
+              <li>Trang giới thiệu dịch vụ không tự xác nhận lịch nhận xe, địa điểm vận hành hoặc khả năng tiếp nhận tại thời điểm cụ thể.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="lp-about-next" data-reveal aria-labelledby="lp-about-next-title">
+        <div>
+          <p class="lp-about-index-label">BẮT ĐẦU TỪ ĐIỀU BẠN QUAN TÂM</p>
+          <h2 id="lp-about-next-title">Tìm hiểu chiếc xe.<br/><em>Trân trọng hành trình.</em></h2>
+        </div>
+        <div class="lp-about-next-links">
+          <a href={base + 'lop-xe/'}><span>01</span><strong>Tra cứu lốp xe</strong><b>↗</b></a>
+          <a href={base + 'kien-thuc/'}><span>02</span><strong>Đọc thư viện kiến thức</strong><b>↗</b></a>
+          <a href={base + 'cham-soc-xe/'}><span>03</span><strong>Khám phá chăm sóc xe</strong><b>↗</b></a>
+        </div>
+      </section>
+    </>}
     {section === 'contact' && <section class="contact-note content-panel" data-reveal>
       <span class="eyebrow">CONTACT CHANNELS</span><h2>Kênh liên hệ chính thức<br/><em>đang được hoàn thiện.</em></h2>
       <p>Chúng tôi chưa gắn số điện thoại, tài khoản mạng xã hội hay biểu mẫu giả. Khi thông tin chính thức được xác nhận, các kênh sẽ xuất hiện tại đây và trong phần chân trang.</p>
