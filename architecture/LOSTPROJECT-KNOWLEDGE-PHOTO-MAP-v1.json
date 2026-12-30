@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "license": "Mixed licenses; consult photos[key].license and source manifest",
+  "version": 4,
+  "license": "Mixed licenses; consult photos[key].license and image source manifest",
   "licenseUrl": null,
   "editorialTreatment": "Three real photographs, professionally cropped into a clean documentary collage; no generated diagrams, mock UI, labels or synthetic product renders.",
   "photos": {
@@ -338,6 +338,42 @@
       "page": "https://commons.wikimedia.org/wiki/File:Washing_the_car.jpg",
       "description": "A car being washed by hand.",
       "alt": "Một chiếc ô tô đang được rửa bằng phương pháp tiếp xúc nhẹ.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "paint_meter_cover": {
+      "path": "autocare/autocare-paint-thickness-cover.webp",
+      "photographer": "Kamil Orzeł",
+      "page": "https://commons.wikimedia.org/wiki/File:Miernik_lakieru_DX-13-S-AL.jpg",
+      "description": "A handheld paint thickness gauge measuring a car's body coating.",
+      "alt": "Kỹ thuật viên dùng máy đo cầm tay kiểm tra độ dày lớp phủ trên thân ô tô.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "paint_meter_ultrasound": {
+      "path": "knowledge/photography/paint-meter-ultrasound.webp",
+      "photographer": "Grey and red fairy",
+      "page": "https://commons.wikimedia.org/wiki/File:Ultraschallschichtdickenmessung.jpg",
+      "description": "Ultrasonic measurement of a multilayer coating system on a car body.",
+      "alt": "Thiết bị siêu âm kiểm tra chiều dày hệ sơn nhiều lớp trên thân xe.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "paint_meter_steel_sheet": {
+      "path": "knowledge/photography/paint-meter-steel-sheet.webp",
+      "photographer": "Cjp24",
+      "page": "https://commons.wikimedia.org/wiki/File:Instr_coat_thick.jpg",
+      "description": "Magnetic-induction measurement on a thin automotive steel sheet with a cataphoretic coating; the displayed reading is specific to this sample, not a factory paint benchmark.",
+      "alt": "Phép đo cảm ứng từ trên tấm thép ô tô mỏng có lớp phủ điện di.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "paint_meter_body_repair": {
+      "path": "knowledge/photography/paint-meter-body-repair.webp",
+      "photographer": "Amuzujoe",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_body_works.jpg",
+      "description": "Automotive bodywork repair context; illustrative image only, not evidence of a specific vehicle inspection.",
+      "alt": "Bối cảnh sửa chữa thân vỏ ô tô, chỉ dùng để minh họa.",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
@@ -820,8 +856,8 @@
         "snow_foam_application",
         "snow_foam_rinse"
       ],
-      "alt": "Thiết bị tạo bọt, lớp dung dịch trên thân xe và bước xả rửa trong quá trình pre-wash.",
-      "caption": "Ảnh tư liệu minh họa thiết bị và các trạng thái khi dùng snow foam; không phải quy trình thử nghiệm, xe khách hàng hay ca dịch vụ của LOSTPROJECT."
+      "alt": "Thiết bị tạo bọt, lớp dung dịch trên thân xe và bước xả rửa trong quá trình làm sạch sơ bộ.",
+      "caption": "Ảnh tư liệu minh họa thiết bị và các trạng thái khi dùng bọt tuyết; không phải quy trình thử nghiệm, xe khách hàng hay ca dịch vụ của LOSTPROJECT."
     },
     "water-spot-can-khoang-vs-clearcoat-etching": {
       "cover": "water_spot_cover",
@@ -830,8 +866,8 @@
         "water_spot_car_rain",
         "water_spot_drying_microfiber"
       ],
-      "alt": "Bề mặt sơn xe khi có nước đọng, khu vực sơn bóng sau khi chăm sóc và thao tác lau bề mặt bằng khăn microfiber.",
-      "caption": "Ảnh tư liệu minh họa bề mặt sơn, nước đọng và thao tác chăm sóc; không phải ảnh chẩn đoán một ca hư hỏng hoặc kết quả sửa chữa của LOSTPROJECT."
+      "alt": "Bề mặt sơn có cặn khoáng, nước đọng và thao tác lau bằng khăn sợi vi mô.",
+      "caption": "Ảnh tư liệu minh họa cặn khoáng, nước đọng và thao tác chăm sóc bề mặt; không phải ảnh chẩn đoán một ca hư hỏng hoặc kết quả sửa chữa của LOSTPROJECT."
     },
     "quy-trinh-che-tao-lop-o-to-tu-cao-su-den-luu-hoa": {
       "cover": "tire_mfg_cover",
@@ -851,7 +887,17 @@
         "soft_contact_wash"
       ],
       "alt": "Ô tô có vết phân chim, côn trùng bám kính chắn gió, nhựa cây và thao tác rửa xe bằng tay.",
-      "caption": "Ảnh tư liệu minh họa ba nguồn nhiễm bẩn và bối cảnh làm sạch; không phải ảnh thử nghiệm, kết quả xử lý hay xe khách hàng của LOSTPROJECT."
+      "caption": "Ảnh tư liệu minh họa ba nguồn nhiễm bẩn và cách làm sạch; không phải ảnh thử nghiệm, kết quả xử lý hay xe khách hàng của LOSTPROJECT."
+    },
+    "do-do-day-son-o-to-thep-nhom-nhua": {
+      "cover": "paint_meter_cover",
+      "tiles": [
+        "paint_meter_ultrasound",
+        "paint_meter_steel_sheet",
+        "paint_meter_body_repair"
+      ],
+      "alt": "Máy đo độ dày lớp phủ, phép đo siêu âm, phép đo trên thép và bối cảnh sửa chữa thân vỏ ô tô.",
+      "caption": "Ảnh tư liệu minh họa các nguyên lý và bối cảnh kiểm tra; không phải kết quả đo trên cùng một xe hay tiêu chuẩn độ dày sơn nguyên bản."
     }
   }
 }

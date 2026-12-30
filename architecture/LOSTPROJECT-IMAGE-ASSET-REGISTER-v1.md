@@ -1,6 +1,6 @@
 # LOSTPROJECT — Image Asset Register v1.1
 
-Status: 51 unique article collages and 51 social previews expected after this batch; source records include Unsplash and individually licensed Creative Commons photographs  
+Status: 52 unique article collages and 52 social previews expected after this batch; source records include Unsplash and individually licensed Creative Commons photographs  
 Review date: 2026-12-30  
 License: Mixed — [Unsplash License](https://unsplash.com/license) and per-image Creative Commons licenses recorded in the source manifest
 
@@ -49,6 +49,17 @@ The image sync workflow is limited to changes in this manifest and its own workf
 | `knowledge/photography/exhaust-welding.webp` | Metal fabrication context | Nazarii Yurkov | [Unsplash](https://unsplash.com/photos/person-welding-brown-metal-pipe-m-VhHYQ4yFg) |
 
 The photo-source manifest and article-photo map retain photographer, original source page, source URL, local path, description and width. The three new files are downloaded as local WebP assets during CI, Pages and asset-sync builds. Stock photography remains illustrative: it does not document a LOSTPROJECT fabrication job, an actual emissions test or a specific vehicle's exhaust layout.
+
+## Paint thickness measurement article photography · 30 December 2026
+
+| Local asset | Purpose | Photographer | Source page | License |
+|---|---|---|---|---|
+| `autocare/autocare-paint-thickness-cover.webp` | Cover: handheld coating gauge on vehicle paint | Kamil Orzeł | https://commons.wikimedia.org/wiki/File:Miernik_lakieru_DX-13-S-AL.jpg | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `knowledge/photography/paint-meter-ultrasound.webp` | Ultrasonic measurement of multilayer paint | Grey and red fairy | https://commons.wikimedia.org/wiki/File:Ultraschallschichtdickenmessung.jpg | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `knowledge/photography/paint-meter-steel-sheet.webp` | Magnetic-induction reading on a thin steel sample with cataphoretic coating | Cjp24 | https://commons.wikimedia.org/wiki/File:Instr_coat_thick.jpg | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `knowledge/photography/paint-meter-body-repair.webp` | Automotive bodywork context, illustrative only | Amuzujoe | https://commons.wikimedia.org/wiki/File:Car_body_works.jpg | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+The body collage identifies the steel-sheet photograph as a specific sample, not a factory paint thickness benchmark. It does not present the photographs as a single test sequence or a LOSTPROJECT inspection. The cover is separate from all three body tiles. Source page, photographer and individual license are kept in the image manifest.
 
 ## Source records
 
