@@ -32,7 +32,9 @@ const sectionSlug = SECTION_ROUTES[section];
 const sectionCanonical = 'https://madmandd.github.io/lostproject/' + sectionSlug + '/';
 const aboutPageUrl = 'https://madmandd.github.io/lostproject/gioi-thieu/';
 const aboutPageDescription = brand.description;
-const aboutSocialImage = 'assets/images/social/about.jpg?v=lp-about-v1';
+const aboutSocialImageUrl = new URL(base + 'assets/images/social/about.jpg', Astro.site ?? 'https://madmandd.github.io');
+aboutSocialImageUrl.searchParams.set('v', 'lp-about-v1');
+const aboutSocialImage = aboutSocialImageUrl.toString();
 const aboutPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'AboutPage',
