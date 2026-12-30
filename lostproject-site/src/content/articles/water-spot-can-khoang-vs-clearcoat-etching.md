@@ -51,7 +51,7 @@ Một vệt nước có thể chỉ là khoáng chất còn nằm trên bề m�
 Bài viết này tập trung vào việc **xác định thứ đang nằm trên sơn hay dấu vết đã nằm trong lớp phủ**, trước khi chuyển sang hóa chất hoặc hiệu chỉnh sơn. Với quy trình rửa và phòng ngừa cơ bản, xem bài [Rửa xe đúng quy trình: giảm nguy cơ xước sơn từ bước đầu tiên](/lostproject/bai-viet/rua-xe-dung-quy-trinh-tranh-xuoc-son/). Phần hóa chất tẩy khoáng và thời gian tiếp xúc có liên hệ với bài [Bọt tuyết nhiều có làm sạch tốt hơn?](/lostproject/bai-viet/bot-tuyet-chất hoạt động bề mặt-ty-le-pha-dwell-time/).
 
 <figure class="article-photo-collage">
-  <img src="/lostproject/assets/images/knowledge/editorial/water-spot-can-khoang-vs-lớp sơn bóng trong suốt-ăn mòn hoặc khắc lõm.webp" alt="Bề mặt sơn xe khi có nước đọng, khu vực sơn bóng sau khi chăm sóc và thao tác lau bề mặt bằng khăn sợi vi mô." width="1600" height="900" loading="lazy" />
+  <img src="/lostproject/assets/images/knowledge/editorial/water-spot-can-khoang-vs-clearcoat-etching.webp" alt="Bề mặt sơn xe khi có nước đọng, khu vực sơn bóng sau khi chăm sóc và thao tác lau bề mặt bằng khăn sợi vi mô." width="1600" height="900" loading="lazy" />
   <figcaption>Ảnh tư liệu minh họa bề mặt sơn, nước đọng và thao tác chăm sóc; không phải ảnh chẩn đoán một ca hư hỏng hoặc kết quả sửa chữa của LOSTPROJECT. Ảnh: noir. · Pix Tresa · Obi / Unsplash; GoGoNano / Unsplash.</figcaption>
 </figure>
 

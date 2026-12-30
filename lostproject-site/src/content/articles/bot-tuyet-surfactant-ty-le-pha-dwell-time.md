@@ -45,7 +45,7 @@ Lớp bọt trắng phủ kín thân xe tạo cảm giác sản phẩm đang ho�
 Bài này đi sâu vào hóa học và cách kiểm soát làm sạch sơ bộ. Quy trình rửa cơ bản, thứ tự xả trôi – làm sạch sơ bộ – rửa tiếp xúc – làm khô đã được trình bày trong bài [Rửa xe đúng quy trình: giảm nguy cơ xước sơn từ bước đầu tiên](/lostproject/bai-viet/rua-xe-dung-quy-trinh-tranh-xuoc-son/).
 
 <figure class="article-photo-collage">
-  <img src="/lostproject/assets/images/knowledge/editorial/bot-tuyet-chất hoạt động bề mặt-ty-le-pha-dwell-time.webp" alt="Thiết bị tạo bọt, lớp dung dịch trên thân xe và bước xả rửa trong quá trình làm sạch sơ bộ." width="1600" height="900" loading="lazy" />
+  <img src="/lostproject/assets/images/knowledge/editorial/bot-tuyet-surfactant-ty-le-pha-dwell-time.webp" alt="Thiết bị tạo bọt, lớp dung dịch trên thân xe và bước xả rửa trong quá trình làm sạch sơ bộ." width="1600" height="900" loading="lazy" />
   <figcaption>Ảnh tư liệu minh họa thiết bị và các trạng thái khi dùng bọt tuyết; không phải quy trình thử nghiệm, xe khách hàng hay ca dịch vụ của LOSTPROJECT. Ảnh: <a href="https://unsplash.com/photos/wall-mounted-hose-reel-and-foam-cannon-stRWZxXGDnE" target="_blank" rel="noopener noreferrer">Anastase Maragos</a> · <a href="https://unsplash.com/photos/two-cars-being-washed-with-foam-DtrI63-Z46I" target="_blank" rel="noopener noreferrer">Willian Cittadin</a> · <a href="https://unsplash.com/photos/black-car-being-washed-with-water-c9QxkSh-L0g" target="_blank" rel="noopener noreferrer">RN Studiox Official</a> / Unsplash.</figcaption>
 </figure>
 
