@@ -1,12 +1,12 @@
 # LOSTPROJECT — Image Asset Register v1.1
 
-Status: 49 unique article collages and 49 social previews generated; 47 registered photo assets; new source acquisition uses explicit download commands in GitHub Actions  
-Review date: 2026-12-26  
-License: [Unsplash License](https://unsplash.com/license)
+Status: 51 unique article collages and 51 social previews expected after this batch; source records include Unsplash and individually licensed Creative Commons photographs  
+Review date: 2026-12-30  
+License: Mixed — [Unsplash License](https://unsplash.com/license) and per-image Creative Commons licenses recorded in the source manifest
 
 ## Licensing and editorial rules
 
-Unsplash states that its images may be used for commercial and non-commercial purposes under its license without mandatory attribution. LOSTPROJECT retains author and source-page information as a credit and audit trail.
+Unsplash photographs in the existing library are used under the Unsplash License; newly added Wikimedia Commons photographs retain their individual CC BY or CC BY-SA terms. Each source record stores its photographer, original file page, exact license and license URL. Credits are shown in the article figure caption, and any crop/format transformation is disclosed. LOSTPROJECT does not imply endorsement by the photographer or license holder.
 
 The photo license does not grant rights to trademarks, recognizable people, artwork or other third-party elements visible in an image. Each crop must be checked before publication. Do not suggest that photographed people, cars or locations are affiliated with LOSTPROJECT, or that a stock photograph documents a real customer project.
 
@@ -160,3 +160,15 @@ The four source images are distinct from one another and from earlier Knowledge 
 | \`knowledge/photography/tire-manufacturing-inspection.webp\` | In-body tile: generic industrial machine operation | Donald Wu | https://unsplash.com/photos/person-working-on-large-industrial-machine-CvXTmQC4NB4 |
 
 The four photographs are separate from each other and from all previously mapped Knowledge assets. The article cover is not reused in the in-body collage. The three tiles are documentary industrial context only: they are not represented as a verified tyre factory, a specific brand's production line, an X-ray inspection unit or evidence of a named model's process. The source manifest records author, source page and original Unsplash CDN URL; all image files are downloaded as local WebP by the asset-sync, CI and Pages workflows. The existing collage/social generator creates the article-specific 1600 × 900 body collage and 1200 × 630 JPEG social preview.
+
+
+## Fourth Autocare Knowledge article — organic contamination on paint · 30 December 2026
+
+| Local asset | Purpose | Photographer / author | Source page | License |
+|---|---|---|---|---|
+| `autocare/autocare-organic-contamination-cover.webp` | Article cover showing bird-dropping contamination on a vehicle | Sergey Ashmarin | https://commons.wikimedia.org/wiki/File:Car_with_bird_droppings_-_Rome,_Italy_-_panoramio.jpg | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `knowledge/photography/contamination-windshield-bugs.webp` | In-body tile showing insect residue on a windshield | H Dragon | https://commons.wikimedia.org/wiki/File:Windshield_bugs.jpg | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `knowledge/photography/contamination-tree-sap.webp` | In-body tile showing tree sap/resin | Jessica.Oreilly | https://commons.wikimedia.org/wiki/File:Tree_Sap.jpg | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `knowledge/photography/contamination-soft-wash.webp` | In-body tile showing hand washing | Microrao | https://commons.wikimedia.org/wiki/File:Washing_the_car.jpg | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+All four photographs are distinct and new to the LOSTPROJECT library. The cover is separate from all three body tiles. The GitHub Actions asset-sync, CI and Pages workflows download the exact Commons originals, convert them locally to optimized WebP with Pillow and validate the resulting MIME type and size. CC BY/CC BY-SA attribution and license links are included in the article figure caption; the photo crops and WebP conversion are disclosed. The car-wash image is an illustrative process context, not evidence of a specific cleaning job or a validated removal result. The tree-resin image is a botanical close-up, not a resin deposit on an automobile.

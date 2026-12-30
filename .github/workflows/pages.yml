@@ -61,6 +61,26 @@ jobs:
             test "$(file --brief --mime-type "$destination")" = "image/webp"
             test "$(stat -c%s "$destination")" -gt 5000
           }
+          download_commons_image() {
+            local source="$1"
+            local destination="$2"
+            local max_width="$3"
+            local original="${destination%.webp}.source.jpg"
+            curl --fail --location --silent --show-error --retry 3 --retry-delay 2 "$source" -o "$original"
+            python3 -c 'import sys; from PIL import Image, ImageOps; source, destination, max_width = sys.argv[1], sys.argv[2], int(sys.argv[3]); image = ImageOps.exif_transpose(Image.open(source)).convert("RGB"); image.thumbnail((max_width, max_width), Image.Resampling.LANCZOS); image.save(destination, "WEBP", quality=82, method=6)' "$original" "$destination" "$max_width"
+            rm "$original"
+            local mime
+            mime="$(file --brief --mime-type "$destination")"
+            if [ "$mime" != "image/webp" ]; then echo "Unexpected Commons image format: $destination ($mime)"; exit 1; fi
+            local size
+            size="$(stat -c%s "$destination")"
+            if [ "$size" -lt 5000 ] || [ "$size" -gt 1800000 ]; then echo "Unexpected Commons image size: $destination ($size bytes)"; exit 1; fi
+            echo "Verified licensed Commons asset $destination ($mime, $size bytes)"
+          }
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/d/dd/Car_with_bird_droppings_-_Rome%2C_Italy_-_panoramio.jpg" "lostproject-site/public/assets/images/autocare/autocare-organic-contamination-cover.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/7/7a/Windshield_bugs.jpg" "lostproject-site/public/assets/images/knowledge/photography/contamination-windshield-bugs.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tree_Sap.jpg" "lostproject-site/public/assets/images/knowledge/photography/contamination-tree-sap.webp" 1600
+          download_commons_image "https://upload.wikimedia.org/wikipedia/commons/f/f8/Washing_the_car.jpg" "lostproject-site/public/assets/images/knowledge/photography/contamination-soft-wash.webp" 1600
           download_image "https://images.unsplash.com/photo-1764869427606-529d29e9c9a3" "lostproject-site/public/assets/images/knowledge/photography/exhaust-underside.webp"
           download_image "https://images.unsplash.com/photo-1759419281419-b04552b2691a" "lostproject-site/public/assets/images/knowledge/photography/catalytic-components.webp"
           download_image "https://images.unsplash.com/photo-1549286216-6560eb63b329" "lostproject-site/public/assets/images/knowledge/photography/exhaust-welding.webp"
