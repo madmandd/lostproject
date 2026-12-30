@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "license": "Unsplash License",
-  "licenseUrl": "https://unsplash.com/license",
+  "license": "Unsplash License for existing records without an item-level license; individual CC BY/CC BY-SA terms where specified",
+  "licenseUrl": null,
   "reviewedAt": "2026-12-29",
   "assets": [
     {
@@ -507,5 +507,6 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  ]
+  ],
+  "licensePolicy": "When an asset record contains license and licenseUrl, those values apply. Existing records without item-level license metadata use the Unsplash License: https://unsplash.com/license."
 }
